@@ -3248,7 +3248,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2126775301199794559",
+      "last_id": "2126813857725522153",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3284,21 +3284,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-25T03:10:27.000Z",
-          "id": "2125426861698351420",
-          "quoted_text": "Hudson River Trading pulled in $3.6 billion of trading revenue in the third quarter and has already generated 74% more through the first nine months of 2026 than it did all of last year. https://t.co/GSxi2AcGIO",
-          "text": "markets increasingly becoming winner takes all https://t.co/4iHTDFp7LR"
-        },
-        {
-          "created_at": "2026-11-25T04:19:44.000Z",
-          "id": "2125444300452622421",
-          "images": [
-            "https://pbs.twimg.com/media/HX8YKRUW8AAqXio.jpg",
-            "https://pbs.twimg.com/media/HX8YUwNXoAAfOUj.jpg"
-          ],
-          "text": "https://t.co/YgF3rGmJSZ"
-        },
         {
           "created_at": "2026-11-25T14:42:41.000Z",
           "id": "2125601070646984835",
@@ -3407,11 +3392,23 @@
           ],
           "quoted_text": "when tummy horts all i want to eat is bread. that's also true when tummy fine but still https://t.co/KJyRctHLWi",
           "text": "when ur an adult u can do anything https://t.co/nAjpx02qQK https://t.co/Hr6yJlvbjE"
+        },
+        {
+          "created_at": "2026-11-28T23:00:37.000Z",
+          "id": "2126813544532295838",
+          "images": [
+            "https://pbs.twimg.com/media/HYP1n07WgAAv2oF.jpg"
+          ],
+          "text": "tired of people saying there's no nice apartments in manhattan https://t.co/uIxIlAtzHm"
+        },
+        {
+          "created_at": "2026-11-28T23:01:52.000Z",
+          "id": "2126813857725522153",
+          "reply_to_id": "2126813544532295838",
+          "text": "all you need to do is find another 50 guys who you are interested in rooming with and for the low cost of 20k a month you can have 100 square feet to yourself"
         }
       ],
       "reads": {
-        "2125426861698351420": "No call",
-        "2125444300452622421": "No call",
         "2125635275175198803": "No call",
         "2125696640325448126": "No call",
         "2125745253487399294": "No call",
@@ -3425,7 +3422,9 @@
         "2126562194766823639": "No call",
         "2126713273064292798": "No call",
         "2126740122808824234": "No call",
-        "2126770810769879433": "No call"
+        "2126770810769879433": "No call",
+        "2126813544532295838": "No call",
+        "2126813857725522153": "Read together with the post it replies to"
       },
       "replies": [
         {
@@ -3520,10 +3519,6 @@
         }
       ],
       "threads": {
-        "2120537214329245873": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2120616674046955602": {
           "alerted": [],
           "self_replies": 0
@@ -3921,11 +3916,13 @@
         "2126770810769879433": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2126813544532295838": {
+          "alerted": [],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2125426861698351420": true,
-        "2125444300452622421": false,
         "2125601070646984835": false,
         "2125635275175198803": true,
         "2125696640325448126": false,
@@ -3958,7 +3955,9 @@
         "2126750065452847169": true,
         "2126750888605720899": true,
         "2126770810769879433": false,
-        "2126775301199794559": false
+        "2126775301199794559": false,
+        "2126813544532295838": false,
+        "2126813857725522153": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8210,5 +8209,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-11-28",
-  "updated_at": "2026-11-28T22:40:29+00:00"
+  "updated_at": "2026-11-28T23:02:29+00:00"
 }
