@@ -1011,7 +1011,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2127133222060671080",
+      "last_id": "2127155391012475072",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1049,15 +1049,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-27T18:05:46.000Z",
-          "id": "2126376953095811346",
-          "images": [
-            "https://pbs.twimg.com/media/HYJokcJbMAAN0DC.jpg"
-          ],
-          "reply_to_id": "2126372728605434128",
-          "text": "https://t.co/n7LsZvaI6m"
-        },
         {
           "created_at": "2026-11-27T18:35:30.000Z",
           "id": "2126384435826438580",
@@ -1189,10 +1180,14 @@
           "id": "2127133222060671080",
           "quoted_text": "Where does ES open Sunday at 6pm et?\n\nClosest guess (Dec ES) wins:\n\n\u2713 FREE month of VS Pro\n\u2713 FREE Dealer Hedging Dynamics course\n($1,097 value)\n\n1. follow @VolSignals\n2. retweet this\n3. reply with your guess\n\nReplies close 5:45pm et\n\nthis is ES, not SPX\n\ngood luck \ud83c\udf7b https://t.co/qtv4cvRfi9",
           "text": "Black Friday deal going on as well : ) 30% off https://t.co/WmoqYNyBdA"
+        },
+        {
+          "created_at": "2026-11-29T21:39:00.000Z",
+          "id": "2127155391012475072",
+          "text": "There is 0 way Aguila Trades , James Wynn are not industry plants or bought accounts. (Study 2020-2022 KOL payment leaks) \n\nNo one with that \"size\" uses those indicators, trading style in their images they post. Every single time they open, it goes against them."
         }
       ],
       "reads": {
-        "2126376953095811346": "No call",
         "2126384435826438580": "TRADE LONG SPY \u00b7 VIEW bullish on SPX",
         "2126392216159699140": "No call",
         "2126421147453706348": "No call",
@@ -1211,7 +1206,8 @@
         "2126836602035110279": "No call",
         "2126959896545710327": "No call",
         "2127097512825925909": "No call: neutral on btc (65%, too unsure)",
-        "2127133222060671080": "No call"
+        "2127133222060671080": "No call",
+        "2127155391012475072": "No call"
       },
       "replies": [
         {
@@ -1659,10 +1655,13 @@
         "2127133222060671080": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2127155391012475072": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2126376953095811346": false,
         "2126384435826438580": true,
         "2126392216159699140": false,
         "2126421147453706348": true,
@@ -1696,7 +1695,8 @@
         "2127103888574804316": false,
         "2127109429032268276": false,
         "2127133118033465578": true,
-        "2127133222060671080": false
+        "2127133222060671080": false,
+        "2127155391012475072": true
       },
       "user_id": "1841011241877168128"
     },
@@ -3257,7 +3257,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2127145640635339175",
+      "last_id": "2127155292630827069",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3293,12 +3293,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-26T00:20:43.000Z",
-          "id": "2125746537829478653",
-          "reply_to_id": "2125745507758993753",
-          "text": "Notably this is roughly unch'd from where it was at the end of july? so surely lower now"
-        },
         {
           "created_at": "2026-11-26T02:59:47.000Z",
           "id": "2125786568468107777",
@@ -3420,6 +3414,11 @@
           "created_at": "2026-11-29T21:00:15.000Z",
           "id": "2127145640635339175",
           "text": "humble waymo sighting in somerville"
+        },
+        {
+          "created_at": "2026-11-29T21:38:37.000Z",
+          "id": "2127155292630827069",
+          "text": "sure, eventually financial markets will trend to 100% automation, but there's something soulful and magical about artisinally losing money via human driven discretionary trading"
         }
       ],
       "reads": {
@@ -3439,7 +3438,8 @@
         "2127086927329534243": "No call",
         "2127089279528743383": "No call",
         "2127139903867687348": "No call",
-        "2127145640635339175": "No call"
+        "2127145640635339175": "No call",
+        "2127155292630827069": "No call"
       },
       "replies": [
         {
@@ -3537,10 +3537,6 @@
         }
       ],
       "threads": {
-        "2120657655362412563": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2120660166286921757": {
           "alerted": [],
           "self_replies": 0
@@ -3938,10 +3934,13 @@
         "2127145640635339175": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2127155292630827069": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2125746537829478653": true,
         "2125786568468107777": true,
         "2126147810848305285": false,
         "2126151301025157563": false,
@@ -3975,7 +3974,8 @@
         "2127121249851588714": false,
         "2127138917698674778": false,
         "2127139903867687348": false,
-        "2127145640635339175": false
+        "2127145640635339175": false,
+        "2127155292630827069": true
       },
       "user_id": "1598545553327067137"
     },
@@ -8228,5 +8228,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-11-29",
-  "updated_at": "2026-11-29T21:02:22+00:00"
+  "updated_at": "2026-11-29T21:40:30+00:00"
 }
