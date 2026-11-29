@@ -938,6 +938,15 @@
           "stance": "bullish",
           "updated_at": "2026-11-27T05:43:15.000Z"
         },
+        "eth": {
+          "market": "crypto",
+          "post_id": "2127172414266331228",
+          "reason": "Predicts ETH makes a lower low this cycle and breaks its 6-8 year consolidation, calling it a 'Short Seller Dream'. The 'violent rally into 2030' is conditional and long-dated.",
+          "scope": "eth",
+          "since": "2026-11-29",
+          "stance": "bearish",
+          "updated_at": "2026-11-29T22:46:39.000Z"
+        },
         "memory stocks": {
           "market": "stocks",
           "post_id": "2125399171012460751",
@@ -1008,7 +1017,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2127170860960362745",
+      "last_id": "2127172414266331228",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1046,11 +1055,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-27T19:06:25.000Z",
-          "id": "2126392216159699140",
-          "text": "Enjoy the weekend fellas, Corona's or what are we drinkin!?"
-        },
         {
           "created_at": "2026-11-27T21:01:23.000Z",
           "id": "2126421147453706348",
@@ -1178,10 +1182,14 @@
           "id": "2127164849654514081",
           "quoted_text": "BackQuant Terminal Black Friday is live. Up to 50% off\n\n- Monthly: $69.30/mo, 30% off for life\n- Yearly: $495 first year, 50% off\n- API plans also discounted!\n\nUS Index and ETF options flow, 2,600 crypto pairs, footprints, positioning, US stocks, macro and AI\n\nEnds Nov 30, 12am ET. Link below",
           "text": "Good Tech , try it out. https://t.co/FHjCIsBfYC https://t.co/1Y4KmCzDsf"
+        },
+        {
+          "created_at": "2026-11-29T22:46:39.000Z",
+          "id": "2127172414266331228",
+          "text": "Here's a big prediction \n\nethereum:native  makes a lower low this cycle &amp; doesn't bottom before BTC as per usual &amp; breaks it's 6-8 year consolidation \n\nBut, comes with a violent rally at some point into 2030 (If the Staking/Inflation shit figures itself out. Short Seller Dream)"
         }
       ],
       "reads": {
-        "2126392216159699140": "No call",
         "2126421147453706348": "No call",
         "2126433767590138255": "No call",
         "2126476000590700677": "No call",
@@ -1200,7 +1208,8 @@
         "2127097512825925909": "No call: neutral on btc (65%, too unsure)",
         "2127133222060671080": "No call",
         "2127155391012475072": "No call",
-        "2127164849654514081": "No call"
+        "2127164849654514081": "No call",
+        "2127172414266331228": "VIEW bearish on eth"
       },
       "replies": [
         {
@@ -1656,10 +1665,15 @@
         "2127164849654514081": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2127172414266331228": {
+          "alerted": [
+            "bias:eth:bearish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2126392216159699140": false,
         "2126421147453706348": true,
         "2126433767590138255": true,
         "2126476000590700677": true,
@@ -1693,7 +1707,8 @@
         "2127169050426187864": false,
         "2127170407761674677": false,
         "2127170483124863200": false,
-        "2127170860960362745": true
+        "2127170860960362745": true,
+        "2127172414266331228": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8222,5 +8237,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-11-29",
-  "updated_at": "2026-11-29T22:42:28+00:00"
+  "updated_at": "2026-11-29T22:48:25+00:00"
 }
