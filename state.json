@@ -3257,7 +3257,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2127138917698674778",
+      "last_id": "2127139903867687348",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3293,11 +3293,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-26T00:15:37.000Z",
-          "id": "2125745253487399294",
-          "text": "https://t.co/tlJC9QAixh\n\nwe've all been there"
-        },
         {
           "created_at": "2026-11-26T00:16:38.000Z",
           "id": "2125745507758993753",
@@ -3420,10 +3415,15 @@
           ],
           "quoted_text": "Overheard at Brookfield Place\n\n\u201cThe median new grad in my [Jane Street] class is down 20-30% this year in the PA.\u201d https://t.co/AbTbD6hlzx",
           "text": "completely unsurprising if true. they get an injection via signing bonus in the middle of the year and probably place it all in tech stocks or even levered tech stocks (given their biggest asset is NPV of future earnings) https://t.co/vJjBdGUxAT https://t.co/78TMBx6z2K"
+        },
+        {
+          "created_at": "2026-11-29T20:37:28.000Z",
+          "id": "2127139903867687348",
+          "quoted_text": "the power couple of the future is a highly conscientious wife who works at an AI lab supporting her husband's stock picking business which loses $50k per month on memory stocks and claude ultra",
+          "text": "me and who https://t.co/b6E7kjDhRh"
         }
       ],
       "reads": {
-        "2125745253487399294": "No call",
         "2125745507758993753": "No call",
         "2125786568468107777": "No call",
         "2126147810848305285": "No call",
@@ -3439,7 +3439,8 @@
         "2126813857725522153": "Read together with the post it replies to",
         "2126872142511743332": "No call",
         "2127086927329534243": "No call",
-        "2127089279528743383": "No call"
+        "2127089279528743383": "No call",
+        "2127139903867687348": "No call"
       },
       "replies": [
         {
@@ -3537,10 +3538,6 @@
         }
       ],
       "threads": {
-        "2120656111418392948": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2120657183914201132": {
           "alerted": [],
           "self_replies": 0
@@ -3938,10 +3935,13 @@
         "2127089279528743383": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2127139903867687348": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2125745253487399294": false,
         "2125745507758993753": true,
         "2125746537829478653": true,
         "2125786568468107777": true,
@@ -3975,7 +3975,8 @@
         "2127110586202718700": false,
         "2127121181992235046": false,
         "2127121249851588714": false,
-        "2127138917698674778": false
+        "2127138917698674778": false,
+        "2127139903867687348": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8228,5 +8229,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-11-29",
-  "updated_at": "2026-11-29T20:34:28+00:00"
+  "updated_at": "2026-11-29T20:38:26+00:00"
 }
