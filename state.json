@@ -5638,7 +5638,7 @@
       },
       "closed": [],
       "handle": "notthreadguy",
-      "last_id": "2126821698104160613",
+      "last_id": "2127096157637898385",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5690,12 +5690,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-20T19:04:09.000Z",
-          "id": "2123854931526570160",
-          "reply_to_id": "2123853417860784457",
-          "text": "@brr_eth no pnl? cool i fucking hate you"
-        },
         {
           "created_at": "2026-11-20T19:22:00.000Z",
           "id": "2123859424334799336",
@@ -5802,6 +5796,11 @@
           "id": "2125309507580366987",
           "quoted_text": "$NVDA  - JENSEN HUANG APOLOGIZES TO STAFF, REVEALS HE IS IN THERAPY\n\nNvidia CEO Jensen Huang apologized to employees during an all-hands meeting at the company's California headquarters and disclosed that he is currently undergoing therapy, shortly after his reinstatement as CEO.",
           "text": "they lobotomized the goat. wizards michael jordan. it can never be the same https://t.co/t2frtogC8f"
+        },
+        {
+          "created_at": "2026-11-29T17:43:38.000Z",
+          "id": "2127096157637898385",
+          "text": "ok i\u2019m back what did i miss"
         }
       ],
       "reads": {
@@ -5819,7 +5818,8 @@
         "2125257606780379165": "No call",
         "2125300092240289998": "No call",
         "2125301421373571338": "No call",
-        "2125309507580366987": "No call"
+        "2125309507580366987": "No call",
+        "2127096157637898385": "No call"
       },
       "replies": [
         {
@@ -5917,10 +5917,6 @@
         }
       ],
       "threads": {
-        "2118700188055265780": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2119528223528698252": {
           "alerted": [],
           "self_replies": 1
@@ -6318,10 +6314,13 @@
         "2125309507580366987": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2127096157637898385": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2123854931526570160": false,
         "2123859424334799336": true,
         "2123861753809318229": true,
         "2123866329526775990": true,
@@ -6355,7 +6354,8 @@
         "2126718390958174238": false,
         "2126752312953598274": false,
         "2126752378909081664": false,
-        "2126821698104160613": false
+        "2126821698104160613": false,
+        "2127096157637898385": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8228,5 +8228,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-11-29",
-  "updated_at": "2026-11-29T17:38:20+00:00"
+  "updated_at": "2026-11-29T17:44:25+00:00"
 }
