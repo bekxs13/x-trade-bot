@@ -3255,7 +3255,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2127086927329534243",
+      "last_id": "2127089279528743383",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3291,12 +3291,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-25T21:02:27.000Z",
-          "id": "2125696640325448126",
-          "quoted_text": "https://t.co/SwXdEZKY17",
-          "text": "unbelievably close honestly https://t.co/JluXEgA7aj"
-        },
         {
           "created_at": "2026-11-26T00:15:37.000Z",
           "id": "2125745253487399294",
@@ -3415,10 +3409,18 @@
           "created_at": "2026-11-29T17:06:57.000Z",
           "id": "2127086927329534243",
           "text": "Stripperella (also referred to as Stan Lee's Stripperella) is an American adult animated superhero comedy television series created by Stan Lee for Spike TV. The lead character is a stripper named Erotica Jones who is secretly the superhero Stripperella, voiced by Pamela Anderson"
+        },
+        {
+          "created_at": "2026-11-29T17:16:18.000Z",
+          "id": "2127089279528743383",
+          "images": [
+            "https://pbs.twimg.com/media/HYTwZJ6WgAA0VcT.jpg"
+          ],
+          "quoted_text": "Overheard at Brookfield Place\n\n\u201cThe median new grad in my [Jane Street] class is down 20-30% this year in the PA.\u201d https://t.co/AbTbD6hlzx",
+          "text": "completely unsurprising if true. they get an injection via signing bonus in the middle of the year and probably place it all in tech stocks or even levered tech stocks (given their biggest asset is NPV of future earnings) https://t.co/vJjBdGUxAT https://t.co/78TMBx6z2K"
         }
       ],
       "reads": {
-        "2125696640325448126": "No call",
         "2125745253487399294": "No call",
         "2125745507758993753": "No call",
         "2125786568468107777": "No call",
@@ -3434,7 +3436,8 @@
         "2126813544532295838": "No call",
         "2126813857725522153": "Read together with the post it replies to",
         "2126872142511743332": "No call",
-        "2127086927329534243": "No call"
+        "2127086927329534243": "No call",
+        "2127089279528743383": "No call"
       },
       "replies": [
         {
@@ -3532,10 +3535,6 @@
         }
       ],
       "threads": {
-        "2120643578271514984": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2120656111418392948": {
           "alerted": [],
           "self_replies": 0
@@ -3933,10 +3932,13 @@
         "2127086927329534243": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2127089279528743383": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2125696640325448126": false,
         "2125745253487399294": false,
         "2125745507758993753": true,
         "2125746537829478653": true,
@@ -3970,7 +3972,8 @@
         "2126872142511743332": false,
         "2126878350954107282": false,
         "2127051625206300962": false,
-        "2127086927329534243": false
+        "2127086927329534243": false,
+        "2127089279528743383": true
       },
       "user_id": "1598545553327067137"
     },
@@ -8222,5 +8225,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-11-29",
-  "updated_at": "2026-11-29T17:08:25+00:00"
+  "updated_at": "2026-11-29T17:18:22+00:00"
 }
