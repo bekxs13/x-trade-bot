@@ -133,7 +133,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2127421061511995572",
+      "last_id": "2127421727454138760",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -217,11 +217,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-28T03:56:30.000Z",
-          "id": "2126525616929509596",
-          "text": "Explain to me why there\u2019s ever a reason to live in the suburbs u could just live in LA or Coconut Grove"
-        },
         {
           "created_at": "2026-11-28T03:57:10.000Z",
           "id": "2126525785150468510",
@@ -343,10 +338,14 @@
           ],
           "reply_to_id": "2127413935213347282",
           "text": "Gap fill for a 30x on weeklies would be gambly idea https://t.co/Luz1Eqj2AE"
+        },
+        {
+          "created_at": "2026-11-30T15:17:20.000Z",
+          "id": "2127421727454138760",
+          "text": "Google? The lab at the frontier? https://t.co/FEukgIiouQ"
         }
       ],
       "reads": {
-        "2126525616929509596": "No call",
         "2126525785150468510": "Read together with the post it replies to",
         "2126526273669435668": "No call",
         "2126527317350695016": "No call",
@@ -364,7 +363,8 @@
         "2127229547838120240": "No call",
         "2127233840485978245": "No call: bullish on crypto market (65%, too unsure)",
         "2127413727825977783": "No call",
-        "2127413935213347282": "No call"
+        "2127413935213347282": "No call",
+        "2127421727454138760": "No call: maybe long GOOGL (68%, too unsure)"
       },
       "replies": [
         {
@@ -459,12 +459,6 @@
         }
       ],
       "threads": {
-        "2123460620918124611": {
-          "alerted": [
-            "trade:ANT:exit"
-          ],
-          "self_replies": 0
-        },
         "2123463559443304579": {
           "alerted": [],
           "self_replies": 0
@@ -863,6 +857,10 @@
         "2127413727825977783": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2127421727454138760": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -872,7 +870,6 @@
         "2126459850020540608": false,
         "2126479416822059418": false,
         "2126524082267300126": false,
-        "2126525616929509596": false,
         "2126525785150468510": false,
         "2126526273669435668": true,
         "2126527317350695016": false,
@@ -900,7 +897,8 @@
         "2127413727825977783": true,
         "2127413935213347282": true,
         "2127419787106238670": true,
-        "2127421061511995572": true
+        "2127421061511995572": true,
+        "2127421727454138760": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8245,5 +8243,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-11-30",
-  "updated_at": "2026-11-30T15:16:25+00:00"
+  "updated_at": "2026-11-30T15:18:26+00:00"
 }
