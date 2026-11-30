@@ -938,12 +938,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2125702110935449653",
-          "reason": "He says he holds 'bearish market views' but dismisses the quantum/AI hack fear as a reason for them. This matches his recorded bearish btc view.",
+          "post_id": "2127527556228452450",
+          "reason": "\"I am bullish still into FOMC\" on BTC, noting the Nov 21 low held and eyeing a relief pump toward $66k; the recorded btc view was bearish.",
           "scope": "btc",
-          "since": "2026-11-25",
-          "stance": "bearish",
-          "updated_at": "2026-11-25T21:24:11.000Z"
+          "since": "2026-11-30",
+          "stance": "bullish",
+          "updated_at": "2026-11-30T22:17:51.000Z"
         },
         "dxy": {
           "market": "macro",
@@ -1033,7 +1033,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2127520917639348350",
+      "last_id": "2127527556228452450",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1071,11 +1071,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-28T18:32:16.000Z",
-          "id": "2126746008063472058",
-          "text": "If Trump party is short BTC (insiders) over the weekend; the funniest outcome would be a short squeeze to say fuck you one last time lmao"
-        },
         {
           "created_at": "2026-11-28T19:51:11.000Z",
           "id": "2126765871767200090",
@@ -1199,10 +1194,19 @@
           "id": "2127500120887644503",
           "reply_to_id": "2127500047244038486",
           "text": "@0xlogy Manage timeline or something like that ^"
+        },
+        {
+          "created_at": "2026-11-30T22:17:51.000Z",
+          "id": "2127527556228452450",
+          "images": [
+            "https://pbs.twimg.com/media/HYZ-7UoWEAAKW6m.jpg",
+            "https://pbs.twimg.com/media/HYZ_Am4XoAAsRJf.jpg"
+          ],
+          "quoted_text": "Still like the Gold fractal we are following. a 20% cycle end pump off the low which is very common would put us near $66,000 BTC. That aligns with my SPX snapback rally (7500 max).\n\nRemember, today is a Halving Pivot Day! So there is a chance for a brief upside relief. https://t.co/jJIR2CY5Oh",
+          "text": "We have still not taken out the Nov 21 low from the Halving Pivot.\n\nI am bullish still into FOMC. After that, any day anyones ball game."
         }
       ],
       "reads": {
-        "2126746008063472058": "No call",
         "2126765871767200090": "No call",
         "2126766069218247113": "Read together with the post it replies to",
         "2126773477520576806": "No call",
@@ -1219,7 +1223,8 @@
         "2127254094729585090": "No call",
         "2127408335846863301": "No call",
         "2127437328537047183": "No call",
-        "2127485103085637822": "No call: bullish on btc (65%, too unsure)"
+        "2127485103085637822": "No call: bullish on btc (65%, too unsure)",
+        "2127527556228452450": "VIEW bullish on btc"
       },
       "replies": [
         {
@@ -1702,10 +1707,15 @@
         "2127485103085637822": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2127527556228452450": {
+          "alerted": [
+            "bias:btc:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2126746008063472058": true,
         "2126765871767200090": true,
         "2126766069218247113": false,
         "2126773477520576806": true,
@@ -1739,7 +1749,8 @@
         "2127500120887644503": false,
         "2127510229378281974": true,
         "2127510775761891795": false,
-        "2127520917639348350": false
+        "2127520917639348350": false,
+        "2127527556228452450": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8267,5 +8278,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-11-30",
-  "updated_at": "2026-11-30T22:10:27+00:00"
+  "updated_at": "2026-11-30T22:18:23+00:00"
 }
