@@ -1013,7 +1013,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2127235677767254100",
+      "last_id": "2127235987604668834",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1051,11 +1051,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-27T21:51:32.000Z",
-          "id": "2126433767590138255",
-          "text": "And I cannot express this enough\n\nThere is 0 threat to Bitcoin with Quantum or AI shit\n\nSo much doomer fear algo lately"
-        },
         {
           "created_at": "2026-11-28T00:39:21.000Z",
           "id": "2126476000590700677",
@@ -1183,10 +1178,14 @@
           "id": "2127184846963540379",
           "reply_to_id": "2127184823337046022",
           "text": "@Molemanv2 https://t.co/56tS2vNctr"
+        },
+        {
+          "created_at": "2026-11-30T02:59:16.000Z",
+          "id": "2127235987604668834",
+          "text": "Bitcoin closes the week yet, but the monthly is yet to come.\n\nWhat I think happens next. \n\nBigTrout Mode. \n\nhttps://t.co/aLir6uokOV"
         }
       ],
       "reads": {
-        "2126433767590138255": "No call",
         "2126476000590700677": "No call",
         "2126561181561466987": "No call",
         "2126566957478490347": "No call",
@@ -1204,7 +1203,8 @@
         "2127133222060671080": "No call",
         "2127155391012475072": "No call",
         "2127164849654514081": "No call",
-        "2127172414266331228": "VIEW bearish on eth"
+        "2127172414266331228": "VIEW bearish on eth",
+        "2127235987604668834": "No call"
       },
       "replies": [
         {
@@ -1666,10 +1666,13 @@
             "bias:eth:bearish"
           ],
           "self_replies": 0
+        },
+        "2127235987604668834": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2126433767590138255": true,
         "2126476000590700677": true,
         "2126561181561466987": false,
         "2126566957478490347": true,
@@ -1703,7 +1706,8 @@
         "2127188469747536359": true,
         "2127218011753037934": true,
         "2127225498325434861": false,
-        "2127235677767254100": true
+        "2127235677767254100": true,
+        "2127235987604668834": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8235,5 +8239,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-11-29",
-  "updated_at": "2026-11-30T02:58:18+00:00"
+  "updated_at": "2026-11-30T03:00:35+00:00"
 }
