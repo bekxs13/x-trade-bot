@@ -5693,7 +5693,7 @@
       },
       "closed": [],
       "handle": "notthreadguy",
-      "last_id": "2127535774111592714",
+      "last_id": "2127539109094638011",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5745,16 +5745,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-23T15:27:27.000Z",
-          "id": "2124887559234892077",
-          "text": "type of shit that happens when you miss once day of school all year"
-        },
-        {
-          "created_at": "2026-11-23T15:30:10.000Z",
-          "id": "2124888242617253911",
-          "text": "type of shit that happens when you miss one day of school all year"
-        },
         {
           "created_at": "2026-11-24T15:57:53.000Z",
           "id": "2125257606780379165",
@@ -5854,11 +5844,21 @@
           "created_at": "2026-11-30T22:08:45.000Z",
           "id": "2127525264351510964",
           "text": "you know why defenders make sure to knock any shot away after a timeout is called and the game stops? never let a good shooter see one go in"
+        },
+        {
+          "created_at": "2026-11-30T23:02:24.000Z",
+          "id": "2127538765182939170",
+          "quoted_text": "CRYPTOGRAPHY INCIDENT REVIEW GROUP RELEASES ANTICIPATED STATEMENT: WEBSITE https://t.co/nZQflIf9nV",
+          "text": "these are genuinely terrible people https://t.co/Oesimispxo"
+        },
+        {
+          "created_at": "2026-11-30T23:03:46.000Z",
+          "id": "2127539109094638011",
+          "reply_to_id": "2127538765182939170",
+          "text": "despicable"
         }
       ],
       "reads": {
-        "2124887559234892077": "No call",
-        "2124888242617253911": "No call",
         "2125257606780379165": "No call",
         "2125300092240289998": "No call",
         "2125301421373571338": "No call",
@@ -5872,7 +5872,9 @@
         "2127430113432088878": "No call",
         "2127452413653381292": "No call",
         "2127512242941751499": "No call",
-        "2127525264351510964": "No call"
+        "2127525264351510964": "No call",
+        "2127538765182939170": "No call",
+        "2127539109094638011": "Read together with the post it replies to"
       },
       "replies": [
         {
@@ -5970,10 +5972,6 @@
         }
       ],
       "threads": {
-        "2119591345056632856": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2119609608805417398": {
           "alerted": [],
           "self_replies": 1
@@ -6371,11 +6369,13 @@
         "2127525264351510964": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2127538765182939170": {
+          "alerted": [],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2124887559234892077": false,
-        "2124888242617253911": false,
         "2125257606780379165": true,
         "2125300092240289998": false,
         "2125301421373571338": true,
@@ -6408,7 +6408,9 @@
         "2127522397943419316": false,
         "2127525264351510964": false,
         "2127533652670046469": true,
-        "2127535774111592714": true
+        "2127535774111592714": true,
+        "2127538765182939170": false,
+        "2127539109094638011": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8281,5 +8283,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-11-30",
-  "updated_at": "2026-11-30T23:02:20+00:00"
+  "updated_at": "2026-11-30T23:04:20+00:00"
 }
