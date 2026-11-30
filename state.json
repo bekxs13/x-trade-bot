@@ -133,7 +133,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2127293305839083771",
+      "last_id": "2127413727825977783",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -217,12 +217,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-28T00:32:18.000Z",
-          "id": "2126474225527701776",
-          "reply_to_id": "2126473777563475995",
-          "text": "Somebody needs to invent another 105 IQ short squeeze thesis where are u Scotty"
-        },
         {
           "created_at": "2026-11-28T02:38:39.000Z",
           "id": "2126506023326474418",
@@ -342,10 +336,14 @@
           "created_at": "2026-11-30T02:50:44.000Z",
           "id": "2127233840485978245",
           "text": "Cryptography fud news cycle can only be marginally bullish atp bringing more attention to coins"
+        },
+        {
+          "created_at": "2026-11-30T14:45:32.000Z",
+          "id": "2127413727825977783",
+          "text": "Feels like neon might hit the googl PA delayed this week muse style"
         }
       ],
       "reads": {
-        "2126474225527701776": "No call",
         "2126506023326474418": "No call",
         "2126508328817975427": "No call",
         "2126525616929509596": "No call",
@@ -364,7 +362,8 @@
         "2127171128754049054": "No call",
         "2127173453870682200": "No call",
         "2127229547838120240": "No call",
-        "2127233840485978245": "No call: bullish on crypto market (65%, too unsure)"
+        "2127233840485978245": "No call: bullish on crypto market (65%, too unsure)",
+        "2127413727825977783": "No call"
       },
       "replies": [
         {
@@ -459,10 +458,6 @@
         }
       ],
       "threads": {
-        "2123362280813535395": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123460620918124611": {
           "alerted": [
             "trade:ANT:exit"
@@ -863,6 +858,10 @@
         "2127233840485978245": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2127413727825977783": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -871,7 +870,6 @@
         "2125673591396237434": true,
         "2125842045755613365": false,
         "2126459850020540608": false,
-        "2126474225527701776": true,
         "2126479416822059418": false,
         "2126506023326474418": true,
         "2126508328817975427": false,
@@ -900,7 +898,8 @@
         "2127229547838120240": false,
         "2127233840485978245": true,
         "2127238422423359729": false,
-        "2127293305839083771": false
+        "2127293305839083771": false,
+        "2127413727825977783": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8243,5 +8242,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-11-30",
-  "updated_at": "2026-11-30T14:40:23+00:00"
+  "updated_at": "2026-11-30T14:46:28+00:00"
 }
