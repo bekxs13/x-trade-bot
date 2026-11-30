@@ -133,7 +133,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2127448381580853620",
+      "last_id": "2127459072459125020",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -166,6 +166,23 @@
           "since": "2026-11-05T23:40:37.000Z",
           "structure": "long calls",
           "url": "https://x.com/based16z/status/2118488687982027254"
+        },
+        "GOOGL": {
+          "asset": "GOOGL",
+          "chain": "",
+          "confidence": 0.78,
+          "contract_address": "",
+          "direction": "long",
+          "entry": "",
+          "horizon": "weeklies",
+          "last_seen": "2026-11-30T17:44:26.000Z",
+          "market": "stocks",
+          "open_price": null,
+          "post_id": "2127458747400491272",
+          "reason": "\"got back in a bit\" while quoting Google beating Anthropic on OpenRouter spend. It follows his \"neon might hit the googl PA\" post, the weeklies 30x gap-fill idea, the \"dec4 300\" calls reply, and earlier \"mostly out with a 2.5x\", so this reads as re-entering GOOGL calls. The bear case reply (\"ant memes stronger\") confirms he is bullish Google.",
+          "since": "2026-11-30T17:44:26.000Z",
+          "structure": "long calls",
+          "url": "https://x.com/based16z/status/2127458747400491272"
         },
         "IBIT": {
           "asset": "IBIT",
@@ -217,18 +234,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-28T03:57:10.000Z",
-          "id": "2126525785150468510",
-          "reply_to_id": "2126525616929509596",
-          "text": "The suburbs 2: electric"
-        },
-        {
-          "created_at": "2026-11-28T03:59:07.000Z",
-          "id": "2126526273669435668",
-          "quoted_text": "Gavin Baker Bullish on AI Infrastructure",
-          "text": "Situational Awareness Bullish on AI Labs https://t.co/zaaOwvPVDp"
-        },
         {
           "created_at": "2026-11-28T04:03:16.000Z",
           "id": "2126527317350695016",
@@ -343,11 +348,21 @@
           "created_at": "2026-11-30T15:17:20.000Z",
           "id": "2127421727454138760",
           "text": "Google? The lab at the frontier? https://t.co/FEukgIiouQ"
+        },
+        {
+          "created_at": "2026-11-30T17:44:26.000Z",
+          "id": "2127458747400491272",
+          "quoted_text": "Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026.\n\nGoogle was also the top model maker by total spend across the platform.\n\nIf you'd like to try Gemini 4 Neon, you can get started here: https://t.co/TQuTeATVbi https://t.co/jXflLSwNuT",
+          "text": "Ok ya got back in a bit with some pnl meme escape velocity https://t.co/YzTKDL0GXP"
+        },
+        {
+          "created_at": "2026-11-30T17:45:43.000Z",
+          "id": "2127459072459125020",
+          "reply_to_id": "2127458747400491272",
+          "text": "Bear case would be ant memes stronger or spy 200d reject"
         }
       ],
       "reads": {
-        "2126525785150468510": "Read together with the post it replies to",
-        "2126526273669435668": "No call",
         "2126527317350695016": "No call",
         "2126534443469099250": "No call",
         "2126563121032790364": "No call",
@@ -364,7 +379,9 @@
         "2127233840485978245": "No call: bullish on crypto market (65%, too unsure)",
         "2127413727825977783": "No call",
         "2127413935213347282": "No call",
-        "2127421727454138760": "No call: maybe long GOOGL (68%, too unsure)"
+        "2127421727454138760": "No call: maybe long GOOGL (68%, too unsure)",
+        "2127458747400491272": "TRADE LONG GOOGL",
+        "2127459072459125020": "Read together with the post it replies to"
       },
       "replies": [
         {
@@ -459,10 +476,6 @@
         }
       ],
       "threads": {
-        "2123463559443304579": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123481848143831321": {
           "alerted": [],
           "self_replies": 0
@@ -861,13 +874,17 @@
         "2127421727454138760": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2127458747400491272": {
+          "alerted": [
+            "trade:GOOGL:long"
+          ],
+          "self_replies": 1
         }
       },
       "trading": {
         "2126479416822059418": false,
         "2126524082267300126": false,
-        "2126525785150468510": false,
-        "2126526273669435668": true,
         "2126527317350695016": false,
         "2126530971168395593": false,
         "2126531743901680060": false,
@@ -898,7 +915,9 @@
         "2127438699906699565": true,
         "2127440725575139400": false,
         "2127441198029930682": false,
-        "2127448381580853620": true
+        "2127448381580853620": true,
+        "2127458747400491272": true,
+        "2127459072459125020": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8242,5 +8261,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-11-30",
-  "updated_at": "2026-11-30T17:40:31+00:00"
+  "updated_at": "2026-11-30T17:46:36+00:00"
 }
