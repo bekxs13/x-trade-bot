@@ -938,12 +938,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2127527556228452450",
-          "reason": "\"I am bullish still into FOMC\" on BTC, noting the Nov 21 low held and eyeing a relief pump toward $66k; the recorded btc view was bearish.",
+          "post_id": "2127536733315309639",
+          "reason": "Calling out 'shorting the lows' fits his 22:17 post 'I am bullish still into FOMC' and the 19:29 post calling the short pile-in 'baity'. The mid-term-year liquidity line is longer-term context and doesn't change the near-term bullish read.",
           "scope": "btc",
           "since": "2026-11-30",
           "stance": "bullish",
-          "updated_at": "2026-11-30T22:17:51.000Z"
+          "updated_at": "2026-11-30T22:54:19.000Z"
         },
         "dxy": {
           "market": "macro",
@@ -1033,7 +1033,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2127533979985469599",
+      "last_id": "2127536868288074161",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1071,16 +1071,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-28T19:51:11.000Z",
-          "id": "2126765871767200090",
-          "images": [
-            "https://pbs.twimg.com/media/HYPKKX6boAA_aaf.jpg",
-            "https://pbs.twimg.com/media/HYPKLvcaMAECQ5g.jpg",
-            "https://pbs.twimg.com/media/HYPKSSWbsAAJqnh.jpg"
-          ],
-          "text": "Would you short this? $BTC https://t.co/BtZZ9jZP05"
-        },
         {
           "created_at": "2026-11-28T19:51:58.000Z",
           "id": "2126766069218247113",
@@ -1204,10 +1194,15 @@
           ],
           "quoted_text": "Still like the Gold fractal we are following. a 20% cycle end pump off the low which is very common would put us near $66,000 BTC. That aligns with my SPX snapback rally (7500 max).\n\nRemember, today is a Halving Pivot Day! So there is a chance for a brief upside relief. https://t.co/jJIR2CY5Oh",
           "text": "We have still not taken out the Nov 21 low from the Halving Pivot.\n\nI am bullish still into FOMC. After that, any day anyones ball game."
+        },
+        {
+          "created_at": "2026-11-30T22:54:19.000Z",
+          "id": "2127536733315309639",
+          "quoted_text": "CRYPTOGRAPHY INCIDENT REVIEW GROUP RELEASES ANTICIPATED STATEMENT: WEBSITE https://t.co/nZQflIf9nV",
+          "text": "Nice one to the AI Quantum FUD idiots. Congrats shorting the lows over the weekend. \n\nSincerely, BT3 the short seller \n\nBTC is doing what it always does, in a Mid Term Year, when Liquidity tightens. https://t.co/y959NR4Dxq"
         }
       ],
       "reads": {
-        "2126765871767200090": "No call",
         "2126766069218247113": "Read together with the post it replies to",
         "2126773477520576806": "No call",
         "2126794778151190670": "No call: neutral on btc (65%, too unsure)",
@@ -1224,15 +1219,10 @@
         "2127408335846863301": "No call",
         "2127437328537047183": "No call",
         "2127485103085637822": "No call: bullish on btc (65%, too unsure)",
-        "2127527556228452450": "VIEW bullish on btc"
+        "2127527556228452450": "VIEW bullish on btc",
+        "2127536733315309639": "No call: bullish on btc (same view as before)"
       },
       "replies": [
-        {
-          "created_at": "2026-11-30T16:48:56.000Z",
-          "id": "2127444782905708700",
-          "reply_to_id": "2127421214411075638",
-          "text": "@c2mtrading @swingsonly ^^^^"
-        },
         {
           "created_at": "2026-11-30T16:52:14.000Z",
           "id": "2127445611205333071",
@@ -1316,6 +1306,12 @@
           "id": "2127533979985469599",
           "reply_to_id": "2127533889396548011",
           "text": "@clafoutirigole 48hrs. see if Mr.T or Spoofy come online"
+        },
+        {
+          "created_at": "2026-11-30T22:54:51.000Z",
+          "id": "2127536868288074161",
+          "reply_to_id": "2127536600016208296",
+          "text": "@369slim @DegenerateNews @HyperliquidX @chameleon_jeff @bitfinex I am very pro iFinex (Bitfinex/Tether) \n\nGood."
         }
       ],
       "threads": {
@@ -1713,10 +1709,13 @@
             "bias:btc:bullish"
           ],
           "self_replies": 0
+        },
+        "2127536733315309639": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2126765871767200090": true,
         "2126766069218247113": false,
         "2126773477520576806": true,
         "2126794778151190670": true,
@@ -1733,7 +1732,6 @@
         "2127254094729585090": false,
         "2127408335846863301": true,
         "2127437328537047183": true,
-        "2127444782905708700": false,
         "2127445611205333071": false,
         "2127480223977582659": true,
         "2127483590191857965": false,
@@ -1750,7 +1748,9 @@
         "2127529526142099872": true,
         "2127531437448630454": false,
         "2127532933988929804": true,
-        "2127533979985469599": true
+        "2127533979985469599": true,
+        "2127536733315309639": true,
+        "2127536868288074161": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8278,5 +8278,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-11-30",
-  "updated_at": "2026-11-30T22:52:20+00:00"
+  "updated_at": "2026-11-30T22:56:28+00:00"
 }
