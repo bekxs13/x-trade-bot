@@ -133,7 +133,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2127173453870682200",
+      "last_id": "2127229547838120240",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -217,15 +217,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-27T22:51:42.000Z",
-          "id": "2126448911963529382",
-          "images": [
-            "https://pbs.twimg.com/media/HYKp5U_bsAAWVS7.jpg",
-            "https://pbs.twimg.com/media/HYKqAXDa4AAP-R4.jpg"
-          ],
-          "text": "Friday https://t.co/jSUMk08VgC"
-        },
         {
           "created_at": "2026-11-28T00:30:31.000Z",
           "id": "2126473777563475995",
@@ -346,10 +337,14 @@
           "created_at": "2026-11-29T22:50:47.000Z",
           "id": "2127173453870682200",
           "text": "No paragraph in Leopold's LP letter contains as much market signal as Wacka Flocka Flame's Instagram post regarding making $100 million on Pokemon cards"
+        },
+        {
+          "created_at": "2026-11-30T02:33:40.000Z",
+          "id": "2127229547838120240",
+          "text": "Create a 2x2 scatter plot infographic titled \"[TITLE]\".\n\nX-axis: \"[LEFT]\" \u2190 \u2192 \"[RIGHT]\"\nY-axis: \"[TOP]\" \u2191 \u2193 \"[BOTTOM]\"\n\nPlot ~30 [ITEMS], each with an emoji and short label, spread across all four quadrants. Place them by honest, slightly spicy judgment.\n\nStyle: clean, minimal, white background, bold title top-left, thin black axes crossing at center, small grey caption in each corner naming the quadrant, no overlapping labels. Add \"[HANDLE]\" top-right."
         }
       ],
       "reads": {
-        "2126448911963529382": "No call",
         "2126473777563475995": "No call",
         "2126474225527701776": "No call",
         "2126506023326474418": "No call",
@@ -368,7 +363,8 @@
         "2126685911496950049": "No call",
         "2127169922342257022": "No call",
         "2127171128754049054": "No call",
-        "2127173453870682200": "No call"
+        "2127173453870682200": "No call",
+        "2127229547838120240": "No call"
       },
       "replies": [
         {
@@ -463,10 +459,6 @@
         }
       ],
       "threads": {
-        "2123313176297275402": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123343765373088245": {
           "alerted": [],
           "self_replies": 0
@@ -867,6 +859,10 @@
         "2127173453870682200": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2127229547838120240": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -876,7 +872,6 @@
         "2125642856300003422": true,
         "2125673591396237434": true,
         "2125842045755613365": false,
-        "2126448911963529382": false,
         "2126459850020540608": false,
         "2126473777563475995": true,
         "2126474225527701776": true,
@@ -904,7 +899,8 @@
         "2126732864238788656": false,
         "2127169922342257022": false,
         "2127171128754049054": false,
-        "2127173453870682200": true
+        "2127173453870682200": true,
+        "2127229547838120240": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8236,5 +8232,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-11-29",
-  "updated_at": "2026-11-30T02:18:20+00:00"
+  "updated_at": "2026-11-30T02:34:24+00:00"
 }
