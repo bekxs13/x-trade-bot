@@ -133,7 +133,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2127419787106238670",
+      "last_id": "2127421061511995572",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -368,12 +368,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-11-25T07:44:03.000Z",
-          "id": "2125495718052016234",
-          "reply_to_id": "2125494846945456453",
-          "text": "@awakndcockroach Turns Miami vice &gt; collateral &gt; heat (controversial)"
-        },
-        {
           "created_at": "2026-11-25T17:28:44.000Z",
           "id": "2125642856300003422",
           "reply_to_id": "2125640414484959472",
@@ -456,6 +450,12 @@
           "id": "2127293305839083771",
           "reply_to_id": "2127258775606423589",
           "text": "@kanyewest They don't understand the things I say on Twitter!"
+        },
+        {
+          "created_at": "2026-11-30T15:14:41.000Z",
+          "id": "2127421061511995572",
+          "reply_to_id": "2127420948358025453",
+          "text": "@CryptoEthan Gang I\u2019m dec4 300 feel like the asymmetry on these is tail vol upside agree"
         }
       ],
       "threads": {
@@ -866,7 +866,6 @@
         }
       },
       "trading": {
-        "2125495718052016234": false,
         "2125642856300003422": true,
         "2125673591396237434": true,
         "2125842045755613365": false,
@@ -900,7 +899,8 @@
         "2127293305839083771": false,
         "2127413727825977783": true,
         "2127413935213347282": true,
-        "2127419787106238670": true
+        "2127419787106238670": true,
+        "2127421061511995572": true
       },
       "user_id": "1446541960181858315"
     },
@@ -5652,7 +5652,7 @@
       },
       "closed": [],
       "handle": "notthreadguy",
-      "last_id": "2127420421389812104",
+      "last_id": "2127421391590879235",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5704,11 +5704,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-20T20:27:23.000Z",
-          "id": "2123875879034257633",
-          "text": "welcome to nvda Collete Kress"
-        },
         {
           "created_at": "2026-11-22T01:58:53.000Z",
           "id": "2124321691887395060",
@@ -5817,10 +5812,15 @@
           "id": "2127420421389812104",
           "quoted_text": "Announcement incoming. https://t.co/GNA8mnJzKJ",
           "text": "vague post of an announcement of an announcement of a vague post of an announcement of a vague post announcement of an announcement. when it's all said and done anthropic EAs will be the most hated demographic of civilization to ever exist https://t.co/xGswd0WcjH"
+        },
+        {
+          "created_at": "2026-11-30T15:15:59.000Z",
+          "id": "2127421391590879235",
+          "quoted_text": "STOCK MARKET OPEN: The FINAL WAR on Crypto, Leopold &amp; SALP, What's NEXT for the AI Trade? https://t.co/tCesgYXe2S",
+          "text": "live with @0x_Leo_ right now https://t.co/ZsI3SCpRAs"
         }
       ],
       "reads": {
-        "2123875879034257633": "No call",
         "2124321691887395060": "No call",
         "2124710680003747844": "No call",
         "2124711104610021768": "No call",
@@ -5835,7 +5835,8 @@
         "2127096157637898385": "No call",
         "2127096609905275333": "No call",
         "2127396909476102639": "No call",
-        "2127420421389812104": "No call"
+        "2127420421389812104": "No call",
+        "2127421391590879235": "No call"
       },
       "replies": [
         {
@@ -5933,10 +5934,6 @@
         }
       ],
       "threads": {
-        "2119535941119615302": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2119538566686781699": {
           "alerted": [],
           "self_replies": 0
@@ -6334,10 +6331,13 @@
         "2127420421389812104": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2127421391590879235": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2123875879034257633": true,
         "2124321691887395060": true,
         "2124710680003747844": false,
         "2124711104610021768": false,
@@ -6371,7 +6371,8 @@
         "2127206858226307219": false,
         "2127389823464063196": false,
         "2127396909476102639": true,
-        "2127420421389812104": false
+        "2127420421389812104": false,
+        "2127421391590879235": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8244,5 +8245,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-11-30",
-  "updated_at": "2026-11-30T15:12:26+00:00"
+  "updated_at": "2026-11-30T15:16:25+00:00"
 }
