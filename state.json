@@ -5651,7 +5651,7 @@
       },
       "closed": [],
       "handle": "notthreadguy",
-      "last_id": "2127442537468338588",
+      "last_id": "2127452413653381292",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5703,12 +5703,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-23T03:46:17.000Z",
-          "id": "2124711104610021768",
-          "reply_to_id": "2124710680003747844",
-          "text": "whole team has the week off for thanksgiving i will miss you"
-        },
         {
           "created_at": "2026-11-23T05:05:34.000Z",
           "id": "2124731057832415492",
@@ -5816,10 +5810,14 @@
           "created_at": "2026-11-30T15:50:39.000Z",
           "id": "2127430113432088878",
           "text": "IM A MERCENARY"
+        },
+        {
+          "created_at": "2026-11-30T17:19:16.000Z",
+          "id": "2127452413653381292",
+          "text": "it would have been nice to not torch $130k on anthropic last week to realize i\u2019m tilting but my god it feels good to be back life is so much more fun when i am all consumed by markets and completely miserable"
         }
       ],
       "reads": {
-        "2124711104610021768": "No call",
         "2124884692159836315": "No call",
         "2124885272089313485": "No call",
         "2124887559234892077": "No call",
@@ -5834,7 +5832,8 @@
         "2127420421389812104": "No call",
         "2127421391590879235": "No call",
         "2127427468021690393": "No call",
-        "2127430113432088878": "No call"
+        "2127430113432088878": "No call",
+        "2127452413653381292": "No call"
       },
       "replies": [
         {
@@ -5932,10 +5931,6 @@
         }
       ],
       "threads": {
-        "2119584768233009366": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2119590050027503617": {
           "alerted": [],
           "self_replies": 0
@@ -6333,10 +6328,13 @@
         "2127430113432088878": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2127452413653381292": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2124711104610021768": false,
         "2124731057832415492": false,
         "2124884692159836315": false,
         "2124885272089313485": false,
@@ -6370,7 +6368,8 @@
         "2127427468021690393": true,
         "2127430113432088878": false,
         "2127442104271987199": false,
-        "2127442537468338588": false
+        "2127442537468338588": false,
+        "2127452413653381292": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8243,5 +8242,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-11-30",
-  "updated_at": "2026-11-30T17:04:19+00:00"
+  "updated_at": "2026-11-30T17:20:31+00:00"
 }
