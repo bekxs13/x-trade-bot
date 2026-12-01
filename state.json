@@ -1031,7 +1031,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2127889513666232660",
+      "last_id": "2127900096729936301",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1069,16 +1069,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-30T14:24:07.000Z",
-          "id": "2127408335846863301",
-          "text": "I want to see a god candle"
-        },
-        {
-          "created_at": "2026-11-30T16:19:19.000Z",
-          "id": "2127437328537047183",
-          "text": "Idk man\n\nSeems like some people get blown out over a nothing burger soon"
-        },
         {
           "created_at": "2026-11-30T19:29:09.000Z",
           "id": "2127485103085637822",
@@ -1207,11 +1197,25 @@
           ],
           "quoted_text": "\ud83d\ude93 \ud83d\ude93 \ud83d\ude93  27,824,039 $USD1 (27,796,160 USD) of stolen funds transferred from Binance Hack 2026 to #Binance\n\nhttps://t.co/YbOpR6ZISG",
           "text": "Timing strikes again ! https://t.co/C6BAAXD37S https://t.co/GSJpFk0MVd"
+        },
+        {
+          "created_at": "2026-12-01T22:58:11.000Z",
+          "id": "2127900094964088875",
+          "text": "Guy who claims he is navigating/trading the markets, is spooked by a singleprint &amp; imbalance being filled after US session has an opinion on price"
+        },
+        {
+          "created_at": "2026-12-01T22:58:12.000Z",
+          "id": "2127900096729936301",
+          "images": [
+            "https://pbs.twimg.com/media/HYfRyGeaMAAcODc.jpg",
+            "https://pbs.twimg.com/media/HYfR1xgasAAq3T3.jpg",
+            "https://pbs.twimg.com/media/HYfR2-maYAAq-qK.jpg"
+          ],
+          "reply_to_id": "2127900094964088875",
+          "text": "context https://t.co/L3vuFVhfp0"
         }
       ],
       "reads": {
-        "2127408335846863301": "No call",
-        "2127437328537047183": "No call",
         "2127485103085637822": "No call: bullish on btc (65%, too unsure)",
         "2127527556228452450": "VIEW bullish on btc",
         "2127536733315309639": "No call: bullish on btc (same view as before)",
@@ -1225,7 +1229,9 @@
         "2127779034209890655": "No call: bullish on btc (same view as before)",
         "2127828981160587377": "No call",
         "2127851836854202772": "No call",
-        "2127877388650610719": "No call"
+        "2127877388650610719": "No call",
+        "2127900094964088875": "No call: bullish on btc (65%, too unsure)",
+        "2127900096729936301": "Read together with the post it replies to"
       },
       "replies": [
         {
@@ -1323,10 +1329,6 @@
         }
       ],
       "threads": {
-        "2124874068197593471": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124892303605317905": {
           "alerted": [],
           "self_replies": 0
@@ -1761,11 +1763,13 @@
         "2127877388650610719": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2127900094964088875": {
+          "alerted": [],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2127408335846863301": true,
-        "2127437328537047183": true,
         "2127485103085637822": true,
         "2127500120887644503": false,
         "2127527556228452450": true,
@@ -1798,7 +1802,9 @@
         "2127887681581666413": true,
         "2127887973127795081": false,
         "2127888394118439222": false,
-        "2127889513666232660": false
+        "2127889513666232660": false,
+        "2127900094964088875": true,
+        "2127900096729936301": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8335,5 +8341,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-01",
-  "updated_at": "2026-12-01T22:50:22+00:00"
+  "updated_at": "2026-12-01T23:00:37+00:00"
 }
