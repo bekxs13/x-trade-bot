@@ -3337,7 +3337,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2127790527634370603",
+      "last_id": "2127806365179556338",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3373,12 +3373,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-28T05:48:02.000Z",
-          "id": "2126553682997309466",
-          "reply_to_id": "2126553457733587051",
-          "text": "(im assuming they anticipate spending at least that much over the next year to be clear)"
-        },
         {
           "created_at": "2026-11-28T06:21:51.000Z",
           "id": "2126562194766823639",
@@ -3505,6 +3499,11 @@
           "id": "2127623058974265392",
           "quoted_text": "Rereading Leopold\u2019s original PDF, it\u2019s amazing how prescient he was, at least on the technology predictions.",
           "text": "give credit to carl where it's due pls https://t.co/HkKNOEIpVB"
+        },
+        {
+          "created_at": "2026-12-01T16:45:44.000Z",
+          "id": "2127806365179556338",
+          "text": "you guys gotta stop using \"ex-jane\" as a monicker for people who spent 10 weeks there as an intern, it's fucking embarrassing"
         }
       ],
       "reads": {
@@ -3524,7 +3523,8 @@
         "2127218410958274972": "No call",
         "2127231906328510764": "No call",
         "2127576251636527122": "No call",
-        "2127623058974265392": "No call"
+        "2127623058974265392": "No call",
+        "2127806365179556338": "No call"
       },
       "replies": [
         {
@@ -3622,10 +3622,6 @@
         }
       ],
       "threads": {
-        "2120690332740293049": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2120724000343048509": {
           "alerted": [],
           "self_replies": 0
@@ -4023,10 +4019,13 @@
         "2127623058974265392": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2127806365179556338": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2126553682997309466": false,
         "2126562194766823639": false,
         "2126713273064292798": true,
         "2126740122808824234": false,
@@ -4060,7 +4059,8 @@
         "2127602107758870827": false,
         "2127622467284021504": false,
         "2127623058974265392": false,
-        "2127790527634370603": false
+        "2127790527634370603": false,
+        "2127806365179556338": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8310,5 +8310,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-01",
-  "updated_at": "2026-12-01T16:26:21+00:00"
+  "updated_at": "2026-12-01T16:46:26+00:00"
 }
