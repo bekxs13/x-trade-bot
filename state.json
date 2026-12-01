@@ -936,12 +936,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2127590454271287334",
-          "reason": "'Hold this and grind up into FOMC' with CVD inflows restates his recorded bullish BTC view.",
+          "post_id": "2127779034209890655",
+          "reason": "He cites Coinbase turning net buyer and IBIT up 3%+ ahead of FOMC. That matches his recent 'bullish still into FOMC' and 'grind up into FOMC' posts, so it restates his recorded BTC bullish view.",
           "scope": "btc",
           "since": "2026-11-30",
           "stance": "bullish",
-          "updated_at": "2026-12-01T02:27:47.000Z"
+          "updated_at": "2026-12-01T14:57:08.000Z"
         },
         "dxy": {
           "market": "macro",
@@ -1031,7 +1031,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2127775713155764452",
+      "last_id": "2127779099389362198",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1069,12 +1069,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-29T23:36:03.000Z",
-          "id": "2127184846963540379",
-          "reply_to_id": "2127184823337046022",
-          "text": "@Molemanv2 https://t.co/56tS2vNctr"
-        },
         {
           "created_at": "2026-11-30T02:59:16.000Z",
           "id": "2127235987604668834",
@@ -1198,6 +1192,14 @@
           "created_at": "2026-12-01T14:19:24.000Z",
           "id": "2127769538502840829",
           "text": "Some weird movement across the board overnight ! \n\nGood morning Trouts"
+        },
+        {
+          "created_at": "2026-12-01T14:57:08.000Z",
+          "id": "2127779034209890655",
+          "images": [
+            "https://pbs.twimg.com/tweet_video_thumb/HYdjwIybYAAVC4v.jpg"
+          ],
+          "text": "Coinbase is a net buyer &amp; iBit up 3%+ \n\nFOMC!! https://t.co/9KGJ7QHkm9"
         }
       ],
       "reads": {
@@ -1215,15 +1217,10 @@
         "2127629902577062056": "No call: bearish on VVV (same view as before)",
         "2127631679812759753": "No call",
         "2127683787068973185": "No call",
-        "2127769538502840829": "No call"
+        "2127769538502840829": "No call",
+        "2127779034209890655": "No call: bullish on btc (same view as before)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-01T14:22:28.000Z",
-          "id": "2127770310472851834",
-          "reply_to_id": "2127770165278609591",
-          "text": "@0xlogy Ohh lmao yea"
-        },
         {
           "created_at": "2026-12-01T14:24:44.000Z",
           "id": "2127770880130666664",
@@ -1307,6 +1304,12 @@
           "id": "2127775713155764452",
           "reply_to_id": "2127775578937860553",
           "text": "@sized_in Hello good sir hello good sir !"
+        },
+        {
+          "created_at": "2026-12-01T14:57:24.000Z",
+          "id": "2127779099389362198",
+          "reply_to_id": "2127778998705131633",
+          "text": "@dgelja Gm!"
         }
       ],
       "threads": {
@@ -1732,10 +1735,13 @@
         "2127769538502840829": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2127779034209890655": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127184846963540379": false,
         "2127235987604668834": true,
         "2127236457589023167": true,
         "2127254094729585090": false,
@@ -1755,7 +1761,6 @@
         "2127631683226829178": true,
         "2127683787068973185": false,
         "2127769538502840829": true,
-        "2127770310472851834": false,
         "2127770880130666664": false,
         "2127771534647595433": true,
         "2127771784401592449": false,
@@ -1769,7 +1774,9 @@
         "2127775282878955869": false,
         "2127775488173375622": true,
         "2127775660290777519": true,
-        "2127775713155764452": false
+        "2127775713155764452": false,
+        "2127779034209890655": true,
+        "2127779099389362198": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8302,5 +8309,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-01",
-  "updated_at": "2026-12-01T14:44:20+00:00"
+  "updated_at": "2026-12-01T14:58:31+00:00"
 }
