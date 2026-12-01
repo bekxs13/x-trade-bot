@@ -3344,7 +3344,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2127846743278817474",
+      "last_id": "2127846848840786104",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3380,15 +3380,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-28T20:10:49.000Z",
-          "id": "2126770810769879433",
-          "images": [
-            "https://pbs.twimg.com/media/HYPOxUiWEAAmhDt.jpg"
-          ],
-          "quoted_text": "when tummy horts all i want to eat is bread. that's also true when tummy fine but still https://t.co/KJyRctHLWi",
-          "text": "when ur an adult u can do anything https://t.co/nAjpx02qQK https://t.co/Hr6yJlvbjE"
-        },
         {
           "created_at": "2026-11-28T23:00:37.000Z",
           "id": "2126813544532295838",
@@ -3516,10 +3507,15 @@
           ],
           "quoted_text": "@DeepDishEnjoyer unfortunately as a consumer founder who A/B tests tweets there is a statistically significant difference in using the J-word so I shall continue putting myself through the humiliation ritual",
           "text": "https://t.co/Uv7QmLpJn8 https://t.co/DGIcIPExFO"
+        },
+        {
+          "created_at": "2026-12-01T19:26:36.000Z",
+          "id": "2127846848840786104",
+          "reply_to_id": "2127846743278817474",
+          "text": "@factrequartista &gt;Mid people who are good at contest maths slipping in is not true for JS/HRT, other firms, sure.\n\nlike how could you possibly confidently assert this"
         }
       ],
       "reads": {
-        "2126770810769879433": "No call",
         "2126813544532295838": "No call",
         "2126813857725522153": "Read together with the post it replies to",
         "2126872142511743332": "No call",
@@ -4038,7 +4034,6 @@
         }
       },
       "trading": {
-        "2126770810769879433": false,
         "2126813544532295838": false,
         "2126813857725522153": false,
         "2126872142511743332": false,
@@ -4072,7 +4067,8 @@
         "2127837657682387205": false,
         "2127837845977239836": false,
         "2127841324640706612": false,
-        "2127846743278817474": false
+        "2127846743278817474": false,
+        "2127846848840786104": false
       },
       "user_id": "1598545553327067137"
     },
@@ -5734,7 +5730,7 @@
       },
       "closed": [],
       "handle": "notthreadguy",
-      "last_id": "2127846681144447195",
+      "last_id": "2127846947130085484",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5786,11 +5782,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-30T17:19:16.000Z",
-          "id": "2127452413653381292",
-          "text": "it would have been nice to not torch $130k on anthropic last week to realize i\u2019m tilting but my god it feels good to be back life is so much more fun when i am all consumed by markets and completely miserable"
-        },
         {
           "created_at": "2026-11-30T18:40:57.000Z",
           "id": "2127472969173921935",
@@ -5900,10 +5891,15 @@
           "id": "2127846364667113943",
           "reply_to_id": "2127846294404432035",
           "text": "@rasmr_eth @ZeroSumEnjoyer send it to me for this fuck shit man"
+        },
+        {
+          "created_at": "2026-12-01T19:27:00.000Z",
+          "id": "2127846947130085484",
+          "reply_to_id": "2127846364667113943",
+          "text": "@rasmr_eth @ZeroSumEnjoyer genuinely why"
         }
       ],
       "reads": {
-        "2127452413653381292": "No call",
         "2127512242941751499": "No call",
         "2127525264351510964": "No call",
         "2127538765182939170": "No call",
@@ -6417,7 +6413,6 @@
         }
       },
       "trading": {
-        "2127452413653381292": true,
         "2127472969173921935": false,
         "2127512242941751499": false,
         "2127525264351510964": false,
@@ -6451,7 +6446,8 @@
         "2127842988248482056": false,
         "2127846294404432035": true,
         "2127846364667113943": false,
-        "2127846681144447195": false
+        "2127846681144447195": false,
+        "2127846947130085484": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8329,5 +8325,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-01",
-  "updated_at": "2026-12-01T19:26:35+00:00"
+  "updated_at": "2026-12-01T19:28:26+00:00"
 }
