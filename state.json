@@ -1031,7 +1031,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2127769069797728288",
+      "last_id": "2127769663136518610",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1069,11 +1069,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-29T22:46:39.000Z",
-          "id": "2127172414266331228",
-          "text": "Here's a big prediction \n\nethereum:native  makes a lower low this cycle &amp; doesn't bottom before BTC as per usual &amp; breaks it's 6-8 year consolidation \n\nBut, comes with a violent rally at some point into 2030 (If the Staking/Inflation shit figures itself out. Short Seller Dream)"
-        },
         {
           "created_at": "2026-11-29T23:36:03.000Z",
           "id": "2127184846963540379",
@@ -1198,10 +1193,14 @@
           "created_at": "2026-12-01T08:38:39.000Z",
           "id": "2127683787068973185",
           "text": "Are we friends"
+        },
+        {
+          "created_at": "2026-12-01T14:19:24.000Z",
+          "id": "2127769538502840829",
+          "text": "Some weird movement across the board overnight ! \n\nGood morning Trouts"
         }
       ],
       "reads": {
-        "2127172414266331228": "VIEW bearish on eth",
         "2127235987604668834": "No call",
         "2127236457589023167": "No call",
         "2127254094729585090": "No call",
@@ -1215,18 +1214,10 @@
         "2127590454271287334": "No call: bullish on btc (same view as before)",
         "2127629902577062056": "No call: bearish on VVV (same view as before)",
         "2127631679812759753": "No call",
-        "2127683787068973185": "No call"
+        "2127683787068973185": "No call",
+        "2127769538502840829": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-01T04:53:27.000Z",
-          "id": "2127627109841731677",
-          "images": [
-            "https://pbs.twimg.com/media/HYbZk7Ba8AIa55I.png"
-          ],
-          "reply_to_id": "2127626606118375896",
-          "text": "@satorshills https://t.co/gYBgHZXGi6"
-        },
         {
           "created_at": "2026-12-01T04:54:07.000Z",
           "id": "2127627279245472092",
@@ -1310,6 +1301,12 @@
           "id": "2127769069797728288",
           "reply_to_id": "2127685257331880005",
           "text": "@0xbigmikey MIKE"
+        },
+        {
+          "created_at": "2026-12-01T14:19:54.000Z",
+          "id": "2127769663136518610",
+          "reply_to_id": "2127767833937580364",
+          "text": "@0xlogy For ??"
         }
       ],
       "threads": {
@@ -1731,10 +1728,13 @@
         "2127683787068973185": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2127769538502840829": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127172414266331228": true,
         "2127184846963540379": false,
         "2127235987604668834": true,
         "2127236457589023167": true,
@@ -1749,7 +1749,6 @@
         "2127578740201001228": true,
         "2127590272393744577": false,
         "2127590454271287334": true,
-        "2127627109841731677": false,
         "2127627279245472092": false,
         "2127628273983373625": false,
         "2127629902577062056": true,
@@ -1768,7 +1767,9 @@
         "2127683787068973185": false,
         "2127684356789707018": false,
         "2127768998137991213": false,
-        "2127769069797728288": false
+        "2127769069797728288": false,
+        "2127769538502840829": true,
+        "2127769663136518610": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8301,5 +8302,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-01",
-  "updated_at": "2026-12-01T14:18:19+00:00"
+  "updated_at": "2026-12-01T14:20:28+00:00"
 }
