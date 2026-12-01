@@ -5734,7 +5734,7 @@
       },
       "closed": [],
       "handle": "notthreadguy",
-      "last_id": "2127832925039391192",
+      "last_id": "2127840844149662146",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5786,17 +5786,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-30T15:15:59.000Z",
-          "id": "2127421391590879235",
-          "quoted_text": "STOCK MARKET OPEN: The FINAL WAR on Crypto, Leopold &amp; SALP, What's NEXT for the AI Trade? https://t.co/tCesgYXe2S",
-          "text": "live with @0x_Leo_ right now https://t.co/ZsI3SCpRAs"
-        },
-        {
-          "created_at": "2026-11-30T15:40:08.000Z",
-          "id": "2127427468021690393",
-          "text": "fake ass spot and chiller i can smell your desire to irresponsibly overleverage"
-        },
         {
           "created_at": "2026-11-30T15:50:39.000Z",
           "id": "2127430113432088878",
@@ -5896,11 +5885,23 @@
           "id": "2127823549117153779",
           "quoted_text": "TRUMP: WE'RE NO LONGER LOOKING FOR AN AGREEMENT WITH IRAN, WE DON'T THINK WE NEED THAT ANYMORE\n\nTRUMP: NOT LOOKING FOR AN AGREEMENT WITH IRAN IN ANY WAY SHAPE OR FORM",
           "text": "bro thought he could sneak in \u201cno longer\u201d like this hasn\u2019t been going on for almost a year lmao https://t.co/iyjzHcyVc9"
+        },
+        {
+          "created_at": "2026-12-01T19:02:44.000Z",
+          "id": "2127840839733010576",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2127567650595454976/img/PaL4BkjKS7qkoS1r.jpg"
+          ],
+          "text": "My full interview with @0x_Leo_ \n\n1:43 long $2 million of $ZEC\n7:07 how to not chop yourself to death\n10:17 $250k AMD trade\n13:47 what went wrong with $SOXL\n18:20 the Anthropic overhang\n19:07 I'm not bullish on crypto\n21:14 never hold spot\n24:01 5% down and I can't sleep\n27:09 crypto traders should trade stocks\n30:58 I'm a mercenary"
+        },
+        {
+          "created_at": "2026-12-01T19:02:45.000Z",
+          "id": "2127840844149662146",
+          "reply_to_id": "2127840839733010576",
+          "text": "Watch on YT!\nhttps://t.co/fjbnOAfTJC"
         }
       ],
       "reads": {
-        "2127421391590879235": "No call",
-        "2127427468021690393": "No call",
         "2127430113432088878": "No call",
         "2127452413653381292": "No call",
         "2127512242941751499": "No call",
@@ -5915,7 +5916,9 @@
         "2127543493631586669": "No call",
         "2127759481496817999": "No call: bullish on crypto market (60%, too unsure)",
         "2127820096844267977": "No call",
-        "2127823549117153779": "No call"
+        "2127823549117153779": "No call",
+        "2127840839733010576": "No call",
+        "2127840844149662146": "Read together with the post it replies to"
       },
       "replies": [
         {
@@ -6010,10 +6013,6 @@
         }
       ],
       "threads": {
-        "2120148596678877297": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2120149819339448779": {
           "alerted": [],
           "self_replies": 0
@@ -6411,11 +6410,13 @@
         "2127823549117153779": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2127840839733010576": {
+          "alerted": [],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2127421391590879235": true,
-        "2127427468021690393": true,
         "2127430113432088878": false,
         "2127452413653381292": true,
         "2127472969173921935": false,
@@ -6448,7 +6449,9 @@
         "2127823549117153779": false,
         "2127824760956403740": false,
         "2127830083175903618": false,
-        "2127832925039391192": false
+        "2127832925039391192": false,
+        "2127840839733010576": true,
+        "2127840844149662146": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8326,5 +8329,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-01",
-  "updated_at": "2026-12-01T19:02:20+00:00"
+  "updated_at": "2026-12-01T19:04:27+00:00"
 }
