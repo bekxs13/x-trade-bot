@@ -5753,7 +5753,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2127851954579841315",
+      "last_id": "2127854804362023152",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5789,12 +5789,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-30T21:17:00.000Z",
-          "id": "2127512242941751499",
-          "reply_to_id": "2127452413653381292",
-          "text": "dog"
-        },
         {
           "created_at": "2026-11-30T22:08:45.000Z",
           "id": "2127525264351510964",
@@ -5907,10 +5901,15 @@
           ],
           "quoted_text": "Rasmr is eating popcorn while watching ZeroSumEnjoyer go down $1,000,000 on his zcash:native short https://t.co/sqO4xQKv1Q",
           "text": "not sure i\u2019ve ever seen a more clear \u201cclose your long right now\u201d post in my life. i loved my entry too. truly despicable https://t.co/dSFFNFsWNF https://t.co/ZM625Uy3hx"
+        },
+        {
+          "created_at": "2026-12-01T19:58:13.000Z",
+          "id": "2127854804362023152",
+          "reply_to_id": "2127851954579841315",
+          "text": "and thanks for the free click @0x_Leo_"
         }
       ],
       "reads": {
-        "2127512242941751499": "No call",
         "2127525264351510964": "No call",
         "2127538765182939170": "No call",
         "2127539109094638011": "Read together with the post it replies to",
@@ -5925,7 +5924,8 @@
         "2127823549117153779": "No call",
         "2127840839733010576": "No call",
         "2127840844149662146": "Read together with the post it replies to",
-        "2127851954579841315": "TRADE EXIT ZEC"
+        "2127851954579841315": "TRADE EXIT ZEC",
+        "2127854804362023152": "No call"
       },
       "replies": [
         {
@@ -6422,11 +6422,10 @@
           "alerted": [
             "trade:ZEC:exit"
           ],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2127512242941751499": false,
         "2127525264351510964": false,
         "2127538765182939170": false,
         "2127539109094638011": false,
@@ -6460,7 +6459,8 @@
         "2127846681144447195": false,
         "2127846947130085484": false,
         "2127848051062853776": false,
-        "2127851954579841315": true
+        "2127851954579841315": true,
+        "2127854804362023152": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8338,5 +8338,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-01",
-  "updated_at": "2026-12-01T19:54:20+00:00"
+  "updated_at": "2026-12-01T20:00:35+00:00"
 }
