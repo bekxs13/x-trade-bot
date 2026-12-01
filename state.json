@@ -5714,7 +5714,7 @@
       },
       "closed": [],
       "handle": "notthreadguy",
-      "last_id": "2127757087279296925",
+      "last_id": "2127759481496817999",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5766,12 +5766,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-29T17:45:26.000Z",
-          "id": "2127096609905275333",
-          "reply_to_id": "2127096157637898385",
-          "text": "stream tmrw \ud83d\ude01"
-        },
         {
           "created_at": "2026-11-30T13:38:42.000Z",
           "id": "2127396909476102639",
@@ -5877,10 +5871,14 @@
           "created_at": "2026-11-30T23:21:11.000Z",
           "id": "2127543493631586669",
           "text": "i can\u2019t make eye contact with a woman  a sandwich costs $20 and i can\u2019t get a job. my plan is to take out my rage on  dario amodei"
+        },
+        {
+          "created_at": "2026-12-01T13:39:26.000Z",
+          "id": "2127759481496817999",
+          "text": "STOCK MARKET OPEN: Anthropic Fearmongering MUST STOP, Crypto is FINE, The AI Trade is BACK https://t.co/rsL4bfteg2"
         }
       ],
       "reads": {
-        "2127096609905275333": "No call",
         "2127396909476102639": "No call",
         "2127420421389812104": "No call",
         "2127421391590879235": "No call",
@@ -5896,7 +5894,8 @@
         "2127540703324762477": "Read together with the post it replies to",
         "2127542109779718187": "No call",
         "2127542508032847898": "No call",
-        "2127543493631586669": "No call"
+        "2127543493631586669": "No call",
+        "2127759481496817999": "No call: bullish on crypto market (60%, too unsure)"
       },
       "replies": [
         {
@@ -5991,10 +5990,6 @@
         }
       ],
       "threads": {
-        "2119882186065105310": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2119902268522651923": {
           "alerted": [],
           "self_replies": 1
@@ -6392,10 +6387,13 @@
         "2127543493631586669": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2127759481496817999": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127096609905275333": false,
         "2127396909476102639": true,
         "2127420421389812104": false,
         "2127421391590879235": true,
@@ -6429,7 +6427,8 @@
         "2127551738454618155": false,
         "2127557468058464441": false,
         "2127738674259562822": false,
-        "2127757087279296925": false
+        "2127757087279296925": false,
+        "2127759481496817999": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8302,5 +8301,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-01",
-  "updated_at": "2026-12-01T13:30:28+00:00"
+  "updated_at": "2026-12-01T13:40:33+00:00"
 }
