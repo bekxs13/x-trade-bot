@@ -3359,7 +3359,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2127883380767502477",
+      "last_id": "2127883609961005211",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3395,15 +3395,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-29T02:53:28.000Z",
-          "id": "2126872142511743332",
-          "images": [
-            "https://pbs.twimg.com/media/HYQq8OVWcAA3Jgw.jpg"
-          ],
-          "quoted_text": "Runescape was hacked.\nChange your passwords and reinstate 2FA immediately.\nhttps://t.co/1hye69K6mp",
-          "text": "https://t.co/EQoD4PaNas https://t.co/TtSDCpuqJK"
-        },
         {
           "created_at": "2026-11-29T17:06:57.000Z",
           "id": "2127086927329534243",
@@ -3525,10 +3516,15 @@
           "created_at": "2026-12-01T20:56:37.000Z",
           "id": "2127869501349978273",
           "text": "next year portal will be 20 years old i think im gonna be sick"
+        },
+        {
+          "created_at": "2026-12-01T21:52:41.000Z",
+          "id": "2127883609961005211",
+          "reply_to_id": "2127883380767502477",
+          "text": "@Jadam2122 @TheSpeculator0 \"If a shape is NOT a rectangle it's definitely not a square\" is not a statement that is proven wrong by providing an example of a rectangle that is not a square"
         }
       ],
       "reads": {
-        "2126872142511743332": "No call",
         "2127086927329534243": "No call",
         "2127089279528743383": "No call",
         "2127139903867687348": "No call",
@@ -4042,7 +4038,6 @@
         }
       },
       "trading": {
-        "2126872142511743332": false,
         "2127086927329534243": false,
         "2127089279528743383": true,
         "2127139903867687348": false,
@@ -4076,7 +4071,8 @@
         "2127879797137133655": false,
         "2127881535223443568": false,
         "2127881996844069366": false,
-        "2127883380767502477": false
+        "2127883380767502477": false,
+        "2127883609961005211": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8339,5 +8335,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-01",
-  "updated_at": "2026-12-01T21:52:21+00:00"
+  "updated_at": "2026-12-01T21:54:17+00:00"
 }
