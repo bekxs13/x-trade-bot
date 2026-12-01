@@ -3344,7 +3344,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2127846848840786104",
+      "last_id": "2127849099898876337",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3380,14 +3380,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-28T23:00:37.000Z",
-          "id": "2126813544532295838",
-          "images": [
-            "https://pbs.twimg.com/media/HYP1n07WgAAv2oF.jpg"
-          ],
-          "text": "tired of people saying there's no nice apartments in manhattan https://t.co/uIxIlAtzHm"
-        },
         {
           "created_at": "2026-11-28T23:01:52.000Z",
           "id": "2126813857725522153",
@@ -3513,10 +3505,15 @@
           "id": "2127846848840786104",
           "reply_to_id": "2127846743278817474",
           "text": "@factrequartista &gt;Mid people who are good at contest maths slipping in is not true for JS/HRT, other firms, sure.\n\nlike how could you possibly confidently assert this"
+        },
+        {
+          "created_at": "2026-12-01T19:35:33.000Z",
+          "id": "2127849099898876337",
+          "reply_to_id": "2127849036170621299",
+          "text": "@factrequartista actual concrete problems that make them fairly unsuitable for trading"
         }
       ],
       "reads": {
-        "2126813544532295838": "No call",
         "2126813857725522153": "Read together with the post it replies to",
         "2126872142511743332": "No call",
         "2127086927329534243": "No call",
@@ -3535,12 +3532,6 @@
         "2127830277133062326": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-11-30T17:22:02.000Z",
-          "id": "2127453112936104195",
-          "reply_to_id": "2127187782754078948",
-          "text": "@ExPostGigaChad still?"
-        },
         {
           "created_at": "2026-11-30T18:06:18.000Z",
           "id": "2127464253061824622",
@@ -3627,6 +3618,12 @@
           "id": "2127846743278817474",
           "reply_to_id": "2127838316838203876",
           "text": "@factrequartista yes it absolutely is lmao"
+        },
+        {
+          "created_at": "2026-12-01T19:35:18.000Z",
+          "id": "2127849036170621299",
+          "reply_to_id": "2127847649235866017",
+          "text": "@factrequartista intern class retention changes year to year, but assuming something like 50% of interns get return offers, i would say the 50th-75th percentile (that is, marginal candidates that did NOT get return offers) are still perfectly good hires for other firms and the bottom 25% have"
         }
       ],
       "threads": {
@@ -4034,7 +4031,6 @@
         }
       },
       "trading": {
-        "2126813544532295838": false,
         "2126813857725522153": false,
         "2126872142511743332": false,
         "2127086927329534243": false,
@@ -4047,7 +4043,6 @@
         "2127231906328510764": false,
         "2127240314201235681": false,
         "2127254785024008488": false,
-        "2127453112936104195": false,
         "2127464253061824622": false,
         "2127547525808693678": false,
         "2127576251636527122": false,
@@ -4068,7 +4063,9 @@
         "2127837845977239836": false,
         "2127841324640706612": false,
         "2127846743278817474": false,
-        "2127846848840786104": false
+        "2127846848840786104": false,
+        "2127849036170621299": false,
+        "2127849099898876337": false
       },
       "user_id": "1598545553327067137"
     },
@@ -6518,7 +6515,7 @@
         }
       ],
       "handle": "taikimaeda2",
-      "last_id": "2127838314749481144",
+      "last_id": "2127848992465707163",
       "positions": {},
       "posts": [
         {
@@ -6699,12 +6696,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-11-10T19:52:08.000Z",
-          "id": "2120243126669656324",
-          "reply_to_id": "2120231513459433747",
-          "text": "@AcrossProtocol I used across protocol to bridge and then I made some terrible trading decisions and lost a lot of money.\n\ncan I get reimbursed for that"
-        },
-        {
           "created_at": "2026-11-10T19:56:30.000Z",
           "id": "2120244226353234005",
           "reply_to_id": "2120214172310929884",
@@ -6787,6 +6778,12 @@
           "id": "2124936813156675931",
           "reply_to_id": "2124936623951605772",
           "text": "@kv4rl the bid comes from you covering your shorts"
+        },
+        {
+          "created_at": "2026-12-01T19:35:07.000Z",
+          "id": "2127848992465707163",
+          "reply_to_id": "2127847653182734467",
+          "text": "@degentradingLSD I needed this after my ziquidation"
         }
       ],
       "threads": {
@@ -6953,7 +6950,6 @@
         "2119793549210489312": true,
         "2119863843870441859": true,
         "2120201890021748995": true,
-        "2120243126669656324": true,
         "2120244226353234005": false,
         "2120246920040120678": false,
         "2120265548336710033": true,
@@ -6972,7 +6968,8 @@
         "2123183571770982840": true,
         "2123791105741472011": true,
         "2124936813156675931": true,
-        "2127838314749481144": true
+        "2127838314749481144": true,
+        "2127848992465707163": true
       },
       "user_id": "1064421325186359296"
     },
@@ -8325,5 +8322,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-01",
-  "updated_at": "2026-12-01T19:34:25+00:00"
+  "updated_at": "2026-12-01T19:36:29+00:00"
 }
