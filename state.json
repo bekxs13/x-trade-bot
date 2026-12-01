@@ -1031,7 +1031,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2127828981160587377",
+      "last_id": "2127829642526744845",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1222,18 +1222,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-01T15:01:43.000Z",
-          "id": "2127780188906025109",
-          "reply_to_id": "2127779791315292556",
-          "text": "@DumbBullCapital I am 40k gang I am jus bullish rn hehe"
-        },
-        {
-          "created_at": "2026-12-01T15:04:50.000Z",
-          "id": "2127780971068141992",
-          "reply_to_id": "2127780912834428966",
-          "text": "@ggvaultone1 Hahah"
-        },
-        {
           "created_at": "2026-12-01T15:06:13.000Z",
           "id": "2127781321355468890",
           "reply_to_id": "2127781256595136687",
@@ -1310,6 +1298,18 @@
           "id": "2127800995543679336",
           "reply_to_id": "2127800919052194112",
           "text": "@profitendgamer @GalleonCrypto \ud83e\udd2d\ud83e\udd2d\ud83e\udd2d\ud83e\udd2d\ud83e\udd2d\ud83d\udd1c"
+        },
+        {
+          "created_at": "2026-12-01T18:17:37.000Z",
+          "id": "2127829488042164245",
+          "reply_to_id": "2127828700485804093",
+          "text": "@muststopNM wait when was this"
+        },
+        {
+          "created_at": "2026-12-01T18:18:14.000Z",
+          "id": "2127829642526744845",
+          "reply_to_id": "2127821720174182749",
+          "text": "@medonchain @pinkpilledHQ Im so lost"
         }
       ],
       "threads": {
@@ -1765,8 +1765,6 @@
         "2127683787068973185": false,
         "2127769538502840829": true,
         "2127779034209890655": true,
-        "2127780188906025109": true,
-        "2127780971068141992": false,
         "2127781321355468890": false,
         "2127782369876959585": true,
         "2127783354376585539": false,
@@ -1780,7 +1778,9 @@
         "2127799413028622490": false,
         "2127800371011821687": false,
         "2127800995543679336": false,
-        "2127828981160587377": true
+        "2127828981160587377": true,
+        "2127829488042164245": false,
+        "2127829642526744845": false
       },
       "user_id": "1841011241877168128"
     },
@@ -3341,7 +3341,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2127820979564949684",
+      "last_id": "2127829585119051849",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3377,16 +3377,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-28T06:21:51.000Z",
-          "id": "2126562194766823639",
-          "text": "tummy horts"
-        },
-        {
-          "created_at": "2026-11-28T16:22:11.000Z",
-          "id": "2126713273064292798",
-          "text": "SALP investor letter basically reads like Citrini's bear scenario in an AI is real world from early in the year"
-        },
         {
           "created_at": "2026-11-28T18:08:52.000Z",
           "id": "2126740122808824234",
@@ -3508,11 +3498,21 @@
           "created_at": "2026-12-01T16:45:44.000Z",
           "id": "2127806365179556338",
           "text": "you guys gotta stop using \"ex-jane\" as a monicker for people who spent 10 weeks there as an intern, it's fucking embarrassing"
+        },
+        {
+          "created_at": "2026-12-01T18:17:52.000Z",
+          "id": "2127829551472386270",
+          "quoted_text": "@DeepDishEnjoyer I feel like this is just so out of touch. JS internships (especially QT) are very very difficult. It\u2019s a huge signal to even make it there. It\u2019s a better signal than being FT at almost any other prop/hf.",
+          "text": "there is so much variance in just *getting* an internship. plenty of absolutely excellent people don't get the offer and plenty of mediocre people who happen to be good at contest math slip through the cracks. this is why certain trading firms barely hire straight to full time https://t.co/r4pDdv29I3"
+        },
+        {
+          "created_at": "2026-12-01T18:17:53.000Z",
+          "id": "2127829553053655137",
+          "reply_to_id": "2127829551472386270",
+          "text": "they instead rely on a 10 week internship as an extended interview which gives you a much less lossy and noisy view at candidate quality as well as various soft ability - how good are they at following instructions, working on a team, etc etc"
         }
       ],
       "reads": {
-        "2126562194766823639": "No call",
-        "2126713273064292798": "No call",
         "2126740122808824234": "No call",
         "2126770810769879433": "No call",
         "2126813544532295838": "No call",
@@ -3528,15 +3528,11 @@
         "2127231906328510764": "No call",
         "2127576251636527122": "No call",
         "2127623058974265392": "No call",
-        "2127806365179556338": "No call"
+        "2127806365179556338": "No call",
+        "2127829551472386270": "No call",
+        "2127829553053655137": "Read together with the post it replies to"
       },
       "replies": [
-        {
-          "created_at": "2026-11-30T02:00:37.000Z",
-          "id": "2127221230776287253",
-          "reply_to_id": "2127144353068204311",
-          "text": "@mattyglesias idk man ive had beers with anthropic technical staff"
-        },
         {
           "created_at": "2026-11-30T03:16:13.000Z",
           "id": "2127240255925535019",
@@ -3623,13 +3619,15 @@
           "id": "2127820979564949684",
           "reply_to_id": "2127820639360675890",
           "text": "@nalimboi it's never been easier, the intern classes get bigger and bigger"
+        },
+        {
+          "created_at": "2026-12-01T18:18:00.000Z",
+          "id": "2127829585119051849",
+          "reply_to_id": "2127825244115406897",
+          "text": "@factrequartista no lol"
         }
       ],
       "threads": {
-        "2120724000343048509": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2120734804689965186": {
           "alerted": [],
           "self_replies": 0
@@ -4027,11 +4025,13 @@
         "2127806365179556338": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2127829551472386270": {
+          "alerted": [],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2126562194766823639": false,
-        "2126713273064292798": true,
         "2126740122808824234": false,
         "2126770810769879433": false,
         "2126813544532295838": false,
@@ -4044,7 +4044,6 @@
         "2127155292630827069": true,
         "2127157776770302250": true,
         "2127218410958274972": false,
-        "2127221230776287253": false,
         "2127231906328510764": false,
         "2127240255925535019": false,
         "2127240314201235681": false,
@@ -4064,7 +4063,10 @@
         "2127790527634370603": false,
         "2127806365179556338": false,
         "2127807937871802527": false,
-        "2127820979564949684": false
+        "2127820979564949684": false,
+        "2127829551472386270": false,
+        "2127829553053655137": false,
+        "2127829585119051849": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8314,5 +8316,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-01",
-  "updated_at": "2026-12-01T18:16:26+00:00"
+  "updated_at": "2026-12-01T18:18:26+00:00"
 }
