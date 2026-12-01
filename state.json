@@ -133,7 +133,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2127678328345673865",
+      "last_id": "2127681388446974071",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -234,14 +234,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-28T09:33:31.000Z",
-          "id": "2126610427287343433",
-          "images": [
-            "https://pbs.twimg.com/media/HYM85xdagAA73X3.jpg"
-          ],
-          "text": "I think I\u2019m just going to post fake news quote tweets holiday pictures and 8 day old trades until this account descends to a happy medium https://t.co/ggeYYzrgXG"
-        },
         {
           "created_at": "2026-11-28T09:37:54.000Z",
           "id": "2126611532322869690",
@@ -365,10 +357,15 @@
             "https://pbs.twimg.com/media/HYb2BPnbcAATyif.jpg"
           ],
           "text": "Agro https://t.co/IMR6BPxUFy"
+        },
+        {
+          "created_at": "2026-12-01T08:29:08.000Z",
+          "id": "2127681388446974071",
+          "reply_to_id": "2127658391879156119",
+          "text": "850m hl short liqs to range high, 400m hl long liqs to 40k"
         }
       ],
       "reads": {
-        "2126610427287343433": "No call",
         "2126611532322869690": "No call",
         "2126612471159124335": "No call",
         "2126685436236255374": "No call",
@@ -384,7 +381,8 @@
         "2127458747400491272": "TRADE LONG GOOGL",
         "2127459072459125020": "Read together with the post it replies to",
         "2127622563979206697": "No call",
-        "2127658391879156119": "No call"
+        "2127658391879156119": "No call",
+        "2127681388446974071": "No call"
       },
       "replies": [
         {
@@ -882,12 +880,11 @@
         },
         "2127658391879156119": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
         "2126543211825115242": false,
-        "2126610427287343433": false,
         "2126611532322869690": false,
         "2126612471159124335": false,
         "2126613435287052785": false,
@@ -920,7 +917,8 @@
         "2127622563979206697": true,
         "2127645673327821016": false,
         "2127658391879156119": false,
-        "2127678328345673865": false
+        "2127678328345673865": false,
+        "2127681388446974071": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8304,5 +8302,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-11-30",
-  "updated_at": "2026-12-01T08:18:19+00:00"
+  "updated_at": "2026-12-01T08:30:28+00:00"
 }
