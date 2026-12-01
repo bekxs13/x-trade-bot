@@ -7565,7 +7565,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2127911309731615052",
+      "last_id": "2127914795727045101",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7770,12 +7770,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-11-18T06:11:43.000Z",
-          "id": "2122935765634068839",
-          "reply_to_id": "2122934118283624748",
-          "text": "There\u2019s no need, Claude will do it better than any software and keep improving at a rate faster than you can ship.\n\nJust put your EVM address into a mid tier model and ask it to net out all your PNL and it will be very close.\n\nIf you\u2019re talking about the filing, tax optimization and other more granular things that the agent will not do for you then yeah"
-        },
-        {
           "created_at": "2026-11-18T14:30:26.000Z",
           "id": "2123061270597312960",
           "reply_to_id": "2123058672351801783",
@@ -7864,6 +7858,12 @@
           "id": "2126371757355647454",
           "reply_to_id": "2126363847590395953",
           "text": "@ShaneStoffer Yes you're getting it. They're fundamentally different tools for different trades. Don't use any other front end other than the Hyperliquid front end or else you'll pay a ton in extra fees which will eat into your profit big time."
+        },
+        {
+          "created_at": "2026-12-01T23:56:36.000Z",
+          "id": "2127914795727045101",
+          "reply_to_id": "2127858340197998779",
+          "text": "@AngeloBTC you would have loved Hyperliquid"
         }
       ],
       "threads": {
@@ -8275,7 +8275,6 @@
         }
       },
       "trading": {
-        "2122935765634068839": true,
         "2123061270597312960": true,
         "2123436576273219714": true,
         "2123460741197930822": true,
@@ -8309,7 +8308,8 @@
         "2127176887759937975": true,
         "2127194067498873160": false,
         "2127800574427160732": true,
-        "2127911309731615052": true
+        "2127911309731615052": true,
+        "2127914795727045101": true
       },
       "user_id": "809191427645181952"
     }
@@ -8332,5 +8332,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-01",
-  "updated_at": "2026-12-01T23:56:24+00:00"
+  "updated_at": "2026-12-01T23:58:18+00:00"
 }
