@@ -1031,7 +1031,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2127849650975911958",
+      "last_id": "2127851836854202772",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1069,11 +1069,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-30T03:01:08.000Z",
-          "id": "2127236457589023167",
-          "text": "Bitcoin closes the week red, but the monthly is yet to come.\n\nWhat I think happens next. \n\nBigTrout Mode. \n\nhttps://t.co/aLir6uokOV"
-        },
         {
           "created_at": "2026-11-30T04:11:13.000Z",
           "id": "2127254094729585090",
@@ -1200,10 +1195,20 @@
           "created_at": "2026-12-01T18:15:36.000Z",
           "id": "2127828981160587377",
           "text": "$BTC Updates &amp; A BigTrout Collab w/ @DeriveXYZ ! Options Gang, Tap In! https://t.co/yoIoAH0urU"
+        },
+        {
+          "created_at": "2026-12-01T19:46:26.000Z",
+          "id": "2127851836854202772",
+          "images": [
+            "https://pbs.twimg.com/media/HYelt3QaQAA1pyd.jpg",
+            "https://pbs.twimg.com/media/HYelxsObMAEAjLq.jpg",
+            "https://pbs.twimg.com/media/HYel41Lb0AA9bae.jpg",
+            "https://pbs.twimg.com/media/HYel7goaIAAmvwz.jpg"
+          ],
+          "text": "Observing, SPX https://t.co/rUbq0ETHTL"
         }
       ],
       "reads": {
-        "2127236457589023167": "No call",
         "2127254094729585090": "No call",
         "2127408335846863301": "No call",
         "2127437328537047183": "No call",
@@ -1218,7 +1223,8 @@
         "2127683787068973185": "No call",
         "2127769538502840829": "No call",
         "2127779034209890655": "No call: bullish on btc (same view as before)",
-        "2127828981160587377": "No call"
+        "2127828981160587377": "No call",
+        "2127851836854202772": "No call"
       },
       "replies": [
         {
@@ -1746,10 +1752,13 @@
         "2127828981160587377": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2127851836854202772": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127236457589023167": true,
         "2127254094729585090": false,
         "2127408335846863301": true,
         "2127437328537047183": true,
@@ -1783,7 +1792,8 @@
         "2127840296012779587": false,
         "2127844169469366511": false,
         "2127848377044136062": false,
-        "2127849650975911958": false
+        "2127849650975911958": false,
+        "2127851836854202772": true
       },
       "user_id": "1841011241877168128"
     },
@@ -5725,9 +5735,25 @@
           "updated_at": "2026-10-21T00:41:35.000Z"
         }
       },
-      "closed": [],
+      "closed": [
+        {
+          "asset": "ZEC",
+          "close_price": null,
+          "close_url": "https://x.com/notthreadguy/status/2127851954579841315",
+          "closed": "2026-12-01T19:46:54.000Z",
+          "direction": "long",
+          "flipped": false,
+          "market": "crypto",
+          "move": null,
+          "open_price": null,
+          "open_url": "https://x.com/notthreadguy/status/2112710480011591849",
+          "opened": "2026-10-21T01:00:05.000Z",
+          "partial": false,
+          "structure": "spot"
+        }
+      ],
       "handle": "notthreadguy",
-      "last_id": "2127848051062853776",
+      "last_id": "2127851954579841315",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5760,31 +5786,9 @@
           "since": "2026-11-12T20:12:16.000Z",
           "structure": "unknown",
           "url": "https://x.com/notthreadguy/status/2120972971703705709"
-        },
-        "ZEC": {
-          "asset": "ZEC",
-          "chain": "",
-          "confidence": 0.92,
-          "contract_address": "",
-          "direction": "long",
-          "entry": "",
-          "horizon": "",
-          "market": "crypto",
-          "open_price": null,
-          "post_id": "2112710480011591849",
-          "reason": "\"So ya I bought some zcash\" is a stated new long, framed with crypto as a hedge to the AI unwind.",
-          "since": "2026-10-21T01:00:05.000Z",
-          "structure": "spot",
-          "url": "https://x.com/notthreadguy/status/2112710480011591849"
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-30T18:40:57.000Z",
-          "id": "2127472969173921935",
-          "reply_to_id": "2127472898181050558",
-          "text": "@Pool2Paulie time to come on stream pal"
-        },
         {
           "created_at": "2026-11-30T21:17:00.000Z",
           "id": "2127512242941751499",
@@ -5894,6 +5898,15 @@
           "id": "2127846947130085484",
           "reply_to_id": "2127846364667113943",
           "text": "@rasmr_eth @ZeroSumEnjoyer genuinely why"
+        },
+        {
+          "created_at": "2026-12-01T19:46:54.000Z",
+          "id": "2127851954579841315",
+          "images": [
+            "https://pbs.twimg.com/media/HYemEwrXQAA5jSv.jpg"
+          ],
+          "quoted_text": "Rasmr is eating popcorn while watching ZeroSumEnjoyer go down $1,000,000 on his zcash:native short https://t.co/sqO4xQKv1Q",
+          "text": "not sure i\u2019ve ever seen a more clear \u201cclose your long right now\u201d post in my life. i loved my entry too. truly despicable https://t.co/dSFFNFsWNF https://t.co/ZM625Uy3hx"
         }
       ],
       "reads": {
@@ -5911,7 +5924,8 @@
         "2127820096844267977": "No call",
         "2127823549117153779": "No call",
         "2127840839733010576": "No call",
-        "2127840844149662146": "Read together with the post it replies to"
+        "2127840844149662146": "Read together with the post it replies to",
+        "2127851954579841315": "TRADE EXIT ZEC"
       },
       "replies": [
         {
@@ -6006,10 +6020,6 @@
         }
       ],
       "threads": {
-        "2120149819339448779": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2120169629939040727": {
           "alerted": [],
           "self_replies": 0
@@ -6407,10 +6417,15 @@
         "2127840839733010576": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2127851954579841315": {
+          "alerted": [
+            "trade:ZEC:exit"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127472969173921935": false,
         "2127512242941751499": false,
         "2127525264351510964": false,
         "2127538765182939170": false,
@@ -6444,7 +6459,8 @@
         "2127846364667113943": false,
         "2127846681144447195": false,
         "2127846947130085484": false,
-        "2127848051062853776": false
+        "2127848051062853776": false,
+        "2127851954579841315": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8322,5 +8338,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-01",
-  "updated_at": "2026-12-01T19:38:20+00:00"
+  "updated_at": "2026-12-01T19:48:32+00:00"
 }
