@@ -133,7 +133,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2127645673327821016",
+      "last_id": "2127658391879156119",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -234,11 +234,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-28T06:28:01.000Z",
-          "id": "2126563747837939727",
-          "text": "Cipriani is truly the Mcdonalds of taking 5 girls out"
-        },
         {
           "created_at": "2026-11-28T09:33:31.000Z",
           "id": "2126610427287343433",
@@ -362,10 +357,17 @@
           "created_at": "2026-12-01T04:35:23.000Z",
           "id": "2127622563979206697",
           "text": "@izebel_eth hope we have hidden season 1.5 for loyal users of the paper trade protocol"
+        },
+        {
+          "created_at": "2026-12-01T06:57:45.000Z",
+          "id": "2127658391879156119",
+          "images": [
+            "https://pbs.twimg.com/media/HYb2BPnbcAATyif.jpg"
+          ],
+          "text": "Agro https://t.co/IMR6BPxUFy"
         }
       ],
       "reads": {
-        "2126563747837939727": "No call",
         "2126610427287343433": "No call",
         "2126611532322869690": "No call",
         "2126612471159124335": "No call",
@@ -381,7 +383,8 @@
         "2127421727454138760": "No call: maybe long GOOGL (68%, too unsure)",
         "2127458747400491272": "TRADE LONG GOOGL",
         "2127459072459125020": "Read together with the post it replies to",
-        "2127622563979206697": "No call"
+        "2127622563979206697": "No call",
+        "2127658391879156119": "No call"
       },
       "replies": [
         {
@@ -476,10 +479,6 @@
         }
       ],
       "threads": {
-        "2123503717181980913": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123506552170844167": {
           "alerted": [],
           "self_replies": 0
@@ -880,12 +879,15 @@
         "2127622563979206697": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2127658391879156119": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
         "2126540845176525220": false,
         "2126543211825115242": false,
-        "2126563747837939727": false,
         "2126610427287343433": false,
         "2126611532322869690": false,
         "2126612471159124335": false,
@@ -917,7 +919,8 @@
         "2127495570562662659": true,
         "2127495715492610277": true,
         "2127622563979206697": true,
-        "2127645673327821016": false
+        "2127645673327821016": false,
+        "2127658391879156119": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8301,5 +8304,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-11-30",
-  "updated_at": "2026-12-01T06:46:25+00:00"
+  "updated_at": "2026-12-01T06:58:23+00:00"
 }
