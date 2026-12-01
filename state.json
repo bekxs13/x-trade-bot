@@ -1031,7 +1031,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2127671406997762487",
+      "last_id": "2127683787068973185",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1069,12 +1069,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-29T22:16:35.000Z",
-          "id": "2127164849654514081",
-          "quoted_text": "BackQuant Terminal Black Friday is live. Up to 50% off\n\n- Monthly: $69.30/mo, 30% off for life\n- Yearly: $495 first year, 50% off\n- API plans also discounted!\n\nUS Index and ETF options flow, 2,600 crypto pairs, footprints, positioning, US stocks, macro and AI\n\nEnds Nov 30, 12am ET. Link below",
-          "text": "Good Tech , try it out. https://t.co/FHjCIsBfYC https://t.co/1Y4KmCzDsf"
-        },
         {
           "created_at": "2026-11-29T22:46:39.000Z",
           "id": "2127172414266331228",
@@ -1199,10 +1193,14 @@
           "quoted_text": "@TheBrazenSeeker @nacipty https://t.co/NVphjunyqp\n\nCyb3rw3n as well\n\nbase:0x7431ada8a591c955a994a21710752ef9b882b8e3 \n\nVVV team dumped on launch\n\nAny other project he\u2019s been in\n\nDo your research comeback with what you find",
           "reply_to_id": "2127631681461125182",
           "text": "https://t.co/EKs1DT57oo"
+        },
+        {
+          "created_at": "2026-12-01T08:38:39.000Z",
+          "id": "2127683787068973185",
+          "text": "Are we friends"
         }
       ],
       "reads": {
-        "2127164849654514081": "No call",
         "2127172414266331228": "VIEW bearish on eth",
         "2127235987604668834": "No call",
         "2127236457589023167": "No call",
@@ -1216,18 +1214,10 @@
         "2127578740201001228": "No call: bearish on VVV (same view as before)",
         "2127590454271287334": "No call: bullish on btc (same view as before)",
         "2127629902577062056": "No call: bearish on VVV (same view as before)",
-        "2127631679812759753": "No call"
+        "2127631679812759753": "No call",
+        "2127683787068973185": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-01T02:54:22.000Z",
-          "id": "2127597142416228353",
-          "images": [
-            "https://pbs.twimg.com/media/HYa-U0PbwAALsf0.jpg"
-          ],
-          "reply_to_id": "2127595969764335956",
-          "text": "@itsminutess https://t.co/QHAPQqOwaW"
-        },
         {
           "created_at": "2026-12-01T03:45:09.000Z",
           "id": "2127609921663578372",
@@ -1314,6 +1304,12 @@
           "id": "2127671406997762487",
           "reply_to_id": "2127670424699896016",
           "text": "@tofikyeah gg buddy"
+        },
+        {
+          "created_at": "2026-12-01T08:38:34.000Z",
+          "id": "2127683765040509121",
+          "reply_to_id": "2127683615144153142",
+          "text": "@chrisgrx_ Well said !"
         }
       ],
       "threads": {
@@ -1731,10 +1727,13 @@
         "2127629902577062056": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2127683787068973185": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127164849654514081": true,
         "2127172414266331228": true,
         "2127184846963540379": false,
         "2127235987604668834": true,
@@ -1750,7 +1749,6 @@
         "2127578740201001228": true,
         "2127590272393744577": false,
         "2127590454271287334": true,
-        "2127597142416228353": false,
         "2127609921663578372": false,
         "2127612874793333036": false,
         "2127613918021619722": true,
@@ -1768,7 +1766,9 @@
         "2127661852733984829": true,
         "2127669143524556937": false,
         "2127670067714514952": false,
-        "2127671406997762487": false
+        "2127671406997762487": false,
+        "2127683765040509121": false,
+        "2127683787068973185": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8302,5 +8302,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-11-30",
-  "updated_at": "2026-12-01T08:30:28+00:00"
+  "updated_at": "2026-12-01T08:40:26+00:00"
 }
