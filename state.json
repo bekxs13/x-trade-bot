@@ -930,12 +930,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2127779034209890655",
-          "reason": "He cites Coinbase turning net buyer and IBIT up 3%+ ahead of FOMC. That matches his recent 'bullish still into FOMC' and 'grind up into FOMC' posts, so it restates his recorded BTC bullish view.",
+          "post_id": "2128063400551022833",
+          "reason": "\"Something tells me we go there or atleast up eventually\" after the bid wall was removed and spot asks moved higher (~66-68k marked on the heatmap); this matches the recorded bullish BTC view.",
           "scope": "btc",
           "since": "2026-11-30",
           "stance": "bullish",
-          "updated_at": "2026-12-01T14:57:08.000Z"
+          "updated_at": "2026-12-02T09:47:06.000Z"
         },
         "dxy": {
           "market": "macro",
@@ -1025,7 +1025,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128057436892442807",
+      "last_id": "2128063400551022833",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1063,16 +1063,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-30T22:17:51.000Z",
-          "id": "2127527556228452450",
-          "images": [
-            "https://pbs.twimg.com/media/HYZ-7UoWEAAKW6m.jpg",
-            "https://pbs.twimg.com/media/HYZ_Am4XoAAsRJf.jpg"
-          ],
-          "quoted_text": "Still like the Gold fractal we are following. a 20% cycle end pump off the low which is very common would put us near $66,000 BTC. That aligns with my SPX snapback rally (7500 max).\n\nRemember, today is a Halving Pivot Day! So there is a chance for a brief upside relief. https://t.co/jJIR2CY5Oh",
-          "text": "We have still not taken out the Nov 21 low from the Halving Pivot.\n\nI am bullish still into FOMC. After that, any day anyones ball game."
-        },
         {
           "created_at": "2026-11-30T22:54:19.000Z",
           "id": "2127536733315309639",
@@ -1200,10 +1190,19 @@
           "created_at": "2026-12-02T08:53:00.000Z",
           "id": "2128049785307623604",
           "text": "Good morning (I just slept for 4 hours) \n\nYou guys are getting girlfriends for Christmas ??"
+        },
+        {
+          "created_at": "2026-12-02T09:47:06.000Z",
+          "id": "2128063400551022833",
+          "images": [
+            "https://pbs.twimg.com/media/HYhlSzdaMAA5WvP.jpg",
+            "https://pbs.twimg.com/media/HYhmHAmbQAAkYhQ.jpg",
+            "https://pbs.twimg.com/media/HYhmH8iaQAA9_DW.jpg"
+          ],
+          "text": "This is really interesting.. the guy holding it down removed, and orders came in higher (Asks) via spot. \n\nSomething tells me we go there or atleast up eventually.. #BTC \n\nKinda looks like Mr.T orders but not sure.. https://t.co/HGcpF7V5F7"
         }
       ],
       "reads": {
-        "2127527556228452450": "VIEW bullish on btc",
         "2127536733315309639": "No call: bullish on btc (same view as before)",
         "2127545857688080836": "No call: bullish on btc (same view as before)",
         "2127578740201001228": "No call: bearish on VVV (same view as before)",
@@ -1219,7 +1218,8 @@
         "2127900094964088875": "No call: bullish on btc (65%, too unsure)",
         "2127900096729936301": "Read together with the post it replies to",
         "2127907180141809789": "No call",
-        "2128049785307623604": "No call"
+        "2128049785307623604": "No call",
+        "2128063400551022833": "No call: bullish on btc (same view as before)"
       },
       "replies": [
         {
@@ -1314,12 +1314,6 @@
         }
       ],
       "threads": {
-        "2124920569980493957": {
-          "alerted": [
-            "trade:SPX:short"
-          ],
-          "self_replies": 0
-        },
         "2124938080687972641": {
           "alerted": [
             "bias:btc:bearish"
@@ -1750,10 +1744,13 @@
         "2128049785307623604": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128063400551022833": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127527556228452450": true,
         "2127536733315309639": true,
         "2127545857688080836": true,
         "2127578740201001228": true,
@@ -1787,7 +1784,8 @@
         "2128053202990092430": false,
         "2128054534488633761": false,
         "2128054946981687664": false,
-        "2128057436892442807": false
+        "2128057436892442807": false,
+        "2128063400551022833": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8321,5 +8319,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-01",
-  "updated_at": "2026-12-02T09:24:21+00:00"
+  "updated_at": "2026-12-02T09:48:23+00:00"
 }
