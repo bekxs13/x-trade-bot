@@ -1025,7 +1025,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128191772178493714",
+      "last_id": "2128192937117011984",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1063,12 +1063,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-01T02:27:04.000Z",
-          "id": "2127590272393744577",
-          "reply_to_id": "2127590175559884850",
-          "text": "@wassplol @beaverd actually laughed my fuckin ass off at that comment lmaoooooooo"
-        },
         {
           "created_at": "2026-12-01T02:27:47.000Z",
           "id": "2127590454271287334",
@@ -1199,6 +1193,12 @@
           "created_at": "2026-12-02T12:19:14.000Z",
           "id": "2128101682827632793",
           "text": "Why tf did Loracle change his @ lmao"
+        },
+        {
+          "created_at": "2026-12-02T18:21:38.000Z",
+          "id": "2128192884126191718",
+          "quoted_text": "Is options flow a hack for reading market direction? \nft. @BigTrout300 https://t.co/M8gnWRvuKl",
+          "text": "Options Flow means nothing from accounts like Cheddar Flow! https://t.co/L5Aur9qREJ"
         }
       ],
       "reads": {
@@ -1218,15 +1218,10 @@
         "2128063400551022833": "No call: bullish on btc (same view as before)",
         "2128068702918889625": "No call",
         "2128088859682697294": "No call",
-        "2128101682827632793": "No call"
+        "2128101682827632793": "No call",
+        "2128192884126191718": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-02T10:28:27.000Z",
-          "id": "2128073803964264951",
-          "reply_to_id": "2128071357837803893",
-          "text": "@0xbigmikey @binance Hey it\u2019s worth a shot"
-        },
         {
           "created_at": "2026-12-02T10:36:12.000Z",
           "id": "2128075755448078578",
@@ -1313,13 +1308,15 @@
           "id": "2128191772178493714",
           "reply_to_id": "2128172998855446928",
           "text": "@au_xbt Guy shills XRP"
+        },
+        {
+          "created_at": "2026-12-02T18:21:50.000Z",
+          "id": "2128192937117011984",
+          "reply_to_id": "2128192097123766699",
+          "text": "@harveyspec09 @au_xbt I think everyone\u2019s being trapped"
         }
       ],
       "threads": {
-        "2124956977818435750": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124969442811809864": {
           "alerted": [],
           "self_replies": 0
@@ -1748,10 +1745,13 @@
         "2128101682827632793": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128192884126191718": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127590272393744577": false,
         "2127590454271287334": true,
         "2127629902577062056": true,
         "2127631679812759753": true,
@@ -1769,7 +1769,6 @@
         "2128049785307623604": false,
         "2128063400551022833": true,
         "2128068702918889625": true,
-        "2128073803964264951": false,
         "2128075755448078578": true,
         "2128075967977623566": false,
         "2128081807862337648": false,
@@ -1785,7 +1784,9 @@
         "2128104695680164197": false,
         "2128104767318839747": false,
         "2128189589613641788": false,
-        "2128191772178493714": true
+        "2128191772178493714": true,
+        "2128192884126191718": true,
+        "2128192937117011984": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8323,5 +8324,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-02T18:18:28+00:00"
+  "updated_at": "2026-12-02T18:22:28+00:00"
 }
