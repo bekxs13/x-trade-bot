@@ -5,12 +5,12 @@
       "biases": {
         "btc": {
           "market": "crypto",
-          "post_id": "2122449935404798195",
-          "reason": "\"Bitcoin is likely a better long at 65k than 85k\" with BTC at ~65.3k says it is attractive to buy here, which matches his recorded bullish btc view.",
+          "post_id": "2128238736806961228",
+          "reason": "Despite the elliptic curve break news, he says BTC eventually 'becomes forever money', expecting rough realized vol in between, which matches his recorded bullish view.",
           "scope": "btc",
           "since": "2026-10-13",
           "stance": "bullish",
-          "updated_at": "2026-11-16T22:01:12.000Z"
+          "updated_at": "2026-12-02T21:23:50.000Z"
         },
         "nvda": {
           "market": "stocks",
@@ -133,7 +133,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2128202287025963405",
+      "last_id": "2128238736806961228",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -234,12 +234,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-29T22:41:32.000Z",
-          "id": "2127171128754049054",
-          "reply_to_id": "2127169922342257022",
-          "text": "they keep nuking out every copy of this"
-        },
         {
           "created_at": "2026-11-29T22:50:47.000Z",
           "id": "2127173453870682200",
@@ -354,10 +348,18 @@
           "created_at": "2026-12-02T18:58:59.000Z",
           "id": "2128202287025963405",
           "text": "NSA advisory: move all your apes off the apecoin bridge"
+        },
+        {
+          "created_at": "2026-12-02T21:23:50.000Z",
+          "id": "2128238736806961228",
+          "images": [
+            "https://pbs.twimg.com/media/HYkFt2ta4AAYwVN.png"
+          ],
+          "reply_to_id": "2127691937507610734",
+          "text": "via Nic carter I mean this is a way more direct hit than anything previous. Think eventually btc can move past satoshi and any sig issues, hashing can be proved hard and btc becomes forever money. With some agro realized vol in the interim maybe lol https://t.co/QNCfX3UHo5"
         }
       ],
       "reads": {
-        "2127171128754049054": "No call",
         "2127173453870682200": "No call",
         "2127229547838120240": "No call",
         "2127233840485978245": "No call: bullish on crypto market (65%, too unsure)",
@@ -373,7 +375,8 @@
         "2127912476780183566": "No call",
         "2127914531959812473": "No call",
         "2127971244918308869": "No call",
-        "2128202287025963405": "No call"
+        "2128202287025963405": "No call",
+        "2128238736806961228": "No call: bullish on btc (same view as before)"
       },
       "replies": [
         {
@@ -858,7 +861,7 @@
         },
         "2127691937507610734": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         },
         "2127912476780183566": {
           "alerted": [],
@@ -878,7 +881,6 @@
         }
       },
       "trading": {
-        "2127171128754049054": false,
         "2127173453870682200": true,
         "2127229547838120240": false,
         "2127233840485978245": true,
@@ -912,7 +914,8 @@
         "2127915209260150896": true,
         "2127971244918308869": false,
         "2128063996498751812": true,
-        "2128202287025963405": true
+        "2128202287025963405": true,
+        "2128238736806961228": true
       },
       "user_id": "1446541960181858315"
     },
@@ -1025,7 +1028,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128238157141581946",
+      "last_id": "2128238586571157991",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1221,12 +1224,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-02T19:11:41.000Z",
-          "id": "2128205481009451300",
-          "reply_to_id": "2128205200410513705",
-          "text": "No your ok lol. \n\nGEX Exposure is VOODOO, what MMs hold means a lot. \n\nIn crypto like 5 entities move the space? Options really don\u2019t mean shit in terms of the mechanics. We blast thru these walls sooo many times on random days. When btc wants to move it will. \n\nIf it was SPX or something I\u2019d say sure coming into a monthly OPEX. But for BTC. No"
-        },
-        {
           "created_at": "2026-12-02T19:30:58.000Z",
           "id": "2128210335014453406",
           "reply_to_id": "2128206282721001556",
@@ -1309,6 +1306,12 @@
           "id": "2128238157141581946",
           "reply_to_id": "2128237982985441651",
           "text": "@0xsmac @Evan_ss6 AHHHHHHHAHHASHA"
+        },
+        {
+          "created_at": "2026-12-02T21:23:14.000Z",
+          "id": "2128238586571157991",
+          "reply_to_id": "2128215295747833963",
+          "text": "@WalmartHwang @WClemente Nice colors and indicators!"
         }
       ],
       "threads": {
@@ -1761,7 +1764,6 @@
         "2128101682827632793": false,
         "2128192884126191718": true,
         "2128197296605253990": true,
-        "2128205481009451300": true,
         "2128210335014453406": false,
         "2128210401766863075": true,
         "2128210985983058345": false,
@@ -1779,7 +1781,8 @@
         "2128236831464632642": true,
         "2128236999874396453": false,
         "2128237899946791292": true,
-        "2128238157141581946": false
+        "2128238157141581946": false,
+        "2128238586571157991": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8317,5 +8320,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-02T21:22:27+00:00"
+  "updated_at": "2026-12-02T21:24:22+00:00"
 }
