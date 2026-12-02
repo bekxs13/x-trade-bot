@@ -1025,7 +1025,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128046822048608433",
+      "last_id": "2128049785307623604",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1063,12 +1063,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-30T20:28:50.000Z",
-          "id": "2127500120887644503",
-          "reply_to_id": "2127500047244038486",
-          "text": "@0xlogy Manage timeline or something like that ^"
-        },
         {
           "created_at": "2026-11-30T22:17:51.000Z",
           "id": "2127527556228452450",
@@ -1201,6 +1195,11 @@
           "created_at": "2026-12-01T23:26:21.000Z",
           "id": "2127907180141809789",
           "text": "Idk man , think we gotta put a Buff Goat Candle in the charts. \n\nCommend a legend."
+        },
+        {
+          "created_at": "2026-12-02T08:53:00.000Z",
+          "id": "2128049785307623604",
+          "text": "Good morning (I just slept for 4 hours) \n\nYou guys are getting girlfriends for Christmas ??"
         }
       ],
       "reads": {
@@ -1219,7 +1218,8 @@
         "2127877388650610719": "No call",
         "2127900094964088875": "No call: bullish on btc (65%, too unsure)",
         "2127900096729936301": "Read together with the post it replies to",
-        "2127907180141809789": "No call"
+        "2127907180141809789": "No call",
+        "2128049785307623604": "No call"
       },
       "replies": [
         {
@@ -1314,12 +1314,6 @@
         }
       ],
       "threads": {
-        "2124910758517669963": {
-          "alerted": [
-            "bias:spx:bearish"
-          ],
-          "self_replies": 0
-        },
         "2124920569980493957": {
           "alerted": [
             "trade:SPX:short"
@@ -1752,10 +1746,13 @@
         "2127907180141809789": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128049785307623604": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127500120887644503": false,
         "2127527556228452450": true,
         "2127536733315309639": true,
         "2127545857688080836": true,
@@ -1789,7 +1786,8 @@
         "2127924683458920576": true,
         "2127936057996144922": false,
         "2127957048314953926": true,
-        "2128046822048608433": false
+        "2128046822048608433": false,
+        "2128049785307623604": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8323,5 +8321,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-01",
-  "updated_at": "2026-12-02T08:42:20+00:00"
+  "updated_at": "2026-12-02T08:54:25+00:00"
 }
