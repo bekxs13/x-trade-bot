@@ -1025,7 +1025,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128210401766863075",
+      "last_id": "2128210985983058345",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1063,12 +1063,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-01T05:04:32.000Z",
-          "id": "2127629902577062056",
-          "quoted_text": ".@VeniceAI team has sold over $10.2M in $VVV tokens...\n\nI've tracked all the $VVV team wallets and identified their clusters.\n\nThey received tokens 4 days prior to the launch, and insta dumped right after the launch.\n\nAnd Coinbase launched it day on 1?\n\nWallets + Proof \ud83e\uddf5 https://t.co/breAefIGXX",
-          "text": "Friendly reminder, Erik Vorhees &amp; the gang are frauds pumping &amp; dumping on retail. $VVV Venice Ai\n\n$15m+ tokens unlocked splitting between wallets ready to dump. This mornings dump candle was another wallet with a Coinbase link. \n\nhttps://t.co/1LY9Wkc4U7 https://t.co/jrSfce4a4I"
-        },
         {
           "created_at": "2026-12-01T05:11:36.000Z",
           "id": "2127631679812759753",
@@ -1195,10 +1189,17 @@
           "created_at": "2026-12-02T18:39:10.000Z",
           "id": "2128197296605253990",
           "text": "Next 24hrs $btc"
+        },
+        {
+          "created_at": "2026-12-02T19:33:33.000Z",
+          "id": "2128210985983058345",
+          "images": [
+            "https://pbs.twimg.com/media/HYjsnN7asAAAsDv.jpg"
+          ],
+          "text": "BigTrout Mode https://t.co/zyYgLBc9Lu"
         }
       ],
       "reads": {
-        "2127629902577062056": "No call: bearish on VVV (same view as before)",
         "2127631679812759753": "No call",
         "2127683787068973185": "No call",
         "2127769538502840829": "No call",
@@ -1215,7 +1216,8 @@
         "2128088859682697294": "No call",
         "2128101682827632793": "No call",
         "2128192884126191718": "No call",
-        "2128197296605253990": "No call"
+        "2128197296605253990": "No call",
+        "2128210985983058345": "No call"
       },
       "replies": [
         {
@@ -1310,12 +1312,6 @@
         }
       ],
       "threads": {
-        "2124970791897063710": {
-          "alerted": [
-            "bias:spx:bullish"
-          ],
-          "self_replies": 0
-        },
         "2125002529285328993": {
           "alerted": [],
           "self_replies": 0
@@ -1742,10 +1738,13 @@
         "2128197296605253990": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128210985983058345": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127629902577062056": true,
         "2127631679812759753": true,
         "2127631681461125182": true,
         "2127631683226829178": true,
@@ -1779,7 +1778,8 @@
         "2128204791004487727": true,
         "2128205481009451300": true,
         "2128210335014453406": false,
-        "2128210401766863075": true
+        "2128210401766863075": true,
+        "2128210985983058345": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8317,5 +8317,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-02T19:32:22+00:00"
+  "updated_at": "2026-12-02T19:34:25+00:00"
 }
