@@ -5746,7 +5746,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2127894109042119104",
+      "last_id": "2127920115651944875",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5782,11 +5782,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-30T22:08:45.000Z",
-          "id": "2127525264351510964",
-          "text": "you know why defenders make sure to knock any shot away after a timeout is called and the game stops? never let a good shooter see one go in"
-        },
         {
           "created_at": "2026-11-30T23:02:24.000Z",
           "id": "2127538765182939170",
@@ -5900,10 +5895,18 @@
           "id": "2127854804362023152",
           "reply_to_id": "2127851954579841315",
           "text": "and thanks for the free click @0x_Leo_"
+        },
+        {
+          "created_at": "2026-12-02T00:17:45.000Z",
+          "id": "2127920115651944875",
+          "images": [
+            "https://pbs.twimg.com/media/HYfkDKRWQAApypB.jpg"
+          ],
+          "quoted_text": "not sure i\u2019ve ever seen a more clear \u201cclose your long right now\u201d post in my life. i loved my entry too. truly despicable https://t.co/dSFFNFsWNF https://t.co/ZM625Uy3hx",
+          "text": "bro https://t.co/OGhM934Wue https://t.co/4c0EKpqFAQ"
         }
       ],
       "reads": {
-        "2127525264351510964": "No call",
         "2127538765182939170": "No call",
         "2127539109094638011": "Read together with the post it replies to",
         "2127539465669448035": "No call",
@@ -5918,7 +5921,8 @@
         "2127840839733010576": "No call",
         "2127840844149662146": "Read together with the post it replies to",
         "2127851954579841315": "TRADE EXIT ZEC",
-        "2127854804362023152": "No call"
+        "2127854804362023152": "No call",
+        "2127920115651944875": "No call"
       },
       "replies": [
         {
@@ -6013,10 +6017,6 @@
         }
       ],
       "threads": {
-        "2120169629939040727": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2120202267261296811": {
           "alerted": [],
           "self_replies": 1
@@ -6416,10 +6416,13 @@
             "trade:ZEC:exit"
           ],
           "self_replies": 1
+        },
+        "2127920115651944875": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127525264351510964": false,
         "2127538765182939170": false,
         "2127539109094638011": false,
         "2127539318847910178": true,
@@ -6453,7 +6456,8 @@
         "2127881998488457693": false,
         "2127886900320997784": false,
         "2127886962174644439": false,
-        "2127894109042119104": false
+        "2127894109042119104": false,
+        "2127920115651944875": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8333,5 +8337,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-01",
-  "updated_at": "2026-12-02T00:14:27+00:00"
+  "updated_at": "2026-12-02T00:18:25+00:00"
 }
