@@ -3346,7 +3346,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2128115896094752834",
+      "last_id": "2128144022711722227",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3382,12 +3382,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-01T04:37:21.000Z",
-          "id": "2127623058974265392",
-          "quoted_text": "Rereading Leopold\u2019s original PDF, it\u2019s amazing how prescient he was, at least on the technology predictions.",
-          "text": "give credit to carl where it's due pls https://t.co/HkKNOEIpVB"
-        },
         {
           "created_at": "2026-12-01T16:45:44.000Z",
           "id": "2127806365179556338",
@@ -3505,10 +3499,18 @@
           "id": "2128010988079497588",
           "reply_to_id": "2128010985340612975",
           "text": "If you can fill the unforgiving minute\n\nWith sixty seconds\u2019 worth of distance run\u2014\n\n   Yours is the Earth and everything that\u2019s in it,\n\nAnd\u2014which is more\u2014you\u2019ll be a Man, my son!"
+        },
+        {
+          "created_at": "2026-12-02T15:07:28.000Z",
+          "id": "2128144022711722227",
+          "images": [
+            "https://pbs.twimg.com/media/HYivscbWwAACHt7.jpg",
+            "https://pbs.twimg.com/media/HYivscdWYAAdW4T.jpg"
+          ],
+          "text": "? https://t.co/1Xsa5qKnfl"
         }
       ],
       "reads": {
-        "2127623058974265392": "No call",
         "2127806365179556338": "No call",
         "2127829551472386270": "No call",
         "2127829553053655137": "Read together with the post it replies to",
@@ -3517,7 +3519,8 @@
         "2127907169911844901": "No call",
         "2127919157542863066": "No call",
         "2128010969678770179": "No call",
-        "2128010972048884200": "Read together with the post it replies to"
+        "2128010972048884200": "Read together with the post it replies to",
+        "2128144022711722227": "No call"
       },
       "replies": [
         {
@@ -3612,10 +3615,6 @@
         }
       ],
       "threads": {
-        "2120935840658661401": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2121047373635825765": {
           "alerted": [],
           "self_replies": 1
@@ -4013,10 +4012,13 @@
         "2128010969678770179": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2128144022711722227": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127623058974265392": false,
         "2127806365179556338": false,
         "2127829551472386270": false,
         "2127829553053655137": false,
@@ -4050,7 +4052,8 @@
         "2128010988079497588": false,
         "2128105787704615371": false,
         "2128108938138652798": false,
-        "2128115896094752834": false
+        "2128115896094752834": false,
+        "2128144022711722227": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8320,5 +8323,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-02T14:38:20+00:00"
+  "updated_at": "2026-12-02T15:08:30+00:00"
 }
