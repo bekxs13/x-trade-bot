@@ -5731,7 +5731,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2128146107830333547",
+      "last_id": "2128155051625415124",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5767,12 +5767,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-30T23:05:11.000Z",
-          "id": "2127539465669448035",
-          "quoted_text": "*ANTHROPIC SAYS RELEASED THEORETICAL PAPERS ON CRYPTOGRAPHY\n\n*ANTHROPIC SAYS RESULTS DO NOT HAVE REAL-WORLD CONSEQUENCES\n\n$ANT",
-          "text": "\u201cANTHROPIC SAYS RESULTS DO NOT HAVE REAL-WORLD CONSEQUENCES\u201d\n\nlmao https://t.co/TF6WLQUmKu"
-        },
         {
           "created_at": "2026-11-30T23:08:31.000Z",
           "id": "2127540305389863283",
@@ -5890,10 +5884,14 @@
           "id": "2128146107830333547",
           "quoted_text": "STOCK MARKET OPEN: Remembering Buffett, The Future of AI, FREE JENSEN, Jordi Alexander INTERVIEW! https://t.co/geMvkzt5BH",
           "text": "live with @gametheorizing right now! pull up https://t.co/y7pxshjNXa"
+        },
+        {
+          "created_at": "2026-12-02T15:51:18.000Z",
+          "id": "2128155051625415124",
+          "text": "it's national security bro"
         }
       ],
       "reads": {
-        "2127539465669448035": "No call",
         "2127540305389863283": "No call",
         "2127540703324762477": "Read together with the post it replies to",
         "2127542109779718187": "No call",
@@ -5909,7 +5907,8 @@
         "2127920115651944875": "No call",
         "2128102280759321085": "No call",
         "2128121034142351375": "No call",
-        "2128146107830333547": "No call"
+        "2128146107830333547": "No call",
+        "2128155051625415124": "No call"
       },
       "replies": [
         {
@@ -6004,10 +6003,6 @@
         }
       ],
       "threads": {
-        "2120251622064603330": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2120254977343885468": {
           "alerted": [],
           "self_replies": 1
@@ -6407,10 +6402,13 @@
         "2128146107830333547": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128155051625415124": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127539465669448035": true,
         "2127540305389863283": false,
         "2127540703324762477": false,
         "2127540931989815592": false,
@@ -6444,7 +6442,8 @@
         "2128109640986841146": false,
         "2128112198656430583": false,
         "2128121034142351375": true,
-        "2128146107830333547": true
+        "2128146107830333547": true,
+        "2128155051625415124": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8324,5 +8323,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-02T15:16:23+00:00"
+  "updated_at": "2026-12-02T15:52:23+00:00"
 }
