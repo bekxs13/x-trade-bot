@@ -133,7 +133,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2128241527570956426",
+      "last_id": "2128261572552528117",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -234,11 +234,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-30T02:50:44.000Z",
-          "id": "2127233840485978245",
-          "text": "Cryptography fud news cycle can only be marginally bullish atp bringing more attention to coins"
-        },
         {
           "created_at": "2026-11-30T14:45:32.000Z",
           "id": "2127413727825977783",
@@ -360,10 +355,14 @@
           "quoted_text": "https://t.co/l8Cqf69Zb6",
           "reply_to_id": "2128239190345458166",
           "text": "I think a good short and long term view is to deeply understand this post from a  few days ago and then also understand that today\u2019s release may really accelerate the timelines on the ecdsa portion https://t.co/4LuHyW099E"
+        },
+        {
+          "created_at": "2026-12-02T22:54:34.000Z",
+          "id": "2128261572552528117",
+          "text": "*Mobile Notification*\n\n@NSAGov has joined Fomo!"
         }
       ],
       "reads": {
-        "2127233840485978245": "No call: bullish on crypto market (65%, too unsure)",
         "2127413727825977783": "No call",
         "2127413935213347282": "No call",
         "2127421727454138760": "No call: maybe long GOOGL (68%, too unsure)",
@@ -377,7 +376,8 @@
         "2127914531959812473": "No call",
         "2127971244918308869": "No call",
         "2128202287025963405": "No call",
-        "2128238736806961228": "No call: bullish on btc (same view as before)"
+        "2128238736806961228": "No call: bullish on btc (same view as before)",
+        "2128261572552528117": "No call"
       },
       "replies": [
         {
@@ -475,10 +475,6 @@
         }
       ],
       "threads": {
-        "2123554637236314218": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123555647832895612": {
           "alerted": [],
           "self_replies": 0
@@ -879,10 +875,13 @@
         "2128202287025963405": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128261572552528117": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127233840485978245": true,
         "2127413727825977783": true,
         "2127413935213347282": true,
         "2127419787106238670": true,
@@ -916,7 +915,8 @@
         "2128202287025963405": true,
         "2128238736806961228": true,
         "2128239190345458166": true,
-        "2128241527570956426": true
+        "2128241527570956426": true,
+        "2128261572552528117": false
       },
       "user_id": "1446541960181858315"
     },
@@ -1029,7 +1029,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128261383540420803",
+      "last_id": "2128261904519036993",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1228,12 +1228,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-02T21:59:50.000Z",
-          "id": "2128247797841567902",
-          "reply_to_id": "2128247550616428680",
-          "text": "@Pivot922 my neighbor"
-        },
-        {
           "created_at": "2026-12-02T22:00:17.000Z",
           "id": "2128247911897317829",
           "reply_to_id": "2128247833799365038",
@@ -1316,6 +1310,12 @@
           "id": "2128261383540420803",
           "reply_to_id": "2128261091864006904",
           "text": "@tekzeth Technical analysis 101"
+        },
+        {
+          "created_at": "2026-12-02T22:55:53.000Z",
+          "id": "2128261904519036993",
+          "reply_to_id": "2128261744024060334",
+          "text": "@saylor ykw get a TWAP going at this point even im annoyed at being bearish at the local low"
         }
       ],
       "threads": {
@@ -1770,7 +1770,6 @@
         "2128236831464632642": true,
         "2128237899946791292": true,
         "2128244859710648773": true,
-        "2128247797841567902": false,
         "2128247911897317829": false,
         "2128248142869200903": false,
         "2128249374019121154": true,
@@ -1786,7 +1785,8 @@
         "2128259772537598082": false,
         "2128260228739400012": false,
         "2128260726607524320": true,
-        "2128261383540420803": true
+        "2128261383540420803": true,
+        "2128261904519036993": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8324,5 +8324,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-02T22:54:19+00:00"
+  "updated_at": "2026-12-02T22:56:23+00:00"
 }
