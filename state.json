@@ -1028,7 +1028,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2127917793043755405",
+      "last_id": "2127919150354038820",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1226,12 +1226,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-01T21:58:14.000Z",
-          "id": "2127885006010036505",
-          "reply_to_id": "2127884850593988868",
-          "text": "@Molemanv2 @mydegendiary yes"
-        },
-        {
           "created_at": "2026-12-01T22:08:52.000Z",
           "id": "2127887681581666413",
           "reply_to_id": "2127887126138380662",
@@ -1314,6 +1308,12 @@
           "id": "2127917793043755405",
           "reply_to_id": "2127917430886564280",
           "text": "@hushky6 Warren is like super cash reserve, defensive, very calculated. \n\nYoshi is super known to be highly overlevered , risky player. \n\nI am stunned someone would even try to compare that lmao"
+        },
+        {
+          "created_at": "2026-12-02T00:13:54.000Z",
+          "id": "2127919150354038820",
+          "reply_to_id": "2127919084171833354",
+          "text": "@OddStats What?"
         }
       ],
       "threads": {
@@ -1775,7 +1775,6 @@
         "2127828981160587377": true,
         "2127851836854202772": true,
         "2127877388650610719": true,
-        "2127885006010036505": false,
         "2127887681581666413": true,
         "2127887973127795081": false,
         "2127888394118439222": false,
@@ -1792,7 +1791,8 @@
         "2127914599764631890": false,
         "2127915942739103871": false,
         "2127917095795253402": false,
-        "2127917793043755405": true
+        "2127917793043755405": true,
+        "2127919150354038820": false
       },
       "user_id": "1841011241877168128"
     },
@@ -3353,7 +3353,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2127913670823055712",
+      "last_id": "2127919157542863066",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3389,15 +3389,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-29T17:16:18.000Z",
-          "id": "2127089279528743383",
-          "images": [
-            "https://pbs.twimg.com/media/HYTwZJ6WgAA0VcT.jpg"
-          ],
-          "quoted_text": "Overheard at Brookfield Place\n\n\u201cThe median new grad in my [Jane Street] class is down 20-30% this year in the PA.\u201d https://t.co/AbTbD6hlzx",
-          "text": "completely unsurprising if true. they get an injection via signing bonus in the middle of the year and probably place it all in tech stocks or even levered tech stocks (given their biggest asset is NPV of future earnings) https://t.co/vJjBdGUxAT https://t.co/78TMBx6z2K"
-        },
         {
           "created_at": "2026-11-29T20:37:28.000Z",
           "id": "2127139903867687348",
@@ -3517,10 +3508,19 @@
           "id": "2127907169911844901",
           "quoted_text": "Warren Buffett, the billionaire sage of investing, dies at age 96 https://t.co/tbnDcL2WBP",
           "text": "RIP to an absolute GOAT https://t.co/eKYJHda3t1"
+        },
+        {
+          "created_at": "2026-12-02T00:13:56.000Z",
+          "id": "2127919157542863066",
+          "images": [
+            "https://pbs.twimg.com/media/HYfjJiyW8AAOWs6.jpg",
+            "https://pbs.twimg.com/media/HYfjLejWkAET98A.jpg",
+            "https://pbs.twimg.com/media/HYfjLetWUAA28HF.jpg"
+          ],
+          "text": "GOAT https://t.co/3tXzAmWE0K"
         }
       ],
       "reads": {
-        "2127089279528743383": "No call",
         "2127139903867687348": "No call",
         "2127145640635339175": "No call",
         "2127155292630827069": "No call",
@@ -3534,7 +3534,8 @@
         "2127829553053655137": "Read together with the post it replies to",
         "2127830277133062326": "No call",
         "2127869501349978273": "No call",
-        "2127907169911844901": "No call"
+        "2127907169911844901": "No call",
+        "2127919157542863066": "No call"
       },
       "replies": [
         {
@@ -3629,10 +3630,6 @@
         }
       ],
       "threads": {
-        "2120886121689407518": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2120887119048581298": {
           "alerted": [],
           "self_replies": 0
@@ -4030,10 +4027,13 @@
         "2127907169911844901": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2127919157542863066": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127089279528743383": true,
         "2127139903867687348": false,
         "2127145640635339175": false,
         "2127155292630827069": true,
@@ -4067,7 +4067,8 @@
         "2127897900969844984": false,
         "2127907169911844901": false,
         "2127913011213955411": false,
-        "2127913670823055712": false
+        "2127913670823055712": false,
+        "2127919157542863066": true
       },
       "user_id": "1598545553327067137"
     },
@@ -8332,5 +8333,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-01",
-  "updated_at": "2026-12-02T00:10:24+00:00"
+  "updated_at": "2026-12-02T00:14:27+00:00"
 }
