@@ -1025,7 +1025,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128067606364160309",
+      "last_id": "2128068702918889625",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1063,12 +1063,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-30T22:54:19.000Z",
-          "id": "2127536733315309639",
-          "quoted_text": "CRYPTOGRAPHY INCIDENT REVIEW GROUP RELEASES ANTICIPATED STATEMENT: WEBSITE https://t.co/nZQflIf9nV",
-          "text": "Nice one to the AI Quantum FUD idiots. Congrats shorting the lows over the weekend. \n\nSincerely, BT3 the short seller \n\nBTC is doing what it always does, in a Mid Term Year, when Liquidity tightens. https://t.co/y959NR4Dxq"
-        },
         {
           "created_at": "2026-11-30T23:30:35.000Z",
           "id": "2127545857688080836",
@@ -1200,10 +1194,15 @@
             "https://pbs.twimg.com/media/HYhmH8iaQAA9_DW.jpg"
           ],
           "text": "This is really interesting.. the guy holding it down removed, and orders came in higher (Asks) via spot. \n\nSomething tells me we go there or atleast up eventually.. #BTC \n\nKinda looks like Mr.T orders but not sure.. https://t.co/HGcpF7V5F7"
+        },
+        {
+          "created_at": "2026-12-02T10:08:11.000Z",
+          "id": "2128068702918889625",
+          "reply_to_id": "2128063400551022833",
+          "text": "I am open to a sweep of 58.8 btw"
         }
       ],
       "reads": {
-        "2127536733315309639": "No call: bullish on btc (same view as before)",
         "2127545857688080836": "No call: bullish on btc (same view as before)",
         "2127578740201001228": "No call: bearish on VVV (same view as before)",
         "2127590454271287334": "No call: bullish on btc (same view as before)",
@@ -1219,15 +1218,10 @@
         "2127900096729936301": "Read together with the post it replies to",
         "2127907180141809789": "No call",
         "2128049785307623604": "No call",
-        "2128063400551022833": "No call: bullish on btc (same view as before)"
+        "2128063400551022833": "No call: bullish on btc (same view as before)",
+        "2128068702918889625": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-02T08:41:14.000Z",
-          "id": "2128046822048608433",
-          "reply_to_id": "2128012809456030012",
-          "text": "@DegenPing Careful"
-        },
         {
           "created_at": "2026-12-02T08:56:25.000Z",
           "id": "2128050642136744193",
@@ -1311,6 +1305,12 @@
           "id": "2128067606364160309",
           "reply_to_id": "2128067286984716355",
           "text": "@NostalgicCat123 Idk what ur asking but I don\u2019t think cycle lows are in at all I just think we need to retest a lower high before lower"
+        },
+        {
+          "created_at": "2026-12-02T10:06:53.000Z",
+          "id": "2128068376098685260",
+          "reply_to_id": "2128068224092918000",
+          "text": "@NostalgicCat123 Not enough fear yet"
         }
       ],
       "threads": {
@@ -1747,11 +1747,10 @@
         },
         "2128063400551022833": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2127536733315309639": true,
         "2127545857688080836": true,
         "2127578740201001228": true,
         "2127590272393744577": false,
@@ -1769,7 +1768,6 @@
         "2127900094964088875": true,
         "2127900096729936301": true,
         "2127907180141809789": true,
-        "2128046822048608433": false,
         "2128049785307623604": false,
         "2128050642136744193": false,
         "2128050934274236776": false,
@@ -1785,7 +1783,9 @@
         "2128065027299311792": false,
         "2128065609640636717": false,
         "2128066981895209127": true,
-        "2128067606364160309": true
+        "2128067606364160309": true,
+        "2128068376098685260": true,
+        "2128068702918889625": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8319,5 +8319,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-01",
-  "updated_at": "2026-12-02T10:04:21+00:00"
+  "updated_at": "2026-12-02T10:08:29+00:00"
 }
