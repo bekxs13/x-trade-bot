@@ -1029,7 +1029,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128256410236682410",
+      "last_id": "2128256979407900889",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1067,14 +1067,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-01T14:57:08.000Z",
-          "id": "2127779034209890655",
-          "images": [
-            "https://pbs.twimg.com/tweet_video_thumb/HYdjwIybYAAVC4v.jpg"
-          ],
-          "text": "Coinbase is a net buyer &amp; iBit up 3%+ \n\nFOMC!! https://t.co/9KGJ7QHkm9"
-        },
         {
           "created_at": "2026-12-01T18:15:36.000Z",
           "id": "2127828981160587377",
@@ -1204,10 +1196,16 @@
           "id": "2128250539804881356",
           "reply_to_id": "2128197296605253990",
           "text": "@paoloardoino @brian_armstrong @cz_binance yall seein this shit"
+        },
+        {
+          "created_at": "2026-12-02T22:36:19.000Z",
+          "id": "2128256979407900889",
+          "quoted_text": "@n1ckler moving away from classical crypto, that directive dates back to jun this year i think (cited exec order): \"These actions need to be part of the organization\u2019s planned, coordinated effort in accelerating PQC transition in line with Executive Order 14412)\" dated jun 2026",
+          "reply_to_id": "2128256410236682410",
+          "text": "@Meronix15 @mycn18x https://t.co/8lfEeaujhB"
         }
       ],
       "reads": {
-        "2127779034209890655": "No call: bullish on btc (same view as before)",
         "2127828981160587377": "No call",
         "2127851836854202772": "No call",
         "2127877388650610719": "No call",
@@ -1754,7 +1752,6 @@
         }
       },
       "trading": {
-        "2127779034209890655": true,
         "2127828981160587377": true,
         "2127851836854202772": true,
         "2127877388650610719": true,
@@ -1788,7 +1785,8 @@
         "2128251973380218924": false,
         "2128252640715006089": false,
         "2128253902789476485": false,
-        "2128256410236682410": true
+        "2128256410236682410": true,
+        "2128256979407900889": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8326,5 +8324,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-02T22:34:22+00:00"
+  "updated_at": "2026-12-02T22:38:20+00:00"
 }
