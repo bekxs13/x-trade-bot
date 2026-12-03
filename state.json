@@ -7558,6 +7558,15 @@
           "stance": "bearish",
           "updated_at": "2026-11-20T20:20:14.000Z"
         },
+        "net": {
+          "market": "stocks",
+          "post_id": "2128499732674965589",
+          "reason": "Compares PAWN and NET to Moderna/Pfizer during mandates, implying forced demand makes them buys (likely tied to a crypto/security event). PAWN is also named and appears to share the same bullish view.",
+          "scope": "NET",
+          "since": "2026-12-03",
+          "stance": "bullish",
+          "updated_at": "2026-12-03T14:40:56.000Z"
+        },
         "stocks/macro": {
           "market": "stocks",
           "post_id": "2122163006679212421",
@@ -7586,7 +7595,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2128385817269973452",
+      "last_id": "2128499732674965589",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7638,12 +7647,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-23T15:53:31.000Z",
-          "id": "2124894118660673733",
-          "quoted_text": "Holy fuck, this clip is insane  https://t.co/mkn1ntH2p1",
-          "text": "Restricting your ability to trade is restricting your ability to make money. Trading is about optionality, and being able to execute faster than your competition.\n\nTogi unfortunately had the right idea, but because he wasn't using a 24/7 platform like Hyperliquid he lost money and flipped."
-        },
         {
           "created_at": "2026-11-23T15:53:31.000Z",
           "id": "2124894119050825779",
@@ -7755,10 +7758,14 @@
           "created_at": "2026-12-03T07:08:16.000Z",
           "id": "2128385817269973452",
           "text": "In order to own crypto you must either blindly believe or have a PHD in cryptography. Really great stuff."
+        },
+        {
+          "created_at": "2026-12-03T14:40:56.000Z",
+          "id": "2128499732674965589",
+          "text": "While the cloudflare guy is obviously a massive asshole and is up there for some of the worst comms ever...\n\nPAWN and NET are essentially Covid vaccine type buys similar to moderna and pfizer during the mandating of the vaccine."
         }
       ],
       "reads": {
-        "2124894118660673733": "No call",
         "2124894119050825779": "No call",
         "2125282942431682880": "No call: bearish on semiconductors/AI stocks (55%, too unsure)",
         "2125299675498533194": "No call",
@@ -7777,7 +7784,8 @@
         "2128289776226713919": "No call",
         "2128384134703685929": "No call",
         "2128384690839015458": "No call",
-        "2128385817269973452": "No call"
+        "2128385817269973452": "No call",
+        "2128499732674965589": "VIEW bullish on NET"
       },
       "replies": [
         {
@@ -7878,10 +7886,6 @@
         }
       ],
       "threads": {
-        "2122178257667641768": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2122182372506419356": {
           "alerted": [],
           "self_replies": 0
@@ -8283,6 +8287,12 @@
         "2128385817269973452": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128499732674965589": {
+          "alerted": [
+            "bias:net:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8292,7 +8302,6 @@
         "2123471825153806596": false,
         "2123887084427727147": false,
         "2124656971571982573": true,
-        "2124894118660673733": true,
         "2124894119050825779": true,
         "2125282942431682880": true,
         "2125299675498533194": false,
@@ -8320,7 +8329,8 @@
         "2128289776226713919": false,
         "2128384134703685929": false,
         "2128384690839015458": true,
-        "2128385817269973452": true
+        "2128385817269973452": true,
+        "2128499732674965589": true
       },
       "user_id": "809191427645181952"
     }
@@ -8343,5 +8353,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-03T14:36:26+00:00"
+  "updated_at": "2026-12-03T14:42:27+00:00"
 }
