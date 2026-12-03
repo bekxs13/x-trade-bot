@@ -1023,7 +1023,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128371974024147314",
+      "last_id": "2128373354990362722",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1061,12 +1061,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-02T22:10:44.000Z",
-          "id": "2128250539804881356",
-          "reply_to_id": "2128197296605253990",
-          "text": "@paoloardoino @brian_armstrong @cz_binance yall seein this shit"
-        },
         {
           "created_at": "2026-12-02T22:36:19.000Z",
           "id": "2128256979407900889",
@@ -1199,10 +1193,17 @@
           "id": "2128371974024147314",
           "quoted_text": "slow day after the vpoc rejection, perps continue to to be more aggr on the sell side while spot is doing the lifting, interesting games to say the least. i see two potential longs\n\n1 - failed break below 12dcval \n2 - bigger flush into 56.4k\n\nwill be back tomorrow with a vid https://t.co/JOuJgouCAp https://t.co/ZoaxdDd4AP",
           "text": "56.4 you heard the man. https://t.co/vmV3m5tUzP"
+        },
+        {
+          "created_at": "2026-12-03T06:18:45.000Z",
+          "id": "2128373354990362722",
+          "images": [
+            "https://pbs.twimg.com/media/HYmAPkgbYAAiTko.png"
+          ],
+          "text": "Mr. T has entered the book. https://t.co/atj8l5YwNS"
         }
       ],
       "reads": {
-        "2128250539804881356": "No call",
         "2128263234868433079": "No call",
         "2128269110740189265": "No call",
         "2128286065719202189": "No call",
@@ -1218,7 +1219,8 @@
         "2128366105018462405": "No call",
         "2128369056898293810": "No call: bullish on btc (same view as before)",
         "2128370779977138552": "No call: bullish on btc (same view as before)",
-        "2128371974024147314": "No call: bullish on btc (65%, too unsure)"
+        "2128371974024147314": "No call: bullish on btc (65%, too unsure)",
+        "2128373354990362722": "No call: maybe long BTC (65%, too unsure)"
       },
       "replies": [
         {
@@ -1313,12 +1315,6 @@
         }
       ],
       "threads": {
-        "2125392941284049062": {
-          "alerted": [
-            "bias:btc:bearish"
-          ],
-          "self_replies": 0
-        },
         "2125399171012460751": {
           "alerted": [
             "bias:memory stocks:bearish"
@@ -1735,10 +1731,13 @@
         "2128371974024147314": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128373354990362722": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128250539804881356": false,
         "2128256979407900889": false,
         "2128263234868433079": true,
         "2128269110740189265": true,
@@ -1772,7 +1771,8 @@
         "2128370779977138552": true,
         "2128370920129696053": false,
         "2128371323609157753": true,
-        "2128371974024147314": true
+        "2128371974024147314": true,
+        "2128373354990362722": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8313,5 +8313,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-03T06:14:26+00:00"
+  "updated_at": "2026-12-03T06:20:28+00:00"
 }
