@@ -933,12 +933,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2128063400551022833",
-          "reason": "\"Something tells me we go there or atleast up eventually\" after the bid wall was removed and spot asks moved higher (~66-68k marked on the heatmap); this matches the recorded bullish BTC view.",
+          "post_id": "2128303060942500258",
+          "reason": "'This thing is gonna fly into some Liqs above' if a US bid shows up, with Binance CVD rising and liquidation clusters marked above 60k. That matches the bullish BTC view already on record.",
           "scope": "btc",
           "since": "2026-11-30",
           "stance": "bullish",
-          "updated_at": "2026-12-02T09:47:06.000Z"
+          "updated_at": "2026-12-03T01:39:26.000Z"
         },
         "dxy": {
           "market": "macro",
@@ -1028,7 +1028,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128292702735478917",
+      "last_id": "2128303060942500258",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1066,11 +1066,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-01T22:58:11.000Z",
-          "id": "2127900094964088875",
-          "text": "Guy who claims he is navigating/trading the markets, is spooked by a singleprint &amp; imbalance being filled after US session has an opinion on price"
-        },
         {
           "created_at": "2026-12-01T22:58:12.000Z",
           "id": "2127900096729936301",
@@ -1202,10 +1197,20 @@
           ],
           "reply_to_id": "2128269110740189265",
           "text": "this is so funny with all the doom on the TL https://t.co/8HPJ8YPBzC"
+        },
+        {
+          "created_at": "2026-12-03T01:39:26.000Z",
+          "id": "2128303060942500258",
+          "images": [
+            "https://pbs.twimg.com/media/HYk_--uagAAP76M.jpg",
+            "https://pbs.twimg.com/media/HYlAB5Oa8AAoIOh.png",
+            "https://pbs.twimg.com/media/HYlAHxuakAAEtkG.png",
+            "https://pbs.twimg.com/media/HYlARCiaAAAO1PH.png"
+          ],
+          "text": "Man if we can find a US bid (Asia been so strong) This thing is gonna fly into some Liqs above. bitcoin:native https://t.co/VoLdo3hUzw"
         }
       ],
       "reads": {
-        "2127900094964088875": "No call: bullish on btc (65%, too unsure)",
         "2127900096729936301": "Read together with the post it replies to",
         "2127907180141809789": "No call",
         "2128049785307623604": "No call",
@@ -1223,7 +1228,8 @@
         "2128250539804881356": "No call",
         "2128263234868433079": "No call",
         "2128269110740189265": "No call",
-        "2128286065719202189": "No call"
+        "2128286065719202189": "No call",
+        "2128303060942500258": "No call: bullish on btc (same view as before)"
       },
       "replies": [
         {
@@ -1324,10 +1330,6 @@
         }
       ],
       "threads": {
-        "2125228692796481620": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125233104419996156": {
           "alerted": [],
           "self_replies": 0
@@ -1752,10 +1754,13 @@
         "2128269110740189265": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2128303060942500258": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127900094964088875": true,
         "2127900096729936301": true,
         "2127907180141809789": true,
         "2128049785307623604": false,
@@ -1789,7 +1794,8 @@
         "2128287576411050384": false,
         "2128288172555784270": true,
         "2128290719177888020": false,
-        "2128292702735478917": true
+        "2128292702735478917": true,
+        "2128303060942500258": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8327,5 +8333,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-03T01:04:28+00:00"
+  "updated_at": "2026-12-03T01:40:27+00:00"
 }
