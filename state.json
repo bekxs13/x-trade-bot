@@ -148,7 +148,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2128579306817482845",
+      "last_id": "2128587162933408236",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -250,11 +250,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T02:33:02.000Z",
-          "id": "2128316549941596306",
-          "text": "Dawg I heard your music twin is gay"
-        },
         {
           "created_at": "2026-12-03T05:08:32.000Z",
           "id": "2128355684299493536",
@@ -370,10 +365,15 @@
           "id": "2128579306817482845",
           "quoted_text": "I will buy a maybach cash before I buy a bedframe",
           "text": "Thursday https://t.co/F8HHikPCvF"
+        },
+        {
+          "created_at": "2026-12-03T20:28:21.000Z",
+          "id": "2128587162933408236",
+          "reply_to_id": "2128579306817482845",
+          "text": "Covered enough to not tilt if it\u2019s done left 80% of tails on gonna go buy a maybach in cash!"
         }
       ],
       "reads": {
-        "2128316549941596306": "No call",
         "2128355684299493536": "No call",
         "2128357112304857469": "No call",
         "2128361929106497970": "No call",
@@ -391,7 +391,8 @@
         "2128548653396816308": "No call",
         "2128550049290551665": "TRADE SHORT BTC",
         "2128553603401240693": "No call",
-        "2128579306817482845": "No call"
+        "2128579306817482845": "No call",
+        "2128587162933408236": "No call: maybe trim BTC (65%, too unsure)"
       },
       "replies": [
         {
@@ -891,7 +892,7 @@
         },
         "2128579306817482845": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
@@ -906,7 +907,6 @@
         "2127915209260150896": true,
         "2128063996498751812": true,
         "2128293730453242342": false,
-        "2128316549941596306": false,
         "2128355684299493536": false,
         "2128355856215654542": false,
         "2128357112304857469": false,
@@ -929,7 +929,8 @@
         "2128548653396816308": false,
         "2128550049290551665": true,
         "2128553603401240693": false,
-        "2128579306817482845": false
+        "2128579306817482845": false,
+        "2128587162933408236": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8394,5 +8395,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-03T20:28:27+00:00"
+  "updated_at": "2026-12-03T20:30:39+00:00"
 }
