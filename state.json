@@ -926,12 +926,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2128384527987024272",
-          "reason": "\"HUNT THE SHORTS bitcoin\" and \"BIG TROUT MODE 48HRS\" call for a short squeeze in BTC over the next two days, which matches his bullish posts from tonight.",
+          "post_id": "2128387830384865355",
+          "reason": "\"Squeeze these morons & show em BTC is fine\" and \"HUGE MONEY\" off the open interest spike read as bullish on a BTC short squeeze, matching the recorded bullish btc view.",
           "scope": "btc",
           "since": "2026-11-30",
           "stance": "bullish",
-          "updated_at": "2026-12-03T07:03:09.000Z"
+          "updated_at": "2026-12-03T07:16:16.000Z"
         },
         "dxy": {
           "market": "macro",
@@ -1021,7 +1021,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128387706183168087",
+      "last_id": "2128387923494174983",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1059,14 +1059,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T04:51:33.000Z",
-          "id": "2128351407468343640",
-          "images": [
-            "https://pbs.twimg.com/media/HYlsBZyaEAAtPYI.jpg"
-          ],
-          "text": "We are not even below the Monday low, or Nov 21 wick, shorts are just slamming in, CVD has barely moved from the Asia bid &amp; people seriously are crashing out about Quantum / Ai fears (DXY @ 105 is a watch) \n\nGo look at any CCC spread &amp; that should scare you lmao.\n\nSame 13D range https://t.co/l25EZk9IhU"
-        },
         {
           "created_at": "2026-12-03T04:55:48.000Z",
           "id": "2128352477661770098",
@@ -1188,10 +1180,18 @@
             "https://pbs.twimg.com/amplify_video_thumb/2128384286831353856/img/dmbHE3QOJBM5mdYA.jpg"
           ],
           "text": "HUNT THE SHORTS bitcoin:native \n\nBIG TROUT MODE 48HRS https://t.co/zA6XCIE4X8"
+        },
+        {
+          "created_at": "2026-12-03T07:16:16.000Z",
+          "id": "2128387830384865355",
+          "images": [
+            "https://pbs.twimg.com/media/HYmNYjGawAAaYBL.jpg"
+          ],
+          "quoted_text": "@paoloardoino @brian_armstrong @justinsuntron @saylor Squeeze these morons &amp; show em BTC is fine , do it for the 1 time",
+          "text": "DO IT , 20k+ OI .\n\nHUGE MONEY for you guys to make $$$$ https://t.co/rNEDSVYUcs https://t.co/uMLeDOT0SP"
         }
       ],
       "reads": {
-        "2128351407468343640": "No call: bullish on btc (same view as before)",
         "2128352477661770098": "No call",
         "2128355044252848490": "No call: bullish on btc (same view as before)",
         "2128356078341795917": "No call: bullish on btc (same view as before)",
@@ -1209,15 +1209,10 @@
         "2128380742011134424": "No call: bullish on btc (same view as before)",
         "2128382731675443368": "No call: bullish on btc (same view as before)",
         "2128383169661653336": "No call",
-        "2128384527987024272": "No call: bullish on btc (same view as before)"
+        "2128384527987024272": "No call: bullish on btc (same view as before)",
+        "2128387830384865355": "No call: bullish on btc (same view as before)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-03T06:41:23.000Z",
-          "id": "2128379048053395856",
-          "reply_to_id": "2128378975437373799",
-          "text": "@xbt2027 @leboluso Thought he had Herp on his lip"
-        },
         {
           "created_at": "2026-12-03T06:42:13.000Z",
           "id": "2128379261216248184",
@@ -1306,13 +1301,18 @@
           "id": "2128387706183168087",
           "reply_to_id": "2128387666647667080",
           "text": "@user_starcraft2 Interested, DM?"
+        },
+        {
+          "created_at": "2026-12-03T07:16:39.000Z",
+          "id": "2128387923494174983",
+          "images": [
+            "https://pbs.twimg.com/tweet_video_thumb/HYmNiLdbgAAzJUJ.jpg"
+          ],
+          "reply_to_id": "2128387806477316397",
+          "text": "@user_starcraft2 https://t.co/aC9WwgNg3c"
         }
       ],
       "threads": {
-        "2125605899016486956": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125609199275254037": {
           "alerted": [],
           "self_replies": 0
@@ -1725,10 +1725,13 @@
         "2128384527987024272": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128387830384865355": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128351407468343640": true,
         "2128352477661770098": true,
         "2128355044252848490": true,
         "2128356078341795917": true,
@@ -1744,7 +1747,6 @@
         "2128375001456034270": true,
         "2128377242111906204": true,
         "2128378164703617083": true,
-        "2128379048053395856": false,
         "2128379261216248184": false,
         "2128379562493108482": false,
         "2128380742011134424": true,
@@ -1762,7 +1764,9 @@
         "2128386204337152408": false,
         "2128386727484239919": false,
         "2128386948398215590": false,
-        "2128387706183168087": false
+        "2128387706183168087": false,
+        "2128387830384865355": true,
+        "2128387923494174983": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8302,5 +8306,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-03T07:16:22+00:00"
+  "updated_at": "2026-12-03T07:18:22+00:00"
 }
