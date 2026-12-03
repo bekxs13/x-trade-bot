@@ -133,7 +133,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2128361929106497970",
+      "last_id": "2128362288646422823",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -234,11 +234,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-01T04:35:23.000Z",
-          "id": "2127622563979206697",
-          "text": "@izebel_eth hope we have hidden season 1.5 for loyal users of the paper trade protocol"
-        },
         {
           "created_at": "2026-12-01T06:57:45.000Z",
           "id": "2127658391879156119",
@@ -357,10 +352,15 @@
             "https://pbs.twimg.com/media/HYl14-jaAAAzyVJ.jpg"
           ],
           "text": "Top 3 fomo positions (mid40s licks all) https://t.co/YI5oxfS3Jm"
+        },
+        {
+          "created_at": "2026-12-03T05:34:47.000Z",
+          "id": "2128362288646422823",
+          "quoted_text": "@dwjorgeb Assume anything that uses RSA or Elliptic Curve cryptography.",
+          "text": "Vibes https://t.co/cxjhnFCiO4"
         }
       ],
       "reads": {
-        "2127622563979206697": "No call",
         "2127658391879156119": "No call",
         "2127681388446974071": "No call",
         "2127691937507610734": "No call",
@@ -375,7 +375,8 @@
         "2128316549941596306": "No call",
         "2128355684299493536": "No call",
         "2128357112304857469": "No call",
-        "2128361929106497970": "No call"
+        "2128361929106497970": "No call",
+        "2128362288646422823": "No call"
       },
       "replies": [
         {
@@ -473,10 +474,6 @@
         }
       ],
       "threads": {
-        "2123594208934277570": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123615513398136943": {
           "alerted": [],
           "self_replies": 0
@@ -874,6 +871,10 @@
         "2128361929106497970": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128362288646422823": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -883,7 +884,6 @@
         "2127459292550951172": true,
         "2127469295676617085": true,
         "2127495514241614285": false,
-        "2127622563979206697": true,
         "2127645673327821016": false,
         "2127658391879156119": false,
         "2127678328345673865": false,
@@ -911,7 +911,8 @@
         "2128355684299493536": false,
         "2128355856215654542": false,
         "2128357112304857469": false,
-        "2128361929106497970": true
+        "2128361929106497970": true,
+        "2128362288646422823": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8332,5 +8333,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-03T05:34:23+00:00"
+  "updated_at": "2026-12-03T05:36:23+00:00"
 }
