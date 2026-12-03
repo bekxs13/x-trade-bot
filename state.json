@@ -7597,7 +7597,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2128526249949630956",
+      "last_id": "2128541872868192435",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7649,14 +7649,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-24T18:45:03.000Z",
-          "id": "2125299675498533194",
-          "images": [
-            "https://pbs.twimg.com/media/HX6UyhwWwAA_iJq.jpg"
-          ],
-          "text": "Just diabolical https://t.co/ENJVKfanLp"
-        },
         {
           "created_at": "2026-11-25T00:41:48.000Z",
           "id": "2125389455351595022",
@@ -7763,10 +7755,14 @@
           "created_at": "2026-12-03T16:26:18.000Z",
           "id": "2128526249949630956",
           "text": "do you think elvis is still alive?"
+        },
+        {
+          "created_at": "2026-12-03T17:28:23.000Z",
+          "id": "2128541872868192435",
+          "text": "The positive outcome you're expecting for Bitcoin is that this mobilizes developers to push through hardened cryptography far sooner than the proposed timelines. Additionally with the increase in people's ability to proof and check the proposed BIPs they should be the most secure upgrades ever."
         }
       ],
       "reads": {
-        "2125299675498533194": "No call",
         "2125389455351595022": "No call",
         "2125395797475037683": "No call: bullish on crypto market (60%, too unsure)",
         "2125399125030285736": "No call",
@@ -7785,7 +7781,8 @@
         "2128385817269973452": "No call",
         "2128499732674965589": "VIEW bullish on NET",
         "2128501087078367562": "No call: bullish on NET (same view as before)",
-        "2128526249949630956": "No call"
+        "2128526249949630956": "No call",
+        "2128541872868192435": "No call"
       },
       "replies": [
         {
@@ -7886,10 +7883,6 @@
         }
       ],
       "threads": {
-        "2122201906848174435": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2122307965759685101": {
           "alerted": [],
           "self_replies": 0
@@ -8293,6 +8286,10 @@
         "2128526249949630956": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128541872868192435": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8302,7 +8299,6 @@
         "2123471825153806596": false,
         "2123887084427727147": false,
         "2124656971571982573": true,
-        "2125299675498533194": false,
         "2125326362080629148": false,
         "2125335931414569009": true,
         "2125389455351595022": true,
@@ -8330,7 +8326,8 @@
         "2128385817269973452": true,
         "2128499732674965589": true,
         "2128501087078367562": true,
-        "2128526249949630956": false
+        "2128526249949630956": false,
+        "2128541872868192435": true
       },
       "user_id": "809191427645181952"
     }
@@ -8353,5 +8350,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-03T17:28:21+00:00"
+  "updated_at": "2026-12-03T17:30:30+00:00"
 }
