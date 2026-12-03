@@ -926,12 +926,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2128378164703617083",
-          "reason": "'Bigtrout the bear is bull posting & you're shorting the lows', following his post that BTC held the Nov 21 halving pivot, reads as bullish BTC, which matches his recorded view.",
+          "post_id": "2128380742011134424",
+          "reason": "'Squeeze these morons & show em BTC is fine' is bullish BTC, matching the recorded bullish view and the recent bull posting.",
           "scope": "btc",
           "since": "2026-11-30",
           "stance": "bullish",
-          "updated_at": "2026-12-03T06:37:52.000Z"
+          "updated_at": "2026-12-03T06:48:06.000Z"
         },
         "dxy": {
           "market": "macro",
@@ -1021,7 +1021,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128379562493108482",
+      "last_id": "2128380742011134424",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1059,17 +1059,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T01:39:26.000Z",
-          "id": "2128303060942500258",
-          "images": [
-            "https://pbs.twimg.com/media/HYk_--uagAAP76M.jpg",
-            "https://pbs.twimg.com/media/HYlAB5Oa8AAoIOh.png",
-            "https://pbs.twimg.com/media/HYlAHxuakAAEtkG.png",
-            "https://pbs.twimg.com/media/HYlARCiaAAAO1PH.png"
-          ],
-          "text": "Man if we can find a US bid (Asia been so strong) This thing is gonna fly into some Liqs above. bitcoin:native https://t.co/VoLdo3hUzw"
-        },
         {
           "created_at": "2026-12-03T01:50:54.000Z",
           "id": "2128305948347523205",
@@ -1194,10 +1183,14 @@
           "created_at": "2026-12-03T06:37:52.000Z",
           "id": "2128378164703617083",
           "text": "I am FIRED THE FUCK UP TONIGHT. \n\nBIGTROUT THE BEAR IS BULL POSTING &amp; YOURE SHORTIN THE LOWS"
+        },
+        {
+          "created_at": "2026-12-03T06:48:06.000Z",
+          "id": "2128380742011134424",
+          "text": "@paoloardoino @brian_armstrong @justinsuntron @saylor Squeeze these morons &amp; show em BTC is fine , do it for the 1 time"
         }
       ],
       "reads": {
-        "2128303060942500258": "No call: bullish on btc (same view as before)",
         "2128348566196510833": "No call",
         "2128351407468343640": "No call: bullish on btc (same view as before)",
         "2128352477661770098": "No call",
@@ -1213,7 +1206,8 @@
         "2128373354990362722": "No call: maybe long BTC (65%, too unsure)",
         "2128374999706894494": "No call",
         "2128377242111906204": "No call: bullish on btc (same view as before)",
-        "2128378164703617083": "No call: bullish on btc (same view as before)"
+        "2128378164703617083": "No call: bullish on btc (same view as before)",
+        "2128380742011134424": "No call: bullish on btc (same view as before)"
       },
       "replies": [
         {
@@ -1308,12 +1302,6 @@
         }
       ],
       "threads": {
-        "2125595979479163001": {
-          "alerted": [
-            "bias:spx:bearish"
-          ],
-          "self_replies": 0
-        },
         "2125600357153976484": {
           "alerted": [],
           "self_replies": 0
@@ -1726,10 +1714,13 @@
         "2128378164703617083": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128380742011134424": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128303060942500258": true,
         "2128305948347523205": false,
         "2128315604998455352": false,
         "2128348566196510833": true,
@@ -1763,7 +1754,8 @@
         "2128379006538113373": false,
         "2128379048053395856": false,
         "2128379261216248184": false,
-        "2128379562493108482": false
+        "2128379562493108482": false,
+        "2128380742011134424": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8304,5 +8296,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-03T06:44:21+00:00"
+  "updated_at": "2026-12-03T06:48:24+00:00"
 }
