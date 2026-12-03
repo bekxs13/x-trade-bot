@@ -2069,7 +2069,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2128633287220609310",
+      "last_id": "2128634207270551775",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2419,12 +2419,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-11-24T00:06:09.000Z",
-          "id": "2125018095370813720",
-          "reply_to_id": "2124950613712945427",
-          "text": "@JamesChristoph @tradexyz truncle"
-        },
-        {
           "created_at": "2026-11-24T01:53:03.000Z",
           "id": "2125044997842202627",
           "reply_to_id": "2125007094697140500",
@@ -2510,6 +2504,12 @@
           ],
           "reply_to_id": "2128471882114421020",
           "text": "@MissionGains @rvttrades 16 hours to go. https://t.co/IMhr4mTugg"
+        },
+        {
+          "created_at": "2026-12-03T23:35:17.000Z",
+          "id": "2128634207270551775",
+          "reply_to_id": "2128633745833972164",
+          "text": "@JakeBonchain @MissionGains @rvttrades evm wallets werent compromised"
         }
       ],
       "threads": {
@@ -2931,7 +2931,6 @@
       "trading": {
         "2124955207574667393": true,
         "2124974939728199879": false,
-        "2125018095370813720": false,
         "2125044944658423857": false,
         "2125044997842202627": true,
         "2125045055803290032": true,
@@ -2963,7 +2962,8 @@
         "2128626835546394727": true,
         "2128629008191586416": false,
         "2128631059646472608": false,
-        "2128633287220609310": false
+        "2128633287220609310": false,
+        "2128634207270551775": false
       },
       "user_id": "973261472"
     },
@@ -8418,5 +8418,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-03T23:32:20+00:00"
+  "updated_at": "2026-12-03T23:36:26+00:00"
 }
