@@ -926,12 +926,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2128377242111906204",
-          "reason": "Mocks the FUD because BTC 'couldn't even break below' the Nov 21 breakout candle on thin orderbooks, which reads as support holding. That matches his recorded bullish BTC view.",
+          "post_id": "2128378164703617083",
+          "reason": "'Bigtrout the bear is bull posting & you're shorting the lows', following his post that BTC held the Nov 21 halving pivot, reads as bullish BTC, which matches his recorded view.",
           "scope": "btc",
           "since": "2026-11-30",
           "stance": "bullish",
-          "updated_at": "2026-12-03T06:34:12.000Z"
+          "updated_at": "2026-12-03T06:37:52.000Z"
         },
         "dxy": {
           "market": "macro",
@@ -1021,7 +1021,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128377687685427434",
+      "last_id": "2128378164703617083",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1059,15 +1059,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T00:31:54.000Z",
-          "id": "2128286065719202189",
-          "images": [
-            "https://pbs.twimg.com/media/HYkw33kawAAjFG9.jpg"
-          ],
-          "reply_to_id": "2128269110740189265",
-          "text": "this is so funny with all the doom on the TL https://t.co/8HPJ8YPBzC"
-        },
         {
           "created_at": "2026-12-03T01:39:26.000Z",
           "id": "2128303060942500258",
@@ -1198,10 +1189,14 @@
             "https://pbs.twimg.com/media/HYmDr6SawAAUVbH.jpg"
           ],
           "text": "Couldn't even break below Nov 21 halving pivot breakout candle with all this Fud thru thin orderbooks. hilarious. https://t.co/rVMBCbmdr6"
+        },
+        {
+          "created_at": "2026-12-03T06:37:52.000Z",
+          "id": "2128378164703617083",
+          "text": "I am FIRED THE FUCK UP TONIGHT. \n\nBIGTROUT THE BEAR IS BULL POSTING &amp; YOURE SHORTIN THE LOWS"
         }
       ],
       "reads": {
-        "2128286065719202189": "No call",
         "2128303060942500258": "No call: bullish on btc (same view as before)",
         "2128348566196510833": "No call",
         "2128351407468343640": "No call: bullish on btc (same view as before)",
@@ -1217,7 +1212,8 @@
         "2128371974024147314": "No call: bullish on btc (65%, too unsure)",
         "2128373354990362722": "No call: maybe long BTC (65%, too unsure)",
         "2128374999706894494": "No call",
-        "2128377242111906204": "No call: bullish on btc (same view as before)"
+        "2128377242111906204": "No call: bullish on btc (same view as before)",
+        "2128378164703617083": "No call: bullish on btc (same view as before)"
       },
       "replies": [
         {
@@ -1312,10 +1308,6 @@
         }
       ],
       "threads": {
-        "2125412885006516589": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2125595979479163001": {
           "alerted": [
             "bias:spx:bearish"
@@ -1730,10 +1722,13 @@
         "2128377242111906204": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128378164703617083": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128286065719202189": true,
         "2128303060942500258": true,
         "2128305948347523205": false,
         "2128315604998455352": false,
@@ -1767,7 +1762,8 @@
         "2128375688986239111": false,
         "2128376773780099453": false,
         "2128377242111906204": true,
-        "2128377687685427434": false
+        "2128377687685427434": false,
+        "2128378164703617083": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8308,5 +8304,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-03T06:36:33+00:00"
+  "updated_at": "2026-12-03T06:38:26+00:00"
 }
