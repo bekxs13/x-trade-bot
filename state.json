@@ -133,7 +133,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2128316549941596306",
+      "last_id": "2128355856215654542",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -234,18 +234,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-30T17:44:26.000Z",
-          "id": "2127458747400491272",
-          "quoted_text": "Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026.\n\nGoogle was also the top model maker by total spend across the platform.\n\nIf you'd like to try Gemini 4 Neon, you can get started here: https://t.co/TQuTeATVbi https://t.co/jXflLSwNuT",
-          "text": "Ok ya got back in a bit with some pnl meme escape velocity https://t.co/YzTKDL0GXP"
-        },
-        {
-          "created_at": "2026-11-30T17:45:43.000Z",
-          "id": "2127459072459125020",
-          "reply_to_id": "2127458747400491272",
-          "text": "Bear case would be ant memes stronger or spy 200d reject"
-        },
         {
           "created_at": "2026-11-30T20:10:45.000Z",
           "id": "2127495570562662659",
@@ -356,11 +344,21 @@
           "created_at": "2026-12-03T02:33:02.000Z",
           "id": "2128316549941596306",
           "text": "Dawg I heard your music twin is gay"
+        },
+        {
+          "created_at": "2026-12-03T05:08:32.000Z",
+          "id": "2128355684299493536",
+          "quoted_text": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle. https://t.co/NZ9668hDjr https://t.co/GPj49MTOb5",
+          "text": "Yup normal standard NSA announcement #investing https://t.co/en1jbcpY3S"
+        },
+        {
+          "created_at": "2026-12-03T05:09:13.000Z",
+          "id": "2128355856215654542",
+          "reply_to_id": "2128283307200983303",
+          "text": "Ok we got labs juice maybe we can cook"
         }
       ],
       "reads": {
-        "2127458747400491272": "TRADE LONG GOOGL",
-        "2127459072459125020": "Read together with the post it replies to",
         "2127622563979206697": "No call",
         "2127658391879156119": "No call",
         "2127681388446974071": "No call",
@@ -373,7 +371,8 @@
         "2128261572552528117": "No call",
         "2128288749243289968": "No call",
         "2128311941609467940": "No call",
-        "2128316549941596306": "No call"
+        "2128316549941596306": "No call",
+        "2128355684299493536": "No call"
       },
       "replies": [
         {
@@ -471,13 +470,6 @@
         }
       ],
       "threads": {
-        "2123568924906463609": {
-          "alerted": [
-            "bias:stocks/macro:bearish",
-            "trade:SPX:exit"
-          ],
-          "self_replies": 1
-        },
         "2123581925713641687": {
           "alerted": [],
           "self_replies": 0
@@ -875,14 +867,16 @@
         "2128316549941596306": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128355684299493536": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
         "2127440725575139400": false,
         "2127441198029930682": false,
         "2127448381580853620": true,
-        "2127458747400491272": true,
-        "2127459072459125020": true,
         "2127459292550951172": true,
         "2127469295676617085": true,
         "2127495514241614285": false,
@@ -912,7 +906,9 @@
         "2128288749243289968": false,
         "2128293730453242342": false,
         "2128311941609467940": false,
-        "2128316549941596306": false
+        "2128316549941596306": false,
+        "2128355684299493536": false,
+        "2128355856215654542": false
       },
       "user_id": "1446541960181858315"
     },
@@ -930,12 +926,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2128355044252848490",
-          "reason": "He says the $200m IBIT buy should bring a US bid within 24-48hrs and sarcastically tells people to 'keep shorting into local lows', which is bullish on BTC.",
+          "post_id": "2128356078341795917",
+          "reason": "Says 'even I am not bearish yet' and hopes shorts get squeezed at local lows, so near-term bullish on BTC despite a 31-38k cycle low target. This matches the recorded bullish BTC view.",
           "scope": "btc",
           "since": "2026-11-30",
           "stance": "bullish",
-          "updated_at": "2026-12-03T05:06:00.000Z"
+          "updated_at": "2026-12-03T05:10:06.000Z"
         },
         "dxy": {
           "market": "macro",
@@ -1025,7 +1021,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128355044252848490",
+      "last_id": "2128356078341795917",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1063,11 +1059,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-02T12:19:14.000Z",
-          "id": "2128101682827632793",
-          "text": "Why tf did Loracle change his @ lmao"
-        },
         {
           "created_at": "2026-12-02T18:21:38.000Z",
           "id": "2128192884126191718",
@@ -1207,10 +1198,14 @@
             "https://pbs.twimg.com/media/HYlvkdeacAA8P-O.png"
           ],
           "text": "iBit bought $200m BTC today which should show up in 24-48hrs which finally the US will have a bid with Asia \n\nkeep shorting $100m+ into local lows everyone https://t.co/VgylsSTQsy"
+        },
+        {
+          "created_at": "2026-12-03T05:10:06.000Z",
+          "id": "2128356078341795917",
+          "text": "My cycle low target is literally 31-38k and even I am not bearish yet\n\nLike so fucking insufferable holy shit. I actually hope some people get squeezed just due to poor positioning &amp; fear at local lows"
         }
       ],
       "reads": {
-        "2128101682827632793": "No call",
         "2128192884126191718": "No call",
         "2128197296605253990": "No call",
         "2128210985983058345": "No call",
@@ -1226,7 +1221,8 @@
         "2128348566196510833": "No call",
         "2128351407468343640": "No call: bullish on btc (same view as before)",
         "2128352477661770098": "No call",
-        "2128355044252848490": "No call: bullish on btc (same view as before)"
+        "2128355044252848490": "No call: bullish on btc (same view as before)",
+        "2128356078341795917": "No call: bullish on btc (same view as before)"
       },
       "replies": [
         {
@@ -1327,10 +1323,6 @@
         }
       ],
       "threads": {
-        "2125274593191776757": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125275227026514176": {
           "alerted": [],
           "self_replies": 0
@@ -1755,10 +1747,13 @@
         "2128355044252848490": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128356078341795917": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128101682827632793": false,
         "2128192884126191718": true,
         "2128197296605253990": true,
         "2128210985983058345": false,
@@ -1792,7 +1787,8 @@
         "2128352477661770098": true,
         "2128354722046513473": false,
         "2128354763175821475": false,
-        "2128355044252848490": true
+        "2128355044252848490": true,
+        "2128356078341795917": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8333,5 +8329,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-03T05:06:24+00:00"
+  "updated_at": "2026-12-03T05:10:38+00:00"
 }
