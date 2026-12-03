@@ -133,7 +133,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2128283307200983303",
+      "last_id": "2128288749243289968",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -234,12 +234,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-30T14:46:22.000Z",
-          "id": "2127413935213347282",
-          "reply_to_id": "2127413727825977783",
-          "text": "Man ant calls silly fumble o well"
-        },
         {
           "created_at": "2026-11-30T15:09:37.000Z",
           "id": "2127419787106238670",
@@ -361,10 +355,14 @@
           "id": "2128283307200983303",
           "reply_to_id": "2128239190345458166",
           "text": "Covered some 2dte left rest on refutations muddying the meme a bit"
+        },
+        {
+          "created_at": "2026-12-03T00:42:34.000Z",
+          "id": "2128288749243289968",
+          "text": "Beauty and a Beat the 4th biggest song of 2026?"
         }
       ],
       "reads": {
-        "2127413935213347282": "No call",
         "2127421727454138760": "No call: maybe long GOOGL (68%, too unsure)",
         "2127458747400491272": "TRADE LONG GOOGL",
         "2127459072459125020": "Read together with the post it replies to",
@@ -377,7 +375,8 @@
         "2127971244918308869": "No call",
         "2128202287025963405": "No call",
         "2128238736806961228": "No call: bullish on btc (same view as before)",
-        "2128261572552528117": "No call"
+        "2128261572552528117": "No call",
+        "2128288749243289968": "No call"
       },
       "replies": [
         {
@@ -475,10 +474,6 @@
         }
       ],
       "threads": {
-        "2123555647832895612": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123560533312033053": {
           "alerted": [],
           "self_replies": 0
@@ -879,10 +874,13 @@
         "2128261572552528117": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128288749243289968": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127413935213347282": true,
         "2127419787106238670": true,
         "2127421727454138760": false,
         "2127438699906699565": true,
@@ -916,7 +914,8 @@
         "2128239190345458166": true,
         "2128241527570956426": true,
         "2128261572552528117": false,
-        "2128283307200983303": true
+        "2128283307200983303": true,
+        "2128288749243289968": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8331,5 +8330,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-03T00:42:24+00:00"
+  "updated_at": "2026-12-03T00:44:25+00:00"
 }
