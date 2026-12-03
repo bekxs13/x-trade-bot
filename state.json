@@ -133,7 +133,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2128542760689177066",
+      "last_id": "2128543210184245367",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -234,21 +234,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-02T21:23:50.000Z",
-          "id": "2128238736806961228",
-          "images": [
-            "https://pbs.twimg.com/media/HYkFt2ta4AAYwVN.png"
-          ],
-          "reply_to_id": "2127691937507610734",
-          "text": "via Nic carter I mean this is a way more direct hit than anything previous. Think eventually btc can move past satoshi and any sig issues, hashing can be proved hard and btc becomes forever money. With some agro realized vol in the interim maybe lol https://t.co/QNCfX3UHo5"
-        },
-        {
-          "created_at": "2026-12-02T21:25:38.000Z",
-          "id": "2128239190345458166",
-          "reply_to_id": "2128238736806961228",
-          "text": "Discl own 5-30delta puts from 2-10dte after consulting this blog"
-        },
         {
           "created_at": "2026-12-02T21:34:55.000Z",
           "id": "2128241527570956426",
@@ -353,10 +338,23 @@
           "created_at": "2026-12-03T10:28:15.000Z",
           "id": "2128436141078769797",
           "text": "I hope there\u2019s not a guy levered up on 3% of the bitcoin supply with billions in 11% interest debt"
+        },
+        {
+          "created_at": "2026-12-03T17:32:24.000Z",
+          "id": "2128542885436117432",
+          "text": "Good morning https://t.co/MW0BCRcu6L"
+        },
+        {
+          "created_at": "2026-12-03T17:33:42.000Z",
+          "id": "2128543210184245367",
+          "images": [
+            "https://pbs.twimg.com/media/HYoau87a0AAlZKz.jpg"
+          ],
+          "reply_to_id": "2128542885436117432",
+          "text": "Gogogogo hodl https://t.co/fhXakEYRV6"
         }
       ],
       "reads": {
-        "2128238736806961228": "No call: bullish on btc (same view as before)",
         "2128261572552528117": "No call",
         "2128288749243289968": "No call",
         "2128311941609467940": "No call",
@@ -371,7 +369,9 @@
         "2128375395510812988": "No call",
         "2128377250836029725": "No call",
         "2128422084342895062": "No call",
-        "2128436141078769797": "No call"
+        "2128436141078769797": "No call",
+        "2128542885436117432": "No call",
+        "2128543210184245367": "Read together with the post it replies to"
       },
       "replies": [
         {
@@ -469,10 +469,6 @@
         }
       ],
       "threads": {
-        "2123817224955887883": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123833011758346681": {
           "alerted": [],
           "self_replies": 0
@@ -870,6 +866,10 @@
         "2128436141078769797": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128542885436117432": {
+          "alerted": [],
+          "self_replies": 1
         }
       },
       "trading": {
@@ -883,8 +883,6 @@
         "2127847627391950898": false,
         "2127915209260150896": true,
         "2128063996498751812": true,
-        "2128238736806961228": true,
-        "2128239190345458166": true,
         "2128241527570956426": true,
         "2128261572552528117": false,
         "2128283307200983303": true,
@@ -907,7 +905,9 @@
         "2128422084342895062": false,
         "2128427480595992786": true,
         "2128436141078769797": true,
-        "2128542760689177066": false
+        "2128542760689177066": false,
+        "2128542885436117432": false,
+        "2128543210184245367": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8350,5 +8350,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-03T17:32:25+00:00"
+  "updated_at": "2026-12-03T17:34:21+00:00"
 }
