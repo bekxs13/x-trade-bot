@@ -6511,17 +6511,27 @@
         }
       ],
       "handle": "taikimaeda2",
-      "last_id": "2127848992465707163",
-      "positions": {},
+      "last_id": "2128498220481577171",
+      "positions": {
+        "ZEC": {
+          "asset": "ZEC",
+          "chain": "",
+          "confidence": 0.8,
+          "contract_address": "",
+          "direction": "long",
+          "entry": "~831",
+          "horizon": "",
+          "last_seen": "2026-12-03T14:34:56.000Z",
+          "market": "crypto",
+          "open_price": null,
+          "post_id": "2128498220481577171",
+          "reason": "\"I'm back $ZEC bulls, Send it\" with a ZEC-PERP chart showing a stack of buy (B) markers near 831 after he was 'Ziquidated' earlier; reads as re-entering a long perp.",
+          "since": "2026-12-03T14:34:56.000Z",
+          "structure": "perp",
+          "url": "https://x.com/taikimaeda2/status/2128498220481577171"
+        }
+      },
       "posts": [
-        {
-          "created_at": "2026-10-15T12:50:58.000Z",
-          "id": "2110715051250520551",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2110543472365051904/img/ENtBVQyu70tbN8ON.jpg"
-          ],
-          "text": "Interview with @Arthur0x discussing the highs and lows of running a liquid crypto fund, and how he expects the next crypto bull market to play out.\n\n0:00 Bull Market or Bear Market?\n3:40 Running 8 Figs to 9 Figs in 2020-21\n11:57 Drawing Down 90% in 2022\n23:12 Bull Market Playbook\n33:15 $ZEC and Bitcoin\n41:30 Is $HYPE Overvalued?\n48:50 Why $NEAR is this Cycle\u2019s Winner\n56:00 \u201cYou\u2019re Only as Good as Your Last Trade\u201d\n1:01:38 Are Great Traders Born or Made?\n1:07:38 Identifying Edge & Position Sizing\n1:15:22 $100k to $1M and $1M to $10M\n1:21:00 How to Make it This Cycle"
-        },
         {
           "created_at": "2026-10-15T17:55:30.000Z",
           "id": "2110791692924399705",
@@ -6668,10 +6678,17 @@
           ],
           "quoted_text": "The VAR Airdrop Program Terms and Conditions are now live in the Omni app.\n\nThe VAR Airdrop Program Terms and Conditions and registration process are available from December 1, 2026 to 00:00 UTC on February 27, 2027.\n\nVAR will be distributed in two waves:\n\u27a1\ufe0f At TGE: complete the registration process and sign before the initial cutoff to receive your tokens at TGE. We'll share the first cutoff date alongside other TGE and tokenomics info in the coming weeks.\n\u27a1\ufe0f After TGE: addresses that complete ",
           "text": "huge wealth generation event coming for $VAR farmers\n\ncongrats fellow humble farmers https://t.co/29SyzEAyTY https://t.co/gmgjFqGL0m"
+        },
+        {
+          "created_at": "2026-12-03T14:34:56.000Z",
+          "id": "2128498220481577171",
+          "images": [
+            "https://pbs.twimg.com/media/HYnx2CoaIAA7XM0.jpg"
+          ],
+          "text": "I'm back $ZEC bulls\n\nSend it https://t.co/tjPcRGVALq"
         }
       ],
       "reads": {
-        "2110715051250520551": "No call",
         "2110791692924399705": "No call",
         "2112591044860862821": "No call",
         "2112656777418244258": "No call",
@@ -6688,7 +6705,8 @@
         "2122797050890948811": "No call",
         "2123075929417359723": "No call: bullish on VAR (same view as before)",
         "2123791105741472011": "No call",
-        "2127838314749481144": "No call: bullish on VAR (same view as before)"
+        "2127838314749481144": "No call: bullish on VAR (same view as before)",
+        "2128498220481577171": "TRADE LONG ZEC"
       },
       "replies": [
         {
@@ -6928,10 +6946,15 @@
         "2127838314749481144": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128498220481577171": {
+          "alerted": [
+            "trade:ZEC:long"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2110715051250520551": true,
         "2110791692924399705": false,
         "2112591044860862821": false,
         "2112656777418244258": true,
@@ -6965,7 +6988,8 @@
         "2123791105741472011": true,
         "2124936813156675931": true,
         "2127838314749481144": true,
-        "2127848992465707163": true
+        "2127848992465707163": true,
+        "2128498220481577171": true
       },
       "user_id": "1064421325186359296"
     },
@@ -8319,5 +8343,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-03T14:34:28+00:00"
+  "updated_at": "2026-12-03T14:36:26+00:00"
 }
