@@ -3359,7 +3359,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2128289841632923720",
+      "last_id": "2128339943176958299",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3395,12 +3395,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-01T18:17:52.000Z",
-          "id": "2127829551472386270",
-          "quoted_text": "@DeepDishEnjoyer I feel like this is just so out of touch. JS internships (especially QT) are very very difficult. It\u2019s a huge signal to even make it there. It\u2019s a better signal than being FT at almost any other prop/hf.",
-          "text": "there is so much variance in just *getting* an internship. plenty of absolutely excellent people don't get the offer and plenty of mediocre people who happen to be good at contest math slip through the cracks. this is why certain trading firms barely hire straight to full time https://t.co/r4pDdv29I3"
-        },
         {
           "created_at": "2026-12-01T18:17:53.000Z",
           "id": "2127829553053655137",
@@ -3525,10 +3519,18 @@
             "https://pbs.twimg.com/media/HYk0UdOXIAAdJmV.jpg"
           ],
           "text": "https://t.co/McDGi6gN5H"
+        },
+        {
+          "created_at": "2026-12-03T04:05:59.000Z",
+          "id": "2128339943176958299",
+          "images": [
+            "https://pbs.twimg.com/media/HYlhqS8XsAA09n_.png"
+          ],
+          "quoted_text": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle:\n\nWe strongly support the guidance issued by the U.S. government urging people to drink water, eat more fruits and vegetables, cut back on added sugar and salt, and to accelerate the shift toward healthier everyday eating habits as soon as possible. We are working to support organizations and governments in implementing this change across schools, workplaces, and public institutions.",
+          "text": "Felipe kindly wrote his commentary here:\n\nhttps://t.co/PZIYeQ4nnM\n\nworth saying that everyone should probably 1) change their passwords 2) make sure passwords don't match between their services and 3) use 2FA whenever possible https://t.co/esBgUg8aKs https://t.co/p8RG77ACp2"
         }
       ],
       "reads": {
-        "2127829551472386270": "No call",
         "2127829553053655137": "Read together with the post it replies to",
         "2127830277133062326": "No call",
         "2127869501349978273": "No call",
@@ -3537,7 +3539,8 @@
         "2128010969678770179": "No call",
         "2128010972048884200": "Read together with the post it replies to",
         "2128144022711722227": "No call",
-        "2128289841632923720": "No call"
+        "2128289841632923720": "No call",
+        "2128339943176958299": "No call"
       },
       "replies": [
         {
@@ -3632,10 +3635,6 @@
         }
       ],
       "threads": {
-        "2121069468193550347": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2121093324962504716": {
           "alerted": [],
           "self_replies": 0
@@ -4033,10 +4032,13 @@
         "2128289841632923720": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128339943176958299": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127829551472386270": false,
         "2127829553053655137": false,
         "2127830277133062326": false,
         "2127846848840786104": false,
@@ -4070,7 +4072,8 @@
         "2128108938138652798": false,
         "2128115896094752834": false,
         "2128144022711722227": false,
-        "2128289841632923720": false
+        "2128289841632923720": false,
+        "2128339943176958299": false
       },
       "user_id": "1598545553327067137"
     },
@@ -5748,7 +5751,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2128337016811074026",
+      "last_id": "2128339606206648636",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5784,12 +5787,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-30T23:11:00.000Z",
-          "id": "2127540931989815592",
-          "reply_to_id": "2127540305389863283",
-          "text": "disgraceful"
-        },
         {
           "created_at": "2026-11-30T23:15:41.000Z",
           "id": "2127542109779718187",
@@ -5909,6 +5906,12 @@
           "id": "2128269208966303890",
           "reply_to_id": "2128267719942250498",
           "text": "1 hour for youtube link. brb"
+        },
+        {
+          "created_at": "2026-12-03T04:04:39.000Z",
+          "id": "2128339606206648636",
+          "reply_to_id": "2128267719942250498",
+          "text": "watch on youtube! https://t.co/AToBQlP02T"
         }
       ],
       "reads": {
@@ -6429,7 +6432,6 @@
         }
       },
       "trading": {
-        "2127540931989815592": false,
         "2127542109779718187": true,
         "2127542508032847898": false,
         "2127543493631586669": false,
@@ -6463,7 +6465,8 @@
         "2128276665759322181": false,
         "2128281471458705640": false,
         "2128289637248512351": false,
-        "2128337016811074026": false
+        "2128337016811074026": false,
+        "2128339606206648636": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8336,5 +8339,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-03T04:02:23+00:00"
+  "updated_at": "2026-12-03T04:06:26+00:00"
 }
