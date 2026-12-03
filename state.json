@@ -5723,7 +5723,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2128490099965108576",
+      "last_id": "2128497747988791366",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5759,14 +5759,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-02T12:21:36.000Z",
-          "id": "2128102280759321085",
-          "images": [
-            "https://pbs.twimg.com/media/HYiJnqDWoAAi_aN.jpg"
-          ],
-          "text": "Live TODAY on stream with @gametheorizing. 1015am est on all platforms. https://t.co/kteyyPlbAG"
-        },
         {
           "created_at": "2026-12-02T13:36:07.000Z",
           "id": "2128121034142351375",
@@ -5884,10 +5876,17 @@
           "id": "2128490099965108576",
           "quoted_text": "I will be live with cryptography expert @kaepora on stream at 9:00am est discussing wtf happens now",
           "text": "LIVE https://t.co/7v64JIZPUx"
+        },
+        {
+          "created_at": "2026-12-03T14:33:03.000Z",
+          "id": "2128497747988791366",
+          "images": [
+            "https://pbs.twimg.com/media/HYnxa9UWIAAhOEY.jpg"
+          ],
+          "text": "https://t.co/HPg5e7kUgz"
         }
       ],
       "reads": {
-        "2128102280759321085": "No call",
         "2128121034142351375": "No call",
         "2128146107830333547": "No call",
         "2128155051625415124": "No call",
@@ -5905,7 +5904,8 @@
         "2128479149559832968": "No call",
         "2128480121677926729": "No call",
         "2128484112486793372": "No call",
-        "2128490099965108576": "No call"
+        "2128490099965108576": "No call",
+        "2128497747988791366": "No call"
       },
       "replies": [
         {
@@ -6000,10 +6000,6 @@
         }
       ],
       "threads": {
-        "2120693178148000220": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2120860728974610819": {
           "alerted": [],
           "self_replies": 1
@@ -6403,10 +6399,13 @@
         "2128490099965108576": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128497747988791366": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128102280759321085": false,
         "2128121034142351375": true,
         "2128146107830333547": true,
         "2128155051625415124": false,
@@ -6440,7 +6439,8 @@
         "2128479996863754382": false,
         "2128480121677926729": false,
         "2128484112486793372": true,
-        "2128490099965108576": false
+        "2128490099965108576": false,
+        "2128497747988791366": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8319,5 +8319,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-03T14:10:42+00:00"
+  "updated_at": "2026-12-03T14:34:28+00:00"
 }
