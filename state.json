@@ -948,12 +948,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2128616256819634211",
-          "reason": "BTC chart with 'double bottom & round off OI (short unwind) for a 20-25% pump' suggests a near-term relief rally, matching the recorded bullish BTC view, though he still targets a January bottom.",
+          "post_id": "2128639277324193834",
+          "reason": "\"Bitcoin Lows Aren't In... Further To Go\" and a rate hike that \"should kick off a wipeout\" is bearish on BTC, flipping the recorded bullish btc view.",
           "scope": "btc",
-          "since": "2026-11-30",
-          "stance": "bullish",
-          "updated_at": "2026-12-03T22:23:58.000Z"
+          "since": "2026-12-03",
+          "stance": "bearish",
+          "updated_at": "2026-12-03T23:55:26.000Z"
         },
         "crypto market": {
           "market": "crypto",
@@ -1052,7 +1052,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128623460436029676",
+      "last_id": "2128639427987882322",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1090,14 +1090,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T06:56:01.000Z",
-          "id": "2128382731675443368",
-          "images": [
-            "https://pbs.twimg.com/media/HYmIzz-bwAECy75.png"
-          ],
-          "text": "FUCK YOU HIGHER https://t.co/iZD74tgpob"
-        },
         {
           "created_at": "2026-12-03T06:57:45.000Z",
           "id": "2128383169661653336",
@@ -1223,10 +1215,14 @@
           ],
           "reply_to_id": "2128616256819634211",
           "text": "Like wow! https://t.co/JzYTxYpSwn"
+        },
+        {
+          "created_at": "2026-12-03T23:55:26.000Z",
+          "id": "2128639277324193834",
+          "text": "Bitcoin Lows Aren't In. What I Think Is Next, Red Flags Still &amp; Further To Go. A 2nd Rate Hike Should Kick Off A Wipeout. https://t.co/oyPT2Pkyyu"
         }
       ],
       "reads": {
-        "2128382731675443368": "No call: bullish on btc (same view as before)",
         "2128383169661653336": "No call",
         "2128384527987024272": "No call: bullish on btc (same view as before)",
         "2128387830384865355": "No call: bullish on btc (same view as before)",
@@ -1245,15 +1241,10 @@
         "2128601378302103600": "No call: bearish on crypto market (same view as before)",
         "2128614106743845000": "No call",
         "2128616256819634211": "No call: bullish on btc (same view as before)",
-        "2128617134783934499": "No call"
+        "2128617134783934499": "No call",
+        "2128639277324193834": "VIEW bearish on btc"
       },
       "replies": [
-        {
-          "created_at": "2026-12-03T21:27:16.000Z",
-          "id": "2128601990070780241",
-          "reply_to_id": "2128601824899080333",
-          "text": "@0xteodoro Haha can\u2019t be unfortunately but I love the thesis !"
-        },
         {
           "created_at": "2026-12-03T21:31:04.000Z",
           "id": "2128602946913149379",
@@ -1337,13 +1328,15 @@
           "id": "2128623460436029676",
           "reply_to_id": "2128623210539434166",
           "text": "@clocktoss Plz do"
+        },
+        {
+          "created_at": "2026-12-03T23:56:02.000Z",
+          "id": "2128639427987882322",
+          "reply_to_id": "2128638548844912718",
+          "text": "@jamesonxbt upside?"
         }
       ],
       "threads": {
-        "2125797881261236677": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2125824617860550901": {
           "alerted": [],
           "self_replies": 0
@@ -1754,10 +1747,15 @@
         "2128616256819634211": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2128639277324193834": {
+          "alerted": [
+            "bias:btc:bearish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128382731675443368": true,
         "2128383169661653336": true,
         "2128384527987024272": true,
         "2128387830384865355": true,
@@ -1774,7 +1772,6 @@
         "2128585796068470983": true,
         "2128586995060580749": true,
         "2128601378302103600": true,
-        "2128601990070780241": false,
         "2128602946913149379": false,
         "2128605025756979608": true,
         "2128611373806735610": true,
@@ -1791,7 +1788,9 @@
         "2128617202941305048": true,
         "2128623407436849536": false,
         "2128623423819755969": false,
-        "2128623460436029676": false
+        "2128623460436029676": false,
+        "2128639277324193834": true,
+        "2128639427987882322": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8417,5 +8416,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-03T23:52:18+00:00"
+  "updated_at": "2026-12-03T23:56:22+00:00"
 }
