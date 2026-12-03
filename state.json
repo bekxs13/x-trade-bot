@@ -7560,12 +7560,12 @@
         },
         "net": {
           "market": "stocks",
-          "post_id": "2128499732674965589",
-          "reason": "Compares PAWN and NET to Moderna/Pfizer during mandates, implying forced demand makes them buys (likely tied to a crypto/security event). PAWN is also named and appears to share the same bullish view.",
+          "post_id": "2128501087078367562",
+          "reason": "Says PANW and NET are forced-upgrade 'Covid vaccine type buys' as government mandates compliance; same bullish NET view as already recorded today, now extended to PANW (repost of earlier post).",
           "scope": "NET",
           "since": "2026-12-03",
           "stance": "bullish",
-          "updated_at": "2026-12-03T14:40:56.000Z"
+          "updated_at": "2026-12-03T14:46:19.000Z"
         },
         "stocks/macro": {
           "market": "stocks",
@@ -7595,7 +7595,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2128499732674965589",
+      "last_id": "2128501087078367562",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7647,12 +7647,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-23T15:53:31.000Z",
-          "id": "2124894119050825779",
-          "quoted_text": "Holy fuck, this clip is insane  https://t.co/mkn1ntH2p1",
-          "text": "Restricting your ability to trade is restricting your ability to make money. Trading is about optionality, and being able to execute faster than your competition.\n\nTogi unfortunately had the right idea, but because he wasn't using a 24/7 platform like Hyperliquid he lost money and flipped."
-        },
         {
           "created_at": "2026-11-24T17:38:33.000Z",
           "id": "2125282942431682880",
@@ -7763,10 +7757,14 @@
           "created_at": "2026-12-03T14:40:56.000Z",
           "id": "2128499732674965589",
           "text": "While the cloudflare guy is obviously a massive asshole and is up there for some of the worst comms ever...\n\nPAWN and NET are essentially Covid vaccine type buys similar to moderna and pfizer during the mandating of the vaccine."
+        },
+        {
+          "created_at": "2026-12-03T14:46:19.000Z",
+          "id": "2128501087078367562",
+          "text": "While the cloudflare guy is obviously a massive asshole and is up there for some of the worst comms ever...\n\n$PANW and $NET are essentially Covid vaccine type buys similar to moderna and pfizer during the mandating of the vaccine.\n\nYou will be forced to upgrade by the government, and they're going to gouge your eyes out on the compliance and certifications."
         }
       ],
       "reads": {
-        "2124894119050825779": "No call",
         "2125282942431682880": "No call: bearish on semiconductors/AI stocks (55%, too unsure)",
         "2125299675498533194": "No call",
         "2125389455351595022": "No call",
@@ -7785,7 +7783,8 @@
         "2128384134703685929": "No call",
         "2128384690839015458": "No call",
         "2128385817269973452": "No call",
-        "2128499732674965589": "VIEW bullish on NET"
+        "2128499732674965589": "VIEW bullish on NET",
+        "2128501087078367562": "No call: bullish on NET (same view as before)"
       },
       "replies": [
         {
@@ -7886,10 +7885,6 @@
         }
       ],
       "threads": {
-        "2122182372506419356": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2122183685067907468": {
           "alerted": [],
           "self_replies": 0
@@ -8293,6 +8288,10 @@
             "bias:net:bullish"
           ],
           "self_replies": 0
+        },
+        "2128501087078367562": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8302,7 +8301,6 @@
         "2123471825153806596": false,
         "2123887084427727147": false,
         "2124656971571982573": true,
-        "2124894119050825779": true,
         "2125282942431682880": true,
         "2125299675498533194": false,
         "2125326362080629148": false,
@@ -8330,7 +8328,8 @@
         "2128384134703685929": false,
         "2128384690839015458": true,
         "2128385817269973452": true,
-        "2128499732674965589": true
+        "2128499732674965589": true,
+        "2128501087078367562": true
       },
       "user_id": "809191427645181952"
     }
@@ -8353,5 +8352,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-03T14:42:27+00:00"
+  "updated_at": "2026-12-03T14:48:27+00:00"
 }
