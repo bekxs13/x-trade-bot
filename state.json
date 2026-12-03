@@ -1024,7 +1024,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128359912262762710",
+      "last_id": "2128360706357748101",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1062,12 +1062,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-02T18:21:38.000Z",
-          "id": "2128192884126191718",
-          "quoted_text": "Is options flow a hack for reading market direction? \nft. @BigTrout300 https://t.co/M8gnWRvuKl",
-          "text": "Options Flow means nothing from accounts like Cheddar Flow! https://t.co/L5Aur9qREJ"
-        },
         {
           "created_at": "2026-12-02T18:39:10.000Z",
           "id": "2128197296605253990",
@@ -1206,10 +1200,15 @@
           "created_at": "2026-12-03T05:10:06.000Z",
           "id": "2128356078341795917",
           "text": "My cycle low target is literally 31-38k and even I am not bearish yet\n\nLike so fucking insufferable holy shit. I actually hope some people get squeezed just due to poor positioning &amp; fear at local lows"
+        },
+        {
+          "created_at": "2026-12-03T05:28:30.000Z",
+          "id": "2128360706357748101",
+          "quoted_text": "we knew this, in bitcoin applied crypto as we were talking about it a decade or more ago, to evaluate if we thought 256-bit was secure, and aware NSA recommendations were 384-bit (and maybe that dates after bitcoin launch, not sure; 256-bit being a NIST standard key-size also).",
+          "text": "They knew this 10+ years ago. And old wallet that hasn't migrated to a new wallet, something \"hack\" proof is waking up and moving to something slightly more secure now. Jesus christ. It's like you guys are fudding Tether like 2014, when they saved the FTX crash for you guys https://t.co/TghTFBIAL6"
         }
       ],
       "reads": {
-        "2128192884126191718": "No call",
         "2128197296605253990": "No call",
         "2128210985983058345": "No call",
         "2128236393445159042": "No call",
@@ -1225,7 +1224,8 @@
         "2128351407468343640": "No call: bullish on btc (same view as before)",
         "2128352477661770098": "No call",
         "2128355044252848490": "No call: bullish on btc (same view as before)",
-        "2128356078341795917": "No call: bullish on btc (same view as before)"
+        "2128356078341795917": "No call: bullish on btc (same view as before)",
+        "2128360706357748101": "No call"
       },
       "replies": [
         {
@@ -1326,10 +1326,6 @@
         }
       ],
       "threads": {
-        "2125275227026514176": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125279564758929898": {
           "alerted": [],
           "self_replies": 0
@@ -1754,10 +1750,13 @@
         "2128356078341795917": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128360706357748101": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128192884126191718": true,
         "2128197296605253990": true,
         "2128210985983058345": false,
         "2128236393445159042": true,
@@ -1791,7 +1790,8 @@
         "2128355044252848490": true,
         "2128356078341795917": true,
         "2128357146408685717": false,
-        "2128359912262762710": false
+        "2128359912262762710": false,
+        "2128360706357748101": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8332,5 +8332,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-03T05:26:19+00:00"
+  "updated_at": "2026-12-03T05:30:36+00:00"
 }
