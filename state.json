@@ -5723,7 +5723,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2128394329869688926",
+      "last_id": "2128465763208167589",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5759,11 +5759,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-01T13:39:26.000Z",
-          "id": "2127759481496817999",
-          "text": "STOCK MARKET OPEN: Anthropic Fearmongering MUST STOP, Crypto is FINE, The AI Trade is BACK https://t.co/rsL4bfteg2"
-        },
         {
           "created_at": "2026-12-01T17:40:18.000Z",
           "id": "2127820096844267977",
@@ -5886,10 +5881,15 @@
           "created_at": "2026-12-03T07:07:45.000Z",
           "id": "2128385686768324831",
           "text": "the nothing ever happens guys are genuinely holding on for all that\u2019s left"
+        },
+        {
+          "created_at": "2026-12-03T12:25:57.000Z",
+          "id": "2128465763208167589",
+          "quoted_text": "I'll be honest. I just sold also. I live on bitcoin and can't risk the volatility.\n\nMaybe it's nothing but it's late and I need to sleep. If history's any guide, I'll wake up again having lost my shirt trying to trade the news or something. https://t.co/raLMM8p68D",
+          "text": "this is literally the only bitcoin dev working on quantum gg https://t.co/Ssyv3cLvcM"
         }
       ],
       "reads": {
-        "2127759481496817999": "No call: bullish on crypto market (60%, too unsure)",
         "2127820096844267977": "No call",
         "2127823549117153779": "No call",
         "2127840839733010576": "No call",
@@ -5905,15 +5905,10 @@
         "2128269208966303890": "No call",
         "2128380890070065538": "No call",
         "2128384519803912240": "No call",
-        "2128385686768324831": "No call"
+        "2128385686768324831": "No call",
+        "2128465763208167589": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-02T18:27:20.000Z",
-          "id": "2128194320951820634",
-          "reply_to_id": "2128192210000548306",
-          "text": "@Evan_ss6 @joerogan"
-        },
         {
           "created_at": "2026-12-02T18:58:51.000Z",
           "id": "2128202252523618774",
@@ -5997,13 +5992,15 @@
           "id": "2128394329869688926",
           "reply_to_id": "2128298324713201932",
           "text": "@0xSgtDonny is it time or"
+        },
+        {
+          "created_at": "2026-12-03T12:25:01.000Z",
+          "id": "2128465528541122806",
+          "reply_to_id": "2128358312773357768",
+          "text": "@cryptoquick dude what? nah it's actually over"
         }
       ],
       "threads": {
-        "2120512084853047610": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2120588429046247424": {
           "alerted": [],
           "self_replies": 1
@@ -6403,10 +6400,13 @@
         "2128385686768324831": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128465763208167589": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127759481496817999": true,
         "2127820096844267977": false,
         "2127823549117153779": false,
         "2127840839733010576": true,
@@ -6420,7 +6420,6 @@
         "2128121034142351375": true,
         "2128146107830333547": true,
         "2128155051625415124": false,
-        "2128194320951820634": false,
         "2128202252523618774": false,
         "2128246187018813544": true,
         "2128254309892809185": false,
@@ -6440,7 +6439,9 @@
         "2128385686768324831": false,
         "2128386211228369157": false,
         "2128387442608914471": false,
-        "2128394329869688926": false
+        "2128394329869688926": false,
+        "2128465528541122806": true,
+        "2128465763208167589": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8319,5 +8320,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-03T12:20:25+00:00"
+  "updated_at": "2026-12-03T12:26:28+00:00"
 }
