@@ -3331,7 +3331,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2128474812003869083",
+      "last_id": "2128491522127778101",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3367,12 +3367,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-01T19:35:33.000Z",
-          "id": "2127849099898876337",
-          "reply_to_id": "2127849036170621299",
-          "text": "@factrequartista actual concrete problems that make them fairly unsuitable for trading"
-        },
         {
           "created_at": "2026-12-01T20:56:37.000Z",
           "id": "2127869501349978273",
@@ -3499,6 +3493,11 @@
           "created_at": "2026-12-03T13:01:54.000Z",
           "id": "2128474812003869083",
           "text": "turns out that prime numbers aren't really valuable after all"
+        },
+        {
+          "created_at": "2026-12-03T14:08:18.000Z",
+          "id": "2128491522127778101",
+          "text": "if you're in crypto pivot to working at ShopRite or mcdonalds"
         }
       ],
       "reads": {
@@ -3512,7 +3511,8 @@
         "2128339943176958299": "No call",
         "2128352374691680470": "No call",
         "2128474441000579192": "No call",
-        "2128474812003869083": "No call"
+        "2128474812003869083": "No call",
+        "2128491522127778101": "No call: bearish on crypto market (60%, too unsure)"
       },
       "replies": [
         {
@@ -3607,10 +3607,6 @@
         }
       ],
       "threads": {
-        "2121435853113430113": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2121441396607345065": {
           "alerted": [],
           "self_replies": 0
@@ -4008,10 +4004,13 @@
         "2128474812003869083": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128491522127778101": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127849099898876337": false,
         "2127853574579167339": false,
         "2127853631886250482": false,
         "2127869501349978273": false,
@@ -4045,7 +4044,8 @@
         "2128341116827451682": false,
         "2128352374691680470": false,
         "2128474441000579192": false,
-        "2128474812003869083": false
+        "2128474812003869083": false,
+        "2128491522127778101": true
       },
       "user_id": "1598545553327067137"
     },
@@ -8319,5 +8319,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-03T14:04:36+00:00"
+  "updated_at": "2026-12-03T14:10:42+00:00"
 }
