@@ -3331,7 +3331,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2128352374691680470",
+      "last_id": "2128474812003869083",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3367,21 +3367,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-01T18:20:45.000Z",
-          "id": "2127830277133062326",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2127830153396965377/img/AWRo3OW_GyAWlWPU.jpg"
-          ],
-          "quoted_text": "@DeepDishEnjoyer unfortunately as a consumer founder who A/B tests tweets there is a statistically significant difference in using the J-word so I shall continue putting myself through the humiliation ritual",
-          "text": "https://t.co/Uv7QmLpJn8 https://t.co/DGIcIPExFO"
-        },
-        {
-          "created_at": "2026-12-01T19:26:36.000Z",
-          "id": "2127846848840786104",
-          "reply_to_id": "2127846743278817474",
-          "text": "@factrequartista &gt;Mid people who are good at contest maths slipping in is not true for JS/HRT, other firms, sure.\n\nlike how could you possibly confidently assert this"
-        },
         {
           "created_at": "2026-12-01T19:35:33.000Z",
           "id": "2127849099898876337",
@@ -3500,10 +3485,23 @@
           "id": "2128352374691680470",
           "quoted_text": "@ragelink There are things worse than that.",
           "text": "oh okay https://t.co/E20dDWb90Z"
+        },
+        {
+          "created_at": "2026-12-03T13:00:26.000Z",
+          "id": "2128474441000579192",
+          "images": [
+            "https://pbs.twimg.com/media/HYncNYdWMAAK2gm.jpg"
+          ],
+          "quoted_text": "@dwjorgeb Assume anything that uses RSA or Elliptic Curve cryptography.",
+          "text": "lmaooooo https://t.co/fjxRX5XeQ0 https://t.co/Op2wQZbihf"
+        },
+        {
+          "created_at": "2026-12-03T13:01:54.000Z",
+          "id": "2128474812003869083",
+          "text": "turns out that prime numbers aren't really valuable after all"
         }
       ],
       "reads": {
-        "2127830277133062326": "No call",
         "2127869501349978273": "No call",
         "2127907169911844901": "No call",
         "2127919157542863066": "No call",
@@ -3512,7 +3510,9 @@
         "2128144022711722227": "No call",
         "2128289841632923720": "No call",
         "2128339943176958299": "No call",
-        "2128352374691680470": "No call"
+        "2128352374691680470": "No call",
+        "2128474441000579192": "No call",
+        "2128474812003869083": "No call"
       },
       "replies": [
         {
@@ -3607,14 +3607,6 @@
         }
       ],
       "threads": {
-        "2121304502498128351": {
-          "alerted": [],
-          "self_replies": 0
-        },
-        "2121354566281171436": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2121435853113430113": {
           "alerted": [],
           "self_replies": 0
@@ -4008,11 +4000,17 @@
         "2128352374691680470": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128474441000579192": {
+          "alerted": [],
+          "self_replies": 0
+        },
+        "2128474812003869083": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127830277133062326": false,
-        "2127846848840786104": false,
         "2127849099898876337": false,
         "2127853574579167339": false,
         "2127853631886250482": false,
@@ -4045,7 +4043,9 @@
         "2128289841632923720": false,
         "2128339943176958299": false,
         "2128341116827451682": false,
-        "2128352374691680470": false
+        "2128352374691680470": false,
+        "2128474441000579192": false,
+        "2128474812003869083": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8323,5 +8323,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-03T13:00:35+00:00"
+  "updated_at": "2026-12-03T13:02:26+00:00"
 }
