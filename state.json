@@ -5,12 +5,12 @@
       "biases": {
         "btc": {
           "market": "crypto",
-          "post_id": "2128238736806961228",
-          "reason": "Despite the elliptic curve break news, he says BTC eventually 'becomes forever money', expecting rough realized vol in between, which matches his recorded bullish view.",
+          "post_id": "2128550049290551665",
+          "reason": "He calls for 'mid40s licks all' and taunts levered longs adding at ~$52.8k, which is a near-term bearish BTC view and flips his recorded bullish btc stance.",
           "scope": "btc",
-          "since": "2026-10-13",
-          "stance": "bullish",
-          "updated_at": "2026-12-02T21:23:50.000Z"
+          "since": "2026-12-03",
+          "stance": "bearish",
+          "updated_at": "2026-12-03T18:00:52.000Z"
         },
         "nvda": {
           "market": "stocks",
@@ -130,10 +130,25 @@
           "opened": "",
           "partial": false,
           "structure": ""
+        },
+        {
+          "asset": "BTC",
+          "close_price": 52662.715,
+          "close_url": "https://x.com/based16z/status/2128550049290551665",
+          "closed": "2026-12-03T18:00:52.000Z",
+          "direction": "long",
+          "flipped": true,
+          "market": "crypto",
+          "move": -30.6,
+          "open_price": 75836.96,
+          "open_url": "https://x.com/based16z/status/2118488687982027254",
+          "opened": "2026-11-05T23:40:37.000Z",
+          "partial": false,
+          "structure": "long calls"
         }
       ],
       "handle": "based16z",
-      "last_id": "2128548653396816308",
+      "last_id": "2128550049290551665",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -154,18 +169,19 @@
         "BTC": {
           "asset": "BTC",
           "chain": "",
-          "confidence": 0.75,
+          "confidence": 0.72,
           "contract_address": "",
-          "direction": "long",
+          "direction": "short",
           "entry": "",
-          "horizon": "",
+          "horizon": "short term",
+          "last_seen": "2026-12-03T18:00:52.000Z",
           "market": "crypto",
-          "open_price": 75836.96,
-          "post_id": "2118488687982027254",
-          "reason": "\"vaporized 300 racks into btc calls yesterday\" states a long-calls position on BTC, though \"vaporized\" may mean the calls already lost value; possibly the same exposure as the recorded IBIT calls.",
-          "since": "2026-11-05T23:40:37.000Z",
-          "structure": "long calls",
-          "url": "https://x.com/based16z/status/2118488687982027254"
+          "open_price": 52662.715,
+          "post_id": "2128550049290551665",
+          "reason": "He posts a screenshot of whales adding big leveraged BTC longs around $52.8k and says 'Keep it up guys, more inclined to cover when this changes', so he is holding a short he won't close until the dip-buying stops. The earlier 'Top 3 fomo positions (mid40s licks all)' also targets the mid-$40ks.",
+          "since": "2026-12-03T18:00:52.000Z",
+          "structure": "unknown",
+          "url": "https://x.com/based16z/status/2128550049290551665"
         },
         "GOOGL": {
           "asset": "GOOGL",
@@ -234,12 +250,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T00:20:56.000Z",
-          "id": "2128283307200983303",
-          "reply_to_id": "2128239190345458166",
-          "text": "Covered some 2dte left rest on refutations muddying the meme a bit"
-        },
         {
           "created_at": "2026-12-03T00:42:34.000Z",
           "id": "2128288749243289968",
@@ -350,6 +360,15 @@
           "created_at": "2026-12-03T17:55:20.000Z",
           "id": "2128548653396816308",
           "text": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Based16z"
+        },
+        {
+          "created_at": "2026-12-03T18:00:52.000Z",
+          "id": "2128550049290551665",
+          "images": [
+            "https://pbs.twimg.com/media/HYog_VyaIAAGJAn.jpg"
+          ],
+          "reply_to_id": "2128361929106497970",
+          "text": "Keep it up guys more inclined to cover when this changes https://t.co/4SaJZcIX2c"
         }
       ],
       "reads": {
@@ -370,7 +389,8 @@
         "2128542885436117432": "No call",
         "2128543210184245367": "Read together with the post it replies to",
         "2128544460774707261": "No call",
-        "2128548653396816308": "No call"
+        "2128548653396816308": "No call",
+        "2128550049290551665": "TRADE SHORT BTC"
       },
       "replies": [
         {
@@ -831,8 +851,10 @@
           "self_replies": 0
         },
         "2128361929106497970": {
-          "alerted": [],
-          "self_replies": 0
+          "alerted": [
+            "trade:BTC:short"
+          ],
+          "self_replies": 1
         },
         "2128362288646422823": {
           "alerted": [],
@@ -882,7 +904,6 @@
         "2127847627391950898": false,
         "2127915209260150896": true,
         "2128063996498751812": true,
-        "2128283307200983303": true,
         "2128288749243289968": false,
         "2128293730453242342": false,
         "2128311941609467940": false,
@@ -906,7 +927,8 @@
         "2128542885436117432": false,
         "2128543210184245367": true,
         "2128544460774707261": false,
-        "2128548653396816308": false
+        "2128548653396816308": false,
+        "2128550049290551665": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8349,5 +8371,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-03T17:56:27+00:00"
+  "updated_at": "2026-12-03T18:02:30+00:00"
 }
