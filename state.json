@@ -133,7 +133,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2128364113969782990",
+      "last_id": "2128368488544969116",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -234,12 +234,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-01T08:29:08.000Z",
-          "id": "2127681388446974071",
-          "reply_to_id": "2127658391879156119",
-          "text": "850m hl short liqs to range high, 400m hl long liqs to 40k"
-        },
         {
           "created_at": "2026-12-01T09:11:03.000Z",
           "id": "2127691937507610734",
@@ -357,10 +351,14 @@
           "quoted_text": "@vaibhavgeek No. I think traditional banks will be ok. And wouldn't advise buying gold bars because they're heavy and awkward. But I don't hold any crypto currency currently.",
           "reply_to_id": "2128362288646422823",
           "text": "My KOL? Cloudflare CEO. https://t.co/cMoKikM4Cx"
+        },
+        {
+          "created_at": "2026-12-03T05:59:25.000Z",
+          "id": "2128368488544969116",
+          "text": "https://t.co/R1A11qWsr8"
         }
       ],
       "reads": {
-        "2127681388446974071": "No call",
         "2127691937507610734": "No call",
         "2127912476780183566": "No call",
         "2127914531959812473": "No call",
@@ -375,7 +373,8 @@
         "2128357112304857469": "No call",
         "2128361929106497970": "No call",
         "2128362288646422823": "No call",
-        "2128362959487529289": "No call"
+        "2128362959487529289": "No call",
+        "2128368488544969116": "No call"
       },
       "replies": [
         {
@@ -473,10 +472,6 @@
         }
       ],
       "threads": {
-        "2123615513398136943": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123625802030108921": {
           "alerted": [],
           "self_replies": 0
@@ -874,6 +869,10 @@
         "2128362288646422823": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2128368488544969116": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -884,7 +883,6 @@
         "2127495514241614285": false,
         "2127645673327821016": false,
         "2127678328345673865": false,
-        "2127681388446974071": true,
         "2127691937507610734": true,
         "2127693713749295137": false,
         "2127694041802326521": true,
@@ -911,7 +909,8 @@
         "2128361929106497970": true,
         "2128362288646422823": false,
         "2128362959487529289": false,
-        "2128364113969782990": true
+        "2128364113969782990": true,
+        "2128368488544969116": false
       },
       "user_id": "1446541960181858315"
     },
@@ -1024,7 +1023,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128367541336875157",
+      "last_id": "2128368372744348037",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1229,12 +1228,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-03T02:58:30.000Z",
-          "id": "2128322960096444420",
-          "reply_to_id": "2128322833369706752",
-          "text": "@inversebrah wow!"
-        },
-        {
           "created_at": "2026-12-03T04:01:58.000Z",
           "id": "2128338930554839256",
           "reply_to_id": "2128330537672843405",
@@ -1317,6 +1310,12 @@
           "id": "2128367541336875157",
           "reply_to_id": "2128367410281668687",
           "text": "@G_free9 LOUDER"
+        },
+        {
+          "created_at": "2026-12-03T05:58:57.000Z",
+          "id": "2128368372744348037",
+          "reply_to_id": "2128368152815743187",
+          "text": "@lukecannon727 .. because those wallets are 15+ years old and are outdated anyways. It needs to move to a new wallet regardless or it will be lost eventually on any upgrade or \"security\" threat."
         }
       ],
       "threads": {
@@ -1758,7 +1757,6 @@
         "2128303060942500258": true,
         "2128305948347523205": false,
         "2128315604998455352": false,
-        "2128322960096444420": false,
         "2128338930554839256": true,
         "2128340369788272970": false,
         "2128342739280605245": false,
@@ -1781,7 +1779,8 @@
         "2128365776767967394": false,
         "2128366105018462405": false,
         "2128366763050160436": false,
-        "2128367541336875157": false
+        "2128367541336875157": false,
+        "2128368372744348037": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8322,5 +8321,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-03T05:56:27+00:00"
+  "updated_at": "2026-12-03T06:00:38+00:00"
 }
