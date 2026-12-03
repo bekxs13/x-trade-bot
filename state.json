@@ -7636,7 +7636,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2128577288543551943",
+      "last_id": "2128580809720267253",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7688,11 +7688,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-25T01:07:00.000Z",
-          "id": "2125395797475037683",
-          "text": "Feels like we're entering despair mode for crypto... Equities I'm not sure we're there yet."
-        },
         {
           "created_at": "2026-11-25T01:20:14.000Z",
           "id": "2125399125030285736",
@@ -7796,10 +7791,15 @@
           "created_at": "2026-12-03T19:49:07.000Z",
           "id": "2128577288543551943",
           "text": "BTC would be up 30% right now if Binance x Coinbase x OKX x Galaxy x MSTR x Blackrock all come out and say they're willing to push through and PQ upgrade, and repurpose any coins not migrated to either be burned or put towards block rewards."
+        },
+        {
+          "created_at": "2026-12-03T20:03:06.000Z",
+          "id": "2128580809720267253",
+          "reply_to_id": "2128577288543551943",
+          "text": "It's funny because they all stand to gain massively, can massively frontrun it and it's a net good for the industry. Enough already."
         }
       ],
       "reads": {
-        "2125395797475037683": "No call: bullish on crypto market (60%, too unsure)",
         "2125399125030285736": "No call",
         "2125603913273311555": "No call",
         "2125765595245207593": "No call",
@@ -7818,7 +7818,8 @@
         "2128501087078367562": "No call: bullish on NET (same view as before)",
         "2128526249949630956": "No call",
         "2128541872868192435": "No call",
-        "2128577288543551943": "No call"
+        "2128577288543551943": "No call",
+        "2128580809720267253": "No call"
       },
       "replies": [
         {
@@ -8325,7 +8326,7 @@
         },
         "2128577288543551943": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
@@ -8337,7 +8338,6 @@
         "2124656971571982573": true,
         "2125326362080629148": false,
         "2125335931414569009": true,
-        "2125395797475037683": true,
         "2125399125030285736": true,
         "2125602083231670687": true,
         "2125603913273311555": true,
@@ -8363,7 +8363,8 @@
         "2128501087078367562": true,
         "2128526249949630956": false,
         "2128541872868192435": true,
-        "2128577288543551943": true
+        "2128577288543551943": true,
+        "2128580809720267253": true
       },
       "user_id": "809191427645181952"
     }
@@ -8386,5 +8387,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-03T19:58:24+00:00"
+  "updated_at": "2026-12-03T20:04:22+00:00"
 }
