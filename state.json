@@ -957,12 +957,12 @@
         },
         "crypto market": {
           "market": "crypto",
-          "post_id": "2128426613071286549",
-          "reason": "\"Worst part? Lows still can't be in\" and \"bear market\" after the overnight crash, alongside his reply \"I want a Q1 low not December\", read as a call for lower lows in crypto.",
+          "post_id": "2128601378302103600",
+          "reason": "\"More things pointing towards my January bottom target\" plus \"go on vacation\" implies more downside until January, matching their recorded bearish crypto view after today's nuke.",
           "scope": "crypto market",
           "since": "2026-12-03",
           "stance": "bearish",
-          "updated_at": "2026-12-03T09:50:23.000Z"
+          "updated_at": "2026-12-03T21:24:50.000Z"
         },
         "dxy": {
           "market": "macro",
@@ -1052,7 +1052,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128591545880420505",
+      "last_id": "2128601378302103600",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1090,13 +1090,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T06:25:18.000Z",
-          "id": "2128375001456034270",
-          "quoted_text": "BigTrout's \"conspiracy theory\" time!!! \n\nThe recent hacks in the last 2 years & how it wasn't \"Random\", and I said there would be a big one near the \"end of the cycle\" & I even highlighted the word \"Binance\" in a thread I deleted. (A good friend on here even said he spotted the easter egg!) \n\nAlso \"Friend (I shall not name publicly)\" I warned a few months ago to remove all $ off of Binance.  (BTW if Trout is Canadian.. how does he have a active working Binance account that was posted today but d",
-          "reply_to_id": "2128374999706894494",
-          "text": "https://t.co/vBWPJYq3Aw"
-        },
         {
           "created_at": "2026-12-03T06:34:12.000Z",
           "id": "2128377242111906204",
@@ -1220,6 +1213,11 @@
           "quoted_text": "OPENAI AND ANTHROPIC DISCLOSURES TRIGGERED US ENCRYPTION WARNING - FT\n\nOPENAI, ANTHROPIC AND US GOVERNMENT COLLABORATED ON ENCRYPTION RESPONSE TO REVELATIONS - FT\n\nOPENAI AND ANTHROPIC FINDINGS FINDINGS DID NOT COMPROMISE RSA-2048 ENCRYPTION - FT",
           "reply_to_id": "2128585796068470983",
           "text": "Context https://t.co/QZf0gHys8P"
+        },
+        {
+          "created_at": "2026-12-03T21:24:50.000Z",
+          "id": "2128601378302103600",
+          "text": "More things pointing towards my January bottom target \n\nProbs a good time to just chill n go on vacation or smt !"
         }
       ],
       "reads": {
@@ -1241,7 +1239,8 @@
         "2128536678843510803": "No call",
         "2128576884183281672": "No call: maybe short IBIT (55%, too unsure)",
         "2128585796068470983": "No call",
-        "2128586995060580749": "No call"
+        "2128586995060580749": "No call",
+        "2128601378302103600": "No call: bearish on crypto market (same view as before)"
       },
       "replies": [
         {
@@ -1336,10 +1335,6 @@
         }
       ],
       "threads": {
-        "2125780149153194135": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2125783085363208443": {
           "alerted": [
             "bias:vvv:bearish"
@@ -1752,10 +1747,13 @@
         "2128585796068470983": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2128601378302103600": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128375001456034270": true,
         "2128377242111906204": true,
         "2128378164703617083": true,
         "2128380742011134424": true,
@@ -1789,7 +1787,8 @@
         "2128588250495467856": false,
         "2128589442277622078": false,
         "2128591533813481627": false,
-        "2128591545880420505": false
+        "2128591545880420505": false,
+        "2128601378302103600": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8400,5 +8399,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-03T21:20:28+00:00"
+  "updated_at": "2026-12-03T21:26:31+00:00"
 }
