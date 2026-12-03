@@ -7636,7 +7636,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2128580809720267253",
+      "last_id": "2128581968459665760",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7688,11 +7688,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-25T01:20:14.000Z",
-          "id": "2125399125030285736",
-          "text": "Anthropic and Bitcoin roughly the same valuation"
-        },
         {
           "created_at": "2026-11-25T14:53:59.000Z",
           "id": "2125603913273311555",
@@ -7797,10 +7792,17 @@
           "id": "2128580809720267253",
           "reply_to_id": "2128577288543551943",
           "text": "It's funny because they all stand to gain massively, can massively frontrun it and it's a net good for the industry. Enough already."
+        },
+        {
+          "created_at": "2026-12-03T20:07:43.000Z",
+          "id": "2128581968459665760",
+          "images": [
+            "https://pbs.twimg.com/media/HYo-AymWsAAkbrs.jpg"
+          ],
+          "text": "Let's see https://t.co/L4PnP4Fysa"
         }
       ],
       "reads": {
-        "2125399125030285736": "No call",
         "2125603913273311555": "No call",
         "2125765595245207593": "No call",
         "2125961588922290309": "No call: bearish on alts (same view as before)",
@@ -7819,7 +7821,8 @@
         "2128526249949630956": "No call",
         "2128541872868192435": "No call",
         "2128577288543551943": "No call",
-        "2128580809720267253": "No call"
+        "2128580809720267253": "No call",
+        "2128581968459665760": "No call"
       },
       "replies": [
         {
@@ -7920,10 +7923,6 @@
         }
       ],
       "threads": {
-        "2122331984642937161": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2122332344451465244": {
           "alerted": [],
           "self_replies": 0
@@ -8327,6 +8326,10 @@
         "2128577288543551943": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2128581968459665760": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8338,7 +8341,6 @@
         "2124656971571982573": true,
         "2125326362080629148": false,
         "2125335931414569009": true,
-        "2125399125030285736": true,
         "2125602083231670687": true,
         "2125603913273311555": true,
         "2125701305192665359": false,
@@ -8364,7 +8366,8 @@
         "2128526249949630956": false,
         "2128541872868192435": true,
         "2128577288543551943": true,
-        "2128580809720267253": true
+        "2128580809720267253": true,
+        "2128581968459665760": true
       },
       "user_id": "809191427645181952"
     }
@@ -8387,5 +8390,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-03T20:04:22+00:00"
+  "updated_at": "2026-12-03T20:08:23+00:00"
 }
