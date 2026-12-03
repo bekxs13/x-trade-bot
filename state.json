@@ -928,12 +928,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2128369056898293810",
-          "reason": "Hoping bears get 'neckbreakered' (squeezed), continuing his thread that quantum FUD at local lows is a fear trap, matching his recorded bullish BTC view.",
+          "post_id": "2128370779977138552",
+          "reason": "Quoting '\u20bfears can't drive' and calling it a signal, after dismissing the quantum FUD as a 'fear trap', reads as bullish BTC, which matches his recorded view.",
           "scope": "btc",
           "since": "2026-11-30",
           "stance": "bullish",
-          "updated_at": "2026-12-03T06:01:41.000Z"
+          "updated_at": "2026-12-03T06:08:31.000Z"
         },
         "dxy": {
           "market": "macro",
@@ -1023,7 +1023,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128370239331246434",
+      "last_id": "2128370920129696053",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1061,14 +1061,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-02T21:20:30.000Z",
-          "id": "2128237899946791292",
-          "images": [
-            "https://pbs.twimg.com/media/HYkFB-EboAA1q0A.png"
-          ],
-          "text": "58.8 first or is the low in.. Wednesday Theory \ud83d\udc6f\u200d\u2640\ufe0f\n\n&amp; why is this degen sitting here! https://t.co/dMWvbDF98J"
-        },
         {
           "created_at": "2026-12-02T21:48:10.000Z",
           "id": "2128244859710648773",
@@ -1204,10 +1196,15 @@
           "created_at": "2026-12-03T06:01:41.000Z",
           "id": "2128369056898293810",
           "text": "Hope you morons get neckbreakered just for being stupid &amp; not reading. Hilarious night"
+        },
+        {
+          "created_at": "2026-12-03T06:08:31.000Z",
+          "id": "2128370779977138552",
+          "quoted_text": "\u20bfears can't drive. https://t.co/eQumoRfmcN",
+          "text": "Had to be a signal. Had to be. https://t.co/LnhQ250Qv1"
         }
       ],
       "reads": {
-        "2128237899946791292": "No call",
         "2128244859710648773": "No call",
         "2128250539804881356": "No call",
         "2128263234868433079": "No call",
@@ -1223,15 +1220,10 @@
         "2128363433213284777": "No call: bullish on btc (same view as before)",
         "2128365712758718747": "No call",
         "2128366105018462405": "No call",
-        "2128369056898293810": "No call: bullish on btc (same view as before)"
+        "2128369056898293810": "No call: bullish on btc (same view as before)",
+        "2128370779977138552": "No call: bullish on btc (same view as before)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-03T04:31:09.000Z",
-          "id": "2128346275531886993",
-          "reply_to_id": "2128345895691583497",
-          "text": "@Stoiiic @AGratefulApe Yes like \n\nIdk how many times a US Session has faked me out, or a Asia session face ripped\n\nOr an Asian session decided to kick off a bearmarket \n\nor Europoor dumped, or Europoor gapped up\n\nlesson in there!!"
-        },
         {
           "created_at": "2026-12-03T04:46:08.000Z",
           "id": "2128350047285002391",
@@ -1315,15 +1307,15 @@
           "id": "2128370239331246434",
           "reply_to_id": "2128369984120475966",
           "text": "@mooncakexbt good tweet"
+        },
+        {
+          "created_at": "2026-12-03T06:09:05.000Z",
+          "id": "2128370920129696053",
+          "reply_to_id": "2128370798964695250",
+          "text": "@au_xbt Im glad this is funny"
         }
       ],
       "threads": {
-        "2125317415961772406": {
-          "alerted": [
-            "trade:SPX:exit"
-          ],
-          "self_replies": 0
-        },
         "2125388171244605670": {
           "alerted": [],
           "self_replies": 1
@@ -1742,10 +1734,13 @@
         "2128369056898293810": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128370779977138552": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128237899946791292": true,
         "2128244859710648773": true,
         "2128250539804881356": false,
         "2128256979407900889": false,
@@ -1755,7 +1750,6 @@
         "2128303060942500258": true,
         "2128305948347523205": false,
         "2128315604998455352": false,
-        "2128346275531886993": true,
         "2128348566196510833": true,
         "2128350047285002391": false,
         "2128351407468343640": true,
@@ -1779,7 +1773,9 @@
         "2128368762625900734": true,
         "2128369056898293810": false,
         "2128369871088238863": false,
-        "2128370239331246434": false
+        "2128370239331246434": false,
+        "2128370779977138552": true,
+        "2128370920129696053": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8320,5 +8316,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-03T06:08:33+00:00"
+  "updated_at": "2026-12-03T06:10:26+00:00"
 }
