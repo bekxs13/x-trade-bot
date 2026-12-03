@@ -1050,7 +1050,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128576382657872126",
+      "last_id": "2128576884183281672",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1088,12 +1088,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T06:13:16.000Z",
-          "id": "2128371974024147314",
-          "quoted_text": "slow day after the vpoc rejection, perps continue to to be more aggr on the sell side while spot is doing the lifting, interesting games to say the least. i see two potential longs\n\n1 - failed break below 12dcval \n2 - bigger flush into 56.4k\n\nwill be back tomorrow with a vid https://t.co/JOuJgouCAp https://t.co/ZoaxdDd4AP",
-          "text": "56.4 you heard the man. https://t.co/vmV3m5tUzP"
-        },
         {
           "created_at": "2026-12-03T06:18:45.000Z",
           "id": "2128373354990362722",
@@ -1218,10 +1212,14 @@
           "created_at": "2026-12-03T17:07:45.000Z",
           "id": "2128536678843510803",
           "text": "Stunned ETH Longrate is mooning but Bitcoin Longrate basically unchanged for Bitfinex.. very odd"
+        },
+        {
+          "created_at": "2026-12-03T19:47:30.000Z",
+          "id": "2128576884183281672",
+          "text": "Man congrats to anyone who stayed in the BVIV Long I called out. \n\nI was certain when shorting iBit I was gonna candle at some point.. shit sky rocketed today. \n\nCrazy day even I am still just wow ."
         }
       ],
       "reads": {
-        "2128371974024147314": "No call: bullish on btc (65%, too unsure)",
         "2128373354990362722": "No call: maybe long BTC (65%, too unsure)",
         "2128374999706894494": "No call",
         "2128377242111906204": "No call: bullish on btc (same view as before)",
@@ -1239,7 +1237,8 @@
         "2128426613071286549": "VIEW bearish on crypto market",
         "2128429851149562261": "No call",
         "2128519087353418041": "No call",
-        "2128536678843510803": "No call"
+        "2128536678843510803": "No call",
+        "2128576884183281672": "No call: maybe short IBIT (55%, too unsure)"
       },
       "replies": [
         {
@@ -1334,12 +1333,6 @@
         }
       ],
       "threads": {
-        "2125743826463850607": {
-          "alerted": [
-            "trade:NVDA:long"
-          ],
-          "self_replies": 0
-        },
         "2125778113863069708": {
           "alerted": [],
           "self_replies": 1
@@ -1752,10 +1745,13 @@
         "2128536678843510803": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128576884183281672": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128371974024147314": true,
         "2128373354990362722": false,
         "2128374999706894494": true,
         "2128375001456034270": true,
@@ -1789,7 +1785,8 @@
         "2128531610303869413": false,
         "2128536678843510803": true,
         "2128537010755543087": false,
-        "2128576382657872126": false
+        "2128576382657872126": false,
+        "2128576884183281672": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8391,5 +8388,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-03T19:46:21+00:00"
+  "updated_at": "2026-12-03T19:48:31+00:00"
 }
