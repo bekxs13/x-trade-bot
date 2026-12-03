@@ -2067,7 +2067,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2128590129803526594",
+      "last_id": "2128590685020606589",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2264,11 +2264,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-11-23T16:26:28.000Z",
-          "id": "2124902413303964079",
-          "text": "hello"
-        },
-        {
           "created_at": "2026-11-23T18:19:17.000Z",
           "id": "2124930802056335438",
           "quoted_text": "This reckless decision to bring back Jensen Huang does not change the fact that Huang and NVIDIA still owe Congress answers. \n\nThe Trump Administration needs to explain what \"input\" was given and by which senior officials to support Huang\u2019s reinstatement. \n\nHuang\u2019s return only increases the urgency to pass bipartisan export control bills and make sure NVIDIA does not lobby to kill that legislation and put our national security at risk.",
@@ -2378,10 +2373,17 @@
           "created_at": "2026-12-03T20:14:20.000Z",
           "id": "2128583633594102023",
           "text": "art basel is like the super bowl for the unemployed"
+        },
+        {
+          "created_at": "2026-12-03T20:42:21.000Z",
+          "id": "2128590685020606589",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2128590214516051968/img/mpQIRrUBvajstf-j.jpg"
+          ],
+          "text": "about what happened to my Solana wallet last week https://t.co/3jlmD0jdAB"
         }
       ],
       "reads": {
-        "2124902413303964079": "No call",
         "2124930802056335438": "No call",
         "2124932996654629321": "No call",
         "2124933153492013290": "No call",
@@ -2400,7 +2402,8 @@
         "2125443821437882440": "No call",
         "2126126899516854617": "No call",
         "2128582937620906355": "No call",
-        "2128583633594102023": "No call"
+        "2128583633594102023": "No call",
+        "2128590685020606589": "No call"
       },
       "replies": [
         {
@@ -2495,10 +2498,6 @@
         }
       ],
       "threads": {
-        "2123115646473113905": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123428598014967818": {
           "alerted": [],
           "self_replies": 0
@@ -2910,10 +2909,13 @@
         "2128583633594102023": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128590685020606589": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2124902413303964079": false,
         "2124930802056335438": false,
         "2124932996654629321": true,
         "2124933153492013290": false,
@@ -2947,7 +2949,8 @@
         "2128582937620906355": false,
         "2128583633594102023": false,
         "2128584379500839312": true,
-        "2128590129803526594": false
+        "2128590129803526594": false,
+        "2128590685020606589": false
       },
       "user_id": "973261472"
     },
@@ -8395,5 +8398,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-03T20:40:23+00:00"
+  "updated_at": "2026-12-03T20:44:24+00:00"
 }
