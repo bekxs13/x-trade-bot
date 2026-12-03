@@ -1816,12 +1816,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2124953388668408046",
-          "reason": "\"in disbelief at how weak bitcoin is\" is a bearish read on BTC, matching his recorded bearish btc view.",
+          "post_id": "2128596341496647741",
+          "reason": "Says quantum warnings accelerated the BTC downside and expects a low-mid 40ks bottom if the weekly closes below 56k, with BTC at ~52k. This matches the recorded bearish btc view.",
           "scope": "btc",
           "since": "2026-11-22",
           "stance": "bearish",
-          "updated_at": "2026-11-23T19:49:02.000Z"
+          "updated_at": "2026-12-03T21:04:49.000Z"
         },
         "crypto market": {
           "market": "crypto",
@@ -2067,7 +2067,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2128590685020606589",
+      "last_id": "2128596341496647741",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2264,12 +2264,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-11-23T18:19:17.000Z",
-          "id": "2124930802056335438",
-          "quoted_text": "This reckless decision to bring back Jensen Huang does not change the fact that Huang and NVIDIA still owe Congress answers. \n\nThe Trump Administration needs to explain what \"input\" was given and by which senior officials to support Huang\u2019s reinstatement. \n\nHuang\u2019s return only increases the urgency to pass bipartisan export control bills and make sure NVIDIA does not lobby to kill that legislation and put our national security at risk.",
-          "text": "really hope we dont end up with ai being a political issue because the blue ppl and the red ppl dont like each other\n\nwe will 100% lose to china if not aligned https://t.co/EJNc3WStYL"
-        },
-        {
           "created_at": "2026-11-23T18:28:00.000Z",
           "id": "2124932996654629321",
           "images": [
@@ -2381,10 +2375,18 @@
             "https://pbs.twimg.com/amplify_video_thumb/2128590214516051968/img/mpQIRrUBvajstf-j.jpg"
           ],
           "text": "about what happened to my Solana wallet last week https://t.co/3jlmD0jdAB"
+        },
+        {
+          "created_at": "2026-12-03T21:04:49.000Z",
+          "id": "2128596341496647741",
+          "images": [
+            "https://pbs.twimg.com/media/HYpKo6CWYAAbNLn.png"
+          ],
+          "quoted_text": "bitcoin:native \n\n- need mid 50ks to hold, bearish bias until 82.5k+ reclaimed, expecting chop until end of year and decisive move in H1 of 2027\n- if i had to guess on squiggly id say 56k->70k->56k next few months with muted volatility\n- HTF closes sub 56k & think we retest low-mid 40ks",
+          "text": "believe nsa + the ginyu force of cryptography experts' quantum warnings accelerated the downside here\n\nlikely low-mid 40ks for bottom if we close weekly &lt; 56k\n\n$ZEC +20% while $BTC -10% is one of clearest cross-asset signals ive seen in awhile, zecbtc to .1 over next ~12 months https://t.co/8DXf5sRbQh https://t.co/maFYzdjJjV"
         }
       ],
       "reads": {
-        "2124930802056335438": "No call",
         "2124932996654629321": "No call",
         "2124933153492013290": "No call",
         "2124933191286808766": "No call",
@@ -2403,7 +2405,8 @@
         "2126126899516854617": "No call",
         "2128582937620906355": "No call",
         "2128583633594102023": "No call",
-        "2128590685020606589": "No call"
+        "2128590685020606589": "No call",
+        "2128596341496647741": "No call: bearish on btc (same view as before)"
       },
       "replies": [
         {
@@ -2498,10 +2501,6 @@
         }
       ],
       "threads": {
-        "2123428598014967818": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123429045623009775": {
           "alerted": [],
           "self_replies": 0
@@ -2913,10 +2912,13 @@
         "2128590685020606589": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128596341496647741": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2124930802056335438": false,
         "2124932996654629321": true,
         "2124933153492013290": false,
         "2124933191286808766": true,
@@ -2950,7 +2952,8 @@
         "2128583633594102023": false,
         "2128584379500839312": true,
         "2128590129803526594": false,
-        "2128590685020606589": false
+        "2128590685020606589": false,
+        "2128596341496647741": true
       },
       "user_id": "973261472"
     },
@@ -8398,5 +8401,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-03T20:46:18+00:00"
+  "updated_at": "2026-12-03T21:06:26+00:00"
 }
