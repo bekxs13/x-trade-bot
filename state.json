@@ -930,12 +930,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2128351407468343640",
-          "reason": "Says BTC hasn't broken the Monday low, 'same 13D range', shorts slamming in while CVD holds, mocking the crash-out fear; consistent with prior bullish BTC view.",
+          "post_id": "2128355044252848490",
+          "reason": "He says the $200m IBIT buy should bring a US bid within 24-48hrs and sarcastically tells people to 'keep shorting into local lows', which is bullish on BTC.",
           "scope": "btc",
           "since": "2026-11-30",
           "stance": "bullish",
-          "updated_at": "2026-12-03T04:51:33.000Z"
+          "updated_at": "2026-12-03T05:06:00.000Z"
         },
         "dxy": {
           "market": "macro",
@@ -1025,7 +1025,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128352477661770098",
+      "last_id": "2128355044252848490",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1063,11 +1063,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-02T11:28:16.000Z",
-          "id": "2128088859682697294",
-          "text": "7455 SPX big level today. Under = flush potential.\n\nStill waiting to see what Japan does in the scope of things. \n\nIB Whale very active for Jan-Feb put spreads capping at 7000 SPX"
-        },
         {
           "created_at": "2026-12-02T12:19:14.000Z",
           "id": "2128101682827632793",
@@ -1204,10 +1199,17 @@
           "created_at": "2026-12-03T04:55:48.000Z",
           "id": "2128352477661770098",
           "text": "Steve Eisman is so right tho. Trying to organize a crisis, put fear into people, get them to buy their IPO cuz \"TECH GOOD\"\n\ninb4 the debunking comes"
+        },
+        {
+          "created_at": "2026-12-03T05:06:00.000Z",
+          "id": "2128355044252848490",
+          "images": [
+            "https://pbs.twimg.com/media/HYlvkdeacAA8P-O.png"
+          ],
+          "text": "iBit bought $200m BTC today which should show up in 24-48hrs which finally the US will have a bid with Asia \n\nkeep shorting $100m+ into local lows everyone https://t.co/VgylsSTQsy"
         }
       ],
       "reads": {
-        "2128088859682697294": "No call",
         "2128101682827632793": "No call",
         "2128192884126191718": "No call",
         "2128197296605253990": "No call",
@@ -1223,24 +1225,10 @@
         "2128303060942500258": "No call: bullish on btc (same view as before)",
         "2128348566196510833": "No call",
         "2128351407468343640": "No call: bullish on btc (same view as before)",
-        "2128352477661770098": "No call"
+        "2128352477661770098": "No call",
+        "2128355044252848490": "No call: bullish on btc (same view as before)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-03T01:48:36.000Z",
-          "id": "2128305366610116746",
-          "images": [
-            "https://pbs.twimg.com/media/HYlCc79bQAAAd69.png"
-          ],
-          "reply_to_id": "2128304734314606964",
-          "text": "@swingsonly @Dalio777 https://t.co/8DeKSFmiCn"
-        },
-        {
-          "created_at": "2026-12-03T01:49:03.000Z",
-          "id": "2128305482586882382",
-          "reply_to_id": "2128304970378178670",
-          "text": "@Grains_BTC Will test, ty"
-        },
         {
           "created_at": "2026-12-03T01:54:14.000Z",
           "id": "2128306786562351562",
@@ -1324,13 +1312,21 @@
           "id": "2128350047285002391",
           "reply_to_id": "2128349726101983711",
           "text": "@stoicsavage you deserve it"
+        },
+        {
+          "created_at": "2026-12-03T05:04:43.000Z",
+          "id": "2128354722046513473",
+          "reply_to_id": "2128354203626246572",
+          "text": "@WebbPaint which part"
+        },
+        {
+          "created_at": "2026-12-03T05:04:53.000Z",
+          "id": "2128354763175821475",
+          "reply_to_id": "2128354193450905920",
+          "text": "@Xbt886 That has and never will be impactful or mean shit."
         }
       ],
       "threads": {
-        "2125262673302680054": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125274593191776757": {
           "alerted": [],
           "self_replies": 0
@@ -1755,10 +1751,13 @@
         "2128352477661770098": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128355044252848490": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128088859682697294": true,
         "2128101682827632793": false,
         "2128192884126191718": true,
         "2128197296605253990": true,
@@ -1773,8 +1772,6 @@
         "2128269110740189265": true,
         "2128286065719202189": true,
         "2128303060942500258": true,
-        "2128305366610116746": false,
-        "2128305482586882382": false,
         "2128305948347523205": false,
         "2128306786562351562": true,
         "2128308965218111641": false,
@@ -1792,7 +1789,10 @@
         "2128348566196510833": true,
         "2128350047285002391": false,
         "2128351407468343640": true,
-        "2128352477661770098": true
+        "2128352477661770098": true,
+        "2128354722046513473": false,
+        "2128354763175821475": false,
+        "2128355044252848490": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8333,5 +8333,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-03T04:56:29+00:00"
+  "updated_at": "2026-12-03T05:06:24+00:00"
 }
