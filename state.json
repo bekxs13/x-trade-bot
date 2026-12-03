@@ -5723,7 +5723,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2128471334913024242",
+      "last_id": "2128471776724500816",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5759,14 +5759,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-01T19:02:44.000Z",
-          "id": "2127840839733010576",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2127567650595454976/img/PaL4BkjKS7qkoS1r.jpg"
-          ],
-          "text": "My full interview with @0x_Leo_ \n\n1:43 long $2 million of $ZEC\n7:07 how to not chop yourself to death\n10:17 $250k AMD trade\n13:47 what went wrong with $SOXL\n18:20 the Anthropic overhang\n19:07 I'm not bullish on crypto\n21:14 never hold spot\n24:01 5% down and I can't sleep\n27:09 crypto traders should trade stocks\n30:58 I'm a mercenary"
-        },
         {
           "created_at": "2026-12-01T19:02:45.000Z",
           "id": "2127840844149662146",
@@ -5891,10 +5883,14 @@
           "id": "2128468830691430629",
           "quoted_text": "A person I have known for more than ten years, who I consider trustworthy, is convinced the cryptocurrency economy will shortly experience a systemic risk. I don\u2019t know anything concrete, but if I were exposed, I would be concerned.",
           "text": "btw did anyone ever figure out what this was about? lmfaooooo https://t.co/Z5fC9fmy54"
+        },
+        {
+          "created_at": "2026-12-03T12:49:37.000Z",
+          "id": "2128471718758854833",
+          "text": "I will be live with cryptography expert @kaepora on stream at 9:00am est discussing wtf happens now"
         }
       ],
       "reads": {
-        "2127840839733010576": "No call",
         "2127840844149662146": "Read together with the post it replies to",
         "2127851954579841315": "TRADE EXIT ZEC",
         "2127854804362023152": "No call",
@@ -5910,15 +5906,10 @@
         "2128385686768324831": "No call",
         "2128465763208167589": "No call",
         "2128468524360409267": "No call",
-        "2128468830691430629": "No call"
+        "2128468830691430629": "No call",
+        "2128471718758854833": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-02T21:53:26.000Z",
-          "id": "2128246187018813544",
-          "reply_to_id": "2128242199401996333",
-          "text": "@CryptoEthan begging even"
-        },
         {
           "created_at": "2026-12-02T22:25:43.000Z",
           "id": "2128254309892809185",
@@ -6002,13 +5993,15 @@
           "id": "2128471334913024242",
           "reply_to_id": "2128468194826555860",
           "text": "@RuneCrypto_ gonna be a long time"
+        },
+        {
+          "created_at": "2026-12-03T12:49:51.000Z",
+          "id": "2128471776724500816",
+          "reply_to_id": "2128471599976202385",
+          "text": "@chumbawamba22 go back in your hole"
         }
       ],
       "threads": {
-        "2120636959127163361": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2120637627749564856": {
           "alerted": [],
           "self_replies": 0
@@ -6408,10 +6401,13 @@
         "2128468830691430629": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128471718758854833": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127840839733010576": true,
         "2127840844149662146": false,
         "2127846364667113943": false,
         "2127846947130085484": false,
@@ -6422,7 +6418,6 @@
         "2128121034142351375": true,
         "2128146107830333547": true,
         "2128155051625415124": false,
-        "2128246187018813544": true,
         "2128254309892809185": false,
         "2128264718033055933": false,
         "2128266649979511257": false,
@@ -6445,7 +6440,9 @@
         "2128465763208167589": true,
         "2128468524360409267": true,
         "2128468830691430629": true,
-        "2128471334913024242": false
+        "2128471334913024242": false,
+        "2128471718758854833": false,
+        "2128471776724500816": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8324,5 +8321,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-03T12:48:19+00:00"
+  "updated_at": "2026-12-03T12:50:26+00:00"
 }
