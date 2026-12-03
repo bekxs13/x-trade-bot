@@ -5723,7 +5723,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2128472409745625099",
+      "last_id": "2128474091854213234",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5759,12 +5759,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-01T19:02:45.000Z",
-          "id": "2127840844149662146",
-          "reply_to_id": "2127840839733010576",
-          "text": "Watch on YT!\nhttps://t.co/fjbnOAfTJC"
-        },
         {
           "created_at": "2026-12-01T19:24:41.000Z",
           "id": "2127846364667113943",
@@ -5888,10 +5882,17 @@
           "created_at": "2026-12-03T12:49:37.000Z",
           "id": "2128471718758854833",
           "text": "I will be live with cryptography expert @kaepora on stream at 9:00am est discussing wtf happens now"
+        },
+        {
+          "created_at": "2026-12-03T12:59:03.000Z",
+          "id": "2128474091854213234",
+          "images": [
+            "https://pbs.twimg.com/media/HYnb476WkAACJ1g.jpg"
+          ],
+          "text": "IN CASE YOU FORGOT about the Jensen Huang public hearing TODAY. Pull up. https://t.co/03XIbbEfcG"
         }
       ],
       "reads": {
-        "2127840844149662146": "Read together with the post it replies to",
         "2127851954579841315": "TRADE EXIT ZEC",
         "2127854804362023152": "No call",
         "2127920115651944875": "No call",
@@ -5907,7 +5908,8 @@
         "2128465763208167589": "No call",
         "2128468524360409267": "No call",
         "2128468830691430629": "No call",
-        "2128471718758854833": "No call"
+        "2128471718758854833": "No call",
+        "2128474091854213234": "No call"
       },
       "replies": [
         {
@@ -6002,10 +6004,6 @@
         }
       ],
       "threads": {
-        "2120637627749564856": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2120638901740278045": {
           "alerted": [],
           "self_replies": 0
@@ -6405,10 +6403,13 @@
         "2128471718758854833": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128474091854213234": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127840844149662146": false,
         "2127846364667113943": false,
         "2127846947130085484": false,
         "2127851954579841315": true,
@@ -6442,7 +6443,8 @@
         "2128471334913024242": false,
         "2128471718758854833": false,
         "2128471776724500816": false,
-        "2128472409745625099": false
+        "2128472409745625099": false,
+        "2128474091854213234": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8320,6 +8322,6 @@
     }
   },
   "markets_labeled": true,
-  "summary_date": "2026-12-02",
-  "updated_at": "2026-12-03T12:54:20+00:00"
+  "summary_date": "2026-12-03",
+  "updated_at": "2026-12-03T13:00:35+00:00"
 }
