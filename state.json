@@ -932,6 +932,15 @@
           "stance": "bullish",
           "updated_at": "2026-12-03T08:23:18.000Z"
         },
+        "crypto market": {
+          "market": "crypto",
+          "post_id": "2128426613071286549",
+          "reason": "\"Worst part? Lows still can't be in\" and \"bear market\" after the overnight crash, alongside his reply \"I want a Q1 low not December\", read as a call for lower lows in crypto.",
+          "scope": "crypto market",
+          "since": "2026-12-03",
+          "stance": "bearish",
+          "updated_at": "2026-12-03T09:50:23.000Z"
+        },
         "dxy": {
           "market": "macro",
           "post_id": "2126190093249675719",
@@ -1020,7 +1029,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128424086917534159",
+      "last_id": "2128426613071286549",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1058,11 +1067,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T05:48:23.000Z",
-          "id": "2128365712758718747",
-          "text": "@MartinShkreli mr Quantum short, now is your time to shine!"
-        },
         {
           "created_at": "2026-12-03T05:49:57.000Z",
           "id": "2128366105018462405",
@@ -1185,10 +1189,18 @@
           "id": "2128424086917534159",
           "reply_to_id": "2128380742011134424",
           "text": "Good job guys really showing everyone how much of a real industry you are just max shorting on house accounts\n\nWould be a damn shame if coordination chats got leaked"
+        },
+        {
+          "created_at": "2026-12-03T09:50:23.000Z",
+          "id": "2128426613071286549",
+          "images": [
+            "https://pbs.twimg.com/media/HYmwucLagAAgEbT.jpg"
+          ],
+          "quoted_text": "You vs the guy she tells you not to worry about https://t.co/En1GosycFI",
+          "text": "While I didn\u2019t think a companies CEO would crash us overnight, just goes to show all the bottom callers were wrong. \n\nI assumed we would least get to FOMC. Oh well , shorting is a lot easier in a bear market that\u2019s for sure ! \n\nWorst part? Lows still can\u2019t be in. https://t.co/Ps4Kv53SoU https://t.co/BlN2mf9ptp"
         }
       ],
       "reads": {
-        "2128365712758718747": "No call",
         "2128366105018462405": "No call",
         "2128369056898293810": "No call: bullish on btc (same view as before)",
         "2128370779977138552": "No call: bullish on btc (same view as before)",
@@ -1206,7 +1218,8 @@
         "2128404698139185334": "No call: bullish on btc (same view as before)",
         "2128409838439006478": "No call",
         "2128423253014389168": "No call",
-        "2128424086917534159": "No call"
+        "2128424086917534159": "No call",
+        "2128426613071286549": "VIEW bearish on crypto market"
       },
       "replies": [
         {
@@ -1305,10 +1318,6 @@
         }
       ],
       "threads": {
-        "2125659601995698369": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2125696386490577213": {
           "alerted": [],
           "self_replies": 0
@@ -1721,10 +1730,15 @@
         "2128423253014389168": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128426613071286549": {
+          "alerted": [
+            "bias:crypto market:bearish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128365712758718747": true,
         "2128366105018462405": false,
         "2128369056898293810": false,
         "2128370779977138552": true,
@@ -1758,7 +1772,8 @@
         "2128415226139963817": true,
         "2128417019217514988": false,
         "2128423253014389168": true,
-        "2128424086917534159": true
+        "2128424086917534159": true,
+        "2128426613071286549": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8301,5 +8316,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-03T09:42:23+00:00"
+  "updated_at": "2026-12-03T09:52:27+00:00"
 }
