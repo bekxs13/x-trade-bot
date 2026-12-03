@@ -1020,7 +1020,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128423253014389168",
+      "last_id": "2128424086917534159",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1058,11 +1058,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T05:39:20.000Z",
-          "id": "2128363433213284777",
-          "text": "0 proof, 0 examples, 0 demonstration. 0 Active threat (own words). Years away. \n\nTypical fear trap."
-        },
         {
           "created_at": "2026-12-03T05:48:23.000Z",
           "id": "2128365712758718747",
@@ -1184,10 +1179,15 @@
           "created_at": "2026-12-03T09:37:02.000Z",
           "id": "2128423253014389168",
           "text": "Kids hit 1 5k move on thin order books late cycle and think they\u2019re gods"
+        },
+        {
+          "created_at": "2026-12-03T09:40:21.000Z",
+          "id": "2128424086917534159",
+          "reply_to_id": "2128380742011134424",
+          "text": "Good job guys really showing everyone how much of a real industry you are just max shorting on house accounts\n\nWould be a damn shame if coordination chats got leaked"
         }
       ],
       "reads": {
-        "2128363433213284777": "No call: bullish on btc (same view as before)",
         "2128365712758718747": "No call",
         "2128366105018462405": "No call",
         "2128369056898293810": "No call: bullish on btc (same view as before)",
@@ -1205,7 +1205,8 @@
         "2128399598448435238": "No call",
         "2128404698139185334": "No call: bullish on btc (same view as before)",
         "2128409838439006478": "No call",
-        "2128423253014389168": "No call"
+        "2128423253014389168": "No call",
+        "2128424086917534159": "No call"
       },
       "replies": [
         {
@@ -1691,7 +1692,7 @@
         },
         "2128380742011134424": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         },
         "2128382731675443368": {
           "alerted": [],
@@ -1723,7 +1724,6 @@
         }
       },
       "trading": {
-        "2128363433213284777": true,
         "2128365712758718747": true,
         "2128366105018462405": false,
         "2128369056898293810": false,
@@ -1757,7 +1757,8 @@
         "2128412452501250452": false,
         "2128415226139963817": true,
         "2128417019217514988": false,
-        "2128423253014389168": true
+        "2128423253014389168": true,
+        "2128424086917534159": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8300,5 +8301,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-03T09:38:49+00:00"
+  "updated_at": "2026-12-03T09:42:23+00:00"
 }
