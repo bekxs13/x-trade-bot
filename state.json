@@ -1020,7 +1020,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128417019217514988",
+      "last_id": "2128423253014389168",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1058,12 +1058,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T05:28:30.000Z",
-          "id": "2128360706357748101",
-          "quoted_text": "we knew this, in bitcoin applied crypto as we were talking about it a decade or more ago, to evaluate if we thought 256-bit was secure, and aware NSA recommendations were 384-bit (and maybe that dates after bitcoin launch, not sure; 256-bit being a NIST standard key-size also).",
-          "text": "They knew this 10+ years ago. And old wallet that hasn't migrated to a new wallet, something \"hack\" proof is waking up and moving to something slightly more secure now. Jesus christ. It's like you guys are fudding Tether like 2014, when they saved the FTX crash for you guys https://t.co/TghTFBIAL6"
-        },
         {
           "created_at": "2026-12-03T05:39:20.000Z",
           "id": "2128363433213284777",
@@ -1185,10 +1179,14 @@
           "created_at": "2026-12-03T08:43:44.000Z",
           "id": "2128409838439006478",
           "text": ".DAT wallets waking up to migrate &amp; not sell is conviction, taking precaution.\n\nSome of you need to read a whitepaper."
+        },
+        {
+          "created_at": "2026-12-03T09:37:02.000Z",
+          "id": "2128423253014389168",
+          "text": "Kids hit 1 5k move on thin order books late cycle and think they\u2019re gods"
         }
       ],
       "reads": {
-        "2128360706357748101": "No call",
         "2128363433213284777": "No call: bullish on btc (same view as before)",
         "2128365712758718747": "No call",
         "2128366105018462405": "No call",
@@ -1206,7 +1204,8 @@
         "2128387830384865355": "No call: bullish on btc (same view as before)",
         "2128399598448435238": "No call",
         "2128404698139185334": "No call: bullish on btc (same view as before)",
-        "2128409838439006478": "No call"
+        "2128409838439006478": "No call",
+        "2128423253014389168": "No call"
       },
       "replies": [
         {
@@ -1305,10 +1304,6 @@
         }
       ],
       "threads": {
-        "2125657689862840411": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125659601995698369": {
           "alerted": [],
           "self_replies": 1
@@ -1721,10 +1716,13 @@
         "2128409838439006478": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128423253014389168": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128360706357748101": true,
         "2128363433213284777": true,
         "2128365712758718747": true,
         "2128366105018462405": false,
@@ -1758,7 +1756,8 @@
         "2128411967803289890": true,
         "2128412452501250452": false,
         "2128415226139963817": true,
-        "2128417019217514988": false
+        "2128417019217514988": false,
+        "2128423253014389168": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8301,5 +8300,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-03T09:34:28+00:00"
+  "updated_at": "2026-12-03T09:38:49+00:00"
 }
