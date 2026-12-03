@@ -7635,7 +7635,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2128541872868192435",
+      "last_id": "2128577288543551943",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7687,14 +7687,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-25T00:41:48.000Z",
-          "id": "2125389455351595022",
-          "images": [
-            "https://pbs.twimg.com/media/HX7mLz3WMAALEnI.jpg"
-          ],
-          "text": "Pretty crazy to think that most people using builder codes (the dumbest cohort of traders) would actually be profitable if they were more mindful of their execution and using Hyperliquid's front end instead.\n\nPricing PnL: +$60.56M\nPnL net of fees and impact: \u2212$47.78M https://t.co/7Y6abHcccg"
-        },
         {
           "created_at": "2026-11-25T01:07:00.000Z",
           "id": "2125395797475037683",
@@ -7798,10 +7790,14 @@
           "created_at": "2026-12-03T17:28:23.000Z",
           "id": "2128541872868192435",
           "text": "The positive outcome you're expecting for Bitcoin is that this mobilizes developers to push through hardened cryptography far sooner than the proposed timelines. Additionally with the increase in people's ability to proof and check the proposed BIPs they should be the most secure upgrades ever."
+        },
+        {
+          "created_at": "2026-12-03T19:49:07.000Z",
+          "id": "2128577288543551943",
+          "text": "BTC would be up 30% right now if Binance x Coinbase x OKX x Galaxy x MSTR x Blackrock all come out and say they're willing to push through and PQ upgrade, and repurpose any coins not migrated to either be burned or put towards block rewards."
         }
       ],
       "reads": {
-        "2125389455351595022": "No call",
         "2125395797475037683": "No call: bullish on crypto market (60%, too unsure)",
         "2125399125030285736": "No call",
         "2125603913273311555": "No call",
@@ -7820,7 +7816,8 @@
         "2128499732674965589": "VIEW bullish on NET",
         "2128501087078367562": "No call: bullish on NET (same view as before)",
         "2128526249949630956": "No call",
-        "2128541872868192435": "No call"
+        "2128541872868192435": "No call",
+        "2128577288543551943": "No call"
       },
       "replies": [
         {
@@ -7921,10 +7918,6 @@
         }
       ],
       "threads": {
-        "2122307965759685101": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2122331984642937161": {
           "alerted": [],
           "self_replies": 1
@@ -8328,6 +8321,10 @@
         "2128541872868192435": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128577288543551943": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8339,7 +8336,6 @@
         "2124656971571982573": true,
         "2125326362080629148": false,
         "2125335931414569009": true,
-        "2125389455351595022": true,
         "2125395797475037683": true,
         "2125399125030285736": true,
         "2125602083231670687": true,
@@ -8365,7 +8361,8 @@
         "2128499732674965589": true,
         "2128501087078367562": true,
         "2128526249949630956": false,
-        "2128541872868192435": true
+        "2128541872868192435": true,
+        "2128577288543551943": true
       },
       "user_id": "809191427645181952"
     }
@@ -8388,5 +8385,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-03T19:48:31+00:00"
+  "updated_at": "2026-12-03T19:50:26+00:00"
 }
