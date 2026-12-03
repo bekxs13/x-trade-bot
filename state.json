@@ -1029,7 +1029,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128531610303869413",
+      "last_id": "2128536678843510803",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1067,12 +1067,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T06:08:31.000Z",
-          "id": "2128370779977138552",
-          "quoted_text": "\u20bfears can't drive. https://t.co/eQumoRfmcN",
-          "text": "Had to be a signal. Had to be. https://t.co/LnhQ250Qv1"
-        },
         {
           "created_at": "2026-12-03T06:13:16.000Z",
           "id": "2128371974024147314",
@@ -1198,10 +1192,14 @@
             "https://pbs.twimg.com/media/HYoE1KEagAEL_bv.jpg"
           ],
           "text": "Kinda hilarious I was playing a LTF bounce and we finally nuked how I was expecting in 2026. \n\nWay she goes I guess \ud83e\udd23\ud83d\ude02\ud83d\ude4f\ud83c\udffb\n\nHope everyone\u2019s alright , just another day in crypto.  Haven\u2019t seen an OI ramp like that in awhile. https://t.co/7jsKQhqDDu"
+        },
+        {
+          "created_at": "2026-12-03T17:07:45.000Z",
+          "id": "2128536678843510803",
+          "text": "Stunned ETH Longrate is mooning but Bitcoin Longrate basically unchanged for Bitfinex.. very odd"
         }
       ],
       "reads": {
-        "2128370779977138552": "No call: bullish on btc (same view as before)",
         "2128371974024147314": "No call: bullish on btc (65%, too unsure)",
         "2128373354990362722": "No call: maybe long BTC (65%, too unsure)",
         "2128374999706894494": "No call",
@@ -1219,7 +1217,8 @@
         "2128424086917534159": "No call",
         "2128426613071286549": "VIEW bearish on crypto market",
         "2128429851149562261": "No call",
-        "2128519087353418041": "No call"
+        "2128519087353418041": "No call",
+        "2128536678843510803": "No call"
       },
       "replies": [
         {
@@ -1314,10 +1313,6 @@
         }
       ],
       "threads": {
-        "2125704749454692528": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125743826463850607": {
           "alerted": [
             "trade:NVDA:long"
@@ -1732,10 +1727,13 @@
         "2128519087353418041": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128536678843510803": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128370779977138552": true,
         "2128371974024147314": true,
         "2128373354990362722": false,
         "2128374999706894494": true,
@@ -1769,7 +1767,8 @@
         "2128524793460961769": true,
         "2128525837716935055": true,
         "2128529610702991527": false,
-        "2128531610303869413": false
+        "2128531610303869413": false,
+        "2128536678843510803": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8351,5 +8350,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-03T16:52:22+00:00"
+  "updated_at": "2026-12-03T17:08:28+00:00"
 }
