@@ -5723,7 +5723,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2128479149559832968",
+      "last_id": "2128480121677926729",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5759,15 +5759,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-01T19:46:54.000Z",
-          "id": "2127851954579841315",
-          "images": [
-            "https://pbs.twimg.com/media/HYemEwrXQAA5jSv.jpg"
-          ],
-          "quoted_text": "Rasmr is eating popcorn while watching ZeroSumEnjoyer go down $1,000,000 on his zcash:native short https://t.co/sqO4xQKv1Q",
-          "text": "not sure i\u2019ve ever seen a more clear \u201cclose your long right now\u201d post in my life. i loved my entry too. truly despicable https://t.co/dSFFNFsWNF https://t.co/ZM625Uy3hx"
-        },
         {
           "created_at": "2026-12-01T19:58:13.000Z",
           "id": "2127854804362023152",
@@ -5889,10 +5880,17 @@
           "created_at": "2026-12-03T13:19:09.000Z",
           "id": "2128479149559832968",
           "text": "yooo gcr now would be a decent time"
+        },
+        {
+          "created_at": "2026-12-03T13:23:00.000Z",
+          "id": "2128480121677926729",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2128480095786446848/img/y2lvEs6s67hfHK4D.jpg"
+          ],
+          "text": "https://t.co/iGXaqUQNC6"
         }
       ],
       "reads": {
-        "2127851954579841315": "TRADE EXIT ZEC",
         "2127854804362023152": "No call",
         "2127920115651944875": "No call",
         "2128102280759321085": "No call",
@@ -5910,15 +5908,10 @@
         "2128471718758854833": "No call",
         "2128474091854213234": "No call",
         "2128476940617089453": "No call",
-        "2128479149559832968": "No call"
+        "2128479149559832968": "No call",
+        "2128480121677926729": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-02T23:24:49.000Z",
-          "id": "2128269182857048278",
-          "reply_to_id": "2128268583918559535",
-          "text": "@0x_danb @gametheorizing 1 hour"
-        },
         {
           "created_at": "2026-12-02T23:44:59.000Z",
           "id": "2128274258887315624",
@@ -6002,13 +5995,15 @@
           "id": "2128477421078778352",
           "reply_to_id": "2128467242127966656",
           "text": "@_rise GL"
+        },
+        {
+          "created_at": "2026-12-03T13:22:31.000Z",
+          "id": "2128479996863754382",
+          "reply_to_id": "2128479623860412456",
+          "text": "@mostluckiestmax @dnapway no he is just miserable"
         }
       ],
       "threads": {
-        "2120645115320655949": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2120646293773000962": {
           "alerted": [],
           "self_replies": 0
@@ -6408,10 +6403,13 @@
         "2128479149559832968": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128480121677926729": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2127851954579841315": true,
         "2127854804362023152": false,
         "2127920115651944875": true,
         "2128102280759321085": false,
@@ -6419,7 +6417,6 @@
         "2128146107830333547": true,
         "2128155051625415124": false,
         "2128267719942250498": true,
-        "2128269182857048278": false,
         "2128269208966303890": false,
         "2128274258887315624": false,
         "2128276665759322181": false,
@@ -6445,7 +6442,9 @@
         "2128476061843259644": false,
         "2128476940617089453": true,
         "2128477421078778352": false,
-        "2128479149559832968": true
+        "2128479149559832968": true,
+        "2128479996863754382": false,
+        "2128480121677926729": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8324,5 +8323,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-03T13:20:27+00:00"
+  "updated_at": "2026-12-03T13:24:23+00:00"
 }
