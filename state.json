@@ -926,12 +926,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2128387830384865355",
-          "reason": "\"Squeeze these morons & show em BTC is fine\" and \"HUGE MONEY\" off the open interest spike read as bullish on a BTC short squeeze, matching the recorded bullish btc view.",
+          "post_id": "2128404698139185334",
+          "reason": "Expects a 'fuck you pump' to squeeze the shorts, in line with his night of BTC bull posting ('HUNT THE SHORTS bitcoin', 'FUCK YOU HIGHER'). He still frames it as the last pump before a cycle decline. This matches his recorded bullish BTC view.",
           "scope": "btc",
           "since": "2026-11-30",
           "stance": "bullish",
-          "updated_at": "2026-12-03T07:16:16.000Z"
+          "updated_at": "2026-12-03T08:23:18.000Z"
         },
         "dxy": {
           "market": "macro",
@@ -1021,7 +1021,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128404080389472636",
+      "last_id": "2128404698139185334",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1059,14 +1059,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T05:06:00.000Z",
-          "id": "2128355044252848490",
-          "images": [
-            "https://pbs.twimg.com/media/HYlvkdeacAA8P-O.png"
-          ],
-          "text": "iBit bought $200m BTC today which should show up in 24-48hrs which finally the US will have a bid with Asia \n\nkeep shorting $100m+ into local lows everyone https://t.co/VgylsSTQsy"
-        },
         {
           "created_at": "2026-12-03T05:10:06.000Z",
           "id": "2128356078341795917",
@@ -1189,10 +1181,14 @@
           "created_at": "2026-12-03T08:03:02.000Z",
           "id": "2128399598448435238",
           "text": "@RealRossU Nice wallets : )"
+        },
+        {
+          "created_at": "2026-12-03T08:23:18.000Z",
+          "id": "2128404698139185334",
+          "text": "The one time I\u2019ll never talk about any \u201cSus\u201d stuff if the exchanges do a fuck you pump just to shut these stupid asses up one last time before the final reason to go down for liquidity tightening. (As the 4 year cycle does.) \n\nI am so sick of people fudding crypto."
         }
       ],
       "reads": {
-        "2128355044252848490": "No call: bullish on btc (same view as before)",
         "2128356078341795917": "No call: bullish on btc (same view as before)",
         "2128360706357748101": "No call",
         "2128363433213284777": "No call: bullish on btc (same view as before)",
@@ -1210,7 +1206,8 @@
         "2128383169661653336": "No call",
         "2128384527987024272": "No call: bullish on btc (same view as before)",
         "2128387830384865355": "No call: bullish on btc (same view as before)",
-        "2128399598448435238": "No call"
+        "2128399598448435238": "No call",
+        "2128404698139185334": "No call: bullish on btc (same view as before)"
       },
       "replies": [
         {
@@ -1312,10 +1309,6 @@
         }
       ],
       "threads": {
-        "2125620990822826294": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2125634461387948512": {
           "alerted": [],
           "self_replies": 0
@@ -1728,10 +1721,13 @@
         "2128399598448435238": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128404698139185334": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128355044252848490": true,
         "2128356078341795917": true,
         "2128360706357748101": true,
         "2128363433213284777": true,
@@ -1765,7 +1761,8 @@
         "2128392966154911828": true,
         "2128399598448435238": false,
         "2128403319790109074": false,
-        "2128404080389472636": false
+        "2128404080389472636": false,
+        "2128404698139185334": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8305,5 +8302,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-03T08:22:32+00:00"
+  "updated_at": "2026-12-03T08:24:36+00:00"
 }
