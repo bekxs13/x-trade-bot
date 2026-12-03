@@ -5751,7 +5751,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2128566646067613909",
+      "last_id": "2128599132181082547",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5787,12 +5787,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T04:04:39.000Z",
-          "id": "2128339606206648636",
-          "reply_to_id": "2128267719942250498",
-          "text": "watch on youtube! https://t.co/AToBQlP02T"
-        },
         {
           "created_at": "2026-12-03T06:48:42.000Z",
           "id": "2128380890070065538",
@@ -5915,6 +5909,11 @@
             "https://pbs.twimg.com/amplify_video_thumb/2128565361012625408/img/hVuWZAQa5AoZiI4c.jpg"
           ],
           "text": "My full interview with cryptography expert @kaepora on the NSA warning, if crypto is safe, and the AI labs gatekeeping research\n\n0:55 WTF happened?\n3:16 countering the cryptography FUD \n7:08 NSA wants post-quantum right now\n8:56 why 256-bit elliptic curves still hold\n13:23 the NSA would care about $BTC price\n16:23 can you trust Bitcoin's cryptography?\n18:10 we have migrated before\n20:12 how to spot doom posting on X\n22:01 who do you listen to?\n23:43 AI labs are gatekeeping research\n24:37 the future has to be open models"
+        },
+        {
+          "created_at": "2026-12-03T21:15:55.000Z",
+          "id": "2128599132181082547",
+          "text": "the best part of the cryptography hysteria is there\u2019s like 100 people in the world that actually know what\u2019s going on"
         }
       ],
       "reads": {
@@ -5936,7 +5935,8 @@
         "2128513816610967611": "No call",
         "2128521612387631477": "No call",
         "2128532640852746700": "No call",
-        "2128566646067613909": "No call"
+        "2128566646067613909": "No call",
+        "2128599132181082547": "No call"
       },
       "replies": [
         {
@@ -6034,10 +6034,6 @@
         }
       ],
       "threads": {
-        "2120961879639994777": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2120964745532764218": {
           "alerted": [],
           "self_replies": 0
@@ -6437,10 +6433,13 @@
         "2128566646067613909": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128599132181082547": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128339606206648636": false,
         "2128380890070065538": true,
         "2128384519803912240": false,
         "2128385686768324831": false,
@@ -6474,7 +6473,8 @@
         "2128537438255558839": false,
         "2128538495719477345": false,
         "2128541697558602173": false,
-        "2128566646067613909": true
+        "2128566646067613909": true,
+        "2128599132181082547": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8401,5 +8401,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-03T21:14:23+00:00"
+  "updated_at": "2026-12-03T21:16:25+00:00"
 }
