@@ -929,12 +929,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2128356078341795917",
-          "reason": "Says 'even I am not bearish yet' and hopes shorts get squeezed at local lows, so near-term bullish on BTC despite a 31-38k cycle low target. This matches the recorded bullish BTC view.",
+          "post_id": "2128363433213284777",
+          "reason": "Calls the quantum FUD a 'typical fear trap', which continues the thread of fading BTC fear at local lows. This matches the recorded bullish view on btc.",
           "scope": "btc",
           "since": "2026-11-30",
           "stance": "bullish",
-          "updated_at": "2026-12-03T05:10:06.000Z"
+          "updated_at": "2026-12-03T05:39:20.000Z"
         },
         "dxy": {
           "market": "macro",
@@ -1024,7 +1024,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128361595470528612",
+      "last_id": "2128363433213284777",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1062,11 +1062,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-02T18:39:10.000Z",
-          "id": "2128197296605253990",
-          "text": "Next 24hrs $btc"
-        },
         {
           "created_at": "2026-12-02T19:33:33.000Z",
           "id": "2128210985983058345",
@@ -1206,10 +1201,14 @@
           "id": "2128360706357748101",
           "quoted_text": "we knew this, in bitcoin applied crypto as we were talking about it a decade or more ago, to evaluate if we thought 256-bit was secure, and aware NSA recommendations were 384-bit (and maybe that dates after bitcoin launch, not sure; 256-bit being a NIST standard key-size also).",
           "text": "They knew this 10+ years ago. And old wallet that hasn't migrated to a new wallet, something \"hack\" proof is waking up and moving to something slightly more secure now. Jesus christ. It's like you guys are fudding Tether like 2014, when they saved the FTX crash for you guys https://t.co/TghTFBIAL6"
+        },
+        {
+          "created_at": "2026-12-03T05:39:20.000Z",
+          "id": "2128363433213284777",
+          "text": "0 proof, 0 examples, 0 demonstration. 0 Active threat (own words). Years away. \n\nTypical fear trap."
         }
       ],
       "reads": {
-        "2128197296605253990": "No call",
         "2128210985983058345": "No call",
         "2128236393445159042": "No call",
         "2128236831464632642": "No call",
@@ -1225,7 +1224,8 @@
         "2128352477661770098": "No call",
         "2128355044252848490": "No call: bullish on btc (same view as before)",
         "2128356078341795917": "No call: bullish on btc (same view as before)",
-        "2128360706357748101": "No call"
+        "2128360706357748101": "No call",
+        "2128363433213284777": "No call: bullish on btc (same view as before)"
       },
       "replies": [
         {
@@ -1326,10 +1326,6 @@
         }
       ],
       "threads": {
-        "2125279564758929898": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125300694702076218": {
           "alerted": [
             "trade:SPX:long"
@@ -1754,10 +1750,13 @@
         "2128360706357748101": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128363433213284777": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128197296605253990": true,
         "2128210985983058345": false,
         "2128236393445159042": true,
         "2128236831464632642": true,
@@ -1791,7 +1790,8 @@
         "2128357146408685717": false,
         "2128359912262762710": false,
         "2128360706357748101": true,
-        "2128361595470528612": true
+        "2128361595470528612": true,
+        "2128363433213284777": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8332,5 +8332,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-02",
-  "updated_at": "2026-12-03T05:38:27+00:00"
+  "updated_at": "2026-12-03T05:40:29+00:00"
 }
