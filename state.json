@@ -133,7 +133,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2128543210184245367",
+      "last_id": "2128544460774707261",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -234,13 +234,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-02T21:34:55.000Z",
-          "id": "2128241527570956426",
-          "quoted_text": "https://t.co/l8Cqf69Zb6",
-          "reply_to_id": "2128239190345458166",
-          "text": "I think a good short and long term view is to deeply understand this post from a  few days ago and then also understand that today\u2019s release may really accelerate the timelines on the ecdsa portion https://t.co/4LuHyW099E"
-        },
         {
           "created_at": "2026-12-02T22:54:34.000Z",
           "id": "2128261572552528117",
@@ -352,6 +345,11 @@
           ],
           "reply_to_id": "2128542885436117432",
           "text": "Gogogogo hodl https://t.co/fhXakEYRV6"
+        },
+        {
+          "created_at": "2026-12-03T17:38:40.000Z",
+          "id": "2128544460774707261",
+          "text": "Senator Kennedy: We have an attractive Chinese businesswoman, 20 years your junior, who\u2019s buying billions of dollars\u2019 worth of NVIDIA chips and technology. NVIDIA is making a 75% profit margin on those chips. She\u2019s using that technology to run a data center, or data centers, whose main customers were Chinese companies listed as military companies by the Department of Defense.\n\nAnd on top of that, she wants to have sex with you. That didn\u2019t raise any red flags?\n\nHuang: No red flags."
         }
       ],
       "reads": {
@@ -371,7 +369,8 @@
         "2128422084342895062": "No call",
         "2128436141078769797": "No call",
         "2128542885436117432": "No call",
-        "2128543210184245367": "Read together with the post it replies to"
+        "2128543210184245367": "Read together with the post it replies to",
+        "2128544460774707261": "No call"
       },
       "replies": [
         {
@@ -469,10 +468,6 @@
         }
       ],
       "threads": {
-        "2123833011758346681": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123838043648033187": {
           "alerted": [],
           "self_replies": 0
@@ -870,6 +865,10 @@
         "2128542885436117432": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2128544460774707261": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -883,7 +882,6 @@
         "2127847627391950898": false,
         "2127915209260150896": true,
         "2128063996498751812": true,
-        "2128241527570956426": true,
         "2128261572552528117": false,
         "2128283307200983303": true,
         "2128288749243289968": false,
@@ -907,7 +905,8 @@
         "2128436141078769797": true,
         "2128542760689177066": false,
         "2128542885436117432": false,
-        "2128543210184245367": true
+        "2128543210184245367": true,
+        "2128544460774707261": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8350,5 +8349,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-03T17:34:21+00:00"
+  "updated_at": "2026-12-03T17:40:26+00:00"
 }
