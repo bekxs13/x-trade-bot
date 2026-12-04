@@ -157,7 +157,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2128957775380385913",
+      "last_id": "2128975671838072888",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -294,15 +294,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-03T17:33:42.000Z",
-          "id": "2128543210184245367",
-          "images": [
-            "https://pbs.twimg.com/media/HYoau87a0AAlZKz.jpg"
-          ],
-          "reply_to_id": "2128542885436117432",
-          "text": "Gogogogo hodl https://t.co/fhXakEYRV6"
-        },
-        {
           "created_at": "2026-12-03T17:38:40.000Z",
           "id": "2128544460774707261",
           "text": "Senator Kennedy: We have an attractive Chinese businesswoman, 20 years your junior, who\u2019s buying billions of dollars\u2019 worth of NVIDIA chips and technology. NVIDIA is making a 75% profit margin on those chips. She\u2019s using that technology to run a data center, or data centers, whose main customers were Chinese companies listed as military companies by the Department of Defense.\n\nAnd on top of that, she wants to have sex with you. That didn\u2019t raise any red flags?\n\nHuang: No red flags."
@@ -416,10 +407,14 @@
           "id": "2128951624689389652",
           "reply_to_id": "2128951208501248067",
           "text": "have runners on 50-40ps for next fri"
+        },
+        {
+          "created_at": "2026-12-04T22:12:09.000Z",
+          "id": "2128975671838072888",
+          "text": "Hilarious that a plurality of conversation about AI rn is about cryptocurrency"
         }
       ],
       "reads": {
-        "2128543210184245367": "Read together with the post it replies to",
         "2128544460774707261": "No call",
         "2128548653396816308": "No call",
         "2128550049290551665": "TRADE SHORT BTC",
@@ -437,7 +432,8 @@
         "2128926870305665172": "No call: bearish on btc (65%, too unsure)",
         "2128928529895313553": "No call",
         "2128951208501248067": "TRADE TRIM BTC",
-        "2128951624689389652": "Read together with the post it replies to"
+        "2128951624689389652": "Read together with the post it replies to",
+        "2128975671838072888": "No call"
       },
       "replies": [
         {
@@ -532,10 +528,6 @@
         }
       ],
       "threads": {
-        "2124588359259771102": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124589307377938570": {
           "alerted": [],
           "self_replies": 0
@@ -942,10 +934,13 @@
             "trade:BTC:trim"
           ],
           "self_replies": 1
+        },
+        "2128975671838072888": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128543210184245367": true,
         "2128544460774707261": false,
         "2128548653396816308": false,
         "2128550049290551665": true,
@@ -979,7 +974,8 @@
         "2128951208501248067": true,
         "2128951624689389652": true,
         "2128954675726848258": true,
-        "2128957775380385913": true
+        "2128957775380385913": true,
+        "2128975671838072888": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8529,5 +8525,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T22:08:24+00:00"
+  "updated_at": "2026-12-04T22:12:34+00:00"
 }
