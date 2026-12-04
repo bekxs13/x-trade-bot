@@ -3371,7 +3371,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2128666108789973497",
+      "last_id": "2128682728715378958",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3407,12 +3407,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-01T23:26:18.000Z",
-          "id": "2127907169911844901",
-          "quoted_text": "Warren Buffett, the billionaire sage of investing, dies at age 96 https://t.co/tbnDcL2WBP",
-          "text": "RIP to an absolute GOAT https://t.co/eKYJHda3t1"
-        },
         {
           "created_at": "2026-12-02T00:13:56.000Z",
           "id": "2127919157542863066",
@@ -3537,10 +3531,17 @@
           "created_at": "2026-12-04T01:42:03.000Z",
           "id": "2128666108789973497",
           "text": "I can suggestion an equation that has the potential to impact the future:\nP = BQP + AI"
+        },
+        {
+          "created_at": "2026-12-04T02:48:06.000Z",
+          "id": "2128682728715378958",
+          "images": [
+            "https://pbs.twimg.com/media/HYqZqI-XQAAXHLG.jpg"
+          ],
+          "text": "https://t.co/S4qh9pQQhv"
         }
       ],
       "reads": {
-        "2127907169911844901": "No call",
         "2127919157542863066": "No call",
         "2128010969678770179": "No call",
         "2128010972048884200": "Read together with the post it replies to",
@@ -3552,7 +3553,8 @@
         "2128474812003869083": "No call",
         "2128491522127778101": "No call: bearish on crypto market (60%, too unsure)",
         "2128647600748544178": "No call",
-        "2128666108789973497": "No call"
+        "2128666108789973497": "No call",
+        "2128682728715378958": "No call"
       },
       "replies": [
         {
@@ -3647,10 +3649,6 @@
         }
       ],
       "threads": {
-        "2121822838982353176": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2122171527701401622": {
           "alerted": [],
           "self_replies": 0
@@ -4048,6 +4046,10 @@
         "2128666108789973497": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128682728715378958": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -4058,7 +4060,6 @@
         "2127881996844069366": false,
         "2127883380767502477": false,
         "2127897900969844984": false,
-        "2127907169911844901": false,
         "2127913011213955411": false,
         "2127913670823055712": false,
         "2127919157542863066": true,
@@ -4085,7 +4086,8 @@
         "2128647600748544178": false,
         "2128648819441049835": true,
         "2128663070864236611": false,
-        "2128666108789973497": false
+        "2128666108789973497": false,
+        "2128682728715378958": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8420,5 +8422,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-04T02:40:31+00:00"
+  "updated_at": "2026-12-04T02:48:26+00:00"
 }
