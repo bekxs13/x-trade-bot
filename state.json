@@ -2074,7 +2074,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2128677619688480956",
+      "last_id": "2128679476108136801",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2423,12 +2423,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-11-24T13:46:04.000Z",
-          "id": "2125224433141059663",
-          "reply_to_id": "2125224081788199232",
-          "text": "@NewsyJohnson dont think its pumpfun or the other evm wallets would also be drained, its only the solana wallet"
-        },
-        {
           "created_at": "2026-12-03T20:17:17.000Z",
           "id": "2128584379500839312",
           "reply_to_id": "2128578587053945037",
@@ -2514,6 +2508,12 @@
           "id": "2128671619535053257",
           "reply_to_id": "2128664241422946558",
           "text": "@Trader_CSK will take the other side of this re: will see it happen"
+        },
+        {
+          "created_at": "2026-12-04T02:35:10.000Z",
+          "id": "2128679476108136801",
+          "reply_to_id": "2128464353406161279",
+          "text": "@maybe_cmeister what if agi is the antichrist"
         }
       ],
       "threads": {
@@ -2932,7 +2932,6 @@
       },
       "trading": {
         "2125182437063790806": true,
-        "2125224433141059663": false,
         "2125437574965539054": true,
         "2125443821437882440": false,
         "2126126899516854617": false,
@@ -2965,7 +2964,8 @@
         "2128664447669465227": false,
         "2128671619535053257": true,
         "2128677163897401844": false,
-        "2128677619688480956": false
+        "2128677619688480956": false,
+        "2128679476108136801": false
       },
       "user_id": "973261472"
     },
@@ -8420,5 +8420,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-04T02:28:24+00:00"
+  "updated_at": "2026-12-04T02:36:20+00:00"
 }
