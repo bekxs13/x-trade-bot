@@ -2151,7 +2151,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2128949320196251680",
+      "last_id": "2128962470668554269",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2348,12 +2348,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-03T22:13:32.000Z",
-          "id": "2128613634087825915",
-          "quoted_text": "Ansem confirms he's cooperating with the FBI following the wallet breach and suspects the hacker deliberately tried to frame him\n\n\u201cI've been cooperating with the FBI, been cooperating with law enforcement, have a third party investigating to see where all the wallets were funded from\u201d\n\n\u201cIt was 19 other wallets that also had funds stolen, and they also had the same setup\u201d\n\n\u201c99.5% of it was from mine\u201d\n\n\u201cI think the intent of whoever it was that hacked me or was trying to do this, was to make it lo",
-          "text": "i'm working with the FBI to get to the bottom of what i believe was a deliberate attempt to frame me https://t.co/V6PIiwupMe"
-        },
-        {
           "created_at": "2026-12-03T23:06:00.000Z",
           "id": "2128626835546394727",
           "images": [
@@ -2481,10 +2475,15 @@
           "id": "2128940679720292427",
           "quoted_text": "the biggest lessons from the hack were taking wallet security more seriously and not spreading myself too thin\n\neverything should have been secured in a multisig from the beginning, trying to do too many things at once led to overlooking something that should've been a priority https://t.co/NLSp7uhxM2",
           "text": "Moving forward - The entire $ANSEM treasury, as well as its token operational flows, will be fully secured by @BitGo\u2019s multi-sig cold storage custody solution \n\nBitGo holds $100B+ in assets under custody and is one of the most trusted long standing institutions in crypto https://t.co/BMJM13xTln"
+        },
+        {
+          "created_at": "2026-12-04T21:19:41.000Z",
+          "id": "2128962470668554269",
+          "quoted_text": "Really feels that way. Uncertainty at ATHs across literally everything. And I truly believe no one has any clue what's going to happen more than ever. https://t.co/0mUsKQkc4v",
+          "text": "nothing ever happens -&gt; everything happens suddenly, all at once https://t.co/gh2PTVBxh4"
         }
       ],
       "reads": {
-        "2128613634087825915": "No call",
         "2128626835546394727": "No call",
         "2128629008191586416": "No call",
         "2128636876693094456": "No call",
@@ -2502,7 +2501,8 @@
         "2128891076954005872": "No call",
         "2128903246869860485": "No call",
         "2128921335334326381": "No call",
-        "2128940679720292427": "No call"
+        "2128940679720292427": "No call",
+        "2128962470668554269": "No call"
       },
       "replies": [
         {
@@ -2600,10 +2600,6 @@
         }
       ],
       "threads": {
-        "2123878160626520257": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123880234303062051": {
           "alerted": [],
           "self_replies": 0
@@ -3013,10 +3009,13 @@
         "2128940679720292427": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128962470668554269": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128613634087825915": false,
         "2128626835546394727": true,
         "2128629008191586416": false,
         "2128636876693094456": false,
@@ -3050,7 +3049,8 @@
         "2128903246869860485": true,
         "2128921335334326381": false,
         "2128940679720292427": true,
-        "2128949320196251680": false
+        "2128949320196251680": false,
+        "2128962470668554269": true
       },
       "user_id": "973261472"
     },
@@ -8533,5 +8533,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T21:10:27+00:00"
+  "updated_at": "2026-12-04T21:20:26+00:00"
 }
