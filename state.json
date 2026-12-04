@@ -1901,12 +1901,12 @@
         },
         "hype": {
           "market": "crypto",
-          "post_id": "2121590744049983807",
-          "reason": "HYPE daily chart notes it retraced the Druckenmiller/ICE move, calls it not a good sign, and draws a path from ~70 resistance down to the ~52 green zone.",
+          "post_id": "2128880164058914874",
+          "reason": "Quotes 'HYPE is gonna keep printing highs vs btc' with 'hyperliquid', and earlier today named Hyperliquid as a selective pick; the recorded view is bearish.",
           "scope": "HYPE",
-          "since": "2026-11-14",
-          "stance": "bearish",
-          "updated_at": "2026-11-14T13:07:05.000Z"
+          "since": "2026-12-04",
+          "stance": "bullish",
+          "updated_at": "2026-12-04T15:52:38.000Z"
         },
         "memecoins": {
           "market": "crypto",
@@ -2125,7 +2125,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2128861101236379936",
+      "last_id": "2128880164058914874",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2322,11 +2322,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-03T20:14:20.000Z",
-          "id": "2128583633594102023",
-          "text": "art basel is like the super bowl for the unemployed"
-        },
-        {
           "created_at": "2026-12-03T20:42:21.000Z",
           "id": "2128590685020606589",
           "images": [
@@ -2456,10 +2451,15 @@
             "https://pbs.twimg.com/amplify_video_thumb/2128844334720233472/img/01yb9f2LCiBa-3is.jpg"
           ],
           "text": "the biggest lessons from the hack were taking wallet security more seriously and not spreading myself too thin\n\neverything should have been secured in a multisig from the beginning, trying to do too many things at once led to overlooking something that should've been a priority https://t.co/NLSp7uhxM2"
+        },
+        {
+          "created_at": "2026-12-04T15:52:38.000Z",
+          "id": "2128880164058914874",
+          "quoted_text": "HYPE is gonna keep printing highs vs btc, nice https://t.co/c6E6u74DI2 https://t.co/oFCrMgTwQ8",
+          "text": "hyperliquid https://t.co/fIyQYEDBYt"
         }
       ],
       "reads": {
-        "2128583633594102023": "No call",
         "2128590685020606589": "No call",
         "2128596341496647741": "No call: bearish on btc (same view as before)",
         "2128599694087733251": "No call",
@@ -2478,7 +2478,8 @@
         "2128711124388651139": "VIEW bearish on crypto market",
         "2128793780195340732": "VIEW bullish on ANSEM",
         "2128814871294972001": "No call: bearish on crypto market (same view as before)",
-        "2128844450860568577": "No call"
+        "2128844450860568577": "No call",
+        "2128880164058914874": "VIEW bullish on HYPE"
       },
       "replies": [
         {
@@ -2576,10 +2577,6 @@
         }
       ],
       "threads": {
-        "2123804411705139593": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123814265102499934": {
           "alerted": [],
           "self_replies": 0
@@ -2991,10 +2988,15 @@
         "2128844450860568577": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128880164058914874": {
+          "alerted": [
+            "bias:hype:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128583633594102023": false,
         "2128590685020606589": false,
         "2128596341496647741": true,
         "2128599694087733251": true,
@@ -3028,7 +3030,8 @@
         "2128858779932414431": false,
         "2128859011386593692": false,
         "2128859518352134399": false,
-        "2128861101236379936": false
+        "2128861101236379936": false,
+        "2128880164058914874": true
       },
       "user_id": "973261472"
     },
@@ -8481,5 +8484,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T15:28:18+00:00"
+  "updated_at": "2026-12-04T15:54:27+00:00"
 }
