@@ -1864,12 +1864,12 @@
         },
         "crypto market": {
           "market": "crypto",
-          "post_id": "2128711124388651139",
-          "reason": "Hopes for a market bottom in the first half of 2027 and says heavy crypto exposure no longer makes sense from a risk-reward view, implying more downside first.",
+          "post_id": "2128814871294972001",
+          "reason": "Explains why he was bearish on crypto (macro headwinds, failed equity breakout, range retest of lows); matches recorded bearish crypto view. Past tense, likely a podcast clip.",
           "scope": "crypto market",
           "since": "2026-12-04",
           "stance": "bearish",
-          "updated_at": "2026-12-04T04:40:56.000Z"
+          "updated_at": "2026-12-04T11:33:11.000Z"
         },
         "eth": {
           "market": "crypto",
@@ -2106,7 +2106,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2128793780195340732",
+      "last_id": "2128814871294972001",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2303,11 +2303,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-11-27T01:32:09.000Z",
-          "id": "2126126899516854617",
-          "text": "go birds"
-        },
-        {
           "created_at": "2026-12-03T20:11:34.000Z",
           "id": "2128582937620906355",
           "images": [
@@ -2434,10 +2429,17 @@
             "https://pbs.twimg.com/amplify_video_thumb/2128793613379444736/img/c3MuMy0Psw6h3ES-.jpg"
           ],
           "text": "i still believe $ANSEM can be one of the first creator coins to work long-term\n\nas the creator economy continues to grow, there's a real opportunity to build a sustainable business around trading education, community and content https://t.co/8atMTKryc5"
+        },
+        {
+          "created_at": "2026-12-04T11:33:11.000Z",
+          "id": "2128814871294972001",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2128814605707476992/img/5vzcdvJJNmDd_tJy.jpg"
+          ],
+          "text": "a combination of macro headwinds and technical weakness is what made me bearish on crypto\n\nequities were showing signs of a failed breakout, inflation was becoming a bigger concern, tensions with Iran were escalating and momentum in the AI trade was fading\n\nwith BTC, ETH and SOL trading near range highs, my expectation was that a move back inside the range would lead to a retest of the lows\n\ni didn't think the market was positioned for that scenario"
         }
       ],
       "reads": {
-        "2126126899516854617": "No call",
         "2128582937620906355": "No call",
         "2128583633594102023": "No call",
         "2128590685020606589": "No call",
@@ -2456,7 +2458,8 @@
         "2128677619688480956": "No call",
         "2128703853822693463": "No call",
         "2128711124388651139": "VIEW bearish on crypto market",
-        "2128793780195340732": "VIEW bullish on ANSEM"
+        "2128793780195340732": "VIEW bullish on ANSEM",
+        "2128814871294972001": "No call: bearish on crypto market (same view as before)"
       },
       "replies": [
         {
@@ -2554,10 +2557,6 @@
         }
       ],
       "threads": {
-        "2123604677149212884": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123804002345484760": {
           "alerted": [],
           "self_replies": 0
@@ -2969,10 +2968,13 @@
             "bias:ansem:bullish"
           ],
           "self_replies": 0
+        },
+        "2128814871294972001": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2126126899516854617": false,
         "2128582937620906355": false,
         "2128583633594102023": false,
         "2128590129803526594": false,
@@ -3006,7 +3008,8 @@
         "2128685525011722414": false,
         "2128703853822693463": false,
         "2128711124388651139": true,
-        "2128793780195340732": true
+        "2128793780195340732": true,
+        "2128814871294972001": true
       },
       "user_id": "973261472"
     },
@@ -8468,5 +8471,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-04T11:12:22+00:00"
+  "updated_at": "2026-12-04T11:34:24+00:00"
 }
