@@ -5,12 +5,12 @@
       "biases": {
         "btc": {
           "market": "crypto",
-          "post_id": "2128550049290551665",
-          "reason": "He calls for 'mid40s licks all' and taunts levered longs adding at ~$52.8k, which is a near-term bearish BTC view and flips his recorded bullish btc stance.",
+          "post_id": "2128696149917979039",
+          "reason": "\"dominant strategy... (sell first)\" on Metaplanet possibly selling BTC implies treasury companies dumping BTC, matching his recorded bearish BTC view.",
           "scope": "btc",
           "since": "2026-12-03",
           "stance": "bearish",
-          "updated_at": "2026-12-03T18:00:52.000Z"
+          "updated_at": "2026-12-04T03:41:26.000Z"
         },
         "nvda": {
           "market": "stocks",
@@ -148,7 +148,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2128687862522741215",
+      "last_id": "2128696149917979039",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -250,12 +250,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T05:09:13.000Z",
-          "id": "2128355856215654542",
-          "reply_to_id": "2128283307200983303",
-          "text": "Ok we got labs juice maybe we can cook"
-        },
         {
           "created_at": "2026-12-03T05:14:13.000Z",
           "id": "2128357112304857469",
@@ -374,6 +368,12 @@
           ],
           "reply_to_id": "2128587162933408236",
           "text": "Movie https://t.co/jWh7kngTdH"
+        },
+        {
+          "created_at": "2026-12-04T03:41:26.000Z",
+          "id": "2128696149917979039",
+          "quoted_text": "*METAPLANET DISCONTINUES PUBLIC WALLET ADDRESS DISCLOSURE\n\n*METAPLANET MAKES PARTIAL REVISION OF CAPITAL ALLOCATION POLICY\n\n*METAPLANET: MAY SELL A PORTION OF ITS $2.3BN BITCOIN HOLDINGS",
+          "text": "What's the dominant strategy for the T co.s trading below nav (sell first) https://t.co/mn3aZDaZju"
         }
       ],
       "reads": {
@@ -394,7 +394,8 @@
         "2128550049290551665": "TRADE SHORT BTC",
         "2128553603401240693": "No call",
         "2128579306817482845": "No call",
-        "2128587162933408236": "No call: maybe trim BTC (65%, too unsure)"
+        "2128587162933408236": "No call: maybe trim BTC (65%, too unsure)",
+        "2128696149917979039": "No call: bearish on btc (same view as before)"
       },
       "replies": [
         {
@@ -492,10 +493,6 @@
         }
       ],
       "threads": {
-        "2124223559061115205": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124239896202321990": {
           "alerted": [],
           "self_replies": 0
@@ -895,6 +892,10 @@
         "2128579306817482845": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2128696149917979039": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -905,7 +906,6 @@
         "2127915209260150896": true,
         "2128063996498751812": true,
         "2128293730453242342": false,
-        "2128355856215654542": false,
         "2128357112304857469": false,
         "2128361929106497970": true,
         "2128362288646422823": false,
@@ -932,7 +932,8 @@
         "2128664849320468619": false,
         "2128672064718692354": false,
         "2128684283955200343": false,
-        "2128687862522741215": false
+        "2128687862522741215": false,
+        "2128696149917979039": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8424,5 +8425,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-04T03:10:23+00:00"
+  "updated_at": "2026-12-04T03:42:22+00:00"
 }
