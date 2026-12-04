@@ -1106,7 +1106,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2129000199775547452",
+      "last_id": "2129001847302287801",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1317,12 +1317,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-04T21:24:50.000Z",
-          "id": "2128963763428897155",
-          "reply_to_id": "2128963181972463873",
-          "text": "@cedosalah Not yet"
-        },
-        {
           "created_at": "2026-12-04T21:37:28.000Z",
           "id": "2128966942799396974",
           "reply_to_id": "2128966864609140817",
@@ -1408,6 +1402,12 @@
           ],
           "reply_to_id": "2129000053079744784",
           "text": "@0x_tiago @volmexfinance @ColeGotTweets Low lev maybe? Bottom can't be in still. https://t.co/IyyUtzThke"
+        },
+        {
+          "created_at": "2026-12-04T23:56:09.000Z",
+          "id": "2129001847302287801",
+          "reply_to_id": "2129001580548804744",
+          "text": "@0x_tiago @volmexfinance @ColeGotTweets If  there is VOL Crush , Puts De Risk etc, even a 10k drop from here VOL could go lower if it cools overtime, or not as high."
         }
       ],
       "threads": {
@@ -1839,7 +1839,6 @@
         "2128938725975679480": true,
         "2128946968642937325": true,
         "2128951895947665759": true,
-        "2128963763428897155": false,
         "2128964414149910831": true,
         "2128966942799396974": false,
         "2128967147338797060": false,
@@ -1859,7 +1858,8 @@
         "2128995627346677829": false,
         "2128997754395623486": false,
         "2128999667669311636": true,
-        "2129000199775547452": true
+        "2129000199775547452": true,
+        "2129001847302287801": true
       },
       "user_id": "1841011241877168128"
     },
@@ -5878,7 +5878,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2129000824005145077",
+      "last_id": "2129002220423204864",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5914,14 +5914,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T19:06:49.000Z",
-          "id": "2128566646067613909",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2128565361012625408/img/hVuWZAQa5AoZiI4c.jpg"
-          ],
-          "text": "My full interview with cryptography expert @kaepora on the NSA warning, if crypto is safe, and the AI labs gatekeeping research\n\n0:55 WTF happened?\n3:16 countering the cryptography FUD \n7:08 NSA wants post-quantum right now\n8:56 why 256-bit elliptic curves still hold\n13:23 the NSA would care about $BTC price\n16:23 can you trust Bitcoin's cryptography?\n18:10 we have migrated before\n20:12 how to spot doom posting on X\n22:01 who do you listen to?\n23:43 AI labs are gatekeeping research\n24:37 the future has to be open models"
-        },
         {
           "created_at": "2026-12-03T21:15:55.000Z",
           "id": "2128599132181082547",
@@ -6027,10 +6019,14 @@
           "created_at": "2026-12-04T23:33:37.000Z",
           "id": "2128996176242384967",
           "text": "EMERGENCY STREAM: BITCOIN AT $42K https://t.co/AhSYbtL9Ag"
+        },
+        {
+          "created_at": "2026-12-04T23:57:38.000Z",
+          "id": "2129002220423204864",
+          "text": "computer full crash maybe it is over"
         }
       ],
       "reads": {
-        "2128566646067613909": "No call",
         "2128599132181082547": "No call",
         "2128602512106152167": "No call",
         "2128833710179188741": "No call",
@@ -6048,7 +6044,8 @@
         "2128990083038462386": "No call",
         "2128991806100480450": "No call",
         "2128994807028568394": "No call",
-        "2128996176242384967": "No call"
+        "2128996176242384967": "No call",
+        "2129002220423204864": "No call"
       },
       "replies": [
         {
@@ -6143,10 +6140,6 @@
         }
       ],
       "threads": {
-        "2122384229166411901": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2122441222912622695": {
           "alerted": [],
           "self_replies": 0
@@ -6544,10 +6537,13 @@
         "2128996176242384967": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129002220423204864": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128566646067613909": true,
         "2128599132181082547": false,
         "2128602512106152167": true,
         "2128833710179188741": false,
@@ -6581,7 +6577,8 @@
         "2128994807028568394": false,
         "2128996176242384967": true,
         "2128999597347619206": false,
-        "2129000824005145077": false
+        "2129000824005145077": false,
+        "2129002220423204864": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8533,5 +8530,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T23:52:21+00:00"
+  "updated_at": "2026-12-04T23:58:22+00:00"
 }
