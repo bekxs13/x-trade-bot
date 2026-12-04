@@ -3458,7 +3458,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2128987771163341196",
+      "last_id": "2128988057668088133",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3494,12 +3494,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-02T06:18:50.000Z",
-          "id": "2128010988079497588",
-          "reply_to_id": "2128010985340612975",
-          "text": "If you can fill the unforgiving minute\n\nWith sixty seconds\u2019 worth of distance run\u2014\n\n   Yours is the Earth and everything that\u2019s in it,\n\nAnd\u2014which is more\u2014you\u2019ll be a Man, my son!"
-        },
         {
           "created_at": "2026-12-02T15:07:28.000Z",
           "id": "2128144022711722227",
@@ -3637,6 +3631,11 @@
             "https://pbs.twimg.com/amplify_video_thumb/2128984816343207937/img/C46-3Lx3uvF5V-js.jpg"
           ],
           "text": "LOL btc https://t.co/ffrjkMwB7S"
+        },
+        {
+          "created_at": "2026-12-04T23:01:22.000Z",
+          "id": "2128988057668088133",
+          "text": "really unfair. he died so young. warren buffet would have loved to see this"
         }
       ],
       "reads": {
@@ -3658,7 +3657,8 @@
         "2128950836244234254": "No call",
         "2128977011615977756": "No call: bearish on crypto market (60%, too unsure)",
         "2128978615408972264": "VIEW bearish on crypto market",
-        "2128984917954445488": "VIEW bearish on btc"
+        "2128984917954445488": "VIEW bearish on btc",
+        "2128988057668088133": "No call"
       },
       "replies": [
         {
@@ -3756,10 +3756,6 @@
         }
       ],
       "threads": {
-        "2122800189513650623": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2122802681677070526": {
           "alerted": [],
           "self_replies": 0
@@ -4161,10 +4157,13 @@
             "bias:btc:bearish"
           ],
           "self_replies": 0
+        },
+        "2128988057668088133": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128010988079497588": false,
         "2128144022711722227": false,
         "2128289841632923720": false,
         "2128339943176958299": false,
@@ -4198,7 +4197,8 @@
         "2128979601850519876": false,
         "2128980190256873750": false,
         "2128984917954445488": true,
-        "2128987771163341196": false
+        "2128987771163341196": false,
+        "2128988057668088133": false
       },
       "user_id": "1598545553327067137"
     },
@@ -5876,7 +5876,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2128986954025083243",
+      "last_id": "2128988043977654605",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6054,12 +6054,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-04T16:12:52.000Z",
-          "id": "2128885258095305120",
-          "reply_to_id": "2128661003118498098",
-          "text": "@judethad @rektmando yo mando"
-        },
-        {
           "created_at": "2026-12-04T16:31:05.000Z",
           "id": "2128889839890141575",
           "reply_to_id": "2128888841759281591",
@@ -6142,6 +6136,12 @@
           "id": "2128985775324713005",
           "reply_to_id": "2128985736577745067",
           "text": "@OnodaCapital you\u2019re bullish?"
+        },
+        {
+          "created_at": "2026-12-04T23:01:19.000Z",
+          "id": "2128988043977654605",
+          "reply_to_id": "2128987771163341196",
+          "text": "@DeepDishEnjoyer only because i can\u2019t afford it"
         }
       ],
       "threads": {
@@ -6561,7 +6561,6 @@
         "2128840293697147341": false,
         "2128847495048360355": true,
         "2128867557285466329": true,
-        "2128885258095305120": false,
         "2128889839890141575": false,
         "2128889885788717555": false,
         "2128924286932898105": false,
@@ -6583,7 +6582,8 @@
         "2128971309459935647": true,
         "2128985775324713005": true,
         "2128986061812695270": true,
-        "2128986954025083243": true
+        "2128986954025083243": true,
+        "2128988043977654605": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8537,5 +8537,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T23:00:31+00:00"
+  "updated_at": "2026-12-04T23:02:25+00:00"
 }
