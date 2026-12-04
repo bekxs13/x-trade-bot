@@ -1110,7 +1110,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128969501668720740",
+      "last_id": "2128971238655852656",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1320,12 +1320,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-04T20:10:26.000Z",
-          "id": "2128945040844345594",
-          "reply_to_id": "2128944686647726356",
-          "text": "@YoloMoonLambo AS we get closer to expiry.. TISK TISK"
-        },
-        {
           "created_at": "2026-12-04T20:11:00.000Z",
           "id": "2128945185287721069",
           "images": [
@@ -1411,6 +1405,12 @@
           "id": "2128969501668720740",
           "reply_to_id": "2128969371259465920",
           "text": "@notthreadguy Hey"
+        },
+        {
+          "created_at": "2026-12-04T21:54:32.000Z",
+          "id": "2128971238655852656",
+          "reply_to_id": "2128971137195348129",
+          "text": "@winekingg &lt;3"
         }
       ],
       "threads": {
@@ -1845,7 +1845,6 @@
         "2128932655446348079": true,
         "2128937747201269981": true,
         "2128938725975679480": true,
-        "2128945040844345594": true,
         "2128945185287721069": true,
         "2128946541578899473": false,
         "2128946968642937325": true,
@@ -1862,7 +1861,8 @@
         "2128964414149910831": true,
         "2128966942799396974": false,
         "2128967147338797060": false,
-        "2128969501668720740": false
+        "2128969501668720740": false,
+        "2128971238655852656": false
       },
       "user_id": "1841011241877168128"
     },
@@ -5865,7 +5865,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2128969749912494421",
+      "last_id": "2128971309459935647",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5901,11 +5901,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T13:38:52.000Z",
-          "id": "2128484112486793372",
-          "text": "STOCK MARKET OPEN: It's OVER for Crypto, Matthew Prince DOOM, The JENSEN HEARING at 10 AM EST https://t.co/Gj6qmudIcq"
-        },
         {
           "created_at": "2026-12-03T14:02:39.000Z",
           "id": "2128490099965108576",
@@ -6018,10 +6013,17 @@
           "id": "2128969371259465920",
           "quoted_text": "threadguy needs to interview someone who understands this but also someone who can explain it to us idiots\n\nrare breed",
           "text": "who can do this for mondays stream https://t.co/mjyz7B47FI"
+        },
+        {
+          "created_at": "2026-12-04T21:54:49.000Z",
+          "id": "2128971309459935647",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2128959495598755840/img/PHXcMZLDD7wUm5YH.jpg"
+          ],
+          "text": "My full conversation with @mert and @zkDragon on the cryptography panic, the Bitcoin migration problem, and if crypto can exist without Bitcoin\n\n0:35 the post quantum panic explained\n6:09 what \"cracked\" actually means\n17:22 Satoshi didn't trust the NSA\n22:32 Bitcoin's political problem\n27:06 who are the Bitcoin core devs?\n29:44 the Bitcoin migration problem\n40:40 Is crypto f*cked?\n44:33 Can crypto exist without $BTC?\n54:28 OpenAI stopped looking"
         }
       ],
       "reads": {
-        "2128484112486793372": "No call",
         "2128490099965108576": "No call",
         "2128497747988791366": "No call",
         "2128504836400238897": "No call",
@@ -6039,7 +6041,8 @@
         "2128949156287037722": "Read together with the post it replies to",
         "2128959067767140758": "No call",
         "2128959889334554866": "No call: bearish on crypto market (60%, too unsure)",
-        "2128969371259465920": "No call"
+        "2128969371259465920": "No call",
+        "2128971309459935647": "No call"
       },
       "replies": [
         {
@@ -6134,10 +6137,6 @@
         }
       ],
       "threads": {
-        "2121705734295413096": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2121790268638920806": {
           "alerted": [],
           "self_replies": 0
@@ -6535,10 +6534,13 @@
         "2128969371259465920": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128971309459935647": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128484112486793372": true,
         "2128490099965108576": false,
         "2128497747988791366": false,
         "2128504836400238897": false,
@@ -6572,7 +6574,8 @@
         "2128969299956289655": false,
         "2128969371259465920": false,
         "2128969451005677944": false,
-        "2128969749912494421": false
+        "2128969749912494421": false,
+        "2128971309459935647": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8529,5 +8532,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T21:50:24+00:00"
+  "updated_at": "2026-12-04T21:56:26+00:00"
 }
