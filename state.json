@@ -5808,7 +5808,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2128838841456791966",
+      "last_id": "2128840293697147341",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5844,12 +5844,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T12:25:57.000Z",
-          "id": "2128465763208167589",
-          "quoted_text": "I'll be honest. I just sold also. I live on bitcoin and can't risk the volatility.\n\nMaybe it's nothing but it's late and I need to sleep. If history's any guide, I'll wake up again having lost my shirt trying to trade the news or something. https://t.co/raLMM8p68D",
-          "text": "this is literally the only bitcoin dev working on quantum gg https://t.co/Ssyv3cLvcM"
-        },
         {
           "created_at": "2026-12-03T12:36:55.000Z",
           "id": "2128468524360409267",
@@ -5970,10 +5964,15 @@
           "id": "2128837379569963176",
           "reply_to_id": "2128833710179188741",
           "text": "bro this shit a scam lmaooooooooooo"
+        },
+        {
+          "created_at": "2026-12-04T13:14:12.000Z",
+          "id": "2128840293697147341",
+          "reply_to_id": "2128837379569963176",
+          "text": "&gt; me once a month after every hearing but they keep getting worse"
         }
       ],
       "reads": {
-        "2128465763208167589": "No call",
         "2128468524360409267": "No call",
         "2128468830691430629": "No call",
         "2128471718758854833": "No call",
@@ -6496,7 +6495,6 @@
         }
       },
       "trading": {
-        "2128465763208167589": true,
         "2128468524360409267": true,
         "2128468830691430629": true,
         "2128471718758854833": false,
@@ -6530,7 +6528,8 @@
         "2128665168884441169": false,
         "2128833710179188741": false,
         "2128837379569963176": true,
-        "2128838841456791966": false
+        "2128838841456791966": false,
+        "2128840293697147341": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8469,5 +8468,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T13:10:36+00:00"
+  "updated_at": "2026-12-04T13:16:17+00:00"
 }
