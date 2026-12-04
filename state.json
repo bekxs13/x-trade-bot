@@ -157,7 +157,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2128782161792954495",
+      "last_id": "2128868875437834675",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -257,6 +257,23 @@
           "structure": "spot",
           "url": "https://x.com/based16z/status/2113672477641433445"
         },
+        "SPX": {
+          "asset": "SPX",
+          "chain": "",
+          "confidence": 0.85,
+          "contract_address": "",
+          "direction": "short",
+          "entry": "7250p 0DTE at $4",
+          "horizon": "0dte (intraday)",
+          "last_seen": "2026-12-04T15:07:47.000Z",
+          "market": "stocks",
+          "open_price": null,
+          "post_id": "2128868875437834675",
+          "reason": "\"Gambold 0dte 7250p at 4bucks\" means he bought same-day 7250 puts for $4. The 7250 strike fits SPX, so this is short exposure via long puts.",
+          "since": "2026-12-04T15:07:47.000Z",
+          "structure": "long puts",
+          "url": "https://x.com/based16z/status/2128868875437834675"
+        },
         "STOCKS (LIKELY QQQ/SPX PUTS)": {
           "asset": "stocks (likely QQQ/SPX puts)",
           "chain": "",
@@ -276,11 +293,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T05:59:25.000Z",
-          "id": "2128368488544969116",
-          "text": "https://t.co/R1A11qWsr8"
-        },
         {
           "created_at": "2026-12-03T06:24:27.000Z",
           "id": "2128374789500998004",
@@ -395,10 +407,14 @@
           "created_at": "2026-12-04T09:23:12.000Z",
           "id": "2128782161792954495",
           "text": "Me and pool2pualir gel cause I\u2019m always forecasting a long -40 and he\u2019s batting 300% APR on live parlays after the first quarter."
+        },
+        {
+          "created_at": "2026-12-04T15:07:47.000Z",
+          "id": "2128868875437834675",
+          "text": "Gambold 0dte 7250p at 4bucks"
         }
       ],
       "reads": {
-        "2128368488544969116": "No call",
         "2128374789500998004": "No call",
         "2128375395510812988": "No call",
         "2128377250836029725": "No call",
@@ -416,7 +432,8 @@
         "2128704064120934890": "TRADE SHORT stocks (likely QQQ/SPX puts)",
         "2128705091423375397": "VIEW bearish on STRC",
         "2128781101657370968": "No call",
-        "2128782161792954495": "No call"
+        "2128782161792954495": "No call",
+        "2128868875437834675": "TRADE SHORT SPX"
       },
       "replies": [
         {
@@ -511,10 +528,6 @@
         }
       ],
       "threads": {
-        "2124272089486270490": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124283008194887982": {
           "alerted": [],
           "self_replies": 0
@@ -917,6 +930,12 @@
         "2128782161792954495": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128868875437834675": {
+          "alerted": [
+            "trade:SPX:short"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -924,7 +943,6 @@
         "2128063996498751812": true,
         "2128293730453242342": false,
         "2128364113969782990": true,
-        "2128368488544969116": false,
         "2128374789500998004": false,
         "2128375395510812988": true,
         "2128377250836029725": true,
@@ -954,7 +972,8 @@
         "2128708351496425733": true,
         "2128708993963241969": true,
         "2128781101657370968": false,
-        "2128782161792954495": false
+        "2128782161792954495": false,
+        "2128868875437834675": true
       },
       "user_id": "1446541960181858315"
     },
@@ -7708,7 +7727,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2128868436130333051",
+      "last_id": "2128868918232248703",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7760,11 +7779,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-26T14:35:15.000Z",
-          "id": "2125961588922290309",
-          "text": "Hyperliquid launched it's token 2 years ago, the airdrop was a life changing event for many, myself included. It was the vindication of a thesis @SoskaKyle and I had had for a long time. Perpetual swaps are going to be the dominant retail product in finance for the next decade.\n\nPerformance wise, the market has continued to reward this thesis. Every other attempt at utilizing blockchain technology to create something of value has been a spectacular failure. \n\nIf you're in crypto and you do not use Hyperliquid, I question why you spend time in this industry at all. If you're still holding any other altcoins, you're a fundamentally unserious investor. Crypto traders have a very hard to thinking about actual fundamentals, because crypto has had an absence of it for so long. \n\nCrypto traders cannot mentally model compounding, most people are geared towards momentum, look at memecoins. A lot of people feel like they're too late because Hype is now trading a $60 and that they \"won't make it\". They then go to own more speculative, lower quality alternatives while they miss out on the steady compounding that a fundamentally strong asset provides. \n\nCrypto traders consistently miss an obvious fact, if Hype going from $60 to some much higher price is likely, but you feel that it does not make a material difference to your portfolio then leverage is always at your disposal. You're getting a strictly worse risk/reward by attempting to long \"beta\" plays in lesser quality assets. Just own more of the market leader.\n\nThe best time to sell all your altcoins for Hype was Thanksgiving 2024. The second best time is today.\n\nIf you care about crypto, you must use the products."
-        },
         {
           "created_at": "2026-11-26T17:56:41.000Z",
           "id": "2126012279900811739",
@@ -7872,10 +7886,14 @@
           "created_at": "2026-12-04T15:06:02.000Z",
           "id": "2128868436130333051",
           "text": "Never felt more optimistic for the future of Bitcoin"
+        },
+        {
+          "created_at": "2026-12-04T15:07:57.000Z",
+          "id": "2128868918232248703",
+          "text": "What is the best agentic trading front end and why?\n\nWho's building it?"
         }
       ],
       "reads": {
-        "2125961588922290309": "No call: bearish on alts (same view as before)",
         "2126012279900811739": "No call",
         "2127176887759937975": "No call",
         "2127194067498873160": "No call",
@@ -7894,7 +7912,8 @@
         "2128580809720267253": "No call",
         "2128581968459665760": "No call",
         "2128585478085726553": "No call",
-        "2128868436130333051": "No call: bullish on btc (same view as before)"
+        "2128868436130333051": "No call: bullish on btc (same view as before)",
+        "2128868918232248703": "No call"
       },
       "replies": [
         {
@@ -7995,10 +8014,6 @@
         }
       ],
       "threads": {
-        "2122370233864184016": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2122379446212845701": {
           "alerted": [],
           "self_replies": 0
@@ -8402,6 +8417,10 @@
         "2128868436130333051": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128868918232248703": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8414,7 +8433,6 @@
         "2125602083231670687": true,
         "2125701305192665359": false,
         "2125703309961187374": false,
-        "2125961588922290309": true,
         "2126012279900811739": true,
         "2126357478820761654": true,
         "2126371757355647454": true,
@@ -8439,7 +8457,8 @@
         "2128585478085726553": true,
         "2128602272712057208": false,
         "2128865686055465067": true,
-        "2128868436130333051": true
+        "2128868436130333051": true,
+        "2128868918232248703": true
       },
       "user_id": "809191427645181952"
     }
@@ -8462,5 +8481,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T15:06:23+00:00"
+  "updated_at": "2026-12-04T15:08:27+00:00"
 }
