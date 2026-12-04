@@ -5808,7 +5808,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2128846580073611524",
+      "last_id": "2128847740667084925",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5844,15 +5844,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T12:36:55.000Z",
-          "id": "2128468524360409267",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2128468455443591169/img/7SECx63mmnG16t40.jpg"
-          ],
-          "quoted_text": "I'll be honest. I just sold also. I live on bitcoin and can't risk the volatility.\n\nMaybe it's nothing but it's late and I need to sleep. If history's any guide, I'll wake up again having lost my shirt trying to trade the news or something. https://t.co/raLMM8p68D",
-          "text": "https://t.co/UxyepdW5OM https://t.co/Ssyv3cLvcM"
-        },
         {
           "created_at": "2026-12-03T12:38:08.000Z",
           "id": "2128468830691430629",
@@ -5970,10 +5961,14 @@
           "id": "2128840293697147341",
           "reply_to_id": "2128837379569963176",
           "text": "&gt; me once a month after every hearing but they keep getting worse"
+        },
+        {
+          "created_at": "2026-12-04T13:42:49.000Z",
+          "id": "2128847495048360355",
+          "text": "STOCK MARKET OPEN: Bitcoin Devs are LOCKED IN, Is Crypto OVER?, The Future of the AI Trade https://t.co/X5MvUL4b4t"
         }
       ],
       "reads": {
-        "2128468524360409267": "No call",
         "2128468830691430629": "No call",
         "2128471718758854833": "No call",
         "2128474091854213234": "No call",
@@ -5991,15 +5986,10 @@
         "2128599132181082547": "No call",
         "2128602512106152167": "No call",
         "2128833710179188741": "No call",
-        "2128837379569963176": "No call"
+        "2128837379569963176": "No call",
+        "2128847495048360355": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-03T15:30:44.000Z",
-          "id": "2128512265624170894",
-          "reply_to_id": "2128508095022149737",
-          "text": "@SACC23K love bro"
-        },
         {
           "created_at": "2026-12-03T15:38:22.000Z",
           "id": "2128514187802583272",
@@ -6086,15 +6076,15 @@
           "id": "2128846580073611524",
           "reply_to_id": "2128701575598375341",
           "text": "@d_gilz \ud83d\udd25"
+        },
+        {
+          "created_at": "2026-12-04T13:43:48.000Z",
+          "id": "2128847740667084925",
+          "reply_to_id": "2128843775992529102",
+          "text": "@mert lmao"
         }
       ],
       "threads": {
-        "2120972971703705709": {
-          "alerted": [
-            "trade:NVDA:short"
-          ],
-          "self_replies": 1
-        },
         "2121051905371865414": {
           "alerted": [],
           "self_replies": 1
@@ -6492,10 +6482,13 @@
         "2128833710179188741": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2128847495048360355": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128468524360409267": true,
         "2128468830691430629": true,
         "2128471718758854833": false,
         "2128474091854213234": true,
@@ -6506,7 +6499,6 @@
         "2128490099965108576": false,
         "2128497747988791366": false,
         "2128504836400238897": false,
-        "2128512265624170894": false,
         "2128513816610967611": false,
         "2128514187802583272": false,
         "2128514821788225987": false,
@@ -6529,7 +6521,9 @@
         "2128838841456791966": false,
         "2128840293697147341": false,
         "2128846466017882342": false,
-        "2128846580073611524": false
+        "2128846580073611524": false,
+        "2128847495048360355": true,
+        "2128847740667084925": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8468,5 +8462,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T13:40:23+00:00"
+  "updated_at": "2026-12-04T13:44:23+00:00"
 }
