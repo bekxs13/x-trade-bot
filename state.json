@@ -7708,7 +7708,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2128602272712057208",
+      "last_id": "2128865686055465067",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7898,12 +7898,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-11-19T16:57:47.000Z",
-          "id": "2123460741197930822",
-          "reply_to_id": "2123460351219908775",
-          "text": "@xulian_hl Hyperliquid"
-        },
-        {
           "created_at": "2026-11-19T17:06:48.000Z",
           "id": "2123463010849358127",
           "reply_to_id": "2123461534881857905",
@@ -7992,6 +7986,12 @@
           "id": "2128602272712057208",
           "reply_to_id": "2128598941738709310",
           "text": "@TheBlueMatt LFG"
+        },
+        {
+          "created_at": "2026-12-04T14:55:06.000Z",
+          "id": "2128865686055465067",
+          "reply_to_id": "2128757622732197970",
+          "text": "@HyperliquidX A few weeks ago when I spoke to Jeff I asked him what his #1 focus was.\n\nHis only response was security.\n\nHyperliquid"
         }
       ],
       "threads": {
@@ -8405,7 +8405,6 @@
         }
       },
       "trading": {
-        "2123460741197930822": true,
         "2123463010849358127": true,
         "2123471825153806596": false,
         "2123887084427727147": false,
@@ -8439,7 +8438,8 @@
         "2128580809720267253": true,
         "2128581968459665760": true,
         "2128585478085726553": true,
-        "2128602272712057208": false
+        "2128602272712057208": false,
+        "2128865686055465067": true
       },
       "user_id": "809191427645181952"
     }
@@ -8462,5 +8462,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T14:38:20+00:00"
+  "updated_at": "2026-12-04T14:56:24+00:00"
 }
