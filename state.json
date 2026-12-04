@@ -1106,7 +1106,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128975930169446767",
+      "last_id": "2128977024807206915",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1316,12 +1316,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-04T20:20:33.000Z",
-          "id": "2128947588288438355",
-          "reply_to_id": "2128947186713129044",
-          "text": "@GreenZenForest @OddStats Credit Cycles + Volatility https://t.co/HsiAnK55pz"
-        },
-        {
           "created_at": "2026-12-04T20:25:31.000Z",
           "id": "2128948836811096345",
           "reply_to_id": "2128948487572295731",
@@ -1404,6 +1398,12 @@
           "id": "2128975930169446767",
           "reply_to_id": "2128975602430640154",
           "text": "@cornd0gman https://t.co/VmFJ0g9AUb"
+        },
+        {
+          "created_at": "2026-12-04T22:17:31.000Z",
+          "id": "2128977024807206915",
+          "reply_to_id": "2128918714280288416",
+          "text": "@pdexwarrior Hey sorry didnt see your reply.\n\nI assume China bid will come on, plus Iran strikes + war enhancements after Fed hikes causing panic."
         }
       ],
       "threads": {
@@ -1839,7 +1839,6 @@
         "2128937747201269981": true,
         "2128938725975679480": true,
         "2128946968642937325": true,
-        "2128947588288438355": true,
         "2128948836811096345": true,
         "2128949526367203452": false,
         "2128950284856836141": true,
@@ -1855,7 +1854,8 @@
         "2128969501668720740": false,
         "2128971238655852656": false,
         "2128974384190673400": false,
-        "2128975930169446767": false
+        "2128975930169446767": false,
+        "2128977024807206915": true
       },
       "user_id": "1841011241877168128"
     },
@@ -3447,7 +3447,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2128954336080261538",
+      "last_id": "2128977011615977756",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3483,12 +3483,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-02T06:18:49.000Z",
-          "id": "2128010980781412579",
-          "reply_to_id": "2128010978625196200",
-          "text": "If you can make one heap of all your winnings\n\n   And risk it on one turn of pitch-and-toss,\n\nAnd lose, and start again at your beginnings\n\n   And never breathe a word about your loss"
-        },
         {
           "created_at": "2026-12-02T06:18:49.000Z",
           "id": "2128010982634963058",
@@ -3626,6 +3620,11 @@
           ],
           "quoted_text": "posted on Godel Terminal 5 min ago:\n\n**OPENAI DISCLOSES P=BQP TO INTELLIGENCE COMMUNITY, SOURCES\n\n**OPENAI ALGORITHM FOR P=BQP IS PRESENTLY GALACTIC, BUT NOT EXPECTED TO STAY, SOURCES\n\n**MOST CRYPTOGRAPHY WILL BE AFFECTED, CURRENT SYSTEMS WILL NOT \u201cWEATHER THE STORM\u201d, SOURCES",
           "text": "https://t.co/iaZ4U1mEjL https://t.co/9UzG2XZ1SE"
+        },
+        {
+          "created_at": "2026-12-04T22:17:28.000Z",
+          "id": "2128977011615977756",
+          "text": "the hero bid certainly isn't going to come from institutional investors working at funds who have no incentive to risk their YTD returns and bonuses in a volatile market"
         }
       ],
       "reads": {
@@ -3644,7 +3643,8 @@
         "2128900996382208037": "No call",
         "2128928097189699677": "No call",
         "2128950387088728281": "No call",
-        "2128950836244234254": "No call"
+        "2128950836244234254": "No call",
+        "2128977011615977756": "No call: bearish on crypto market (60%, too unsure)"
       },
       "replies": [
         {
@@ -3742,10 +3742,6 @@
         }
       ],
       "threads": {
-        "2122538055966085520": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2122717154411683940": {
           "alerted": [],
           "self_replies": 0
@@ -4143,12 +4139,15 @@
         "2128950836244234254": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128977011615977756": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
         "2127913011213955411": false,
         "2127913670823055712": false,
-        "2128010980781412579": false,
         "2128010982634963058": false,
         "2128010985340612975": false,
         "2128010988079497588": false,
@@ -4180,7 +4179,8 @@
         "2128950836244234254": true,
         "2128951187512676714": true,
         "2128952207139565901": false,
-        "2128954336080261538": false
+        "2128954336080261538": false,
+        "2128977011615977756": true
       },
       "user_id": "1598545553327067137"
     },
@@ -8525,5 +8525,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T22:14:23+00:00"
+  "updated_at": "2026-12-04T22:18:33+00:00"
 }
