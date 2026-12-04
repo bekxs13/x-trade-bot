@@ -7757,7 +7757,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2128929723317121530",
+      "last_id": "2128984663041679627",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7827,14 +7827,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-01T23:42:45.000Z",
-          "id": "2127911309731615052",
-          "images": [
-            "https://pbs.twimg.com/media/HYfb-FdXYAAvG2W.jpg"
-          ],
-          "text": "RIP to the predatory equity stake and preferred debt king https://t.co/Z80nIxBgtf"
-        },
         {
           "created_at": "2026-12-03T00:45:08.000Z",
           "id": "2128289395287466233",
@@ -7933,10 +7925,14 @@
           "created_at": "2026-12-04T19:09:34.000Z",
           "id": "2128929723317121530",
           "text": "Making moves:\n\nBOT IBIT 70c Jan21'28 \nSLD IBIT 28P Jan15'27\nBOT IBIT Spot"
+        },
+        {
+          "created_at": "2026-12-04T22:47:52.000Z",
+          "id": "2128984663041679627",
+          "text": "Wow"
         }
       ],
       "reads": {
-        "2127911309731615052": "No call",
         "2128289395287466233": "No call",
         "2128289776226713919": "No call",
         "2128384134703685929": "No call",
@@ -7955,7 +7951,8 @@
         "2128921504825888837": "TRADE LONG BTC",
         "2128924312937894304": "No call",
         "2128929147405951121": "VIEW bullish on crypto market",
-        "2128929723317121530": "TRADE LONG IBIT"
+        "2128929723317121530": "TRADE LONG IBIT",
+        "2128984663041679627": "No call"
       },
       "replies": [
         {
@@ -8056,10 +8053,6 @@
         }
       ],
       "threads": {
-        "2122406539021439441": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2122408040838414705": {
           "alerted": [],
           "self_replies": 0
@@ -8469,6 +8462,10 @@
             "trade:IBIT:long"
           ],
           "self_replies": 0
+        },
+        "2128984663041679627": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8482,7 +8479,6 @@
         "2125703309961187374": false,
         "2126357478820761654": true,
         "2126371757355647454": true,
-        "2127911309731615052": true,
         "2127914795727045101": true,
         "2128193607450435621": false,
         "2128289395287466233": false,
@@ -8506,7 +8502,8 @@
         "2128921504825888837": true,
         "2128924312937894304": true,
         "2128929147405951121": true,
-        "2128929723317121530": true
+        "2128929723317121530": true,
+        "2128984663041679627": false
       },
       "user_id": "809191427645181952"
     }
@@ -8529,5 +8526,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T22:44:22+00:00"
+  "updated_at": "2026-12-04T22:48:24+00:00"
 }
