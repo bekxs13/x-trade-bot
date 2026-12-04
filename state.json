@@ -32,12 +32,12 @@
         },
         "stocks/macro": {
           "market": "stocks",
-          "post_id": "2123568924906463609",
-          "reason": "Repeated \"#enjoythebearmarket\", \"Send the market low enough...\" and the puts brag show a bearish read on US equities, despite his older QQQ calls on record.",
+          "post_id": "2128704064120934890",
+          "reason": "\"Go ahead and mark the Nasdaq down 20% as well\" is a bearish call on the broad stock market, matching his recorded bearish stocks/macro view.",
           "scope": "stocks/macro",
           "since": "2026-11-20",
           "stance": "bearish",
-          "updated_at": "2026-11-20T00:07:40.000Z"
+          "updated_at": "2026-12-04T04:12:52.000Z"
         }
       },
       "closed": [
@@ -148,7 +148,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2128697836246335581",
+      "last_id": "2128704064120934890",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -247,17 +247,26 @@
           "since": "2026-10-23T16:42:43.000Z",
           "structure": "spot",
           "url": "https://x.com/based16z/status/2113672477641433445"
+        },
+        "STOCKS (LIKELY QQQ/SPX PUTS)": {
+          "asset": "stocks (likely QQQ/SPX puts)",
+          "chain": "",
+          "confidence": 0.75,
+          "contract_address": "",
+          "direction": "short",
+          "entry": "",
+          "horizon": "1-2 days (close tmw if nothing)",
+          "last_seen": "2026-12-04T04:12:52.000Z",
+          "market": "stocks",
+          "open_price": null,
+          "post_id": "2128704064120934890",
+          "reason": "Screenshot says \"Stocks seem free as fuck if longer puts... Cheap vix, close tmw if nothing\", so he's in stock puts, and the post adds \"mark the Nasdaq down 20%\". The exact underlying isn't named; Nasdaq/QQQ is likely.",
+          "since": "2026-12-04T04:12:52.000Z",
+          "structure": "long puts",
+          "url": "https://x.com/based16z/status/2128704064120934890"
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T05:14:13.000Z",
-          "id": "2128357112304857469",
-          "images": [
-            "https://pbs.twimg.com/media/HYlxgbvbEAAiOEH.jpg"
-          ],
-          "text": "https://t.co/MLWMKzLjTH"
-        },
         {
           "created_at": "2026-12-03T05:33:21.000Z",
           "id": "2128361929106497970",
@@ -374,10 +383,17 @@
           "id": "2128696149917979039",
           "quoted_text": "*METAPLANET DISCONTINUES PUBLIC WALLET ADDRESS DISCLOSURE\n\n*METAPLANET MAKES PARTIAL REVISION OF CAPITAL ALLOCATION POLICY\n\n*METAPLANET: MAY SELL A PORTION OF ITS $2.3BN BITCOIN HOLDINGS",
           "text": "What's the dominant strategy for the T co.s trading below nav (sell first) https://t.co/mn3aZDaZju"
+        },
+        {
+          "created_at": "2026-12-04T04:12:52.000Z",
+          "id": "2128704064120934890",
+          "images": [
+            "https://pbs.twimg.com/media/HYqtEG2agAAFkIv.jpg"
+          ],
+          "text": "Go ahead and mark the Nasdaq down 20% as well https://t.co/7YR6etM3Fr"
         }
       ],
       "reads": {
-        "2128357112304857469": "No call",
         "2128361929106497970": "No call",
         "2128362288646422823": "No call",
         "2128362959487529289": "No call",
@@ -395,7 +411,8 @@
         "2128553603401240693": "No call",
         "2128579306817482845": "No call",
         "2128587162933408236": "No call: maybe trim BTC (65%, too unsure)",
-        "2128696149917979039": "No call: bearish on btc (same view as before)"
+        "2128696149917979039": "No call: bearish on btc (same view as before)",
+        "2128704064120934890": "TRADE SHORT stocks (likely QQQ/SPX puts)"
       },
       "replies": [
         {
@@ -490,10 +507,6 @@
         }
       ],
       "threads": {
-        "2124239896202321990": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124242182525845613": {
           "alerted": [],
           "self_replies": 0
@@ -893,6 +906,12 @@
         "2128696149917979039": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128704064120934890": {
+          "alerted": [
+            "trade:STOCKS (LIKELY QQQ/SPX PUTS):short"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -902,7 +921,6 @@
         "2127915209260150896": true,
         "2128063996498751812": true,
         "2128293730453242342": false,
-        "2128357112304857469": false,
         "2128361929106497970": true,
         "2128362288646422823": false,
         "2128362959487529289": false,
@@ -930,7 +948,8 @@
         "2128684283955200343": false,
         "2128687862522741215": false,
         "2128696149917979039": true,
-        "2128697836246335581": true
+        "2128697836246335581": true,
+        "2128704064120934890": true
       },
       "user_id": "1446541960181858315"
     },
@@ -1052,7 +1071,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128703843471077750",
+      "last_id": "2128704441398476968",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1250,27 +1269,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-04T01:27:41.000Z",
-          "id": "2128662491051999481",
-          "reply_to_id": "2128662304610734319",
-          "text": "@jynxsp0ck \ud83d\ude33"
-        },
-        {
-          "created_at": "2026-12-04T01:27:55.000Z",
-          "id": "2128662549520691542",
-          "reply_to_id": "2128659821679243267",
-          "text": "@jynxsp0ck wat mean"
-        },
-        {
-          "created_at": "2026-12-04T01:34:00.000Z",
-          "id": "2128664081389560098",
-          "images": [
-            "https://pbs.twimg.com/tweet_video_thumb/HYqIssKaMAApqcN.jpg"
-          ],
-          "reply_to_id": "2128663894298395029",
-          "text": "@jynxsp0ck https://t.co/OqxYKX2RTt"
-        },
-        {
           "created_at": "2026-12-04T01:36:37.000Z",
           "id": "2128664741514186981",
           "reply_to_id": "2128664606377746814",
@@ -1344,6 +1342,24 @@
           "id": "2128703843471077750",
           "reply_to_id": "2128703750873452809",
           "text": "@KumaCapxbt i -"
+        },
+        {
+          "created_at": "2026-12-04T04:13:22.000Z",
+          "id": "2128704185969578485",
+          "reply_to_id": "2128704100606877844",
+          "text": "@0xParabolic_ .. now HOLD ON"
+        },
+        {
+          "created_at": "2026-12-04T04:13:58.000Z",
+          "id": "2128704341121044710",
+          "reply_to_id": "2128704064120934890",
+          "text": "@based16z ok Cem Karsan go off"
+        },
+        {
+          "created_at": "2026-12-04T04:14:22.000Z",
+          "id": "2128704441398476968",
+          "reply_to_id": "2128704351149699192",
+          "text": "@Denniska_1 \ud83d\udc1f\ud83d\udc9f"
         }
       ],
       "threads": {
@@ -1784,9 +1800,6 @@
         "2128639277324193834": true,
         "2128658324401045929": true,
         "2128658735941963988": true,
-        "2128662491051999481": false,
-        "2128662549520691542": false,
-        "2128664081389560098": false,
         "2128664741514186981": false,
         "2128665003687550980": true,
         "2128665374019424384": false,
@@ -1800,7 +1813,10 @@
         "2128703374258499638": false,
         "2128703406999236718": false,
         "2128703777457008756": true,
-        "2128703843471077750": false
+        "2128703843471077750": false,
+        "2128704185969578485": false,
+        "2128704341121044710": false,
+        "2128704441398476968": false
       },
       "user_id": "1841011241877168128"
     },
@@ -2078,7 +2094,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2128685525011722414",
+      "last_id": "2128703853822693463",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2275,11 +2291,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-11-24T10:59:11.000Z",
-          "id": "2125182437063790806",
-          "text": "pump wallet is hacked, trying to figure out how, believe its unauthorized access to my bullpen profile somehow which had the sol priv key imported"
-        },
-        {
           "created_at": "2026-11-25T03:53:01.000Z",
           "id": "2125437574965539054",
           "text": "been on the phone w/ legal, devs & coordinating with law enforcement all day\n\nattempted to get funds frozen while still in usdc but needed court order to do so\n\ni cannot confidently say funds on @BullpenFi are safe, so until i can confidently say so would withdraw your funds there\n\nthe 49% of the $ANSEM supply held in a multisig with @BitGo is safe and unmoved, only my solana wallet that i imported from pump to bullpen & the solana wallet that was already on bullpen was compromised\n\ni was asleep when this happened & woke up to mad ppl calling me & the police outside my door as someone called a wellness check on me thinking i was getting robbed when i didnt respond immediately\n\ni have the most hardware security precautions on all of my accounts & the prod bullpen 2fa login was bypassed because of a lack of security issue with old legacy accounts that have a staging version, which is same issue all of the 19 accounts that were also compromised had"
@@ -2401,10 +2412,14 @@
           "created_at": "2026-12-04T02:27:48.000Z",
           "id": "2128677619688480956",
           "text": "https://t.co/nlFyBmUHaE"
+        },
+        {
+          "created_at": "2026-12-04T04:12:02.000Z",
+          "id": "2128703853822693463",
+          "text": "https://t.co/xflmLOy2Zz"
         }
       ],
       "reads": {
-        "2125182437063790806": "No call",
         "2125437574965539054": "No call",
         "2125443821437882440": "No call",
         "2126126899516854617": "No call",
@@ -2423,7 +2438,8 @@
         "2128642941618999784": "No call",
         "2128649592681935330": "No call",
         "2128677163897401844": "No call",
-        "2128677619688480956": "No call"
+        "2128677619688480956": "No call",
+        "2128703853822693463": "No call"
       },
       "replies": [
         {
@@ -2521,10 +2537,6 @@
         }
       ],
       "threads": {
-        "2123539385690046902": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123561744119517315": {
           "alerted": [],
           "self_replies": 0
@@ -2932,10 +2944,13 @@
         "2128677619688480956": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128703853822693463": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2125182437063790806": true,
         "2125437574965539054": true,
         "2125443821437882440": false,
         "2126126899516854617": false,
@@ -2969,7 +2984,8 @@
         "2128677163897401844": false,
         "2128677619688480956": false,
         "2128679476108136801": false,
-        "2128685525011722414": false
+        "2128685525011722414": false,
+        "2128703853822693463": false
       },
       "user_id": "973261472"
     },
@@ -8425,5 +8441,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-04T04:12:17+00:00"
+  "updated_at": "2026-12-04T04:14:34+00:00"
 }
