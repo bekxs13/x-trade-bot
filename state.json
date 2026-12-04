@@ -2080,7 +2080,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2128657094354309312",
+      "last_id": "2128664447669465227",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2430,12 +2430,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-11-24T11:21:29.000Z",
-          "id": "2125188048296296585",
-          "reply_to_id": "2125187649052852448",
-          "text": "@Moasthigh i dont think they have access to any of the evm wallets, only the solana one, which is why i said i think its the bullpen profile thats the only place the sol priv key was imported"
-        },
-        {
           "created_at": "2026-11-24T13:41:46.000Z",
           "id": "2125223352776208422",
           "reply_to_id": "2125163096754847775",
@@ -2521,6 +2515,12 @@
           "id": "2128657094354309312",
           "reply_to_id": "2128598888516825574",
           "text": "@knlae_ we fucking suck dude"
+        },
+        {
+          "created_at": "2026-12-04T01:35:27.000Z",
+          "id": "2128664447669465227",
+          "reply_to_id": "2128642880931504306",
+          "text": "@cozypront @LBank_Exchange yo @LBank_Exchange"
         }
       ],
       "threads": {
@@ -2941,7 +2941,6 @@
         "2125045055803290032": true,
         "2125081599280582807": false,
         "2125182437063790806": true,
-        "2125188048296296585": false,
         "2125223352776208422": true,
         "2125224433141059663": false,
         "2125437574965539054": true,
@@ -2972,7 +2971,8 @@
         "2128643451088748656": false,
         "2128646671836041600": true,
         "2128649592681935330": false,
-        "2128657094354309312": false
+        "2128657094354309312": false,
+        "2128664447669465227": false
       },
       "user_id": "973261472"
     },
@@ -8427,5 +8427,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-04T01:34:19+00:00"
+  "updated_at": "2026-12-04T01:36:23+00:00"
 }
