@@ -5867,7 +5867,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2128950752202940591",
+      "last_id": "2128959067767140758",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5903,12 +5903,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T13:10:22.000Z",
-          "id": "2128476940617089453",
-          "quoted_text": "SPOT GOLD EXTENDS GAINS, UP NEARLY 3% AT $3,766.36/OZ",
-          "text": "bitcoin humiliation ritual https://t.co/auLbqwFN9V"
-        },
         {
           "created_at": "2026-12-03T13:19:09.000Z",
           "id": "2128479149559832968",
@@ -6023,10 +6017,14 @@
           "id": "2128949156287037722",
           "reply_to_id": "2128948300791648519",
           "text": "@BigTrout300 what do we do"
+        },
+        {
+          "created_at": "2026-12-04T21:06:10.000Z",
+          "id": "2128959067767140758",
+          "text": "is every bitcoin sell being shoved into zec what is even happening"
         }
       ],
       "reads": {
-        "2128476940617089453": "No call",
         "2128479149559832968": "No call",
         "2128480121677926729": "No call",
         "2128484112486793372": "No call",
@@ -6044,7 +6042,8 @@
         "2128847495048360355": "No call",
         "2128867557285466329": "No call",
         "2128948300791648519": "No call",
-        "2128949156287037722": "Read together with the post it replies to"
+        "2128949156287037722": "Read together with the post it replies to",
+        "2128959067767140758": "No call"
       },
       "replies": [
         {
@@ -6139,10 +6138,6 @@
         }
       ],
       "threads": {
-        "2121236584808718590": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2121266693385384306": {
           "alerted": [],
           "self_replies": 0
@@ -6540,10 +6535,13 @@
         "2128948300791648519": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2128959067767140758": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128476940617089453": true,
         "2128479149559832968": true,
         "2128480121677926729": false,
         "2128484112486793372": true,
@@ -6577,7 +6575,8 @@
         "2128948300791648519": false,
         "2128949156287037722": false,
         "2128950234877514039": true,
-        "2128950752202940591": false
+        "2128950752202940591": false,
+        "2128959067767140758": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8534,5 +8533,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T21:02:21+00:00"
+  "updated_at": "2026-12-04T21:08:24+00:00"
 }
