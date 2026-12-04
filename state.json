@@ -1079,7 +1079,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128716268635320456",
+      "last_id": "2128717141788827973",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1117,16 +1117,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T08:23:18.000Z",
-          "id": "2128404698139185334",
-          "text": "The one time I\u2019ll never talk about any \u201cSus\u201d stuff if the exchanges do a fuck you pump just to shut these stupid asses up one last time before the final reason to go down for liquidity tightening. (As the 4 year cycle does.) \n\nI am so sick of people fudding crypto."
-        },
-        {
-          "created_at": "2026-12-03T08:43:44.000Z",
-          "id": "2128409838439006478",
-          "text": ".DAT wallets waking up to migrate &amp; not sell is conviction, taking precaution.\n\nSome of you need to read a whitepaper."
-        },
         {
           "created_at": "2026-12-03T09:37:02.000Z",
           "id": "2128423253014389168",
@@ -1251,11 +1241,20 @@
             "https://pbs.twimg.com/media/HYqr_sNboAAGkbv.png"
           ],
           "text": "You know; I just think if I was a woman posting a photo of my winking asshole, I'd probably achieved this by now https://t.co/Ely0OCdv95"
+        },
+        {
+          "created_at": "2026-12-04T05:04:50.000Z",
+          "id": "2128717140119453960",
+          "text": "Who got that one screenshot of BigTrout saying \"Satoshi comes online soon\""
+        },
+        {
+          "created_at": "2026-12-04T05:04:50.000Z",
+          "id": "2128717141788827973",
+          "reply_to_id": "2128717140119453960",
+          "text": "@0xbigmikey"
         }
       ],
       "reads": {
-        "2128404698139185334": "No call: bullish on btc (same view as before)",
-        "2128409838439006478": "No call",
         "2128423253014389168": "No call",
         "2128424086917534159": "No call",
         "2128426613071286549": "VIEW bearish on crypto market",
@@ -1273,7 +1272,9 @@
         "2128658324401045929": "No call",
         "2128658735941963988": "VIEW bearish on SPX",
         "2128676246590799995": "No call",
-        "2128703048063369507": "No call"
+        "2128703048063369507": "No call",
+        "2128717140119453960": "No call",
+        "2128717141788827973": "Read together with the post it replies to"
       },
       "replies": [
         {
@@ -1371,10 +1372,6 @@
         }
       ],
       "threads": {
-        "2126027607724659086": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2126033835385405748": {
           "alerted": [],
           "self_replies": 0
@@ -1787,11 +1784,13 @@
         "2128703048063369507": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128717140119453960": {
+          "alerted": [],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2128404698139185334": true,
-        "2128409838439006478": true,
         "2128423253014389168": true,
         "2128424086917534159": true,
         "2128426613071286549": true,
@@ -1824,7 +1823,9 @@
         "2128705915587264832": false,
         "2128707078835642463": false,
         "2128716177358901677": false,
-        "2128716268635320456": false
+        "2128716268635320456": false,
+        "2128717140119453960": false,
+        "2128717141788827973": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8454,5 +8455,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-04T05:02:23+00:00"
+  "updated_at": "2026-12-04T05:06:20+00:00"
 }
