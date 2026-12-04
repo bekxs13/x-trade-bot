@@ -2125,7 +2125,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2128889579478659312",
+      "last_id": "2128889697187594674",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2322,15 +2322,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-03T21:04:49.000Z",
-          "id": "2128596341496647741",
-          "images": [
-            "https://pbs.twimg.com/media/HYpKo6CWYAAbNLn.png"
-          ],
-          "quoted_text": "bitcoin:native \n\n- need mid 50ks to hold, bearish bias until 82.5k+ reclaimed, expecting chop until end of year and decisive move in H1 of 2027\n- if i had to guess on squiggly id say 56k->70k->56k next few months with muted volatility\n- HTF closes sub 56k & think we retest low-mid 40ks",
-          "text": "believe nsa + the ginyu force of cryptography experts' quantum warnings accelerated the downside here\n\nlikely low-mid 40ks for bottom if we close weekly &lt; 56k\n\n$ZEC +20% while $BTC -10% is one of clearest cross-asset signals ive seen in awhile, zecbtc to .1 over next ~12 months https://t.co/8DXf5sRbQh https://t.co/maFYzdjJjV"
-        },
-        {
           "created_at": "2026-12-03T21:18:09.000Z",
           "id": "2128599694087733251",
           "images": [
@@ -2454,10 +2445,18 @@
           "created_at": "2026-12-04T16:22:59.000Z",
           "id": "2128887802867622162",
           "text": "how many of you were around for the bitcoin cash hard fork"
+        },
+        {
+          "created_at": "2026-12-04T16:30:31.000Z",
+          "id": "2128889697187594674",
+          "images": [
+            "https://pbs.twimg.com/media/HYtV5WYXYAAnwLY.jpg"
+          ],
+          "reply_to_id": "2128889393700016145",
+          "text": "@cryptoklotz https://t.co/DT8KHaLLoY"
         }
       ],
       "reads": {
-        "2128596341496647741": "No call: bearish on btc (same view as before)",
         "2128599694087733251": "No call",
         "2128599732549308780": "No call",
         "2128603626633388181": "No call",
@@ -2994,7 +2993,6 @@
         }
       },
       "trading": {
-        "2128596341496647741": true,
         "2128599694087733251": true,
         "2128599732549308780": false,
         "2128603626633388181": false,
@@ -3028,7 +3026,8 @@
         "2128884626928152780": true,
         "2128887802867622162": true,
         "2128889393700016145": true,
-        "2128889579478659312": true
+        "2128889579478659312": true,
+        "2128889697187594674": false
       },
       "user_id": "973261472"
     },
@@ -5830,7 +5829,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2128885258095305120",
+      "last_id": "2128889885788717555",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6013,21 +6012,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-03T17:14:58.000Z",
-          "id": "2128538495719477345",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2128538439440068608/img/8ryEEJj2CWoYTysy.jpg"
-          ],
-          "reply_to_id": "2128537594619126041",
-          "text": "@stogolp @100xGumby https://t.co/tyUhwp2gv5"
-        },
-        {
-          "created_at": "2026-12-03T17:27:41.000Z",
-          "id": "2128541697558602173",
-          "reply_to_id": "2128518327647785205",
-          "text": "@mike_rosinsky my goat"
-        },
-        {
           "created_at": "2026-12-03T22:03:07.000Z",
           "id": "2128611012098277675",
           "reply_to_id": "2128610827775389908",
@@ -6104,6 +6088,18 @@
           "id": "2128885258095305120",
           "reply_to_id": "2128661003118498098",
           "text": "@judethad @rektmando yo mando"
+        },
+        {
+          "created_at": "2026-12-04T16:31:05.000Z",
+          "id": "2128889839890141575",
+          "reply_to_id": "2128888841759281591",
+          "text": "@mert how do you trim the beard my shit messy rn"
+        },
+        {
+          "created_at": "2026-12-04T16:31:16.000Z",
+          "id": "2128889885788717555",
+          "reply_to_id": "2128871970158923934",
+          "text": "@taobanker f"
         }
       ],
       "threads": {
@@ -6523,8 +6519,6 @@
         "2128513816610967611": false,
         "2128521612387631477": false,
         "2128532640852746700": true,
-        "2128538495719477345": false,
-        "2128541697558602173": false,
         "2128566646067613909": true,
         "2128599132181082547": false,
         "2128602512106152167": true,
@@ -6545,7 +6539,9 @@
         "2128859073093292088": false,
         "2128867557285466329": true,
         "2128873556473786715": false,
-        "2128885258095305120": false
+        "2128885258095305120": false,
+        "2128889839890141575": false,
+        "2128889885788717555": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8484,5 +8480,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T16:30:25+00:00"
+  "updated_at": "2026-12-04T16:32:23+00:00"
 }
