@@ -157,7 +157,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2128913304454344817",
+      "last_id": "2128926870305665172",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -294,12 +294,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-03T06:34:14.000Z",
-          "id": "2128377250836029725",
-          "reply_to_id": "2128374789500998004",
-          "text": "If that was the low I\u2019ll be annoyed but I think ETFs will come thru"
-        },
-        {
           "created_at": "2026-12-03T09:32:23.000Z",
           "id": "2128422084342895062",
           "text": "It\u2019s a big club and you ain\u2019t in it"
@@ -412,10 +406,17 @@
           "created_at": "2026-12-04T18:04:19.000Z",
           "id": "2128913304454344817",
           "text": "gogogogogogo"
+        },
+        {
+          "created_at": "2026-12-04T18:58:14.000Z",
+          "id": "2128926870305665172",
+          "images": [
+            "https://pbs.twimg.com/media/HYt3tHZaIAAz6tc.jpg"
+          ],
+          "text": "They net added lmao licks 46-40 prob good spot.  Debating bailing Monday ibit at close or not keeping next Friday strikes https://t.co/ikuO3PuQBS"
         }
       ],
       "reads": {
-        "2128377250836029725": "No call",
         "2128422084342895062": "No call",
         "2128436141078769797": "No call",
         "2128542885436117432": "No call",
@@ -433,7 +434,8 @@
         "2128782161792954495": "No call",
         "2128868875437834675": "TRADE SHORT SPX",
         "2128897038826017256": "No call",
-        "2128913304454344817": "No call"
+        "2128913304454344817": "No call",
+        "2128926870305665172": "No call: bearish on btc (65%, too unsure)"
       },
       "replies": [
         {
@@ -528,10 +530,6 @@
         }
       ],
       "threads": {
-        "2124568636593737896": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124587570374004997": {
           "alerted": [],
           "self_replies": 0
@@ -936,13 +934,16 @@
         "2128913304454344817": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128926870305665172": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
         "2128063996498751812": true,
         "2128293730453242342": false,
         "2128364113969782990": true,
-        "2128377250836029725": true,
         "2128410550531240063": true,
         "2128422084342895062": false,
         "2128427480595992786": true,
@@ -973,7 +974,8 @@
         "2128868875437834675": true,
         "2128892191225622542": true,
         "2128897038826017256": true,
-        "2128913304454344817": true
+        "2128913304454344817": true,
+        "2128926870305665172": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8480,5 +8482,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T18:48:37+00:00"
+  "updated_at": "2026-12-04T19:00:51+00:00"
 }
