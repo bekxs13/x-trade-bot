@@ -2106,7 +2106,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2128814871294972001",
+      "last_id": "2128844450860568577",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2303,14 +2303,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-03T20:11:34.000Z",
-          "id": "2128582937620906355",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2128582741092425728/img/8UEszYSkDPdMNXGC.jpg"
-          ],
-          "text": "https://t.co/QR9G1PbiEm"
-        },
-        {
           "created_at": "2026-12-03T20:14:20.000Z",
           "id": "2128583633594102023",
           "text": "art basel is like the super bowl for the unemployed"
@@ -2437,10 +2429,17 @@
             "https://pbs.twimg.com/amplify_video_thumb/2128814605707476992/img/5vzcdvJJNmDd_tJy.jpg"
           ],
           "text": "a combination of macro headwinds and technical weakness is what made me bearish on crypto\n\nequities were showing signs of a failed breakout, inflation was becoming a bigger concern, tensions with Iran were escalating and momentum in the AI trade was fading\n\nwith BTC, ETH and SOL trading near range highs, my expectation was that a move back inside the range would lead to a retest of the lows\n\ni didn't think the market was positioned for that scenario"
+        },
+        {
+          "created_at": "2026-12-04T13:30:43.000Z",
+          "id": "2128844450860568577",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2128844334720233472/img/01yb9f2LCiBa-3is.jpg"
+          ],
+          "text": "the biggest lessons from the hack were taking wallet security more seriously and not spreading myself too thin\n\neverything should have been secured in a multisig from the beginning, trying to do too many things at once led to overlooking something that should've been a priority https://t.co/NLSp7uhxM2"
         }
       ],
       "reads": {
-        "2128582937620906355": "No call",
         "2128583633594102023": "No call",
         "2128590685020606589": "No call",
         "2128596341496647741": "No call: bearish on btc (same view as before)",
@@ -2459,7 +2458,8 @@
         "2128703853822693463": "No call",
         "2128711124388651139": "VIEW bearish on crypto market",
         "2128793780195340732": "VIEW bullish on ANSEM",
-        "2128814871294972001": "No call: bearish on crypto market (same view as before)"
+        "2128814871294972001": "No call: bearish on crypto market (same view as before)",
+        "2128844450860568577": "No call"
       },
       "replies": [
         {
@@ -2557,10 +2557,6 @@
         }
       ],
       "threads": {
-        "2123804002345484760": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123804411705139593": {
           "alerted": [],
           "self_replies": 0
@@ -2972,10 +2968,13 @@
         "2128814871294972001": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128844450860568577": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128582937620906355": false,
         "2128583633594102023": false,
         "2128590129803526594": false,
         "2128590685020606589": false,
@@ -3009,7 +3008,8 @@
         "2128703853822693463": false,
         "2128711124388651139": true,
         "2128793780195340732": true,
-        "2128814871294972001": true
+        "2128814871294972001": true,
+        "2128844450860568577": false
       },
       "user_id": "973261472"
     },
@@ -8468,5 +8468,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T13:16:17+00:00"
+  "updated_at": "2026-12-04T13:32:24+00:00"
 }
