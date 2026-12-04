@@ -3375,7 +3375,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2128663070864236611",
+      "last_id": "2128666108789973497",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3411,12 +3411,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-01T21:52:41.000Z",
-          "id": "2127883609961005211",
-          "reply_to_id": "2127883380767502477",
-          "text": "@Jadam2122 @TheSpeculator0 \"If a shape is NOT a rectangle it's definitely not a square\" is not a statement that is proven wrong by providing an example of a rectangle that is not a square"
-        },
         {
           "created_at": "2026-12-01T23:26:18.000Z",
           "id": "2127907169911844901",
@@ -3542,6 +3536,11 @@
           "created_at": "2026-12-04T00:28:31.000Z",
           "id": "2128647600748544178",
           "text": "setting my hinge to miami, a lot of couples from there seemed to have broken up last night"
+        },
+        {
+          "created_at": "2026-12-04T01:42:03.000Z",
+          "id": "2128666108789973497",
+          "text": "I can suggestion an equation that has the potential to impact the future:\nP = BQP + AI"
         }
       ],
       "reads": {
@@ -3556,7 +3555,8 @@
         "2128474441000579192": "No call",
         "2128474812003869083": "No call",
         "2128491522127778101": "No call: bearish on crypto market (60%, too unsure)",
-        "2128647600748544178": "No call"
+        "2128647600748544178": "No call",
+        "2128666108789973497": "No call"
       },
       "replies": [
         {
@@ -3651,10 +3651,6 @@
         }
       ],
       "threads": {
-        "2121665724699885572": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2121822838982353176": {
           "alerted": [],
           "self_replies": 0
@@ -4052,6 +4048,10 @@
         "2128647600748544178": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128666108789973497": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -4061,7 +4061,6 @@
         "2127881535223443568": false,
         "2127881996844069366": false,
         "2127883380767502477": false,
-        "2127883609961005211": false,
         "2127897900969844984": false,
         "2127907169911844901": false,
         "2127913011213955411": false,
@@ -4089,7 +4088,8 @@
         "2128491522127778101": true,
         "2128647600748544178": false,
         "2128648819441049835": true,
-        "2128663070864236611": false
+        "2128663070864236611": false,
+        "2128666108789973497": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8424,5 +8424,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-04T01:40:32+00:00"
+  "updated_at": "2026-12-04T01:42:25+00:00"
 }
