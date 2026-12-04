@@ -157,7 +157,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2128975671838072888",
+      "last_id": "2128985059399250382",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -294,11 +294,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-03T17:38:40.000Z",
-          "id": "2128544460774707261",
-          "text": "Senator Kennedy: We have an attractive Chinese businesswoman, 20 years your junior, who\u2019s buying billions of dollars\u2019 worth of NVIDIA chips and technology. NVIDIA is making a 75% profit margin on those chips. She\u2019s using that technology to run a data center, or data centers, whose main customers were Chinese companies listed as military companies by the Department of Defense.\n\nAnd on top of that, she wants to have sex with you. That didn\u2019t raise any red flags?\n\nHuang: No red flags."
-        },
-        {
           "created_at": "2026-12-03T17:55:20.000Z",
           "id": "2128548653396816308",
           "text": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Based16z"
@@ -412,10 +407,15 @@
           "created_at": "2026-12-04T22:12:09.000Z",
           "id": "2128975671838072888",
           "text": "Hilarious that a plurality of conversation about AI rn is about cryptocurrency"
+        },
+        {
+          "created_at": "2026-12-04T22:49:27.000Z",
+          "id": "2128985059399250382",
+          "reply_to_id": "2128951624689389652",
+          "text": "Ok def missed some value oh well"
         }
       ],
       "reads": {
-        "2128544460774707261": "No call",
         "2128548653396816308": "No call",
         "2128550049290551665": "TRADE SHORT BTC",
         "2128553603401240693": "No call",
@@ -941,7 +941,6 @@
         }
       },
       "trading": {
-        "2128544460774707261": false,
         "2128548653396816308": false,
         "2128550049290551665": true,
         "2128553603401240693": false,
@@ -975,7 +974,8 @@
         "2128951624689389652": true,
         "2128954675726848258": true,
         "2128957775380385913": true,
-        "2128975671838072888": false
+        "2128975671838072888": false,
+        "2128985059399250382": true
       },
       "user_id": "1446541960181858315"
     },
@@ -3428,6 +3428,15 @@
     "deepdishenjoyer": {
       "backfilled": true,
       "biases": {
+        "btc": {
+          "market": "crypto",
+          "post_id": "2128984917954445488",
+          "reason": "\"LOL btc\" with an ominous dark clip, alongside same-day posts like \"it's fine if bitcoin goes to zero\", \"no hero bid\" from institutions, and telling crypto people to go work at McDonald's, reads as clearly bearish on BTC.",
+          "scope": "btc",
+          "since": "2026-12-04",
+          "stance": "bearish",
+          "updated_at": "2026-12-04T22:48:53.000Z"
+        },
         "crypto market": {
           "market": "crypto",
           "post_id": "2128978615408972264",
@@ -3449,7 +3458,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2128980190256873750",
+      "last_id": "2128984917954445488",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3485,12 +3494,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-02T06:18:50.000Z",
-          "id": "2128010985340612975",
-          "reply_to_id": "2128010982634963058",
-          "text": "If you can talk with crowds and keep your virtue,\n\n   Or walk with kings\u2014nor lose the common touch\n\nIf neither foes nor loving friends can hurt you\n\n   If all men count with you, but none too much"
-        },
         {
           "created_at": "2026-12-02T06:18:50.000Z",
           "id": "2128010988079497588",
@@ -3626,6 +3629,14 @@
           "created_at": "2026-12-04T22:23:51.000Z",
           "id": "2128978615408972264",
           "text": "would you rather have a brand new 2026 Mercedes-Benz GLA 250 4MATIC or would you rather have a prime number that some starving asian guy enslaved by kim jong un will steal from you in 7 months"
+        },
+        {
+          "created_at": "2026-12-04T22:48:53.000Z",
+          "id": "2128984917954445488",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2128984816343207937/img/C46-3Lx3uvF5V-js.jpg"
+          ],
+          "text": "LOL btc https://t.co/ffrjkMwB7S"
         }
       ],
       "reads": {
@@ -3646,7 +3657,8 @@
         "2128950387088728281": "No call",
         "2128950836244234254": "No call",
         "2128977011615977756": "No call: bearish on crypto market (60%, too unsure)",
-        "2128978615408972264": "VIEW bearish on crypto market"
+        "2128978615408972264": "VIEW bearish on crypto market",
+        "2128984917954445488": "VIEW bearish on btc"
       },
       "replies": [
         {
@@ -3744,10 +3756,6 @@
         }
       ],
       "threads": {
-        "2122732469585657932": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2122800189513650623": {
           "alerted": [],
           "self_replies": 0
@@ -4147,10 +4155,15 @@
             "bias:crypto market:bearish"
           ],
           "self_replies": 0
+        },
+        "2128984917954445488": {
+          "alerted": [
+            "bias:btc:bearish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128010985340612975": false,
         "2128010988079497588": false,
         "2128144022711722227": false,
         "2128289841632923720": false,
@@ -4184,7 +4197,8 @@
         "2128978615408972264": false,
         "2128979275948671088": false,
         "2128979601850519876": false,
-        "2128980190256873750": false
+        "2128980190256873750": false,
+        "2128984917954445488": true
       },
       "user_id": "1598545553327067137"
     },
@@ -8526,5 +8540,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T22:48:24+00:00"
+  "updated_at": "2026-12-04T22:50:30+00:00"
 }
