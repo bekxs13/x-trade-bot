@@ -7601,12 +7601,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2122169303495832027",
-          "reason": "Calls the quantum period 'one of the most incredible asset buying opportunities' and says BTC would be $250k+ without the overhang, which matches the recorded bullish btc view.",
+          "post_id": "2128868436130333051",
+          "reason": "'Never felt more optimistic for the future of Bitcoin' matches the recorded bullish BTC view, framed around the post-quantum upgrade push in recent posts.",
           "scope": "btc",
           "since": "2026-11-15",
           "stance": "bullish",
-          "updated_at": "2026-11-16T03:26:04.000Z"
+          "updated_at": "2026-12-04T15:06:02.000Z"
         },
         "crypto market": {
           "market": "crypto",
@@ -7708,7 +7708,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2128865686055465067",
+      "last_id": "2128868436130333051",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7760,11 +7760,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-26T01:36:27.000Z",
-          "id": "2125765595245207593",
-          "text": "Why don\u2019t we lower the funding rate according to real short term interest rates? \n\nWhy is funding pegged to 13% annualized when STIR are 3.75%?\n\nPerps market structure improves considerably in its viability for long timeframe longs."
-        },
         {
           "created_at": "2026-11-26T14:35:15.000Z",
           "id": "2125961588922290309",
@@ -7872,10 +7867,14 @@
           "created_at": "2026-12-03T20:21:39.000Z",
           "id": "2128585478085726553",
           "text": "Comfy sunday spaces will return this sunday December 6th at 7pm EST.\n\nWith my cohost @SoskaKyle and I talking mainly about BTC and game theory around these new disclosures."
+        },
+        {
+          "created_at": "2026-12-04T15:06:02.000Z",
+          "id": "2128868436130333051",
+          "text": "Never felt more optimistic for the future of Bitcoin"
         }
       ],
       "reads": {
-        "2125765595245207593": "No call",
         "2125961588922290309": "No call: bearish on alts (same view as before)",
         "2126012279900811739": "No call",
         "2127176887759937975": "No call",
@@ -7894,7 +7893,8 @@
         "2128577288543551943": "No call",
         "2128580809720267253": "No call",
         "2128581968459665760": "No call",
-        "2128585478085726553": "No call"
+        "2128585478085726553": "No call",
+        "2128868436130333051": "No call: bullish on btc (same view as before)"
       },
       "replies": [
         {
@@ -7995,10 +7995,6 @@
         }
       ],
       "threads": {
-        "2122347916694044881": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2122370233864184016": {
           "alerted": [],
           "self_replies": 1
@@ -8402,6 +8398,10 @@
         "2128585478085726553": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128868436130333051": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8414,7 +8414,6 @@
         "2125602083231670687": true,
         "2125701305192665359": false,
         "2125703309961187374": false,
-        "2125765595245207593": true,
         "2125961588922290309": true,
         "2126012279900811739": true,
         "2126357478820761654": true,
@@ -8439,7 +8438,8 @@
         "2128581968459665760": true,
         "2128585478085726553": true,
         "2128602272712057208": false,
-        "2128865686055465067": true
+        "2128865686055465067": true,
+        "2128868436130333051": true
       },
       "user_id": "809191427645181952"
     }
@@ -8462,5 +8462,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T15:04:25+00:00"
+  "updated_at": "2026-12-04T15:06:23+00:00"
 }
