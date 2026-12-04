@@ -2125,7 +2125,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2128884626928152780",
+      "last_id": "2128887802867622162",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2322,14 +2322,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-03T20:42:21.000Z",
-          "id": "2128590685020606589",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2128590214516051968/img/mpQIRrUBvajstf-j.jpg"
-          ],
-          "text": "about what happened to my Solana wallet last week https://t.co/3jlmD0jdAB"
-        },
-        {
           "created_at": "2026-12-03T21:04:49.000Z",
           "id": "2128596341496647741",
           "images": [
@@ -2457,10 +2449,14 @@
           "id": "2128880164058914874",
           "quoted_text": "HYPE is gonna keep printing highs vs btc, nice https://t.co/c6E6u74DI2 https://t.co/oFCrMgTwQ8",
           "text": "hyperliquid https://t.co/fIyQYEDBYt"
+        },
+        {
+          "created_at": "2026-12-04T16:22:59.000Z",
+          "id": "2128887802867622162",
+          "text": "how many of you were around for the bitcoin cash hard fork"
         }
       ],
       "reads": {
-        "2128590685020606589": "No call",
         "2128596341496647741": "No call: bearish on btc (same view as before)",
         "2128599694087733251": "No call",
         "2128599732549308780": "No call",
@@ -2479,7 +2475,8 @@
         "2128793780195340732": "VIEW bullish on ANSEM",
         "2128814871294972001": "No call: bearish on crypto market (same view as before)",
         "2128844450860568577": "No call",
-        "2128880164058914874": "VIEW bullish on HYPE"
+        "2128880164058914874": "VIEW bullish on HYPE",
+        "2128887802867622162": "No call"
       },
       "replies": [
         {
@@ -2574,10 +2571,6 @@
         }
       ],
       "threads": {
-        "2123814265102499934": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123817121893450113": {
           "alerted": [
             "bias:ai stocks:bullish"
@@ -2991,10 +2984,13 @@
             "bias:hype:bullish"
           ],
           "self_replies": 0
+        },
+        "2128887802867622162": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128590685020606589": false,
         "2128596341496647741": true,
         "2128599694087733251": true,
         "2128599732549308780": false,
@@ -3028,7 +3024,8 @@
         "2128880164058914874": true,
         "2128883638905471022": true,
         "2128883828718526492": false,
-        "2128884626928152780": true
+        "2128884626928152780": true,
+        "2128887802867622162": true
       },
       "user_id": "973261472"
     },
@@ -8484,5 +8481,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T16:24:25+00:00"
+  "updated_at": "2026-12-04T16:26:24+00:00"
 }
