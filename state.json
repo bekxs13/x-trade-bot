@@ -1106,7 +1106,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128992083218428117",
+      "last_id": "2128992692977951016",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1144,11 +1144,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T23:55:26.000Z",
-          "id": "2128639277324193834",
-          "text": "Bitcoin Lows Aren't In. What I Think Is Next, Red Flags Still &amp; Further To Go. A 2nd Rate Hike Should Kick Off A Wipeout. https://t.co/oyPT2Pkyyu"
-        },
         {
           "created_at": "2026-12-04T01:11:07.000Z",
           "id": "2128658324401045929",
@@ -1295,10 +1290,17 @@
           ],
           "reply_to_id": "2128991997721752013",
           "text": "https://t.co/x8MzIiiBlo"
+        },
+        {
+          "created_at": "2026-12-04T23:19:47.000Z",
+          "id": "2128992692977951016",
+          "images": [
+            "https://pbs.twimg.com/media/HYuzfTSaUAAppaa.png"
+          ],
+          "text": "BVIV is at 126... @ColeGotTweets @volmexfinance bitcoin:native https://t.co/KzVlVQOKBP"
         }
       ],
       "reads": {
-        "2128639277324193834": "VIEW bearish on btc",
         "2128658324401045929": "No call",
         "2128658735941963988": "VIEW bearish on SPX",
         "2128676246590799995": "No call",
@@ -1317,15 +1319,10 @@
         "2128951895947665759": "No call: maybe trim SPY (65%, too unsure); bearish on crypto market (same view as before)",
         "2128964414149910831": "No call",
         "2128991997721752013": "No call: bearish on crypto market (same view as before)",
-        "2128992001031033207": "Read together with the post it replies to"
+        "2128992001031033207": "Read together with the post it replies to",
+        "2128992692977951016": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-04T20:41:18.000Z",
-          "id": "2128952809664241909",
-          "reply_to_id": "2128952398203039909",
-          "text": "@nyxquant https://t.co/ReecPfmM0E"
-        },
         {
           "created_at": "2026-12-04T20:54:59.000Z",
           "id": "2128956254576091514",
@@ -1409,13 +1406,15 @@
           "id": "2128992083218428117",
           "reply_to_id": "2128991069752918268",
           "text": "@papexyz @aprilfarin is this funny"
+        },
+        {
+          "created_at": "2026-12-04T23:18:19.000Z",
+          "id": "2128992324495790197",
+          "reply_to_id": "2128991806100480450",
+          "text": "@notthreadguy hi"
         }
       ],
       "threads": {
-        "2126433767590138255": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2126476000590700677": {
           "alerted": [],
           "self_replies": 0
@@ -1823,10 +1822,13 @@
         "2128991997721752013": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2128992692977951016": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128639277324193834": true,
         "2128658324401045929": true,
         "2128658735941963988": true,
         "2128676246590799995": false,
@@ -1843,7 +1845,6 @@
         "2128938725975679480": true,
         "2128946968642937325": true,
         "2128951895947665759": true,
-        "2128952809664241909": false,
         "2128956254576091514": false,
         "2128957168393302212": false,
         "2128963763428897155": false,
@@ -1860,7 +1861,9 @@
         "2128989685410361662": false,
         "2128991997721752013": true,
         "2128992001031033207": false,
-        "2128992083218428117": false
+        "2128992083218428117": false,
+        "2128992324495790197": false,
+        "2128992692977951016": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8540,5 +8543,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T23:18:34+00:00"
+  "updated_at": "2026-12-04T23:20:30+00:00"
 }
