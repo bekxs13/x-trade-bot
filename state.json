@@ -1106,7 +1106,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128992692977951016",
+      "last_id": "2128995627346677829",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1144,14 +1144,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-04T01:11:07.000Z",
-          "id": "2128658324401045929",
-          "images": [
-            "https://pbs.twimg.com/media/HYqDa9KakAAjgwL.jpg"
-          ],
-          "text": "This get's really weird here soon https://t.co/wUbE4gp4o9"
-        },
         {
           "created_at": "2026-12-04T01:12:45.000Z",
           "id": "2128658735941963988",
@@ -1298,10 +1290,15 @@
             "https://pbs.twimg.com/media/HYuzfTSaUAAppaa.png"
           ],
           "text": "BVIV is at 126... @ColeGotTweets @volmexfinance bitcoin:native https://t.co/KzVlVQOKBP"
+        },
+        {
+          "created_at": "2026-12-04T23:31:27.000Z",
+          "id": "2128995627346677829",
+          "reply_to_id": "2128992324495790197",
+          "text": "@notthreadguy guy hates me idk, anytime I dm him or reply I get ignored"
         }
       ],
       "reads": {
-        "2128658324401045929": "No call",
         "2128658735941963988": "VIEW bearish on SPX",
         "2128676246590799995": "No call",
         "2128703048063369507": "No call",
@@ -1829,7 +1826,6 @@
         }
       },
       "trading": {
-        "2128658324401045929": true,
         "2128658735941963988": true,
         "2128676246590799995": false,
         "2128703048063369507": false,
@@ -1863,7 +1859,8 @@
         "2128992001031033207": false,
         "2128992083218428117": false,
         "2128992324495790197": false,
-        "2128992692977951016": true
+        "2128992692977951016": true,
+        "2128995627346677829": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8543,5 +8540,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T23:28:33+00:00"
+  "updated_at": "2026-12-04T23:32:20+00:00"
 }
