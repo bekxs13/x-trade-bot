@@ -1052,7 +1052,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128647053819724091",
+      "last_id": "2128647932065018189",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1246,12 +1246,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-03T22:25:18.000Z",
-          "id": "2128616592976294251",
-          "reply_to_id": "2128616124459659297",
-          "text": "@Stoiiic 1150 is my target"
-        },
-        {
           "created_at": "2026-12-03T22:25:26.000Z",
           "id": "2128616625737969894",
           "reply_to_id": "2128616562550845839",
@@ -1339,6 +1333,12 @@
           "id": "2128647053819724091",
           "reply_to_id": "2128642880931504306",
           "text": "@cozypront @LBank_Exchange Hope you get this fixed!"
+        },
+        {
+          "created_at": "2026-12-04T00:29:50.000Z",
+          "id": "2128647932065018189",
+          "reply_to_id": "2128647869733486800",
+          "text": "@TroySwingTrades Me when she keep suckin"
         }
       ],
       "threads": {
@@ -1779,7 +1779,6 @@
         "2128601378302103600": true,
         "2128614106743845000": false,
         "2128616256819634211": true,
-        "2128616592976294251": true,
         "2128616625737969894": false,
         "2128617134783934499": false,
         "2128617202941305048": true,
@@ -1795,7 +1794,8 @@
         "2128644221611712989": true,
         "2128645191297102115": false,
         "2128646755252306035": false,
-        "2128647053819724091": false
+        "2128647053819724091": false,
+        "2128647932065018189": false
       },
       "user_id": "1841011241877168128"
     },
@@ -3374,7 +3374,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2128491522127778101",
+      "last_id": "2128647600748544178",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3410,11 +3410,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-01T20:56:37.000Z",
-          "id": "2127869501349978273",
-          "text": "next year portal will be 20 years old i think im gonna be sick"
-        },
         {
           "created_at": "2026-12-01T21:52:41.000Z",
           "id": "2127883609961005211",
@@ -3541,10 +3536,14 @@
           "created_at": "2026-12-03T14:08:18.000Z",
           "id": "2128491522127778101",
           "text": "if you're in crypto pivot to working at ShopRite or mcdonalds"
+        },
+        {
+          "created_at": "2026-12-04T00:28:31.000Z",
+          "id": "2128647600748544178",
+          "text": "setting my hinge to miami, a lot of couples from there seemed to have broken up last night"
         }
       ],
       "reads": {
-        "2127869501349978273": "No call",
         "2127907169911844901": "No call",
         "2127919157542863066": "No call",
         "2128010969678770179": "No call",
@@ -3555,7 +3554,8 @@
         "2128352374691680470": "No call",
         "2128474441000579192": "No call",
         "2128474812003869083": "No call",
-        "2128491522127778101": "No call: bearish on crypto market (60%, too unsure)"
+        "2128491522127778101": "No call: bearish on crypto market (60%, too unsure)",
+        "2128647600748544178": "No call"
       },
       "replies": [
         {
@@ -3650,10 +3650,6 @@
         }
       ],
       "threads": {
-        "2121441396607345065": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2121665724699885572": {
           "alerted": [],
           "self_replies": 0
@@ -4051,12 +4047,15 @@
         "2128491522127778101": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128647600748544178": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
         "2127853574579167339": false,
         "2127853631886250482": false,
-        "2127869501349978273": false,
         "2127878418427490430": false,
         "2127878729682821507": false,
         "2127879797137133655": false,
@@ -4088,7 +4087,8 @@
         "2128352374691680470": false,
         "2128474441000579192": false,
         "2128474812003869083": false,
-        "2128491522127778101": true
+        "2128491522127778101": true,
+        "2128647600748544178": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8423,5 +8423,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-04T00:26:31+00:00"
+  "updated_at": "2026-12-04T00:30:44+00:00"
 }
