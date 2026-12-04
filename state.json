@@ -5808,7 +5808,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2128665168884441169",
+      "last_id": "2128833710179188741",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5844,14 +5844,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T07:03:07.000Z",
-          "id": "2128384519803912240",
-          "images": [
-            "https://pbs.twimg.com/media/HYmKcD6WIAASHsJ.jpg"
-          ],
-          "text": "really helpful and professional tweet to delete as the ceo of a cybersecurity company \ud83d\udc4d https://t.co/erMfk5bBQG"
-        },
         {
           "created_at": "2026-12-03T07:07:45.000Z",
           "id": "2128385686768324831",
@@ -5972,10 +5964,14 @@
           "id": "2128602512106152167",
           "reply_to_id": "2128497747988791366",
           "text": "bottom?"
+        },
+        {
+          "created_at": "2026-12-04T12:48:02.000Z",
+          "id": "2128833710179188741",
+          "text": "yo is democracy kind of a scam? this Jensen hearing is radicalizing"
         }
       ],
       "reads": {
-        "2128384519803912240": "No call",
         "2128385686768324831": "No call",
         "2128465763208167589": "No call",
         "2128468524360409267": "No call",
@@ -5994,7 +5990,8 @@
         "2128532640852746700": "No call",
         "2128566646067613909": "No call",
         "2128599132181082547": "No call",
-        "2128602512106152167": "No call"
+        "2128602512106152167": "No call",
+        "2128833710179188741": "No call"
       },
       "replies": [
         {
@@ -6092,10 +6089,6 @@
         }
       ],
       "threads": {
-        "2120964745532764218": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2120972971703705709": {
           "alerted": [
             "trade:NVDA:short"
@@ -6495,10 +6488,13 @@
         "2128599132181082547": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128833710179188741": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128384519803912240": false,
         "2128385686768324831": false,
         "2128465763208167589": true,
         "2128468524360409267": true,
@@ -6532,7 +6528,8 @@
         "2128638412315910348": false,
         "2128656398883885449": false,
         "2128662393823895651": false,
-        "2128665168884441169": false
+        "2128665168884441169": false,
+        "2128833710179188741": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8471,5 +8468,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-04T11:56:21+00:00"
+  "updated_at": "2026-12-04T12:48:24+00:00"
 }
