@@ -2125,7 +2125,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2128883828718526492",
+      "last_id": "2128884626928152780",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2483,12 +2483,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-03T23:35:17.000Z",
-          "id": "2128634207270551775",
-          "reply_to_id": "2128633745833972164",
-          "text": "@JakeBonchain @MissionGains @rvttrades evm wallets werent compromised"
-        },
-        {
           "created_at": "2026-12-03T23:48:21.000Z",
           "id": "2128637495395143848",
           "reply_to_id": "2128636497343451521",
@@ -2571,6 +2565,12 @@
           "id": "2128883828718526492",
           "reply_to_id": "2128882853496885684",
           "text": "@renononx i wish i had that power i truly do"
+        },
+        {
+          "created_at": "2026-12-04T16:10:22.000Z",
+          "id": "2128884626928152780",
+          "reply_to_id": "2128881507561550310",
+          "text": "i dont know how many times i have to explain this but\n\n\u2022 my sol wallet was the only one imported to bullpen, bullpen account was compromised, other evm pump wallets were not compromised\n\n\u2022 people have been sending me tokens & making it look like buys, i have not bought any coins recently, ive just been trading perps, you can check the chain if you want for confirmation"
         }
       ],
       "threads": {
@@ -3003,7 +3003,6 @@
         "2128613634087825915": false,
         "2128626835546394727": true,
         "2128629008191586416": false,
-        "2128634207270551775": false,
         "2128636876693094456": false,
         "2128637495395143848": false,
         "2128642941618999784": true,
@@ -3028,7 +3027,8 @@
         "2128861101236379936": false,
         "2128880164058914874": true,
         "2128883638905471022": true,
-        "2128883828718526492": false
+        "2128883828718526492": false,
+        "2128884626928152780": true
       },
       "user_id": "973261472"
     },
@@ -8481,5 +8481,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T16:08:18+00:00"
+  "updated_at": "2026-12-04T16:12:18+00:00"
 }
