@@ -993,12 +993,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2128918091379986474",
-          "reason": "He mocks someone calling the BTC low from trendlines and says 'Just wait man', implying BTC goes lower. That matches his recorded bearish BTC view.",
+          "post_id": "2128928076633706627",
+          "reason": "Says BTC 'always goes to realized price' in this mid-term drawdown and 'still isn't cheap to bid', matching the recorded bearish BTC view.",
           "scope": "btc",
           "since": "2026-12-03",
           "stance": "bearish",
-          "updated_at": "2026-12-04T18:23:21.000Z"
+          "updated_at": "2026-12-04T19:03:01.000Z"
         },
         "crypto market": {
           "market": "crypto",
@@ -1097,7 +1097,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128918490015015403",
+      "last_id": "2128928324718322149",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1135,14 +1135,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T15:57:51.000Z",
-          "id": "2128519087353418041",
-          "images": [
-            "https://pbs.twimg.com/media/HYoE1KEagAEL_bv.jpg"
-          ],
-          "text": "Kinda hilarious I was playing a LTF bounce and we finally nuked how I was expecting in 2026. \n\nWay she goes I guess \ud83e\udd23\ud83d\ude02\ud83d\ude4f\ud83c\udffb\n\nHope everyone\u2019s alright , just another day in crypto.  Haven\u2019t seen an OI ramp like that in awhile. https://t.co/7jsKQhqDDu"
-        },
         {
           "created_at": "2026-12-03T17:07:45.000Z",
           "id": "2128536678843510803",
@@ -1268,10 +1260,15 @@
           "created_at": "2026-12-04T18:23:21.000Z",
           "id": "2128918091379986474",
           "text": "Guy who doesn\u2019t understand macro &amp; indexes keeps calling for BTC low with trendlines and moving averages \n\nJust wait man \ud83d\ude2d"
+        },
+        {
+          "created_at": "2026-12-04T19:03:01.000Z",
+          "id": "2128928076633706627",
+          "quoted_text": "All BigTrout's warnings from summer, slowly playing out.\n\nThis is still, quite literally, nothing yet. \n\nTime Is Full Circle.",
+          "text": "It\u2019s never going to be different until it is. \n\nThis is a typical mid term year, Bitcoin , credit , debt cycle drawdown. \n\nIt always happens; it always goes to realized price. \n\nIt has nothing to do with Saylor or Trump or Quantum. And this still isn\u2019t \u201ccheap\u201d to bid. https://t.co/ORuLY7yYzu"
         }
       ],
       "reads": {
-        "2128519087353418041": "No call",
         "2128536678843510803": "No call",
         "2128576884183281672": "No call: maybe short IBIT (55%, too unsure)",
         "2128585796068470983": "No call",
@@ -1290,15 +1287,10 @@
         "2128760866493641145": "No call",
         "2128899269507834342": "No call",
         "2128909933802672623": "No call",
-        "2128918091379986474": "No call: bearish on btc (same view as before)"
+        "2128918091379986474": "No call: bearish on btc (same view as before)",
+        "2128928076633706627": "No call: bearish on btc (same view as before)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-04T17:42:32.000Z",
-          "id": "2128907820166939070",
-          "reply_to_id": "2128907016412463165",
-          "text": "@mikataBG You short?"
-        },
         {
           "created_at": "2026-12-04T17:42:52.000Z",
           "id": "2128907905177153637",
@@ -1382,15 +1374,15 @@
           "id": "2128918490015015403",
           "reply_to_id": "2128918340886528251",
           "text": "@woodshoeman 300k tmr\nMorning 8am"
+        },
+        {
+          "created_at": "2026-12-04T19:04:00.000Z",
+          "id": "2128928324718322149",
+          "reply_to_id": "2115945940548981015",
+          "text": "@_Paulgent I had highlighted the word binance in bold letters by highlighting a few letters from each sentence"
         }
       ],
       "threads": {
-        "2126187289483296932": {
-          "alerted": [
-            "bias:metals:bearish"
-          ],
-          "self_replies": 0
-        },
         "2126190093249675719": {
           "alerted": [
             "bias:dxy:bullish"
@@ -1801,10 +1793,13 @@
         "2128918091379986474": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128928076633706627": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128519087353418041": true,
         "2128536678843510803": true,
         "2128576884183281672": true,
         "2128585796068470983": true,
@@ -1822,7 +1817,6 @@
         "2128717141788827973": false,
         "2128760866493641145": true,
         "2128899269507834342": true,
-        "2128907820166939070": true,
         "2128907905177153637": false,
         "2128908516165570882": false,
         "2128908596843024705": true,
@@ -1838,7 +1832,9 @@
         "2128917326347350505": false,
         "2128917464394399906": true,
         "2128918091379986474": true,
-        "2128918490015015403": false
+        "2128918490015015403": false,
+        "2128928076633706627": true,
+        "2128928324718322149": false
       },
       "user_id": "1841011241877168128"
     },
@@ -3432,7 +3428,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2128918963472257465",
+      "last_id": "2128928097189699677",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3468,12 +3464,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-02T06:18:47.000Z",
-          "id": "2128010974989082754",
-          "reply_to_id": "2128010972048884200",
-          "text": "If you can wait and not be tired by waiting,\n\n   Or, being lied about, don\u2019t deal in lies,\n\nOr, being hated, don\u2019t give way to hating,\n\n   And yet don\u2019t look too good, nor talk too wise"
-        },
         {
           "created_at": "2026-12-02T06:18:48.000Z",
           "id": "2128010976955871500",
@@ -3602,6 +3592,15 @@
           "id": "2128900996382208037",
           "quoted_text": "People tend to overestimate how much compute goes into training Anthropic\u2019s models.\n\nMost of the Claude models we released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs (the number of calculations in a training run). In many cases they used considerably less. This has important implications for pacing and regulation.\n\nRe: pacing, this means training compute is a weaker guide to the speed of the frontier than many assume. A",
           "text": "&gt;This lower line would likely hit us *harder* than most.\n\nthis is just a faulty conclusion, right? yes, they might train more efficiently than frontier competitors but what about smaller labs? https://t.co/vGNGPRLrww"
+        },
+        {
+          "created_at": "2026-12-04T19:03:06.000Z",
+          "id": "2128928097189699677",
+          "images": [
+            "https://pbs.twimg.com/media/HYt40ERXUAAEqNO.png"
+          ],
+          "quoted_text": "JUST IN: Jim Cramer tells investors to \"buy the dip.\"",
+          "text": "https://t.co/jBWAu8XnWk https://t.co/LnGOV5qlw1"
         }
       ],
       "reads": {
@@ -3617,7 +3616,8 @@
         "2128682728715378958": "No call",
         "2128686202966655030": "No call",
         "2128887680763363463": "No call",
-        "2128900996382208037": "No call"
+        "2128900996382208037": "No call",
+        "2128928097189699677": "No call"
       },
       "replies": [
         {
@@ -3715,10 +3715,6 @@
         }
       ],
       "threads": {
-        "2122449003434348586": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2122480701564145872": {
           "alerted": [],
           "self_replies": 0
@@ -4116,6 +4112,10 @@
         "2128900996382208037": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128928097189699677": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -4124,7 +4124,6 @@
         "2127897900969844984": false,
         "2127913011213955411": false,
         "2127913670823055712": false,
-        "2128010974989082754": false,
         "2128010976955871500": false,
         "2128010978625196200": false,
         "2128010980781412579": false,
@@ -4153,7 +4152,8 @@
         "2128889256055554434": false,
         "2128890198377300109": false,
         "2128900996382208037": false,
-        "2128918963472257465": false
+        "2128918963472257465": false,
+        "2128928097189699677": true
       },
       "user_id": "1598545553327067137"
     },
@@ -8482,5 +8482,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T19:00:51+00:00"
+  "updated_at": "2026-12-04T19:04:31+00:00"
 }
