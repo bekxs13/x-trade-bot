@@ -1095,7 +1095,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128908596843024705",
+      "last_id": "2128910014840738141",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1133,15 +1133,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T09:50:23.000Z",
-          "id": "2128426613071286549",
-          "images": [
-            "https://pbs.twimg.com/media/HYmwucLagAAgEbT.jpg"
-          ],
-          "quoted_text": "You vs the guy she tells you not to worry about https://t.co/En1GosycFI",
-          "text": "While I didn\u2019t think a companies CEO would crash us overnight, just goes to show all the bottom callers were wrong. \n\nI assumed we would least get to FOMC. Oh well , shorting is a lot easier in a bear market that\u2019s for sure ! \n\nWorst part? Lows still can\u2019t be in. https://t.co/Ps4Kv53SoU https://t.co/BlN2mf9ptp"
-        },
         {
           "created_at": "2026-12-03T10:03:15.000Z",
           "id": "2128429851149562261",
@@ -1270,10 +1261,14 @@
             "https://pbs.twimg.com/media/HYtemgyawAA5BtI.jpg"
           ],
           "text": "Ladies &amp; gentlemen, the ETH &amp; BTC Longrate is rising https://t.co/wTTBp6IAWx"
+        },
+        {
+          "created_at": "2026-12-04T17:50:56.000Z",
+          "id": "2128909933802672623",
+          "text": "Should I crash ZCASH again"
         }
       ],
       "reads": {
-        "2128426613071286549": "VIEW bearish on crypto market",
         "2128429851149562261": "No call",
         "2128519087353418041": "No call",
         "2128536678843510803": "No call",
@@ -1292,15 +1287,10 @@
         "2128717140119453960": "No call",
         "2128717141788827973": "Read together with the post it replies to",
         "2128760866493641145": "No call",
-        "2128899269507834342": "No call"
+        "2128899269507834342": "No call",
+        "2128909933802672623": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-04T07:55:30.000Z",
-          "id": "2128760088244703492",
-          "reply_to_id": "2128759753371459784",
-          "text": "@GalleonCrypto @Picolas_Caged Just how the asset works lol"
-        },
         {
           "created_at": "2026-12-04T16:53:53.000Z",
           "id": "2128895578616824250",
@@ -1384,13 +1374,15 @@
           "id": "2128908596843024705",
           "reply_to_id": "2128908462935744606",
           "text": "@ferrumdeauratum I should crash ZCash again"
+        },
+        {
+          "created_at": "2026-12-04T17:51:15.000Z",
+          "id": "2128910014840738141",
+          "reply_to_id": "2128909671578866103",
+          "text": "@sebbcmt Number wasn\u2019t good"
         }
       ],
       "threads": {
-        "2126089835878416626": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2126152785469338061": {
           "alerted": [],
           "self_replies": 1
@@ -1803,10 +1795,13 @@
         "2128899269507834342": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128909933802672623": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128426613071286549": true,
         "2128429851149562261": false,
         "2128519087353418041": true,
         "2128536678843510803": true,
@@ -1824,7 +1819,6 @@
         "2128703048063369507": false,
         "2128717140119453960": false,
         "2128717141788827973": false,
-        "2128760088244703492": true,
         "2128760866493641145": true,
         "2128895578616824250": false,
         "2128899269507834342": true,
@@ -1840,7 +1834,9 @@
         "2128907820166939070": true,
         "2128907905177153637": false,
         "2128908516165570882": false,
-        "2128908596843024705": true
+        "2128908596843024705": true,
+        "2128909933802672623": true,
+        "2128910014840738141": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8483,5 +8479,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T17:46:21+00:00"
+  "updated_at": "2026-12-04T17:52:23+00:00"
 }
