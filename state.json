@@ -1052,7 +1052,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128655779305804048",
+      "last_id": "2128658324401045929",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1090,13 +1090,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T06:57:45.000Z",
-          "id": "2128383169661653336",
-          "quoted_text": "The best advice right now is to follow the NSA guidelines and move to post-quantum cryptographic algorithms. We're not doomed, the researchers have been responsible and we have time before any potential techniques are released, but this is no longer a drill.",
-          "reply_to_id": "2128382731675443368",
-          "text": "HUNT THE CLOUDFLARE LONGS https://t.co/W63R589yYv"
-        },
         {
           "created_at": "2026-12-03T07:03:09.000Z",
           "id": "2128384527987024272",
@@ -1220,10 +1213,17 @@
           "created_at": "2026-12-03T23:55:26.000Z",
           "id": "2128639277324193834",
           "text": "Bitcoin Lows Aren't In. What I Think Is Next, Red Flags Still &amp; Further To Go. A 2nd Rate Hike Should Kick Off A Wipeout. https://t.co/oyPT2Pkyyu"
+        },
+        {
+          "created_at": "2026-12-04T01:11:07.000Z",
+          "id": "2128658324401045929",
+          "images": [
+            "https://pbs.twimg.com/media/HYqDa9KakAAjgwL.jpg"
+          ],
+          "text": "This get's really weird here soon https://t.co/wUbE4gp4o9"
         }
       ],
       "reads": {
-        "2128383169661653336": "No call",
         "2128384527987024272": "No call: bullish on btc (same view as before)",
         "2128387830384865355": "No call: bullish on btc (same view as before)",
         "2128399598448435238": "No call",
@@ -1242,7 +1242,8 @@
         "2128614106743845000": "No call",
         "2128616256819634211": "No call: bullish on btc (same view as before)",
         "2128617134783934499": "No call",
-        "2128639277324193834": "VIEW bearish on btc"
+        "2128639277324193834": "VIEW bearish on btc",
+        "2128658324401045929": "No call"
       },
       "replies": [
         {
@@ -1342,10 +1343,6 @@
         }
       ],
       "threads": {
-        "2125824617860550901": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125849884272284108": {
           "alerted": [
             "bias:alts:bearish"
@@ -1758,10 +1755,13 @@
             "bias:btc:bearish"
           ],
           "self_replies": 0
+        },
+        "2128658324401045929": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128383169661653336": true,
         "2128384527987024272": true,
         "2128387830384865355": true,
         "2128399598448435238": false,
@@ -1795,7 +1795,8 @@
         "2128647932065018189": false,
         "2128648244175737065": false,
         "2128655481954762762": false,
-        "2128655779305804048": false
+        "2128655779305804048": false,
+        "2128658324401045929": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8420,5 +8421,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-04T01:09:50+00:00"
+  "updated_at": "2026-12-04T01:12:24+00:00"
 }
