@@ -2077,7 +2077,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2128664447669465227",
+      "last_id": "2128671619535053257",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2427,12 +2427,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-11-24T13:41:46.000Z",
-          "id": "2125223352776208422",
-          "reply_to_id": "2125163096754847775",
-          "text": "i dont know what the attack vector was, if it was through bullpen then would make sense they have access to other wallets on that account as well, i dont think they have access to the evm pump wallets because those positions are still open and nothing has been moved there\n\nit is not me, would appreciate you not spreading misinformation currently doing security audit"
-        },
-        {
           "created_at": "2026-11-24T13:46:04.000Z",
           "id": "2125224433141059663",
           "reply_to_id": "2125224081788199232",
@@ -2518,6 +2512,12 @@
           "id": "2128664447669465227",
           "reply_to_id": "2128642880931504306",
           "text": "@cozypront @LBank_Exchange yo @LBank_Exchange"
+        },
+        {
+          "created_at": "2026-12-04T02:03:57.000Z",
+          "id": "2128671619535053257",
+          "reply_to_id": "2128664241422946558",
+          "text": "@Trader_CSK will take the other side of this re: will see it happen"
         }
       ],
       "threads": {
@@ -2938,7 +2938,6 @@
         "2125045055803290032": true,
         "2125081599280582807": false,
         "2125182437063790806": true,
-        "2125223352776208422": true,
         "2125224433141059663": false,
         "2125437574965539054": true,
         "2125443821437882440": false,
@@ -2969,7 +2968,8 @@
         "2128646671836041600": true,
         "2128649592681935330": false,
         "2128657094354309312": false,
-        "2128664447669465227": false
+        "2128664447669465227": false,
+        "2128671619535053257": true
       },
       "user_id": "973261472"
     },
@@ -8424,5 +8424,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-04T01:50:25+00:00"
+  "updated_at": "2026-12-04T02:04:24+00:00"
 }
