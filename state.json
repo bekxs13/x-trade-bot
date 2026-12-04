@@ -5829,7 +5829,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2128889885788717555",
+      "last_id": "2128924286932898105",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6012,12 +6012,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-03T22:03:07.000Z",
-          "id": "2128611012098277675",
-          "reply_to_id": "2128610827775389908",
-          "text": "@schizohustler @chimpfone woah"
-        },
-        {
           "created_at": "2026-12-03T23:00:31.000Z",
           "id": "2128625456492810607",
           "reply_to_id": "2128621134266679513",
@@ -6100,6 +6094,12 @@
           "id": "2128889885788717555",
           "reply_to_id": "2128871970158923934",
           "text": "@taobanker f"
+        },
+        {
+          "created_at": "2026-12-04T18:47:58.000Z",
+          "id": "2128924286932898105",
+          "reply_to_id": "2128900258252132617",
+          "text": "@koolkrypto223 it\u2019s horrifying bro"
         }
       ],
       "threads": {
@@ -6522,7 +6522,6 @@
         "2128566646067613909": true,
         "2128599132181082547": false,
         "2128602512106152167": true,
-        "2128611012098277675": false,
         "2128625456492810607": false,
         "2128638412315910348": false,
         "2128656398883885449": false,
@@ -6541,7 +6540,8 @@
         "2128873556473786715": false,
         "2128885258095305120": false,
         "2128889839890141575": false,
-        "2128889885788717555": false
+        "2128889885788717555": false,
+        "2128924286932898105": false
       },
       "user_id": "1426732252768182281"
     },
@@ -7726,7 +7726,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2128921504825888837",
+      "last_id": "2128924312937894304",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7779,11 +7779,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-29T23:04:25.000Z",
-          "id": "2127176887759937975",
-          "text": "Investing in Crypto is literally expert difficulty this year"
-        },
         {
           "created_at": "2026-11-30T00:12:41.000Z",
           "id": "2127194067498873160",
@@ -7888,10 +7883,14 @@
           "created_at": "2026-12-04T18:36:54.000Z",
           "id": "2128921504825888837",
           "text": "Buying more Bitcoin spot here, if I woke up a few months ago and saw Bitcoin below 50k I would have thought it was a UI bug and rushed to my computer to buy. After selling most of my spot in the 80ks time to start rebuying."
+        },
+        {
+          "created_at": "2026-12-04T18:48:04.000Z",
+          "id": "2128924312937894304",
+          "text": "The winds are shifting"
         }
       ],
       "reads": {
-        "2127176887759937975": "No call",
         "2127194067498873160": "No call",
         "2127800574427160732": "No call",
         "2127911309731615052": "No call",
@@ -7910,7 +7909,8 @@
         "2128585478085726553": "No call",
         "2128868436130333051": "No call: bullish on btc (same view as before)",
         "2128868918232248703": "No call",
-        "2128921504825888837": "TRADE LONG BTC"
+        "2128921504825888837": "TRADE LONG BTC",
+        "2128924312937894304": "No call"
       },
       "replies": [
         {
@@ -8011,10 +8011,6 @@
         }
       ],
       "threads": {
-        "2122381683047666006": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2122384468224753946": {
           "alerted": [],
           "self_replies": 0
@@ -8420,6 +8416,10 @@
             "trade:BTC:long"
           ],
           "self_replies": 0
+        },
+        "2128924312937894304": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8433,7 +8433,6 @@
         "2125703309961187374": false,
         "2126357478820761654": true,
         "2126371757355647454": true,
-        "2127176887759937975": true,
         "2127194067498873160": false,
         "2127800574427160732": true,
         "2127911309731615052": true,
@@ -8457,7 +8456,8 @@
         "2128868436130333051": true,
         "2128868918232248703": true,
         "2128870364570685889": false,
-        "2128921504825888837": true
+        "2128921504825888837": true,
+        "2128924312937894304": true
       },
       "user_id": "809191427645181952"
     }
@@ -8480,5 +8480,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T18:38:27+00:00"
+  "updated_at": "2026-12-04T18:48:37+00:00"
 }
