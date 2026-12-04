@@ -1002,12 +1002,12 @@
         },
         "spx": {
           "market": "stocks",
-          "post_id": "2126384435826438580",
-          "reason": "Quotes '7300 by the end of week', says 'it's all in the mechanics', and posts an SPX chart bouncing off lows with oscillators turning up. That flips his recorded bearish SPX view.",
+          "post_id": "2128658735941963988",
+          "reason": "SPX chart with price under 'my flip line' and 'the risk just like isn't gone', mocking people looking for a V recovery. This reads bearish, versus the recorded bullish SPX view.",
           "scope": "SPX",
-          "since": "2026-11-27",
-          "stance": "bullish",
-          "updated_at": "2026-11-27T18:35:30.000Z"
+          "since": "2026-12-04",
+          "stance": "bearish",
+          "updated_at": "2026-12-04T01:12:45.000Z"
         },
         "vvv": {
           "market": "crypto",
@@ -1052,7 +1052,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128658324401045929",
+      "last_id": "2128658735941963988",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1090,14 +1090,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T07:03:09.000Z",
-          "id": "2128384527987024272",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2128384286831353856/img/dmbHE3QOJBM5mdYA.jpg"
-          ],
-          "text": "HUNT THE SHORTS bitcoin:native \n\nBIG TROUT MODE 48HRS https://t.co/zA6XCIE4X8"
-        },
         {
           "created_at": "2026-12-03T07:16:16.000Z",
           "id": "2128387830384865355",
@@ -1221,10 +1213,18 @@
             "https://pbs.twimg.com/media/HYqDa9KakAAjgwL.jpg"
           ],
           "text": "This get's really weird here soon https://t.co/wUbE4gp4o9"
+        },
+        {
+          "created_at": "2026-12-04T01:12:45.000Z",
+          "id": "2128658735941963988",
+          "images": [
+            "https://pbs.twimg.com/media/HYqDyjqb0AA7Jfw.png"
+          ],
+          "reply_to_id": "2128658324401045929",
+          "text": "the risk just like isnt' gone.. idk why so many people are lookin for the God V https://t.co/ekou1dwnyb"
         }
       ],
       "reads": {
-        "2128384527987024272": "No call: bullish on btc (same view as before)",
         "2128387830384865355": "No call: bullish on btc (same view as before)",
         "2128399598448435238": "No call",
         "2128404698139185334": "No call: bullish on btc (same view as before)",
@@ -1243,7 +1243,8 @@
         "2128616256819634211": "No call: bullish on btc (same view as before)",
         "2128617134783934499": "No call",
         "2128639277324193834": "VIEW bearish on btc",
-        "2128658324401045929": "No call"
+        "2128658324401045929": "No call",
+        "2128658735941963988": "VIEW bearish on SPX"
       },
       "replies": [
         {
@@ -1757,12 +1758,13 @@
           "self_replies": 0
         },
         "2128658324401045929": {
-          "alerted": [],
-          "self_replies": 0
+          "alerted": [
+            "bias:spx:bearish"
+          ],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2128384527987024272": true,
         "2128387830384865355": true,
         "2128399598448435238": false,
         "2128404698139185334": true,
@@ -1796,7 +1798,8 @@
         "2128648244175737065": false,
         "2128655481954762762": false,
         "2128655779305804048": false,
-        "2128658324401045929": true
+        "2128658324401045929": true,
+        "2128658735941963988": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8421,5 +8424,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-04T01:12:24+00:00"
+  "updated_at": "2026-12-04T01:15:44+00:00"
 }
