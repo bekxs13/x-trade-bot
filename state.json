@@ -1052,7 +1052,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2128687690090750055",
+      "last_id": "2128703374258499638",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1090,11 +1090,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T08:03:02.000Z",
-          "id": "2128399598448435238",
-          "text": "@RealRossU Nice wallets : )"
-        },
         {
           "created_at": "2026-12-03T08:23:18.000Z",
           "id": "2128404698139185334",
@@ -1221,10 +1216,17 @@
             "https://pbs.twimg.com/media/HYqTnhoaQAA5MuL.jpg"
           ],
           "text": "B16z Maybach Mode https://t.co/cFnObnPLKm"
+        },
+        {
+          "created_at": "2026-12-04T04:08:50.000Z",
+          "id": "2128703048063369507",
+          "images": [
+            "https://pbs.twimg.com/media/HYqr_sNboAAGkbv.png"
+          ],
+          "text": "You know; I just think if I was a woman posting a photo of my winking asshole, I'd probably achieved this by now https://t.co/Ely0OCdv95"
         }
       ],
       "reads": {
-        "2128399598448435238": "No call",
         "2128404698139185334": "No call: bullish on btc (same view as before)",
         "2128409838439006478": "No call",
         "2128423253014389168": "No call",
@@ -1243,15 +1245,10 @@
         "2128639277324193834": "VIEW bearish on btc",
         "2128658324401045929": "No call",
         "2128658735941963988": "VIEW bearish on SPX",
-        "2128676246590799995": "No call"
+        "2128676246590799995": "No call",
+        "2128703048063369507": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-04T00:59:50.000Z",
-          "id": "2128655481954762762",
-          "reply_to_id": "2128655245454749950",
-          "text": "@latent0x Bring me in ur suitcase"
-        },
         {
           "created_at": "2026-12-04T01:01:00.000Z",
           "id": "2128655779305804048",
@@ -1341,13 +1338,15 @@
           "id": "2128687690090750055",
           "reply_to_id": "2128687595450147202",
           "text": "@MrJDoeX &lt;3 appreciate you pal!"
+        },
+        {
+          "created_at": "2026-12-04T04:10:08.000Z",
+          "id": "2128703374258499638",
+          "reply_to_id": "2128703157668823301",
+          "text": "@CryptoParadyme Now, hold on"
         }
       ],
       "threads": {
-        "2125963907462574255": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2126027607724659086": {
           "alerted": [],
           "self_replies": 0
@@ -1760,10 +1759,13 @@
         "2128676246590799995": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128703048063369507": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128399598448435238": false,
         "2128404698139185334": true,
         "2128409838439006478": true,
         "2128423253014389168": true,
@@ -1780,7 +1782,6 @@
         "2128616256819634211": true,
         "2128617134783934499": false,
         "2128639277324193834": true,
-        "2128655481954762762": false,
         "2128655779305804048": false,
         "2128658324401045929": true,
         "2128658735941963988": true,
@@ -1797,7 +1798,9 @@
         "2128680674983030958": false,
         "2128685149382660571": false,
         "2128686315420221554": false,
-        "2128687690090750055": false
+        "2128687690090750055": false,
+        "2128703048063369507": false,
+        "2128703374258499638": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8422,5 +8425,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-04T03:50:23+00:00"
+  "updated_at": "2026-12-04T04:10:29+00:00"
 }
