@@ -5867,7 +5867,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2128959067767140758",
+      "last_id": "2128959889334554866",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5903,11 +5903,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T13:19:09.000Z",
-          "id": "2128479149559832968",
-          "text": "yooo gcr now would be a decent time"
-        },
         {
           "created_at": "2026-12-03T13:23:00.000Z",
           "id": "2128480121677926729",
@@ -6022,10 +6017,14 @@
           "created_at": "2026-12-04T21:06:10.000Z",
           "id": "2128959067767140758",
           "text": "is every bitcoin sell being shoved into zec what is even happening"
+        },
+        {
+          "created_at": "2026-12-04T21:09:26.000Z",
+          "id": "2128959889334554866",
+          "text": "reasonable time to talk about black monday again"
         }
       ],
       "reads": {
-        "2128479149559832968": "No call",
         "2128480121677926729": "No call",
         "2128484112486793372": "No call",
         "2128490099965108576": "No call",
@@ -6043,7 +6042,8 @@
         "2128867557285466329": "No call",
         "2128948300791648519": "No call",
         "2128949156287037722": "Read together with the post it replies to",
-        "2128959067767140758": "No call"
+        "2128959067767140758": "No call",
+        "2128959889334554866": "No call: bearish on crypto market (60%, too unsure)"
       },
       "replies": [
         {
@@ -6138,10 +6138,6 @@
         }
       ],
       "threads": {
-        "2121266693385384306": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2121456757675303144": {
           "alerted": [],
           "self_replies": 1
@@ -6539,10 +6535,13 @@
         "2128959067767140758": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128959889334554866": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128479149559832968": true,
         "2128480121677926729": false,
         "2128484112486793372": true,
         "2128490099965108576": false,
@@ -6576,7 +6575,8 @@
         "2128949156287037722": false,
         "2128950234877514039": true,
         "2128950752202940591": false,
-        "2128959067767140758": true
+        "2128959067767140758": true,
+        "2128959889334554866": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8533,5 +8533,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T21:08:24+00:00"
+  "updated_at": "2026-12-04T21:10:27+00:00"
 }
