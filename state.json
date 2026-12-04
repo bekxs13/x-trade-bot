@@ -3374,7 +3374,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2128647600748544178",
+      "last_id": "2128648819441049835",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3559,12 +3559,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-01T19:53:20.000Z",
-          "id": "2127853574579167339",
-          "reply_to_id": "2127847890953588941",
-          "text": "@nalimboi i think the self-selection has always been high enough that this has grown less than the spaces available"
-        },
-        {
           "created_at": "2026-12-01T19:53:34.000Z",
           "id": "2127853631886250482",
           "reply_to_id": "2127850793642438662",
@@ -3647,6 +3641,12 @@
           "id": "2128341116827451682",
           "reply_to_id": "2128323272001687586",
           "text": "@willdepue @JacquesThibs he literally doxxed on @creatine_cycle's podcast, idk how people don't know who he is at this point"
+        },
+        {
+          "created_at": "2026-12-04T00:33:21.000Z",
+          "id": "2128648819441049835",
+          "reply_to_id": "2128380890070065538",
+          "text": "@notthreadguy bad news is that all markets are crypto now"
         }
       ],
       "threads": {
@@ -4054,7 +4054,6 @@
         }
       },
       "trading": {
-        "2127853574579167339": false,
         "2127853631886250482": false,
         "2127878418427490430": false,
         "2127878729682821507": false,
@@ -4088,7 +4087,8 @@
         "2128474441000579192": false,
         "2128474812003869083": false,
         "2128491522127778101": true,
-        "2128647600748544178": false
+        "2128647600748544178": false,
+        "2128648819441049835": true
       },
       "user_id": "1598545553327067137"
     },
@@ -8423,5 +8423,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-04T00:32:33+00:00"
+  "updated_at": "2026-12-04T00:34:24+00:00"
 }
