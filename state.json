@@ -38,6 +38,15 @@
           "since": "2026-11-20",
           "stance": "bearish",
           "updated_at": "2026-12-04T04:12:52.000Z"
+        },
+        "strc": {
+          "market": "stocks",
+          "post_id": "2128705091423375397",
+          "reason": "Calls an STRC short 'nice asymmetry', which is bearish on STRC (Strategy preferred), consistent with his 'treasury companies below NAV, sell first' post.",
+          "scope": "STRC",
+          "since": "2026-12-04",
+          "stance": "bearish",
+          "updated_at": "2026-12-04T04:16:57.000Z"
         }
       },
       "closed": [
@@ -148,7 +157,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2128704544192565344",
+      "last_id": "2128705091423375397",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -268,14 +277,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-03T05:33:21.000Z",
-          "id": "2128361929106497970",
-          "images": [
-            "https://pbs.twimg.com/media/HYl14-jaAAAzyVJ.jpg"
-          ],
-          "text": "Top 3 fomo positions (mid40s licks all) https://t.co/YI5oxfS3Jm"
-        },
-        {
           "created_at": "2026-12-03T05:34:47.000Z",
           "id": "2128362288646422823",
           "quoted_text": "@dwjorgeb Assume anything that uses RSA or Elliptic Curve cryptography.",
@@ -391,10 +392,15 @@
             "https://pbs.twimg.com/media/HYqtEG2agAAFkIv.jpg"
           ],
           "text": "Go ahead and mark the Nasdaq down 20% as well https://t.co/7YR6etM3Fr"
+        },
+        {
+          "created_at": "2026-12-04T04:16:57.000Z",
+          "id": "2128705091423375397",
+          "reply_to_id": "2128704064120934890",
+          "text": "Was gonna take strc short as well today but lazy but nice asymmetry prob"
         }
       ],
       "reads": {
-        "2128361929106497970": "No call",
         "2128362288646422823": "No call",
         "2128362959487529289": "No call",
         "2128368488544969116": "No call",
@@ -412,7 +418,8 @@
         "2128579306817482845": "No call",
         "2128587162933408236": "No call: maybe trim BTC (65%, too unsure)",
         "2128696149917979039": "No call: bearish on btc (same view as before)",
-        "2128704064120934890": "TRADE SHORT stocks (likely QQQ/SPX puts)"
+        "2128704064120934890": "TRADE SHORT stocks (likely QQQ/SPX puts)",
+        "2128705091423375397": "VIEW bearish on STRC"
       },
       "replies": [
         {
@@ -909,9 +916,10 @@
         },
         "2128704064120934890": {
           "alerted": [
-            "trade:STOCKS (LIKELY QQQ/SPX PUTS):short"
+            "trade:STOCKS (LIKELY QQQ/SPX PUTS):short",
+            "bias:strc:bearish"
           ],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
@@ -920,7 +928,6 @@
         "2127915209260150896": true,
         "2128063996498751812": true,
         "2128293730453242342": false,
-        "2128361929106497970": true,
         "2128362288646422823": false,
         "2128362959487529289": false,
         "2128364113969782990": true,
@@ -949,7 +956,8 @@
         "2128696149917979039": true,
         "2128697836246335581": true,
         "2128704064120934890": true,
-        "2128704544192565344": true
+        "2128704544192565344": true,
+        "2128705091423375397": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8441,5 +8449,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-04T04:16:25+00:00"
+  "updated_at": "2026-12-04T04:18:29+00:00"
 }
