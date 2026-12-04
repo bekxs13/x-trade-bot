@@ -2123,7 +2123,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2128903246869860485",
+      "last_id": "2128921335334326381",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2320,11 +2320,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-03T21:33:46.000Z",
-          "id": "2128603626633388181",
-          "text": "It's much worse than you think w/ @banks - Presented by @Polymarket https://t.co/6pKLSQclyt"
-        },
-        {
           "created_at": "2026-12-03T21:46:49.000Z",
           "id": "2128606907590185160",
           "images": [
@@ -2452,10 +2447,17 @@
             "https://pbs.twimg.com/amplify_video_thumb/2128902957630734337/img/MZa-ko4sq5wR9DeW.jpg"
           ],
           "text": "i think one of the biggest buying opportunities in 2027 could come when everyone starts calling the \"AI bubble\" dead\n\nif sentiment collapses while AI capabilities continue improving and the Fed becomes more accommodative, that's when i'd be looking to get aggressively bullish https://t.co/rEbXxKcbKh"
+        },
+        {
+          "created_at": "2026-12-04T18:36:14.000Z",
+          "id": "2128921335334326381",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2128920136342192128/img/EAcyU6K-AmoTmfO-.jpg"
+          ],
+          "text": "the biggest lesson i learned from the hack was to never compromise on wallet security\n\neverything should have been secured in a multi-sig from day one, regardless of how much i trusted the platform https://t.co/YK1YYKzL9S"
         }
       ],
       "reads": {
-        "2128603626633388181": "No call",
         "2128606907590185160": "No call",
         "2128613634087825915": "No call",
         "2128626835546394727": "No call",
@@ -2473,7 +2475,8 @@
         "2128880164058914874": "VIEW bullish on HYPE",
         "2128887802867622162": "No call",
         "2128891076954005872": "No call",
-        "2128903246869860485": "No call"
+        "2128903246869860485": "No call",
+        "2128921335334326381": "No call"
       },
       "replies": [
         {
@@ -2571,12 +2574,6 @@
         }
       ],
       "threads": {
-        "2123875487911141507": {
-          "alerted": [
-            "trade:HYPE:trim"
-          ],
-          "self_replies": 0
-        },
         "2123876873843384611": {
           "alerted": [],
           "self_replies": 0
@@ -2986,10 +2983,13 @@
         "2128903246869860485": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128921335334326381": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128603626633388181": false,
         "2128606907590185160": true,
         "2128613634087825915": false,
         "2128626835546394727": true,
@@ -3023,7 +3023,8 @@
         "2128892700774576160": false,
         "2128898088849092763": false,
         "2128899323996115294": true,
-        "2128903246869860485": true
+        "2128903246869860485": true,
+        "2128921335334326381": false
       },
       "user_id": "973261472"
     },
@@ -7725,23 +7726,24 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2128870364570685889",
+      "last_id": "2128921504825888837",
       "positions": {
         "BTC": {
           "asset": "BTC",
           "chain": "",
-          "confidence": 0.72,
+          "confidence": 0.95,
           "contract_address": "",
           "direction": "long",
-          "entry": "",
-          "horizon": "long term",
+          "entry": "below 50k (~49.5k)",
+          "horizon": "",
+          "last_seen": "2026-12-04T18:36:54.000Z",
           "market": "crypto",
           "open_price": 76365.52,
-          "post_id": "2118720688349659268",
-          "reason": "\"Fullport bitcoin and log off\" reads as going all-in on BTC, an add to the recorded BTC long. Could also be a seasonal quip rather than an actual add.",
+          "post_id": "2128921504825888837",
+          "reason": "\"Buying more Bitcoin spot here\" with BTC at ~$49.5k, rebuying after selling most spot in the 80ks. This is an add to the recorded BTC long.",
           "since": "2026-11-05T16:11:16.000Z",
           "structure": "spot",
-          "url": "https://x.com/thinkingusd/status/2118720688349659268"
+          "url": "https://x.com/thinkingusd/status/2128921504825888837"
         },
         "HYPE": {
           "asset": "HYPE",
@@ -7777,14 +7779,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-26T17:56:41.000Z",
-          "id": "2126012279900811739",
-          "images": [
-            "https://pbs.twimg.com/media/HYEc0Xja0AA8ne2.jpg"
-          ],
-          "text": "Pretty funny that John D. Rockefeller\u2019s brother was essentially a memecoin bundler. These scams have always occurred they just take different forms. https://t.co/KJmlDoENXA"
-        },
         {
           "created_at": "2026-11-29T23:04:25.000Z",
           "id": "2127176887759937975",
@@ -7889,10 +7883,14 @@
           "created_at": "2026-12-04T15:07:57.000Z",
           "id": "2128868918232248703",
           "text": "What is the best agentic trading front end and why?\n\nWho's building it?"
+        },
+        {
+          "created_at": "2026-12-04T18:36:54.000Z",
+          "id": "2128921504825888837",
+          "text": "Buying more Bitcoin spot here, if I woke up a few months ago and saw Bitcoin below 50k I would have thought it was a UI bug and rushed to my computer to buy. After selling most of my spot in the 80ks time to start rebuying."
         }
       ],
       "reads": {
-        "2126012279900811739": "No call",
         "2127176887759937975": "No call",
         "2127194067498873160": "No call",
         "2127800574427160732": "No call",
@@ -7911,7 +7909,8 @@
         "2128581968459665760": "No call",
         "2128585478085726553": "No call",
         "2128868436130333051": "No call: bullish on btc (same view as before)",
-        "2128868918232248703": "No call"
+        "2128868918232248703": "No call",
+        "2128921504825888837": "TRADE LONG BTC"
       },
       "replies": [
         {
@@ -8012,10 +8011,6 @@
         }
       ],
       "threads": {
-        "2122379446212845701": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2122381683047666006": {
           "alerted": [],
           "self_replies": 0
@@ -8419,6 +8414,12 @@
         "2128868918232248703": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128921504825888837": {
+          "alerted": [
+            "trade:BTC:long"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8430,7 +8431,6 @@
         "2125602083231670687": true,
         "2125701305192665359": false,
         "2125703309961187374": false,
-        "2126012279900811739": true,
         "2126357478820761654": true,
         "2126371757355647454": true,
         "2127176887759937975": true,
@@ -8456,7 +8456,8 @@
         "2128865686055465067": true,
         "2128868436130333051": true,
         "2128868918232248703": true,
-        "2128870364570685889": false
+        "2128870364570685889": false,
+        "2128921504825888837": true
       },
       "user_id": "809191427645181952"
     }
@@ -8479,5 +8480,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T18:28:20+00:00"
+  "updated_at": "2026-12-04T18:38:27+00:00"
 }
