@@ -2074,7 +2074,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2128671619535053257",
+      "last_id": "2128677163897401844",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2271,11 +2271,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-11-24T01:53:17.000Z",
-          "id": "2125045055803290032",
-          "text": "bros i am frightened to bid this"
-        },
-        {
           "created_at": "2026-11-24T04:18:30.000Z",
           "id": "2125081599280582807",
           "quoted_text": "BREAKING: Trump says if Nvidia CEO Jensen Huang had not been reinstated at Nvidia, China's Xi Jinping might have personally called and asked him to become the leader in China's entire AI industry.\n\nHe says Jensen has Chinese \"blood in him.\" \n\nTrump says \"If Jensen was angry enough, if he was treated badly, maybe he could do that.\"\n\n\"Jensen could take the next plane to China, and I guarantee you they would give him whatever he wanted,\" Trump says.\n\n\"If I were President Xi, I'd say, 'Hey, let's ge",
@@ -2398,10 +2393,14 @@
           "created_at": "2026-12-04T00:36:25.000Z",
           "id": "2128649592681935330",
           "text": "https://t.co/VS1ee0xoZq"
+        },
+        {
+          "created_at": "2026-12-04T02:25:59.000Z",
+          "id": "2128677163897401844",
+          "text": "somebody tell goodalex to stop deleting his tweets"
         }
       ],
       "reads": {
-        "2125045055803290032": "No call",
         "2125081599280582807": "No call",
         "2125182437063790806": "No call",
         "2125437574965539054": "No call",
@@ -2420,7 +2419,8 @@
         "2128629008191586416": "No call",
         "2128636876693094456": "No call",
         "2128642941618999784": "No call",
-        "2128649592681935330": "No call"
+        "2128649592681935330": "No call",
+        "2128677163897401844": "No call"
       },
       "replies": [
         {
@@ -2518,10 +2518,6 @@
         }
       ],
       "threads": {
-        "2123534980479590620": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123538903244398812": {
           "alerted": [],
           "self_replies": 0
@@ -2929,10 +2925,13 @@
         "2128649592681935330": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2128677163897401844": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2125045055803290032": true,
         "2125081599280582807": false,
         "2125182437063790806": true,
         "2125224433141059663": false,
@@ -2966,7 +2965,8 @@
         "2128649592681935330": false,
         "2128657094354309312": false,
         "2128664447669465227": false,
-        "2128671619535053257": true
+        "2128671619535053257": true,
+        "2128677163897401844": false
       },
       "user_id": "973261472"
     },
@@ -8421,5 +8421,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-03",
-  "updated_at": "2026-12-04T02:24:20+00:00"
+  "updated_at": "2026-12-04T02:26:24+00:00"
 }
