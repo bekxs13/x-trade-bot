@@ -7758,7 +7758,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2129346830085312522",
+      "last_id": "2129348536135221513",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7828,11 +7828,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T20:21:39.000Z",
-          "id": "2128585478085726553",
-          "text": "Comfy sunday spaces will return this sunday December 6th at 7pm EST.\n\nWith my cohost @SoskaKyle and I talking mainly about BTC and game theory around these new disclosures."
-        },
         {
           "created_at": "2026-12-04T15:06:02.000Z",
           "id": "2128868436130333051",
@@ -7928,10 +7923,15 @@
           "created_at": "2026-12-05T22:47:00.000Z",
           "id": "2129346830085312522",
           "text": "Elon has a very interesting trade. SpaceX trades at a very high multiple. SpaceX already has plans to merge with Tesla so it\u2019s a larger weighting in passive index flows.\n\nWhy doesn\u2019t he buy $MSTR? It\u2019s public company with fiduciary duty to it\u2019s shareholders. It\u2019s trading under NAV, and you cannot buy 840,000 BTC without incurring MASSIVE slippage. It would probably be the single greatest trade in history. \n\nElon could then push through whatever PQ encryption scheme he wants, which would make price run to astronomical highs. \n\nJust a thought\u2026"
+        },
+        {
+          "created_at": "2026-12-05T22:53:47.000Z",
+          "id": "2129348536135221513",
+          "reply_to_id": "2129346830085312522",
+          "text": "You get a zero slippage fill on 36B+ of BTC.\n\nYou can settle all the paper MSTR has issued and reduce complexity.\n\nYou get massive good will from everyone aligned with freedom, a very Twitter/X style trade.\n\nYou take profit in the hardest capital on Earth."
         }
       ],
       "reads": {
-        "2128585478085726553": "No call",
         "2128868436130333051": "No call: bullish on btc (same view as before)",
         "2128868918232248703": "No call",
         "2128921504825888837": "TRADE LONG BTC",
@@ -7950,7 +7950,8 @@
         "2129101359555223553": "No call",
         "2129111321820234087": "No call",
         "2129116642940538885": "No call",
-        "2129346830085312522": "No call"
+        "2129346830085312522": "No call",
+        "2129348536135221513": "No call"
       },
       "replies": [
         {
@@ -8458,7 +8459,7 @@
         },
         "2129346830085312522": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
@@ -8471,7 +8472,6 @@
         "2126371757355647454": true,
         "2127914795727045101": true,
         "2128193607450435621": false,
-        "2128585478085726553": true,
         "2128602272712057208": false,
         "2128865686055465067": true,
         "2128868436130333051": true,
@@ -8496,7 +8496,8 @@
         "2129116642940538885": true,
         "2129278262673035340": true,
         "2129334093313708427": false,
-        "2129346830085312522": true
+        "2129346830085312522": true,
+        "2129348536135221513": true
       },
       "user_id": "809191427645181952"
     }
@@ -8519,5 +8520,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-05",
-  "updated_at": "2026-12-05T22:52:20+00:00"
+  "updated_at": "2026-12-05T22:54:21+00:00"
 }
