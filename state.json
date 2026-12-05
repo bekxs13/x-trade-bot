@@ -1118,7 +1118,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2129023417605304589",
+      "last_id": "2129026002584207699",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1324,18 +1324,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-04T22:17:31.000Z",
-          "id": "2128977024807206915",
-          "reply_to_id": "2128918714280288416",
-          "text": "@pdexwarrior Hey sorry didnt see your reply.\n\nI assume China bid will come on, plus Iran strikes + war enhancements after Fed hikes causing panic."
-        },
-        {
-          "created_at": "2026-12-04T22:23:53.000Z",
-          "id": "2128978624992968770",
-          "reply_to_id": "2128978038897394013",
-          "text": "@BunglingBill ?"
-        },
-        {
           "created_at": "2026-12-04T22:26:02.000Z",
           "id": "2128979167094227384",
           "reply_to_id": "2128978726452973773",
@@ -1415,6 +1403,18 @@
           "id": "2129023417605304589",
           "reply_to_id": "2129023355777089724",
           "text": "@nicstho appreciate you!"
+        },
+        {
+          "created_at": "2026-12-05T01:31:35.000Z",
+          "id": "2129025862649749775",
+          "reply_to_id": "2129025730923376683",
+          "text": "@toms_dome My g Tom!"
+        },
+        {
+          "created_at": "2026-12-05T01:32:09.000Z",
+          "id": "2129026002584207699",
+          "reply_to_id": "2129025920019095842",
+          "text": "@samisa_btc Id be very down haha, I love sharing my thoughts n everything"
         }
       ],
       "threads": {
@@ -1845,8 +1845,6 @@
         "2128946968642937325": true,
         "2128951895947665759": true,
         "2128964414149910831": true,
-        "2128977024807206915": true,
-        "2128978624992968770": false,
         "2128979167094227384": false,
         "2128989685410361662": false,
         "2128991997721752013": true,
@@ -1866,7 +1864,9 @@
         "2129019456596963333": true,
         "2129019812190056626": false,
         "2129023365294010562": false,
-        "2129023417605304589": false
+        "2129023417605304589": false,
+        "2129025862649749775": false,
+        "2129026002584207699": false
       },
       "user_id": "1841011241877168128"
     },
@@ -7767,7 +7767,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2128996735674376203",
+      "last_id": "2129025807934951933",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7837,11 +7837,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T07:03:48.000Z",
-          "id": "2128384690839015458",
-          "text": "The problem is now every risk manager is going to come and say you can\u2019t own Bitcoin it\u2019s career risk. What a sad and evil day."
-        },
         {
           "created_at": "2026-12-03T07:08:16.000Z",
           "id": "2128385817269973452",
@@ -7940,10 +7935,14 @@
           "created_at": "2026-12-04T23:35:51.000Z",
           "id": "2128996735674376203",
           "text": "Order filled... Order partially filled... Order filled..."
+        },
+        {
+          "created_at": "2026-12-05T01:31:22.000Z",
+          "id": "2129025807934951933",
+          "text": "Nobody said it was ever easy to be brave"
         }
       ],
       "reads": {
-        "2128384690839015458": "No call",
         "2128385817269973452": "No call",
         "2128499732674965589": "VIEW bullish on NET",
         "2128501087078367562": "No call: bullish on NET (same view as before)",
@@ -7962,7 +7961,8 @@
         "2128984663041679627": "No call",
         "2128987178499740022": "No call",
         "2128995906204610602": "No call",
-        "2128996735674376203": "No call: maybe long BTC (60%, too unsure)"
+        "2128996735674376203": "No call: maybe long BTC (60%, too unsure)",
+        "2129025807934951933": "No call"
       },
       "replies": [
         {
@@ -8063,10 +8063,6 @@
         }
       ],
       "threads": {
-        "2122426314833703317": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2122429437522354541": {
           "alerted": [],
           "self_replies": 0
@@ -8474,6 +8470,10 @@
         "2128996735674376203": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129025807934951933": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8489,7 +8489,6 @@
         "2126371757355647454": true,
         "2127914795727045101": true,
         "2128193607450435621": false,
-        "2128384690839015458": true,
         "2128385817269973452": true,
         "2128499732674965589": true,
         "2128501087078367562": true,
@@ -8511,7 +8510,8 @@
         "2128984663041679627": false,
         "2128987178499740022": true,
         "2128995906204610602": false,
-        "2128996735674376203": true
+        "2128996735674376203": true,
+        "2129025807934951933": false
       },
       "user_id": "809191427645181952"
     }
@@ -8534,5 +8534,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-05T01:22:20+00:00"
+  "updated_at": "2026-12-05T01:32:30+00:00"
 }
