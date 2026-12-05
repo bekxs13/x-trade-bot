@@ -172,7 +172,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2129047592256569844",
+      "last_id": "2129052577341870532",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -309,14 +309,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-04T04:12:52.000Z",
-          "id": "2128704064120934890",
-          "images": [
-            "https://pbs.twimg.com/media/HYqtEG2agAAFkIv.jpg"
-          ],
-          "text": "Go ahead and mark the Nasdaq down 20% as well https://t.co/7YR6etM3Fr"
-        },
-        {
           "created_at": "2026-12-04T04:16:57.000Z",
           "id": "2128705091423375397",
           "reply_to_id": "2128704064120934890",
@@ -421,10 +413,14 @@
           "created_at": "2026-12-05T02:57:56.000Z",
           "id": "2129047592256569844",
           "text": "GCR recommends using leverage between 200-500x on paper trade"
+        },
+        {
+          "created_at": "2026-12-05T03:17:44.000Z",
+          "id": "2129052577341870532",
+          "text": "For OpenAi bankruptcy do my SPV pass through fees still apply to claims?"
         }
       ],
       "reads": {
-        "2128704064120934890": "TRADE SHORT stocks (likely QQQ/SPX puts)",
         "2128705091423375397": "VIEW bearish on STRC",
         "2128781101657370968": "No call",
         "2128782161792954495": "No call",
@@ -440,7 +436,8 @@
         "2129003758189466065": "Read together with the post it replies to",
         "2129013412562935947": "No call",
         "2129039832017965223": "No call",
-        "2129047592256569844": "No call"
+        "2129047592256569844": "No call",
+        "2129052577341870532": "No call"
       },
       "replies": [
         {
@@ -535,10 +532,6 @@
         }
       ],
       "threads": {
-        "2124708444221661460": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124710071146090770": {
           "alerted": [],
           "self_replies": 0
@@ -947,10 +940,13 @@
         "2129047592256569844": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129052577341870532": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128704064120934890": true,
         "2128705091423375397": true,
         "2128781101657370968": false,
         "2128782161792954495": false,
@@ -984,7 +980,8 @@
         "2129021220549230865": false,
         "2129039832017965223": false,
         "2129046158773297405": false,
-        "2129047592256569844": true
+        "2129047592256569844": true,
+        "2129052577341870532": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8535,5 +8532,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-05T03:14:21+00:00"
+  "updated_at": "2026-12-05T03:18:28+00:00"
 }
