@@ -1891,12 +1891,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2129100456337297860",
-          "reason": "\"i remain bearish on BTC unless we reclaim the $62k-$65k area on the monthly\"; BTC is at $44.8k, and this matches the recorded bearish btc view.",
+          "post_id": "2129282485469012009",
+          "reason": "Monthly BTC chart showing past bottoms took 5-9 months, plus 'no need to rush into attempting to buy the bottom, you very likely have some time' means more downside or chop ahead, matching his earlier bearish BTC flows post.",
           "scope": "btc",
           "since": "2026-11-22",
           "stance": "bearish",
-          "updated_at": "2026-12-05T06:28:00.000Z"
+          "updated_at": "2026-12-05T18:31:19.000Z"
         },
         "crypto market": {
           "market": "crypto",
@@ -2142,7 +2142,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2129274284157600214",
+      "last_id": "2129282485469012009",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2339,11 +2339,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-04T16:22:59.000Z",
-          "id": "2128887802867622162",
-          "text": "how many of you were around for the bitcoin cash hard fork"
-        },
-        {
           "created_at": "2026-12-04T16:30:31.000Z",
           "id": "2128889697187594674",
           "images": [
@@ -2471,10 +2466,17 @@
           "id": "2129274284157600214",
           "quoted_text": "fucken pull your goddamn pants up stop fucken crying and act like u fucken been here before real quick act like u fucken been here before everyone cut this bitch shit in the chat button your fucken shirt up pull your goddamn pants up tighten your belt and act like u fucken been here before thats number one.",
           "text": "fucken pull your goddamn pants up stop fucken crying and act like u fucken been here before real quick act like u fucken been here before everyone cut this bitch shit in the chat button your fucken shirt up pull your goddamn pants up tighten your belt and act like u fucken been here before thats number one."
+        },
+        {
+          "created_at": "2026-12-05T18:31:19.000Z",
+          "id": "2129282485469012009",
+          "images": [
+            "https://pbs.twimg.com/media/HYy7Dd6W4AAVrgi.jpg"
+          ],
+          "text": "no need to rush into attempting to buy the bottom, you very likely have some time https://t.co/EJolpW7LJW"
         }
       ],
       "reads": {
-        "2128887802867622162": "No call",
         "2128891076954005872": "No call",
         "2128903246869860485": "No call",
         "2128921335334326381": "No call",
@@ -2489,7 +2491,8 @@
         "2129235416444260747": "No call",
         "2129240001942901092": "No call",
         "2129253291158851666": "No call",
-        "2129274284157600214": "No call"
+        "2129274284157600214": "No call",
+        "2129282485469012009": "No call: bearish on btc (same view as before)"
       },
       "replies": [
         {
@@ -2587,10 +2590,6 @@
         }
       ],
       "threads": {
-        "2123971181086945294": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123971230059380776": {
           "alerted": [],
           "self_replies": 0
@@ -3000,10 +2999,13 @@
         "2129274284157600214": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129282485469012009": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128887802867622162": true,
         "2128889697187594674": false,
         "2128891076954005872": true,
         "2128903246869860485": true,
@@ -3037,7 +3039,8 @@
         "2129273208037859476": false,
         "2129273816325263605": false,
         "2129274052883988982": false,
-        "2129274284157600214": false
+        "2129274284157600214": false,
+        "2129282485469012009": true
       },
       "user_id": "973261472"
     },
@@ -8523,5 +8526,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-05",
-  "updated_at": "2026-12-05T18:28:20+00:00"
+  "updated_at": "2026-12-05T18:32:24+00:00"
 }
