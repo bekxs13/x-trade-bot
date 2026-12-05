@@ -2138,7 +2138,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2129294247010693367",
+      "last_id": "2129297211137892862",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2335,14 +2335,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-04T18:36:14.000Z",
-          "id": "2128921335334326381",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2128920136342192128/img/EAcyU6K-AmoTmfO-.jpg"
-          ],
-          "text": "the biggest lesson i learned from the hack was to never compromise on wallet security\n\neverything should have been secured in a multi-sig from day one, regardless of how much i trusted the platform https://t.co/YK1YYKzL9S"
-        },
-        {
           "created_at": "2026-12-04T19:53:06.000Z",
           "id": "2128940679720292427",
           "quoted_text": "the biggest lessons from the hack were taking wallet security more seriously and not spreading myself too thin\n\neverything should have been secured in a multisig from the beginning, trying to do too many things at once led to overlooking something that should've been a priority https://t.co/NLSp7uhxM2",
@@ -2465,10 +2457,14 @@
             "https://pbs.twimg.com/amplify_video_thumb/2129294116257431553/img/4c-PcyKuleHBYdXS.jpg"
           ],
           "text": "AI is leveling the playing field for retail traders\n\naccess to information is becoming less of an edge. the real differentiator will be how you interpret that information, manage risk and execute\n\ni think there's more opportunity than ever for individual traders https://t.co/qHusRF38Ct"
+        },
+        {
+          "created_at": "2026-12-05T19:29:50.000Z",
+          "id": "2129297211137892862",
+          "text": "we are living through accelerando and we get to trade it with 100x leverage"
         }
       ],
       "reads": {
-        "2128921335334326381": "No call",
         "2128940679720292427": "No call",
         "2128962470668554269": "No call",
         "2128978651492589625": "No call",
@@ -2484,7 +2480,8 @@
         "2129282485469012009": "No call: bearish on btc (same view as before)",
         "2129288417104310718": "No call",
         "2129291255980888123": "VIEW bullish on crypto market",
-        "2129294247010693367": "No call"
+        "2129294247010693367": "No call",
+        "2129297211137892862": "No call"
       },
       "replies": [
         {
@@ -2582,10 +2579,6 @@
         }
       ],
       "threads": {
-        "2124084365143732550": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124199708671217979": {
           "alerted": [],
           "self_replies": 0
@@ -2997,10 +2990,13 @@
         "2129294247010693367": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129297211137892862": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128921335334326381": false,
         "2128940679720292427": true,
         "2128962470668554269": true,
         "2128978651492589625": false,
@@ -3034,7 +3030,8 @@
         "2129290584695206087": false,
         "2129290866669846565": false,
         "2129291255980888123": true,
-        "2129294247010693367": true
+        "2129294247010693367": true,
+        "2129297211137892862": true
       },
       "user_id": "973261472"
     },
@@ -8520,5 +8517,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-05",
-  "updated_at": "2026-12-05T19:28:24+00:00"
+  "updated_at": "2026-12-05T19:30:28+00:00"
 }
