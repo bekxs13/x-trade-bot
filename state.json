@@ -1118,7 +1118,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2129019456596963333",
+      "last_id": "2129019812190056626",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1156,14 +1156,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-04T04:08:50.000Z",
-          "id": "2128703048063369507",
-          "images": [
-            "https://pbs.twimg.com/media/HYqr_sNboAAGkbv.png"
-          ],
-          "text": "You know; I just think if I was a woman posting a photo of my winking asshole, I'd probably achieved this by now https://t.co/Ely0OCdv95"
-        },
         {
           "created_at": "2026-12-04T05:04:50.000Z",
           "id": "2128717140119453960",
@@ -1302,10 +1294,14 @@
           "id": "2129013221902450779",
           "quoted_text": "EMERGENCY STREAM: BITCOIN AT $42K https://t.co/G4TPjy7T1y",
           "text": "Joining Threadguy here ina few. : ) https://t.co/m6cyP75jbR"
+        },
+        {
+          "created_at": "2026-12-05T01:07:33.000Z",
+          "id": "2129019812190056626",
+          "text": "Rate limited. Trying to followback all the people with mutual right now.\n\nWill try again ina bit!"
         }
       ],
       "reads": {
-        "2128703048063369507": "No call",
         "2128717140119453960": "No call",
         "2128717141788827973": "Read together with the post it replies to",
         "2128760866493641145": "No call",
@@ -1323,7 +1319,8 @@
         "2128992001031033207": "Read together with the post it replies to",
         "2128992692977951016": "No call",
         "2128999667669311636": "No call",
-        "2129013221902450779": "No call"
+        "2129013221902450779": "No call",
+        "2129019812190056626": "No call"
       },
       "replies": [
         {
@@ -1421,10 +1418,6 @@
         }
       ],
       "threads": {
-        "2126566957478490347": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2126573167347224984": {
           "alerted": [],
           "self_replies": 0
@@ -1832,10 +1825,13 @@
         "2129013221902450779": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129019812190056626": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128703048063369507": false,
         "2128717140119453960": false,
         "2128717141788827973": false,
         "2128760866493641145": true,
@@ -1869,7 +1865,8 @@
         "2129013493504630912": false,
         "2129017392881942790": false,
         "2129018791636181350": true,
-        "2129019456596963333": true
+        "2129019456596963333": true,
+        "2129019812190056626": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8537,5 +8534,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-05T01:06:37+00:00"
+  "updated_at": "2026-12-05T01:08:22+00:00"
 }
