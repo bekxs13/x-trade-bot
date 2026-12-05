@@ -7758,7 +7758,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2129278262673035340",
+      "last_id": "2129334093313708427",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7957,12 +7957,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-11-23T00:11:10.000Z",
-          "id": "2124656971571982573",
-          "reply_to_id": "2124656319512662246",
-          "text": "@ShaneStoffer Just use Hyperliquid. Imagine limiting your profits by \u201cnot being allowed to trade\u201d.\n\nCuck behavior."
-        },
-        {
           "created_at": "2026-11-24T20:31:06.000Z",
           "id": "2125326362080629148",
           "reply_to_id": "2125289758569922708",
@@ -8048,6 +8042,12 @@
           "id": "2129278262673035340",
           "reply_to_id": "2129261442452852880",
           "text": "@clavicular When you start trading as content, remember to use Hyperliquid"
+        },
+        {
+          "created_at": "2026-12-05T21:56:23.000Z",
+          "id": "2129334093313708427",
+          "reply_to_id": "2129331750144786613",
+          "text": "@CobraBitcoin Why not increase blocksize? Who cares if they say I told you so."
         }
       ],
       "threads": {
@@ -8465,7 +8465,6 @@
         }
       },
       "trading": {
-        "2124656971571982573": true,
         "2125326362080629148": false,
         "2125335931414569009": true,
         "2125602083231670687": true,
@@ -8499,7 +8498,8 @@
         "2129101359555223553": true,
         "2129111321820234087": false,
         "2129116642940538885": true,
-        "2129278262673035340": true
+        "2129278262673035340": true,
+        "2129334093313708427": false
       },
       "user_id": "809191427645181952"
     }
@@ -8522,5 +8522,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-05",
-  "updated_at": "2026-12-05T21:50:24+00:00"
+  "updated_at": "2026-12-05T21:58:24+00:00"
 }
