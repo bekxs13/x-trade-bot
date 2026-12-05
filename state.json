@@ -1896,12 +1896,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2128596341496647741",
-          "reason": "Says quantum warnings accelerated the BTC downside and expects a low-mid 40ks bottom if the weekly closes below 56k, with BTC at ~52k. This matches the recorded bearish btc view.",
+          "post_id": "2129100456337297860",
+          "reason": "\"i remain bearish on BTC unless we reclaim the $62k-$65k area on the monthly\"; BTC is at $44.8k, and this matches the recorded bearish btc view.",
           "scope": "btc",
           "since": "2026-11-22",
           "stance": "bearish",
-          "updated_at": "2026-12-03T21:04:49.000Z"
+          "updated_at": "2026-12-05T06:28:00.000Z"
         },
         "crypto market": {
           "market": "crypto",
@@ -2147,7 +2147,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2129080464434753827",
+      "last_id": "2129100456337297860",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2344,14 +2344,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-04T00:10:00.000Z",
-          "id": "2128642941618999784",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2128609546138800128/img/ovaiy5tPwGxhDzHv.jpg"
-          ],
-          "text": "over the next six months, i want to focus more on trading education and consistent content\n\nhelping people develop their own trading process is far more valuable than having them blindly follow my market calls https://t.co/XeMz7CG5uQ"
-        },
-        {
           "created_at": "2026-12-04T00:36:25.000Z",
           "id": "2128649592681935330",
           "text": "https://t.co/VS1ee0xoZq"
@@ -2476,10 +2468,17 @@
             "https://pbs.twimg.com/amplify_video_thumb/2129080289570004992/img/fG_ps-AYuG0EI0Ls.jpg"
           ],
           "text": "$ZEC and $HYPE are two of the assets i'm most interested in heading into 2027\n\nfor $ZEC, the $650-$750 weekly support zone is key, and losing the recent lows would invalidate my bullish outlook in the near term\n\nfor $HYPE, i'm watching the low $50 and $45 as key levels, with equity perps remaining a strong long-term thesis"
+        },
+        {
+          "created_at": "2026-12-05T06:28:00.000Z",
+          "id": "2129100456337297860",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2128857541430161408/img/jEQqPtP9jTRMGFLn.jpg"
+          ],
+          "text": "i remain bearish on BTC unless we reclaim the $62k-$65k area on the monthly timeframe\n\ni don't feel the need to rush into buying the bottom as there will likely be plenty of time to position\n\nHYPE and ZEC are two assets i'm particularly optimistic about, with ZEC/BTC potentially reaching 0.1 over the next year"
         }
       ],
       "reads": {
-        "2128642941618999784": "No call",
         "2128649592681935330": "No call",
         "2128677163897401844": "No call",
         "2128677619688480956": "No call",
@@ -2497,7 +2496,8 @@
         "2128962470668554269": "No call",
         "2128978651492589625": "No call",
         "2128978724687401251": "No call",
-        "2129080464434753827": "No call: bullish on ZEC (same view as before)"
+        "2129080464434753827": "No call: bullish on ZEC (same view as before)",
+        "2129100456337297860": "No call: bearish on btc (same view as before)"
       },
       "replies": [
         {
@@ -2601,10 +2601,6 @@
         }
       ],
       "threads": {
-        "2123917682906951870": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123922764361023733": {
           "alerted": [],
           "self_replies": 0
@@ -3014,10 +3010,13 @@
         "2129080464434753827": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129100456337297860": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128642941618999784": true,
         "2128649592681935330": false,
         "2128677163897401844": false,
         "2128677619688480956": false,
@@ -3051,7 +3050,8 @@
         "2129065429008064585": false,
         "2129069250245714018": false,
         "2129074352679522421": false,
-        "2129080464434753827": true
+        "2129080464434753827": true,
+        "2129100456337297860": true
       },
       "user_id": "973261472"
     },
@@ -8536,5 +8536,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-05T06:22:33+00:00"
+  "updated_at": "2026-12-05T06:28:22+00:00"
 }
