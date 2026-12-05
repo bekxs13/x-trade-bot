@@ -3457,7 +3457,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2129307338272354444",
+      "last_id": "2129317827685269967",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3493,11 +3493,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-04T01:42:03.000Z",
-          "id": "2128666108789973497",
-          "text": "I can suggestion an equation that has the potential to impact the future:\nP = BQP + AI"
-        },
         {
           "created_at": "2026-12-04T02:48:06.000Z",
           "id": "2128682728715378958",
@@ -3636,10 +3631,18 @@
             "https://pbs.twimg.com/media/HYzRCBCWMAAcr6U.png"
           ],
           "text": "everything will be ok! https://t.co/hBduWFv09V"
+        },
+        {
+          "created_at": "2026-12-05T20:51:45.000Z",
+          "id": "2129317827685269967",
+          "images": [
+            "https://pbs.twimg.com/media/HYzbR48XIAIa_Vi.jpg"
+          ],
+          "reply_to_id": "2129317545513488566",
+          "text": "@Lihong062 https://t.co/psfWlmNnUW"
         }
       ],
       "reads": {
-        "2128666108789973497": "No call",
         "2128682728715378958": "No call",
         "2128686202966655030": "No call",
         "2128887680763363463": "No call",
@@ -3661,12 +3664,6 @@
         "2129306565693808702": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-04T20:34:51.000Z",
-          "id": "2128951187512676714",
-          "reply_to_id": "2128951072815530051",
-          "text": "@SimoneSyed it's fine if bitcoin goes to zero"
-        },
         {
           "created_at": "2026-12-04T20:38:54.000Z",
           "id": "2128952207139565901",
@@ -3750,6 +3747,12 @@
           "id": "2129307338272354444",
           "reply_to_id": "2129307168142999653",
           "text": "@stableshaman that depends on whether or not you courtesy like"
+        },
+        {
+          "created_at": "2026-12-05T20:50:38.000Z",
+          "id": "2129317545513488566",
+          "reply_to_id": "2129183862550872125",
+          "text": "@Lihong062 &gt;It costs almost nothing (maybe a few dozen million dollars a year)\n&gt;The proof? Hudson River Trading's profit per head is now about the same as Jane Street's, maybe even higher. \n\nbrother stop posting"
         }
       ],
       "threads": {
@@ -4161,7 +4164,6 @@
         }
       },
       "trading": {
-        "2128666108789973497": false,
         "2128682728715378958": false,
         "2128686202966655030": false,
         "2128887680763363463": false,
@@ -4169,7 +4171,6 @@
         "2128928097189699677": true,
         "2128950387088728281": true,
         "2128950836244234254": true,
-        "2128951187512676714": true,
         "2128952207139565901": false,
         "2128954336080261538": false,
         "2128977011615977756": true,
@@ -4195,7 +4196,9 @@
         "2129299235308741091": false,
         "2129304154925621750": false,
         "2129306565693808702": false,
-        "2129307338272354444": false
+        "2129307338272354444": false,
+        "2129317545513488566": false,
+        "2129317827685269967": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8523,5 +8526,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-05",
-  "updated_at": "2026-12-05T20:28:23+00:00"
+  "updated_at": "2026-12-05T20:52:21+00:00"
 }
