@@ -5892,7 +5892,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2129004659847377364",
+      "last_id": "2129008810442571976",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5928,11 +5928,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-04T12:48:02.000Z",
-          "id": "2128833710179188741",
-          "text": "yo is democracy kind of a scam? this Jensen hearing is radicalizing"
-        },
         {
           "created_at": "2026-12-04T13:02:37.000Z",
           "id": "2128837379569963176",
@@ -6038,10 +6033,15 @@
           "id": "2129004659847377364",
           "quoted_text": "EMERGENCY STREAM: BITCOIN AT $42K https://t.co/G4TPjy7T1y",
           "text": "LIVE WITH @The_Airmass https://t.co/IDJIa5e5Gt"
+        },
+        {
+          "created_at": "2026-12-05T00:23:50.000Z",
+          "id": "2129008810442571976",
+          "quoted_text": "EMERGENCY STREAM: BITCOIN AT $42K https://t.co/G4TPjy7T1y",
+          "text": "based16z call in next https://t.co/IDJIa5e5Gt"
         }
       ],
       "reads": {
-        "2128833710179188741": "No call",
         "2128837379569963176": "No call",
         "2128847495048360355": "No call",
         "2128867557285466329": "No call",
@@ -6059,7 +6059,8 @@
         "2128996176242384967": "No call",
         "2129002220423204864": "No call",
         "2129004016667435063": "No call",
-        "2129004659847377364": "No call"
+        "2129004659847377364": "No call",
+        "2129008810442571976": "No call"
       },
       "replies": [
         {
@@ -6154,10 +6155,6 @@
         }
       ],
       "threads": {
-        "2122448425782325617": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2122460720537481379": {
           "alerted": [],
           "self_replies": 1
@@ -6555,10 +6552,13 @@
         "2129004659847377364": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129008810442571976": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128833710179188741": false,
         "2128837379569963176": true,
         "2128840293697147341": false,
         "2128847495048360355": true,
@@ -6592,7 +6592,8 @@
         "2129000824005145077": false,
         "2129002220423204864": false,
         "2129004016667435063": true,
-        "2129004659847377364": true
+        "2129004659847377364": true,
+        "2129008810442571976": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8544,5 +8545,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-05T00:18:24+00:00"
+  "updated_at": "2026-12-05T00:24:22+00:00"
 }
