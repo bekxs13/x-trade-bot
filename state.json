@@ -6659,38 +6659,27 @@
           "opened": "2026-10-06T00:22:02.000Z",
           "partial": false,
           "structure": "perp"
+        },
+        {
+          "asset": "ZEC",
+          "close_price": null,
+          "close_url": "https://x.com/taikimaeda2/status/2129038607965151670",
+          "closed": "2026-12-05T02:22:14.000Z",
+          "direction": "long",
+          "flipped": false,
+          "market": "crypto",
+          "move": null,
+          "open_price": null,
+          "open_url": "https://x.com/taikimaeda2/status/2128498220481577171",
+          "opened": "2026-12-03T14:34:56.000Z",
+          "partial": false,
+          "structure": "perp"
         }
       ],
       "handle": "taikimaeda2",
-      "last_id": "2128820205291962415",
-      "positions": {
-        "ZEC": {
-          "asset": "ZEC",
-          "chain": "",
-          "confidence": 0.8,
-          "contract_address": "",
-          "direction": "long",
-          "entry": "~831",
-          "horizon": "",
-          "last_seen": "2026-12-03T14:34:56.000Z",
-          "market": "crypto",
-          "open_price": null,
-          "post_id": "2128498220481577171",
-          "reason": "\"I'm back $ZEC bulls, Send it\" with a ZEC-PERP chart showing a stack of buy (B) markers near 831 after he was 'Ziquidated' earlier; reads as re-entering a long perp.",
-          "since": "2026-12-03T14:34:56.000Z",
-          "structure": "perp",
-          "url": "https://x.com/taikimaeda2/status/2128498220481577171"
-        }
-      },
+      "last_id": "2129038607965151670",
+      "positions": {},
       "posts": [
-        {
-          "created_at": "2026-10-20T17:05:29.000Z",
-          "id": "2112591044860862821",
-          "images": [
-            "https://pbs.twimg.com/media/HVFt5qVXAAAiyQR.jpg"
-          ],
-          "text": "Crypto Bro Physiognomy https://t.co/NsAv29h5LI"
-        },
         {
           "created_at": "2026-10-20T21:26:41.000Z",
           "id": "2112656777418244258",
@@ -6840,10 +6829,15 @@
           ],
           "quoted_text": "The reason $ZEC will go parabolic is because Bitcoin will face a crisis of confidence in the coming years, and ZEC will take its lunch.\n\nThose who blindly believe BTC will hit new highs every few years will have those assumptions challenged.\n\nTheir ignorance/bias is your alpha. https://t.co/a5JXWCp4pY",
           "text": "The $ZEC thesis is playing out in real time\n\nBTC undergoing a crisis of confidence, and the market is viewing Zcash as the escape valve. Didn't necessarily expect it to play out this way, but I'm expecting the ZECBTC ratio to be up only in the next 18 months.\n\nZigher. https://t.co/PEWttYlSv6 https://t.co/AsgOlkVk90"
+        },
+        {
+          "created_at": "2026-12-05T02:22:14.000Z",
+          "id": "2129038607965151670",
+          "reply_to_id": "2128498220481577171",
+          "text": "Didn't feel right so I just cut these for a small loss. Spot bags will be ZODL'd.\n\nFeels like an unforced error but we shall survive. Felt myself getting emotional from the volatility and there is zero need to be a hero right now."
         }
       ],
       "reads": {
-        "2112591044860862821": "No call",
         "2112656777418244258": "No call",
         "2115829811130020148": "VIEW bearish on btc",
         "2116128746172195070": "VIEW bearish on alts",
@@ -6860,7 +6854,8 @@
         "2123791105741472011": "No call",
         "2127838314749481144": "No call: bullish on VAR (same view as before)",
         "2128498220481577171": "TRADE LONG ZEC",
-        "2128561846777262373": "VIEW bullish on ZECBTC"
+        "2128561846777262373": "VIEW bullish on ZECBTC",
+        "2129038607965151670": "TRADE EXIT ZEC"
       },
       "replies": [
         {
@@ -7103,9 +7098,10 @@
         },
         "2128498220481577171": {
           "alerted": [
-            "trade:ZEC:long"
+            "trade:ZEC:long",
+            "trade:ZEC:exit"
           ],
-          "self_replies": 0
+          "self_replies": 1
         },
         "2128561846777262373": {
           "alerted": [
@@ -7115,7 +7111,6 @@
         }
       },
       "trading": {
-        "2112591044860862821": false,
         "2112656777418244258": true,
         "2115829811130020148": true,
         "2116128746172195070": true,
@@ -7149,7 +7144,8 @@
         "2128561846777262373": true,
         "2128815726861693066": true,
         "2128818356488962423": true,
-        "2128820205291962415": false
+        "2128820205291962415": false,
+        "2129038607965151670": true
       },
       "user_id": "1064421325186359296"
     },
@@ -8534,5 +8530,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-05T02:22:23+00:00"
+  "updated_at": "2026-12-05T02:24:25+00:00"
 }
