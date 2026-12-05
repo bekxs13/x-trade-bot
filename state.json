@@ -7661,12 +7661,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2128868436130333051",
-          "reason": "'Never felt more optimistic for the future of Bitcoin' matches the recorded bullish BTC view, framed around the post-quantum upgrade push in recent posts.",
+          "post_id": "2129098620511109148",
+          "reason": "\"Buy spot Bitcoin\" and hold it in self custody through a fork restates the recorded bullish BTC view.",
           "scope": "btc",
           "since": "2026-11-15",
           "stance": "bullish",
-          "updated_at": "2026-12-04T15:06:02.000Z"
+          "updated_at": "2026-12-05T06:20:42.000Z"
         },
         "crypto market": {
           "market": "crypto",
@@ -7768,7 +7768,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2129095348169687282",
+      "last_id": "2129098620511109148",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7838,11 +7838,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T16:26:18.000Z",
-          "id": "2128526249949630956",
-          "text": "do you think elvis is still alive?"
-        },
         {
           "created_at": "2026-12-03T17:28:23.000Z",
           "id": "2128541872868192435",
@@ -7942,10 +7937,14 @@
           "id": "2129095348169687282",
           "quoted_text": "Here's my steelman for not freezing Satoshi's coins.\n\n-Satoshi's coins are 5% of the network. If it's understood that they were stolen by (an insanely expensive) quantum computer and sold, would selling 5% of the network result in \"Bitcoin goes to zero with 100% certainty\"? If so, why?\n\n-There are other dead coins too, but when will quantum be able to get Satoshi's and these others, and how big will the network be by then? Those coins are not in one address; they're spread across mining addresse",
           "text": "There will be corpo chain, and there will be libertarian dream land chain.\n\nThe problem with not hourglassing, freezing after migration window or repurposing lost coins is that someone does not need to crack all wallets, they can just short it and make almost as much. Then what? https://t.co/MwvthiBxSX"
+        },
+        {
+          "created_at": "2026-12-05T06:20:42.000Z",
+          "id": "2129098620511109148",
+          "text": "Buy spot Bitcoin.\n\nHold it in self custody.\n\nHold the fork you ideologically align with, dump the other.\n\nThe market will decide. \n\nI personally like Coins that don\u2019t meet the upgrade -&gt; mining rewards but corpo elites probably just burn them. If you don\u2019t pick they will for you."
         }
       ],
       "reads": {
-        "2128526249949630956": "No call",
         "2128541872868192435": "No call",
         "2128577288543551943": "No call",
         "2128580809720267253": "No call",
@@ -7964,7 +7963,8 @@
         "2129025807934951933": "No call",
         "2129041601855115576": "No call",
         "2129093200220704910": "No call",
-        "2129095348169687282": "No call"
+        "2129095348169687282": "No call",
+        "2129098620511109148": "No call: bullish on btc (same view as before)"
       },
       "replies": [
         {
@@ -8065,10 +8065,6 @@
         }
       ],
       "threads": {
-        "2122557174769479809": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2122715108988379554": {
           "alerted": [],
           "self_replies": 0
@@ -8476,6 +8472,10 @@
         "2129095348169687282": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129098620511109148": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8491,7 +8491,6 @@
         "2126371757355647454": true,
         "2127914795727045101": true,
         "2128193607450435621": false,
-        "2128526249949630956": false,
         "2128541872868192435": true,
         "2128577288543551943": true,
         "2128580809720267253": true,
@@ -8513,7 +8512,8 @@
         "2129025807934951933": false,
         "2129041601855115576": false,
         "2129093200220704910": true,
-        "2129095348169687282": true
+        "2129095348169687282": true,
+        "2129098620511109148": true
       },
       "user_id": "809191427645181952"
     }
@@ -8536,5 +8536,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-05T06:08:23+00:00"
+  "updated_at": "2026-12-05T06:22:33+00:00"
 }
