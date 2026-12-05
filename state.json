@@ -1900,12 +1900,12 @@
         },
         "crypto market": {
           "market": "crypto",
-          "post_id": "2128814871294972001",
-          "reason": "Explains why he was bearish on crypto (macro headwinds, failed equity breakout, range retest of lows); matches recorded bearish crypto view. Past tense, likely a podcast clip.",
+          "post_id": "2129291255980888123",
+          "reason": "He amplifies his own quote 'still super bullish crypto... full conviction' with \ud83d\ude80, a long-term bullish view, while still allowing BTC to sit at 30-40K. This differs from his recorded bearish crypto market view, which was short-term.",
           "scope": "crypto market",
-          "since": "2026-12-04",
-          "stance": "bearish",
-          "updated_at": "2026-12-04T11:33:11.000Z"
+          "since": "2026-12-05",
+          "stance": "bullish",
+          "updated_at": "2026-12-05T19:06:10.000Z"
         },
         "eth": {
           "market": "crypto",
@@ -2142,7 +2142,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2129290584695206087",
+      "last_id": "2129291255980888123",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2339,14 +2339,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-04T16:36:00.000Z",
-          "id": "2128891076954005872",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2128856740557094912/img/BK2mu6QTGmIsNfkv.jpg"
-          ],
-          "text": "want to get back to the roots of what built my audience in 2020 and 2021\n\nsharing my trades, the reasoning behind them and how i manage risk\n\nas my audience grows, i think it's even more important to stay focused on what originally brought value to people https://t.co/zG6lueuaPU"
-        },
-        {
           "created_at": "2026-12-04T17:24:21.000Z",
           "id": "2128903246869860485",
           "images": [
@@ -2471,10 +2463,15 @@
           "id": "2129288417104310718",
           "quoted_text": "Cycles end. Bitcoin doesn't. https://t.co/dNzmnnuoFa",
           "text": "wow https://t.co/XLCacZXPHI"
+        },
+        {
+          "created_at": "2026-12-05T19:06:10.000Z",
+          "id": "2129291255980888123",
+          "quoted_text": "Ansem is still full conviction on crypto: even Bitcoin sitting at $30-40K for a year wouldn't make him less bullish long term \ud83d\udfe0 $BTC\n\n\u201cI'm still super bullish crypto. I still am full conviction in crypto.\u201d\n\n\u201cIf Bitcoin would go to 30-40K next year and sit there for like a year, that wouldn't make me less bullish on Bitcoin long term.\u201d",
+          "text": "\ud83d\ude80 https://t.co/ozXgnm2IU8"
         }
       ],
       "reads": {
-        "2128891076954005872": "No call",
         "2128903246869860485": "No call",
         "2128921335334326381": "No call",
         "2128940679720292427": "No call",
@@ -2490,15 +2487,10 @@
         "2129253291158851666": "No call",
         "2129274284157600214": "No call",
         "2129282485469012009": "No call: bearish on btc (same view as before)",
-        "2129288417104310718": "No call"
+        "2129288417104310718": "No call",
+        "2129291255980888123": "VIEW bullish on crypto market"
       },
       "replies": [
-        {
-          "created_at": "2026-12-05T15:45:16.000Z",
-          "id": "2129240699442970717",
-          "reply_to_id": "2129239611813830910",
-          "text": "@_tolks id be amazed if it doesnt at least give relief from here, 38.5 probably gets taken next week but if it doesnt bounce after that i really dunno man"
-        },
         {
           "created_at": "2026-12-05T15:47:08.000Z",
           "id": "2129241167883641147",
@@ -2585,13 +2577,15 @@
           "id": "2129290584695206087",
           "reply_to_id": "2129290263633752392",
           "text": "@Armaninasdaq AAAAAAAAAAAAAAAAAAA"
+        },
+        {
+          "created_at": "2026-12-05T19:04:37.000Z",
+          "id": "2129290866669846565",
+          "reply_to_id": "2129290196952731657",
+          "text": "@AviFelman doing my part!"
         }
       ],
       "threads": {
-        "2123971314104905753": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123987708272164934": {
           "alerted": [],
           "self_replies": 0
@@ -3001,10 +2995,15 @@
         "2129288417104310718": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129291255980888123": {
+          "alerted": [
+            "bias:crypto market:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128891076954005872": true,
         "2128903246869860485": true,
         "2128921335334326381": false,
         "2128940679720292427": true,
@@ -3018,7 +3017,6 @@
         "2129141759066390720": true,
         "2129235416444260747": true,
         "2129240001942901092": true,
-        "2129240699442970717": true,
         "2129241167883641147": true,
         "2129243819510038934": true,
         "2129247188454674897": true,
@@ -3038,7 +3036,9 @@
         "2129287312068468789": false,
         "2129287837170233519": false,
         "2129288417104310718": true,
-        "2129290584695206087": false
+        "2129290584695206087": false,
+        "2129290866669846565": false,
+        "2129291255980888123": true
       },
       "user_id": "973261472"
     },
@@ -8524,5 +8524,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-05",
-  "updated_at": "2026-12-05T19:04:18+00:00"
+  "updated_at": "2026-12-05T19:06:27+00:00"
 }
