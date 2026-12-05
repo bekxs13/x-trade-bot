@@ -2142,7 +2142,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2129282485469012009",
+      "last_id": "2129288417104310718",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2339,15 +2339,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-04T16:30:31.000Z",
-          "id": "2128889697187594674",
-          "images": [
-            "https://pbs.twimg.com/media/HYtV5WYXYAAnwLY.jpg"
-          ],
-          "reply_to_id": "2128889393700016145",
-          "text": "@cryptoklotz https://t.co/DT8KHaLLoY"
-        },
-        {
           "created_at": "2026-12-04T16:36:00.000Z",
           "id": "2128891076954005872",
           "images": [
@@ -2474,6 +2465,12 @@
             "https://pbs.twimg.com/media/HYy7Dd6W4AAVrgi.jpg"
           ],
           "text": "no need to rush into attempting to buy the bottom, you very likely have some time https://t.co/EJolpW7LJW"
+        },
+        {
+          "created_at": "2026-12-05T18:54:53.000Z",
+          "id": "2129288417104310718",
+          "quoted_text": "Cycles end. Bitcoin doesn't. https://t.co/dNzmnnuoFa",
+          "text": "wow https://t.co/XLCacZXPHI"
         }
       ],
       "reads": {
@@ -2492,21 +2489,10 @@
         "2129240001942901092": "No call",
         "2129253291158851666": "No call",
         "2129274284157600214": "No call",
-        "2129282485469012009": "No call: bearish on btc (same view as before)"
+        "2129282485469012009": "No call: bearish on btc (same view as before)",
+        "2129288417104310718": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-05T15:39:15.000Z",
-          "id": "2129239182711181714",
-          "reply_to_id": "2129165475263434917",
-          "text": "@tentaclepapi bro just waiting for the upgrade!"
-        },
-        {
-          "created_at": "2026-12-05T15:42:52.000Z",
-          "id": "2129240092904714568",
-          "reply_to_id": "2129239745934786964",
-          "text": "@0xalank @Starknet sup"
-        },
         {
           "created_at": "2026-12-05T15:43:34.000Z",
           "id": "2129240271779184720",
@@ -2587,13 +2573,21 @@
           "id": "2129274052883988982",
           "reply_to_id": "2129227971508502865",
           "text": "@AgentChud how are you seeing that at all"
+        },
+        {
+          "created_at": "2026-12-05T18:50:30.000Z",
+          "id": "2129287312068468789",
+          "reply_to_id": "2129283763700162586",
+          "text": "@swhotch when"
+        },
+        {
+          "created_at": "2026-12-05T18:52:35.000Z",
+          "id": "2129287837170233519",
+          "reply_to_id": "2129283349080682596",
+          "text": "@ppmcghee lol"
         }
       ],
       "threads": {
-        "2123971230059380776": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123971314104905753": {
           "alerted": [],
           "self_replies": 0
@@ -3003,10 +2997,13 @@
         "2129282485469012009": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129288417104310718": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128889697187594674": false,
         "2128891076954005872": true,
         "2128903246869860485": true,
         "2128921335334326381": false,
@@ -3020,9 +3017,7 @@
         "2129120032286478816": false,
         "2129141759066390720": true,
         "2129235416444260747": true,
-        "2129239182711181714": false,
         "2129240001942901092": true,
-        "2129240092904714568": false,
         "2129240271779184720": false,
         "2129240699442970717": true,
         "2129241167883641147": true,
@@ -3040,7 +3035,10 @@
         "2129273816325263605": false,
         "2129274052883988982": false,
         "2129274284157600214": false,
-        "2129282485469012009": true
+        "2129282485469012009": true,
+        "2129287312068468789": false,
+        "2129287837170233519": false,
+        "2129288417104310718": true
       },
       "user_id": "973261472"
     },
@@ -8526,5 +8524,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-05",
-  "updated_at": "2026-12-05T18:44:18+00:00"
+  "updated_at": "2026-12-05T18:56:23+00:00"
 }
