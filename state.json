@@ -2031,12 +2031,12 @@
         },
         "zec": {
           "market": "crypto",
-          "post_id": "2122284970949718155",
-          "reason": "'still like the long-term privacy thesis' and eyes $750 as support to buy, which is bullish long-term versus the recorded bearish ZEC view, though he expects a near-term pullback.",
+          "post_id": "2129080464434753827",
+          "reason": "Says ZEC is one of the assets he's most interested in into 2027 and mentions his 'bullish outlook' above the $650-$750 weekly support, matching his recorded bullish ZEC view. HYPE is also framed bullishly via the equity perps thesis, also a restatement.",
           "scope": "ZEC",
           "since": "2026-11-16",
           "stance": "bullish",
-          "updated_at": "2026-11-16T11:05:41.000Z"
+          "updated_at": "2026-12-05T05:08:33.000Z"
         }
       },
       "closed": [
@@ -2147,7 +2147,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2129074352679522421",
+      "last_id": "2129080464434753827",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2344,11 +2344,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-03T23:45:54.000Z",
-          "id": "2128636876693094456",
-          "text": "https://t.co/3YnZ3E9iTD"
-        },
-        {
           "created_at": "2026-12-04T00:10:00.000Z",
           "id": "2128642941618999784",
           "images": [
@@ -2473,10 +2468,17 @@
           "created_at": "2026-12-04T22:24:17.000Z",
           "id": "2128978724687401251",
           "text": "is that just the following chapter in the saga or"
+        },
+        {
+          "created_at": "2026-12-05T05:08:33.000Z",
+          "id": "2129080464434753827",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2129080289570004992/img/fG_ps-AYuG0EI0Ls.jpg"
+          ],
+          "text": "$ZEC and $HYPE are two of the assets i'm most interested in heading into 2027\n\nfor $ZEC, the $650-$750 weekly support zone is key, and losing the recent lows would invalidate my bullish outlook in the near term\n\nfor $HYPE, i'm watching the low $50 and $45 as key levels, with equity perps remaining a strong long-term thesis"
         }
       ],
       "reads": {
-        "2128636876693094456": "No call",
         "2128642941618999784": "No call",
         "2128649592681935330": "No call",
         "2128677163897401844": "No call",
@@ -2494,7 +2496,8 @@
         "2128940679720292427": "No call",
         "2128962470668554269": "No call",
         "2128978651492589625": "No call",
-        "2128978724687401251": "No call"
+        "2128978724687401251": "No call",
+        "2129080464434753827": "No call: bullish on ZEC (same view as before)"
       },
       "replies": [
         {
@@ -2598,10 +2601,6 @@
         }
       ],
       "threads": {
-        "2123916941501022208": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123917682906951870": {
           "alerted": [],
           "self_replies": 0
@@ -3011,10 +3010,13 @@
         "2128978724687401251": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129080464434753827": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128636876693094456": false,
         "2128642941618999784": true,
         "2128649592681935330": false,
         "2128677163897401844": false,
@@ -3048,7 +3050,8 @@
         "2129045101280202919": false,
         "2129065429008064585": false,
         "2129069250245714018": false,
-        "2129074352679522421": false
+        "2129074352679522421": false,
+        "2129080464434753827": true
       },
       "user_id": "973261472"
     },
@@ -8532,5 +8535,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-05T04:48:29+00:00"
+  "updated_at": "2026-12-05T05:10:26+00:00"
 }
