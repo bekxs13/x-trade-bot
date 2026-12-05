@@ -7763,7 +7763,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2129025807934951933",
+      "last_id": "2129041601855115576",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7833,11 +7833,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T07:08:16.000Z",
-          "id": "2128385817269973452",
-          "text": "In order to own crypto you must either blindly believe or have a PHD in cryptography. Really great stuff."
-        },
         {
           "created_at": "2026-12-03T14:40:56.000Z",
           "id": "2128499732674965589",
@@ -7936,10 +7931,14 @@
           "created_at": "2026-12-05T01:31:22.000Z",
           "id": "2129025807934951933",
           "text": "Nobody said it was ever easy to be brave"
+        },
+        {
+          "created_at": "2026-12-05T02:34:08.000Z",
+          "id": "2129041601855115576",
+          "text": "ENDURE EVERYTHING"
         }
       ],
       "reads": {
-        "2128385817269973452": "No call",
         "2128499732674965589": "VIEW bullish on NET",
         "2128501087078367562": "No call: bullish on NET (same view as before)",
         "2128526249949630956": "No call",
@@ -7958,7 +7957,8 @@
         "2128987178499740022": "No call",
         "2128995906204610602": "No call",
         "2128996735674376203": "No call: maybe long BTC (60%, too unsure)",
-        "2129025807934951933": "No call"
+        "2129025807934951933": "No call",
+        "2129041601855115576": "No call"
       },
       "replies": [
         {
@@ -8059,10 +8059,6 @@
         }
       ],
       "threads": {
-        "2122429437522354541": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2122449727492968779": {
           "alerted": [],
           "self_replies": 0
@@ -8470,6 +8466,10 @@
         "2129025807934951933": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129041601855115576": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8485,7 +8485,6 @@
         "2126371757355647454": true,
         "2127914795727045101": true,
         "2128193607450435621": false,
-        "2128385817269973452": true,
         "2128499732674965589": true,
         "2128501087078367562": true,
         "2128526249949630956": false,
@@ -8507,7 +8506,8 @@
         "2128987178499740022": true,
         "2128995906204610602": false,
         "2128996735674376203": true,
-        "2129025807934951933": false
+        "2129025807934951933": false,
+        "2129041601855115576": false
       },
       "user_id": "809191427645181952"
     }
@@ -8530,5 +8530,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-05T02:28:29+00:00"
+  "updated_at": "2026-12-05T02:34:34+00:00"
 }
