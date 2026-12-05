@@ -172,7 +172,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2129021220549230865",
+      "last_id": "2129039832017965223",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -309,15 +309,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-04T01:37:03.000Z",
-          "id": "2128664849320468619",
-          "images": [
-            "https://pbs.twimg.com/media/HYqJXrQaoAA2q4t.jpg"
-          ],
-          "reply_to_id": "2128587162933408236",
-          "text": "Movie https://t.co/jWh7kngTdH"
-        },
-        {
           "created_at": "2026-12-04T03:41:26.000Z",
           "id": "2128696149917979039",
           "quoted_text": "*METAPLANET DISCONTINUES PUBLIC WALLET ADDRESS DISCLOSURE\n\n*METAPLANET MAKES PARTIAL REVISION OF CAPITAL ALLOCATION POLICY\n\n*METAPLANET: MAY SELL A PORTION OF ITS $2.3BN BITCOIN HOLDINGS",
@@ -425,6 +416,12 @@
           "created_at": "2026-12-05T00:42:07.000Z",
           "id": "2129013412562935947",
           "text": "Interview off 3hrs of sleep only thing that\u2019s gonna get clipped is car and money content oh well have a great weekend everyone!"
+        },
+        {
+          "created_at": "2026-12-05T02:27:06.000Z",
+          "id": "2129039832017965223",
+          "quoted_text": "Evan Semet (DRW) messages coworkers on Signal about stealing strategies\n\nJuly ~ September 2026 https://t.co/2L50xplwHF",
+          "text": "\u201csignal doesn\u2019t comply with court issued subpoenas\u201d \n\nIn court docs goes crazy https://t.co/DursnDWOgs"
         }
       ],
       "reads": {
@@ -443,7 +440,8 @@
         "2128975671838072888": "No call",
         "2129003422494105878": "TRADE LONG BTC",
         "2129003758189466065": "Read together with the post it replies to",
-        "2129013412562935947": "No call"
+        "2129013412562935947": "No call",
+        "2129039832017965223": "No call"
       },
       "replies": [
         {
@@ -538,10 +536,6 @@
         }
       ],
       "threads": {
-        "2124628337956147356": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124641400553943292": {
           "alerted": [],
           "self_replies": 1
@@ -950,10 +944,13 @@
         "2129013412562935947": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129039832017965223": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128664849320468619": false,
         "2128696149917979039": true,
         "2128704064120934890": true,
         "2128705091423375397": true,
@@ -987,7 +984,8 @@
         "2129013412562935947": false,
         "2129013553285988763": false,
         "2129013861110128873": false,
-        "2129021220549230865": false
+        "2129021220549230865": false,
+        "2129039832017965223": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8532,5 +8530,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-05T02:26:21+00:00"
+  "updated_at": "2026-12-05T02:28:29+00:00"
 }
