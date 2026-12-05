@@ -172,7 +172,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2129081594644439083",
+      "last_id": "2129090740223631584",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -309,12 +309,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-04T04:16:57.000Z",
-          "id": "2128705091423375397",
-          "reply_to_id": "2128704064120934890",
-          "text": "Was gonna take strc short as well today but lazy but nice asymmetry prob"
-        },
-        {
           "created_at": "2026-12-04T09:19:00.000Z",
           "id": "2128781101657370968",
           "text": "2027\n2\u00a00\u00a02\u00a07\n2\u00a0\u00a00\u00a0\u00a02\u00a0\u00a07\n2\u00a0\u00a0\u00a00\u00a0\u00a0\u00a02\u00a0\u00a0\u00a07\n2\u00a0\u00a0\u00a0\u00a00\u00a0\u00a0\u00a0\u00a02\u00a0\u00a0\u00a0\u00a07\n2\u00a0\u00a0\u00a0\u00a0\u00a00\u00a0\u00a0\u00a0\u00a0\u00a02\u00a0\u00a0\u00a0\u00a0\u00a07\n2\u00a0\u00a0\u00a0\u00a0\u00a0\u00a00\u00a0\u00a0\u00a0\u00a0\u00a0\u00a02\u00a0\u00a0\u00a0\u00a0\u00a0\u00a07\n2\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a00\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a02\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a07\n2\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a00\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a02\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a07\n2\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a00\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a02\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a07\n2\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a00\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a02\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a07\n2\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a00\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a02\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a07"
@@ -418,10 +412,15 @@
           "created_at": "2026-12-05T03:17:44.000Z",
           "id": "2129052577341870532",
           "text": "For OpenAi bankruptcy do my SPV pass through fees still apply to claims?"
+        },
+        {
+          "created_at": "2026-12-05T05:49:23.000Z",
+          "id": "2129090740223631584",
+          "reply_to_id": "2108074591104926044",
+          "text": "Ok story got bigger 2mo later. Some day we will find a new story"
         }
       ],
       "reads": {
-        "2128705091423375397": "VIEW bearish on STRC",
         "2128781101657370968": "No call",
         "2128782161792954495": "No call",
         "2128868875437834675": "TRADE SHORT SPX",
@@ -437,7 +436,8 @@
         "2129013412562935947": "No call",
         "2129039832017965223": "No call",
         "2129047592256569844": "No call",
-        "2129052577341870532": "No call"
+        "2129052577341870532": "No call",
+        "2129090740223631584": "No call"
       },
       "replies": [
         {
@@ -947,7 +947,6 @@
         }
       },
       "trading": {
-        "2128705091423375397": true,
         "2128781101657370968": false,
         "2128782161792954495": false,
         "2128868875437834675": true,
@@ -981,7 +980,8 @@
         "2129047592256569844": true,
         "2129052577341870532": true,
         "2129072351568708044": false,
-        "2129081594644439083": false
+        "2129081594644439083": false,
+        "2129090740223631584": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8535,5 +8535,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-05T05:14:20+00:00"
+  "updated_at": "2026-12-05T05:50:27+00:00"
 }
