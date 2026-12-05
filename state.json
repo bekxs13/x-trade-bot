@@ -2147,7 +2147,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2129239182711181714",
+      "last_id": "2129240271779184720",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2344,14 +2344,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-04T04:40:56.000Z",
-          "id": "2128711124388651139",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2128710832418861056/img/xoDgjigfaYDQuZfE.jpg"
-          ],
-          "text": "i'm hoping we see a market bottom in the first half of 2027\n\nfrom a risk-reward perspective, being as heavily exposed to crypto as in previous cycles no longer makes sense to me\n\ni'd rather be selective, focusing on projects like Venice, Hyperliquid, Zcash https://t.co/FbqjxFtuYU"
-        },
-        {
           "created_at": "2026-12-04T10:09:22.000Z",
           "id": "2128793780195340732",
           "images": [
@@ -2481,10 +2473,18 @@
           "created_at": "2026-12-05T15:24:17.000Z",
           "id": "2129235416444260747",
           "text": "@grok if i believe us-iran war will escalate in january which defense stocks will benefit the most"
+        },
+        {
+          "created_at": "2026-12-05T15:42:30.000Z",
+          "id": "2129240001942901092",
+          "images": [
+            "https://pbs.twimg.com/media/HYyUXueXsAAOhQC.jpg"
+          ],
+          "quoted_text": "believe nsa + the ginyu force of cryptography experts' quantum warnings accelerated the downside here\n\nlikely low-mid 40ks for bottom if we close weekly &lt; 56k\n\n$ZEC +20% while $BTC -10% is one of clearest cross-asset signals ive seen in awhile, zecbtc to .1 over next ~12 months https://t.co/8DXf5sRbQh https://t.co/maFYzdjJjV",
+          "text": "\u2705 https://t.co/lIz8zNqcT5 https://t.co/rKAxe74Vxa"
         }
       ],
       "reads": {
-        "2128711124388651139": "VIEW bearish on crypto market",
         "2128793780195340732": "VIEW bullish on ANSEM",
         "2128814871294972001": "No call: bearish on crypto market (same view as before)",
         "2128844450860568577": "No call",
@@ -2501,24 +2501,10 @@
         "2129100456337297860": "No call: bearish on btc (same view as before)",
         "2129120032286478816": "No call",
         "2129141759066390720": "No call",
-        "2129235416444260747": "No call"
+        "2129235416444260747": "No call",
+        "2129240001942901092": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-05T07:46:34.000Z",
-          "id": "2129120228055588915",
-          "images": [
-            "https://pbs.twimg.com/media/HYwnkFjXMAAjaGR.jpg"
-          ],
-          "reply_to_id": "2128900201784262907",
-          "text": "@encryptodotfun https://t.co/UO7HLeecoE"
-        },
-        {
-          "created_at": "2026-12-05T07:51:48.000Z",
-          "id": "2129121546606125315",
-          "reply_to_id": "2129120788045508958",
-          "text": "@flipski77 think this is the best write up on it i like nic's idea\n\ni dont think it is an issue in the near term, more that they just need to provide clarity on the post-quantum plan https://t.co/ohLP8GX7sB"
-        },
         {
           "created_at": "2026-12-05T07:52:43.000Z",
           "id": "2129121775451525303",
@@ -2596,13 +2582,21 @@
           "id": "2129239182711181714",
           "reply_to_id": "2129165475263434917",
           "text": "@tentaclepapi bro just waiting for the upgrade!"
+        },
+        {
+          "created_at": "2026-12-05T15:42:52.000Z",
+          "id": "2129240092904714568",
+          "reply_to_id": "2129239745934786964",
+          "text": "@0xalank @Starknet sup"
+        },
+        {
+          "created_at": "2026-12-05T15:43:34.000Z",
+          "id": "2129240271779184720",
+          "reply_to_id": "2129238269934162038",
+          "text": "@grok thanks, what are their market caps?"
         }
       ],
       "threads": {
-        "2123970241549959423": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123970436090491063": {
           "alerted": [],
           "self_replies": 0
@@ -3012,10 +3006,13 @@
         "2129235416444260747": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129240001942901092": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128711124388651139": true,
         "2128793780195340732": true,
         "2128814871294972001": true,
         "2128844450860568577": false,
@@ -3033,8 +3030,6 @@
         "2129100456337297860": true,
         "2129117754418688229": true,
         "2129120032286478816": false,
-        "2129120228055588915": false,
-        "2129121546606125315": true,
         "2129121775451525303": false,
         "2129122758697357521": true,
         "2129131170910867524": false,
@@ -3049,7 +3044,10 @@
         "2129236730440188148": false,
         "2129237946427650222": true,
         "2129238082310520943": true,
-        "2129239182711181714": false
+        "2129239182711181714": false,
+        "2129240001942901092": true,
+        "2129240092904714568": false,
+        "2129240271779184720": false
       },
       "user_id": "973261472"
     },
@@ -8533,5 +8531,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-05",
-  "updated_at": "2026-12-05T15:40:23+00:00"
+  "updated_at": "2026-12-05T15:44:24+00:00"
 }
