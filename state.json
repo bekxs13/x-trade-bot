@@ -1112,7 +1112,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2129073907751858335",
+      "last_id": "2129103243255173564",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1150,11 +1150,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-04T17:50:56.000Z",
-          "id": "2128909933802672623",
-          "text": "Should I crash ZCASH again"
-        },
         {
           "created_at": "2026-12-04T18:23:21.000Z",
           "id": "2128918091379986474",
@@ -1293,10 +1288,15 @@
           "created_at": "2026-12-05T03:08:06.000Z",
           "id": "2129050151083986946",
           "text": "So many accounts I'd like to shout out on here, new friends, new traders/encounters\n\nGoing to play some games for now &amp; crack a beer.\n\nEnjoy your weekend friends !"
+        },
+        {
+          "created_at": "2026-12-05T06:39:04.000Z",
+          "id": "2129103243255173564",
+          "reply_to_id": "2129103216755519676",
+          "text": "@bruhbearr @koolkrypto223 Weird correlation there"
         }
       ],
       "reads": {
-        "2128909933802672623": "No call",
         "2128918091379986474": "No call: bearish on btc (same view as before)",
         "2128928076633706627": "No call: bearish on btc (same view as before)",
         "2128932655446348079": "No call: bearish on crypto market (same view as before)",
@@ -1317,12 +1317,6 @@
         "2129050151083986946": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-05T03:01:50.000Z",
-          "id": "2129048573354598652",
-          "reply_to_id": "2129048320203276762",
-          "text": "@0xTP91 \ud83d\udc9f\ud83e\udd1d"
-        },
         {
           "created_at": "2026-12-05T03:04:09.000Z",
           "id": "2129049155570196743",
@@ -1409,6 +1403,12 @@
           "id": "2129073907751858335",
           "reply_to_id": "2129072357935370596",
           "text": "@koolkrypto223 Well said"
+        },
+        {
+          "created_at": "2026-12-05T06:38:58.000Z",
+          "id": "2129103216755519676",
+          "reply_to_id": "2129103024174051364",
+          "text": "@bruhbearr @koolkrypto223 You should overlay Oil and BTC lol"
         }
       ],
       "threads": {
@@ -1826,7 +1826,6 @@
         }
       },
       "trading": {
-        "2128909933802672623": true,
         "2128918091379986474": true,
         "2128928076633706627": true,
         "2128932655446348079": true,
@@ -1844,7 +1843,6 @@
         "2129019812190056626": false,
         "2129043493716992506": true,
         "2129043495759581656": true,
-        "2129048573354598652": false,
         "2129048639628874152": false,
         "2129049155570196743": true,
         "2129050151083986946": false,
@@ -1860,7 +1858,9 @@
         "2129070605790249001": true,
         "2129071197380067367": false,
         "2129073795784970377": true,
-        "2129073907751858335": false
+        "2129073907751858335": false,
+        "2129103216755519676": true,
+        "2129103243255173564": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8533,5 +8533,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-05T06:32:23+00:00"
+  "updated_at": "2026-12-05T06:40:20+00:00"
 }
