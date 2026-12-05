@@ -1114,7 +1114,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2129348037139148870",
+      "last_id": "2129348813035077787",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1152,12 +1152,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-04T20:18:05.000Z",
-          "id": "2128946968642937325",
-          "quoted_text": "BofA says this bounce isn't real until the S&P closes above its 50-day twice. That's 7570.\n\nIn 2018 and 2022 the index did what it's done here.. fell about 12%, bounced, took back the 200-day, and then failed under the 50-day.\n\nThe chart shows you where those two lines are. It doesn't show you who has to buy and sell around them.\n\nThe 200-day and the 50-day are 205 points apart, and market makers are positioned the opposite way at each one. https://t.co/9IrBcS4PRQ",
-          "text": "Important read. Thanks Dan as always! https://t.co/OC8fzeZdmS"
-        },
         {
           "created_at": "2026-12-04T20:37:40.000Z",
           "id": "2128951895947665759",
@@ -1286,10 +1280,15 @@
           "created_at": "2026-12-05T21:48:38.000Z",
           "id": "2129332143126155479",
           "text": "@tradingview Please add updated onchain metrics for ETH, SOL , BTC. \n\nGlassnode, Coinglass, etherscan, solscan, etc... TheBlock data is so outdated. \n\nThings like this could be very useful. (Data from API) https://t.co/hH3NrAr1Le"
+        },
+        {
+          "created_at": "2026-12-05T22:54:53.000Z",
+          "id": "2129348813035077787",
+          "reply_to_id": "2129332143126155479",
+          "text": "Can't even pull \"Realized Price/Cap\" for Solana.."
         }
       ],
       "reads": {
-        "2128946968642937325": "No call: bearish on SPX (60%, too unsure)",
         "2128951895947665759": "No call: maybe trim SPY (65%, too unsure); bearish on crypto market (same view as before)",
         "2128964414149910831": "No call",
         "2128991997721752013": "No call: bearish on crypto market (same view as before)",
@@ -1306,7 +1305,8 @@
         "2129259694997045272": "No call",
         "2129265107263975682": "No call",
         "2129294749802840557": "No call: bearish on btc (same view as before)",
-        "2129332143126155479": "No call"
+        "2129332143126155479": "No call",
+        "2129348813035077787": "No call"
       },
       "replies": [
         {
@@ -1811,11 +1811,10 @@
         },
         "2129332143126155479": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2128946968642937325": true,
         "2128951895947665759": true,
         "2128964414149910831": true,
         "2128991997721752013": true,
@@ -1849,7 +1848,8 @@
         "2129332143126155479": true,
         "2129347883640172873": false,
         "2129347959473213728": false,
-        "2129348037139148870": true
+        "2129348037139148870": true,
+        "2129348813035077787": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8520,5 +8520,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-05",
-  "updated_at": "2026-12-05T22:54:21+00:00"
+  "updated_at": "2026-12-05T22:56:21+00:00"
 }
