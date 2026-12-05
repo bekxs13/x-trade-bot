@@ -1116,7 +1116,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2129045140304232822",
+      "last_id": "2129045463576039707",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1325,12 +1325,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-04T23:56:09.000Z",
-          "id": "2129001847302287801",
-          "reply_to_id": "2129001580548804744",
-          "text": "@0x_tiago @volmexfinance @ColeGotTweets If  there is VOL Crush , Puts De Risk etc, even a 10k drop from here VOL could go lower if it cools overtime, or not as high."
-        },
-        {
           "created_at": "2026-12-05T00:42:26.000Z",
           "id": "2129013493504630912",
           "reply_to_id": "2129013412562935947",
@@ -1416,6 +1410,12 @@
           "id": "2129045140304232822",
           "reply_to_id": "2129045018874642652",
           "text": "@itsminutess Gov Bailout Mode."
+        },
+        {
+          "created_at": "2026-12-05T02:49:28.000Z",
+          "id": "2129045463576039707",
+          "reply_to_id": "2129045361650225238",
+          "text": "@bronis___ Cheers buddy,\n\nbeers on me soon when I come home"
         }
       ],
       "threads": {
@@ -1849,7 +1849,6 @@
         "2128992692977951016": true,
         "2128995627346677829": false,
         "2128999667669311636": true,
-        "2129001847302287801": true,
         "2129013221902450779": true,
         "2129013493504630912": false,
         "2129017392881942790": false,
@@ -1867,7 +1866,8 @@
         "2129043984576307414": false,
         "2129044328802918512": true,
         "2129044948142223740": false,
-        "2129045140304232822": false
+        "2129045140304232822": false,
+        "2129045463576039707": false
       },
       "user_id": "1841011241877168128"
     },
@@ -3476,7 +3476,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2129012206650220697",
+      "last_id": "2129045409439854866",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3512,12 +3512,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T04:55:23.000Z",
-          "id": "2128352374691680470",
-          "quoted_text": "@ragelink There are things worse than that.",
-          "text": "oh okay https://t.co/E20dDWb90Z"
-        },
         {
           "created_at": "2026-12-03T13:00:26.000Z",
           "id": "2128474441000579192",
@@ -3645,10 +3639,18 @@
           "created_at": "2026-12-05T00:37:19.000Z",
           "id": "2129012206650220697",
           "text": "like this post if you agree \u270a\n\nI should make homemade rice pudding"
+        },
+        {
+          "created_at": "2026-12-05T02:49:16.000Z",
+          "id": "2129045409439854866",
+          "images": [
+            "https://pbs.twimg.com/media/HYvjgxwXAAAQlzP.jpg"
+          ],
+          "quoted_text": "like this post if you agree \u270a\n\nI should make homemade rice pudding",
+          "text": "https://t.co/aNuBjniYuu https://t.co/UM1Bbb8gyx"
         }
       ],
       "reads": {
-        "2128352374691680470": "No call",
         "2128474441000579192": "No call",
         "2128474812003869083": "No call",
         "2128491522127778101": "No call: bearish on crypto market (60%, too unsure)",
@@ -3667,7 +3669,8 @@
         "2128988057668088133": "No call",
         "2128991706137935961": "No call",
         "2128994467692556787": "No call",
-        "2129012206650220697": "No call"
+        "2129012206650220697": "No call",
+        "2129045409439854866": "No call"
       },
       "replies": [
         {
@@ -3765,10 +3768,6 @@
         }
       ],
       "threads": {
-        "2123171076410671537": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123187054507155785": {
           "alerted": [],
           "self_replies": 0
@@ -4170,10 +4169,13 @@
         "2129012206650220697": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129045409439854866": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128352374691680470": false,
         "2128474441000579192": false,
         "2128474812003869083": false,
         "2128491522127778101": true,
@@ -4207,7 +4209,8 @@
         "2128992044433727985": false,
         "2128994467692556787": false,
         "2128996450465874093": false,
-        "2129012206650220697": false
+        "2129012206650220697": false,
+        "2129045409439854866": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8536,5 +8539,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-05T02:48:23+00:00"
+  "updated_at": "2026-12-05T02:50:27+00:00"
 }
