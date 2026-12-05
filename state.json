@@ -172,7 +172,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2129003758189466065",
+      "last_id": "2129006209437204635",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -309,11 +309,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-03T18:15:00.000Z",
-          "id": "2128553603401240693",
-          "text": "https://t.co/kywLfi4vG8"
-        },
-        {
           "created_at": "2026-12-03T19:57:08.000Z",
           "id": "2128579306817482845",
           "quoted_text": "I will buy a maybach cash before I buy a bedframe",
@@ -425,10 +420,15 @@
           "id": "2129003758189466065",
           "reply_to_id": "2129003422494105878",
           "text": "Hard part for bulls here is treasury co unwind potential and just lack of good bull story + big issues around re org. Really no rush to do anything!"
+        },
+        {
+          "created_at": "2026-12-05T00:13:30.000Z",
+          "id": "2129006209437204635",
+          "reply_to_id": "2129003758189466065",
+          "text": "Spots I\u2019d consider seriously bidding hard is like 37-38 but anything in play really"
         }
       ],
       "reads": {
-        "2128553603401240693": "No call",
         "2128579306817482845": "No call",
         "2128587162933408236": "No call: maybe trim BTC (65%, too unsure)",
         "2128696149917979039": "No call: bearish on btc (same view as before)",
@@ -955,7 +955,6 @@
         }
       },
       "trading": {
-        "2128553603401240693": false,
         "2128579306817482845": false,
         "2128587162933408236": true,
         "2128664849320468619": false,
@@ -989,7 +988,8 @@
         "2128975671838072888": false,
         "2128985059399250382": true,
         "2129003422494105878": true,
-        "2129003758189466065": true
+        "2129003758189466065": true,
+        "2129006209437204635": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8544,5 +8544,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-05T00:08:22+00:00"
+  "updated_at": "2026-12-05T00:14:21+00:00"
 }
