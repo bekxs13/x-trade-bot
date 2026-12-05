@@ -2147,7 +2147,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2129118832749121560",
+      "last_id": "2129120032286478816",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2344,11 +2344,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-04T02:25:59.000Z",
-          "id": "2128677163897401844",
-          "text": "somebody tell goodalex to stop deleting his tweets"
-        },
-        {
           "created_at": "2026-12-04T02:27:48.000Z",
           "id": "2128677619688480956",
           "text": "https://t.co/nlFyBmUHaE"
@@ -2477,10 +2472,15 @@
           "id": "2129117754418688229",
           "reply_to_id": "2129117709455794447",
           "text": "@SalsaTekila today was like well yea that makes sense"
+        },
+        {
+          "created_at": "2026-12-05T07:45:47.000Z",
+          "id": "2129120032286478816",
+          "reply_to_id": "2128887802867622162",
+          "text": "crazy results"
         }
       ],
       "reads": {
-        "2128677163897401844": "No call",
         "2128677619688480956": "No call",
         "2128703853822693463": "No call",
         "2128711124388651139": "VIEW bearish on crypto market",
@@ -2497,24 +2497,10 @@
         "2128978651492589625": "No call",
         "2128978724687401251": "No call",
         "2129080464434753827": "No call: bullish on ZEC (same view as before)",
-        "2129100456337297860": "No call: bearish on btc (same view as before)"
+        "2129100456337297860": "No call: bearish on btc (same view as before)",
+        "2129120032286478816": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-05T02:48:02.000Z",
-          "id": "2129045101280202919",
-          "images": [
-            "https://pbs.twimg.com/media/HYvjPK1WQAEURN2.jpg"
-          ],
-          "reply_to_id": "2129044868974756314",
-          "text": "@0xVizier @blknoitz06 https://t.co/MIG77nGEjo"
-        },
-        {
-          "created_at": "2026-12-05T04:08:49.000Z",
-          "id": "2129065429008064585",
-          "reply_to_id": "2129049239540146647",
-          "text": "@star_okx \ud83d\ude80"
-        },
         {
           "created_at": "2026-12-05T04:24:00.000Z",
           "id": "2129069250245714018",
@@ -2595,6 +2581,18 @@
           "id": "2129118832749121560",
           "reply_to_id": "2128852338043756602",
           "text": "@adanthar what if the us govt gets the coins first"
+        },
+        {
+          "created_at": "2026-12-05T07:45:08.000Z",
+          "id": "2129119868628647966",
+          "reply_to_id": "2129118867578311120",
+          "text": "@stogolp peak crypto vibes\n\n1) dfk\n2) wif days\n3) friend tech"
+        },
+        {
+          "created_at": "2026-12-05T07:45:33.000Z",
+          "id": "2129119972270145952",
+          "reply_to_id": "2129115396267532577",
+          "text": "@youngstar898 @KyleShitposting freaky ass niggas"
         }
       ],
       "threads": {
@@ -2974,7 +2972,7 @@
         },
         "2128887802867622162": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         },
         "2128891076954005872": {
           "alerted": [],
@@ -3014,7 +3012,6 @@
         }
       },
       "trading": {
-        "2128677163897401844": false,
         "2128677619688480956": false,
         "2128703853822693463": false,
         "2128711124388651139": true,
@@ -3031,8 +3028,6 @@
         "2128962470668554269": true,
         "2128978651492589625": false,
         "2128978724687401251": false,
-        "2129045101280202919": false,
-        "2129065429008064585": false,
         "2129069250245714018": false,
         "2129074352679522421": false,
         "2129080464434753827": true,
@@ -3048,7 +3043,10 @@
         "2129118413310075014": false,
         "2129118501130670297": true,
         "2129118552653210091": false,
-        "2129118832749121560": true
+        "2129118832749121560": true,
+        "2129119868628647966": true,
+        "2129119972270145952": false,
+        "2129120032286478816": false
       },
       "user_id": "973261472"
     },
@@ -8529,5 +8527,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-05T07:42:18+00:00"
+  "updated_at": "2026-12-05T07:46:30+00:00"
 }
