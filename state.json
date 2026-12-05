@@ -2147,7 +2147,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2129131170910867524",
+      "last_id": "2129141759066390720",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2344,11 +2344,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-04T02:27:48.000Z",
-          "id": "2128677619688480956",
-          "text": "https://t.co/nlFyBmUHaE"
-        },
-        {
           "created_at": "2026-12-04T04:12:02.000Z",
           "id": "2128703853822693463",
           "text": "https://t.co/xflmLOy2Zz"
@@ -2478,10 +2473,17 @@
           "id": "2129120032286478816",
           "reply_to_id": "2128887802867622162",
           "text": "crazy results"
+        },
+        {
+          "created_at": "2026-12-05T09:12:07.000Z",
+          "id": "2129141759066390720",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2129141542338310144/img/jmtIXD3SxDxuXRxm.jpg"
+          ],
+          "text": "equity perps and social trading could be two of the biggest growth drivers for crypto over the next few years https://t.co/XdE82JxLlN"
         }
       ],
       "reads": {
-        "2128677619688480956": "No call",
         "2128703853822693463": "No call",
         "2128711124388651139": "VIEW bearish on crypto market",
         "2128793780195340732": "VIEW bullish on ANSEM",
@@ -2498,7 +2500,8 @@
         "2128978724687401251": "No call",
         "2129080464434753827": "No call: bullish on ZEC (same view as before)",
         "2129100456337297860": "No call: bearish on btc (same view as before)",
-        "2129120032286478816": "No call"
+        "2129120032286478816": "No call",
+        "2129141759066390720": "No call"
       },
       "replies": [
         {
@@ -2596,10 +2599,6 @@
         }
       ],
       "threads": {
-        "2123922764361023733": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123970124898275829": {
           "alerted": [],
           "self_replies": 0
@@ -3009,10 +3008,13 @@
         "2129100456337297860": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129141759066390720": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128677619688480956": false,
         "2128703853822693463": false,
         "2128711124388651139": true,
         "2128793780195340732": true,
@@ -3046,7 +3048,8 @@
         "2129121546606125315": true,
         "2129121775451525303": false,
         "2129122758697357521": true,
-        "2129131170910867524": false
+        "2129131170910867524": false,
+        "2129141759066390720": true
       },
       "user_id": "973261472"
     },
@@ -8527,5 +8530,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-05T08:36:27+00:00"
+  "updated_at": "2026-12-05T09:12:24+00:00"
 }
