@@ -999,12 +999,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2128928076633706627",
-          "reason": "Says BTC 'always goes to realized price' in this mid-term drawdown and 'still isn't cheap to bid', matching the recorded bearish BTC view.",
+          "post_id": "2129294749802840557",
+          "reason": "Disagrees that BTC bottoms before stocks: expects a second equity selloff, gold lows not in, and 'wave 2' after chop, so BTC has not bottomed. He stays long-term bullish ('very bullish Bitcoin future').",
           "scope": "btc",
           "since": "2026-12-03",
           "stance": "bearish",
-          "updated_at": "2026-12-04T19:03:01.000Z"
+          "updated_at": "2026-12-05T19:20:03.000Z"
         },
         "crypto market": {
           "market": "macro",
@@ -1112,7 +1112,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2129285337306554435",
+      "last_id": "2129294749802840557",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1150,16 +1150,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-04T19:41:27.000Z",
-          "id": "2128937747201269981",
-          "images": [
-            "https://pbs.twimg.com/media/HYuBkHxa8AAjoWc.png",
-            "https://pbs.twimg.com/media/HYuBlXCaYAAJ4w6.png"
-          ],
-          "quoted_text": "Mr. T has entered the book. https://t.co/atj8l5YwNS",
-          "text": "Swapped sides today : D https://t.co/2eDc4OCNXJ https://t.co/7ymTbWPYFF"
-        },
         {
           "created_at": "2026-12-04T19:45:20.000Z",
           "id": "2128938725975679480",
@@ -1292,10 +1282,15 @@
             "https://pbs.twimg.com/media/HYyrVNyb0AAy15r.jpg"
           ],
           "text": "You guys are nuts! \n\n\ud83d\udc1f\u2728 https://t.co/PIm5YSCzSf"
+        },
+        {
+          "created_at": "2026-12-05T19:20:03.000Z",
+          "id": "2129294749802840557",
+          "quoted_text": "Btc will bottom before stocks",
+          "text": "I like Ponzi; but I respectfully disagree. \n\nBitcoin has never bottomed before Gold or Stocks in major drawdowns. While my model , framework & Halving Theory is mathematical, there are mechanical factors too. \n\nShort Gamma in SPX doesn\u2019t expiry till January. The chance for a second VIX spike is very probable, the chance for Vix Futures to buy has a very large impact with the 7250 Put in December as well. (And other macro factors) \n\nWave 2 comes after the lingering of a bit of chop. \n\nThe Gold lows are not in and a second sell off in equities should come shortly. \n\nAs the Halving Cycles get longer, we have to navigate the market in a more expanded time scape.  \n\nBut I am with you on, very bullish Bitcoin future \ud83d\ude0a"
         }
       ],
       "reads": {
-        "2128937747201269981": "No call",
         "2128938725975679480": "VIEW bearish on MSTR",
         "2128946968642937325": "No call: bearish on SPX (60%, too unsure)",
         "2128951895947665759": "No call: maybe trim SPY (65%, too unsure); bearish on crypto market (same view as before)",
@@ -1312,7 +1307,8 @@
         "2129050151083986946": "No call",
         "2129248531202666828": "No call",
         "2129259694997045272": "No call",
-        "2129265107263975682": "No call"
+        "2129265107263975682": "No call",
+        "2129294749802840557": "No call: bearish on btc (same view as before)"
       },
       "replies": [
         {
@@ -1407,10 +1403,6 @@
         }
       ],
       "threads": {
-        "2126794778151190670": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2126836602035110279": {
           "alerted": [],
           "self_replies": 0
@@ -1818,10 +1810,13 @@
         "2129265107263975682": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129294749802840557": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128937747201269981": true,
         "2128938725975679480": true,
         "2128946968642937325": true,
         "2128951895947665759": true,
@@ -1855,7 +1850,8 @@
         "2129281210841215432": false,
         "2129283277928444402": false,
         "2129284314789753011": false,
-        "2129285337306554435": false
+        "2129285337306554435": false,
+        "2129294749802840557": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8524,5 +8520,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-05",
-  "updated_at": "2026-12-05T19:18:22+00:00"
+  "updated_at": "2026-12-05T19:20:27+00:00"
 }
