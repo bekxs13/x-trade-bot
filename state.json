@@ -5,12 +5,12 @@
       "biases": {
         "btc": {
           "market": "crypto",
-          "post_id": "2128696149917979039",
-          "reason": "\"dominant strategy... (sell first)\" on Metaplanet possibly selling BTC implies treasury companies dumping BTC, matching his recorded bearish BTC view.",
+          "post_id": "2129003422494105878",
+          "reason": "\"probably best is don't play\" and the reply's \"Really no rush to do anything\" plus bull concerns (treasury co unwind, no bull story) move him from bearish to cautious and neutral after the flush.",
           "scope": "btc",
-          "since": "2026-12-03",
-          "stance": "bearish",
-          "updated_at": "2026-12-04T03:41:26.000Z"
+          "since": "2026-12-05",
+          "stance": "neutral",
+          "updated_at": "2026-12-05T00:02:25.000Z"
         },
         "nvda": {
           "market": "stocks",
@@ -154,10 +154,25 @@
           "opened": "2026-11-05T23:40:37.000Z",
           "partial": false,
           "structure": "long calls"
+        },
+        {
+          "asset": "BTC",
+          "close_price": 45241.5,
+          "close_url": "https://x.com/based16z/status/2129003422494105878",
+          "closed": "2026-12-05T00:02:25.000Z",
+          "direction": "short",
+          "flipped": true,
+          "market": "crypto",
+          "move": 14.1,
+          "open_price": 52662.715,
+          "open_url": "https://x.com/based16z/status/2128550049290551665",
+          "opened": "2026-12-03T18:00:52.000Z",
+          "partial": false,
+          "structure": "unknown"
         }
       ],
       "handle": "based16z",
-      "last_id": "2128985059399250382",
+      "last_id": "2129003758189466065",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -178,19 +193,19 @@
         "BTC": {
           "asset": "BTC",
           "chain": "",
-          "confidence": 0.72,
+          "confidence": 0.88,
           "contract_address": "",
-          "direction": "short",
-          "entry": "",
-          "horizon": "short term",
-          "last_seen": "2026-12-03T18:00:52.000Z",
+          "direction": "long",
+          "entry": "42069",
+          "horizon": "",
+          "last_seen": "2026-12-05T00:02:25.000Z",
           "market": "crypto",
-          "open_price": 52662.715,
-          "post_id": "2128550049290551665",
-          "reason": "He posts a screenshot of whales adding big leveraged BTC longs around $52.8k and says 'Keep it up guys, more inclined to cover when this changes', so he is holding a short he won't close until the dip-buying stops. The earlier 'Top 3 fomo positions (mid40s licks all)' also targets the mid-$40ks.",
-          "since": "2026-12-03T18:00:52.000Z",
-          "structure": "unknown",
-          "url": "https://x.com/based16z/status/2128550049290551665"
+          "open_price": 45241.5,
+          "post_id": "2129003422494105878",
+          "reason": "\"Bought v small spot btc\" after checking off a flush to 42069; a new small spot long against the recorded BTC short.",
+          "since": "2026-12-05T00:02:25.000Z",
+          "structure": "spot",
+          "url": "https://x.com/based16z/status/2129003422494105878"
         },
         "GOOGL": {
           "asset": "GOOGL",
@@ -293,20 +308,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-03T17:55:20.000Z",
-          "id": "2128548653396816308",
-          "text": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Based16z"
-        },
-        {
-          "created_at": "2026-12-03T18:00:52.000Z",
-          "id": "2128550049290551665",
-          "images": [
-            "https://pbs.twimg.com/media/HYog_VyaIAAGJAn.jpg"
-          ],
-          "reply_to_id": "2128361929106497970",
-          "text": "Keep it up guys more inclined to cover when this changes https://t.co/4SaJZcIX2c"
-        },
         {
           "created_at": "2026-12-03T18:15:00.000Z",
           "id": "2128553603401240693",
@@ -413,11 +414,20 @@
           "id": "2128985059399250382",
           "reply_to_id": "2128951624689389652",
           "text": "Ok def missed some value oh well"
+        },
+        {
+          "created_at": "2026-12-05T00:02:25.000Z",
+          "id": "2129003422494105878",
+          "text": "Trump liquidation \u2705\n100s vol \u2705\nFew FOMO guys kicked \u2705\n42069 \u2705\n\nThinking now how to best play probably best is don\u2019t play! Bought v small spot btc"
+        },
+        {
+          "created_at": "2026-12-05T00:03:45.000Z",
+          "id": "2129003758189466065",
+          "reply_to_id": "2129003422494105878",
+          "text": "Hard part for bulls here is treasury co unwind potential and just lack of good bull story + big issues around re org. Really no rush to do anything!"
         }
       ],
       "reads": {
-        "2128548653396816308": "No call",
-        "2128550049290551665": "TRADE SHORT BTC",
         "2128553603401240693": "No call",
         "2128579306817482845": "No call",
         "2128587162933408236": "No call: maybe trim BTC (65%, too unsure)",
@@ -433,7 +443,9 @@
         "2128928529895313553": "No call",
         "2128951208501248067": "TRADE TRIM BTC",
         "2128951624689389652": "Read together with the post it replies to",
-        "2128975671838072888": "No call"
+        "2128975671838072888": "No call",
+        "2129003422494105878": "TRADE LONG BTC",
+        "2129003758189466065": "Read together with the post it replies to"
       },
       "replies": [
         {
@@ -528,10 +540,6 @@
         }
       ],
       "threads": {
-        "2124589307377938570": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124592982645178419": {
           "alerted": [],
           "self_replies": 0
@@ -938,11 +946,15 @@
         "2128975671838072888": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129003422494105878": {
+          "alerted": [
+            "trade:BTC:long"
+          ],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2128548653396816308": false,
-        "2128550049290551665": true,
         "2128553603401240693": false,
         "2128579306817482845": false,
         "2128587162933408236": true,
@@ -975,7 +987,9 @@
         "2128954675726848258": true,
         "2128957775380385913": true,
         "2128975671838072888": false,
-        "2128985059399250382": true
+        "2128985059399250382": true,
+        "2129003422494105878": true,
+        "2129003758189466065": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8530,5 +8544,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-04",
-  "updated_at": "2026-12-04T23:58:22+00:00"
+  "updated_at": "2026-12-05T00:04:27+00:00"
 }
