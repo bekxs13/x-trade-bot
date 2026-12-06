@@ -2164,7 +2164,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2129379724128600218",
+      "last_id": "2129379880626491789",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2361,14 +2361,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-05T05:08:33.000Z",
-          "id": "2129080464434753827",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2129080289570004992/img/fG_ps-AYuG0EI0Ls.jpg"
-          ],
-          "text": "$ZEC and $HYPE are two of the assets i'm most interested in heading into 2027\n\nfor $ZEC, the $650-$750 weekly support zone is key, and losing the recent lows would invalidate my bullish outlook in the near term\n\nfor $HYPE, i'm watching the low $50 and $45 as key levels, with equity perps remaining a strong long-term thesis"
-        },
-        {
           "created_at": "2026-12-05T06:28:00.000Z",
           "id": "2129100456337297860",
           "images": [
@@ -2494,10 +2486,14 @@
           "id": "2129376558544744729",
           "quoted_text": "I'm somewhat optimistic. Crypto was dying and moping. 0 clarity. agent payments not a thing. privacy = coward narrative. Store of value an idiotic story for something that moves 15% daily. And this is like a shot of adrenaline\n\n\"if you do not make futuristic money, you will die\"",
           "text": "lmao https://t.co/xVPKGOfAJE"
+        },
+        {
+          "created_at": "2026-12-06T00:58:20.000Z",
+          "id": "2129379880626491789",
+          "text": "they are bidding the fuck out of starknet man"
         }
       ],
       "reads": {
-        "2129080464434753827": "No call: bullish on ZEC (same view as before)",
         "2129100456337297860": "No call: bearish on btc (same view as before)",
         "2129120032286478816": "No call",
         "2129141759066390720": "No call",
@@ -2513,7 +2509,8 @@
         "2129303983185645994": "No call",
         "2129326948631323051": "No call",
         "2129368975733625122": "No call",
-        "2129376558544744729": "No call"
+        "2129376558544744729": "No call",
+        "2129379880626491789": "No call: bullish on STRK (55%, too unsure)"
       },
       "replies": [
         {
@@ -2608,10 +2605,6 @@
         }
       ],
       "threads": {
-        "2124206230809767938": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124218317808222407": {
           "alerted": [],
           "self_replies": 0
@@ -3021,10 +3014,13 @@
         "2129376558544744729": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129379880626491789": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129080464434753827": true,
         "2129100456337297860": true,
         "2129117754418688229": true,
         "2129120032286478816": false,
@@ -3058,7 +3054,8 @@
         "2129368975733625122": true,
         "2129376558544744729": true,
         "2129377353168031834": false,
-        "2129379724128600218": false
+        "2129379724128600218": false,
+        "2129379880626491789": true
       },
       "user_id": "973261472"
     },
@@ -8551,5 +8548,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-05",
-  "updated_at": "2026-12-06T00:58:29+00:00"
+  "updated_at": "2026-12-06T01:00:45+00:00"
 }
