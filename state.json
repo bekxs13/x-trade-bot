@@ -1119,7 +1119,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2129699944085045441",
+      "last_id": "2129700002213876019",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1308,12 +1308,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-06T21:11:12.000Z",
-          "id": "2129685110186545207",
-          "reply_to_id": "2129626597607280835",
-          "text": "@Jumpaholicss My guy!"
-        },
-        {
           "created_at": "2026-12-06T21:11:43.000Z",
           "id": "2129685240302256261",
           "reply_to_id": "2129587266234564800",
@@ -1396,6 +1390,12 @@
           "id": "2129699944085045441",
           "reply_to_id": "2129699664538784220",
           "text": "@0xbigmikey You r the goat , gotta teach me the meme gambles lmao"
+        },
+        {
+          "created_at": "2026-12-06T22:10:23.000Z",
+          "id": "2129700002213876019",
+          "reply_to_id": "2129699565104156797",
+          "text": "@AdamDelonga @liquidtrading @MartinShkreli @chamath Yea"
         }
       ],
       "threads": {
@@ -1832,7 +1832,6 @@
         "2129348813035077787": true,
         "2129365720786252004": true,
         "2129371531856007519": false,
-        "2129685110186545207": false,
         "2129685240302256261": false,
         "2129685545244913876": true,
         "2129686569171013635": false,
@@ -1847,7 +1846,8 @@
         "2129697961349390604": false,
         "2129698236663464255": false,
         "2129699873960411223": false,
-        "2129699944085045441": true
+        "2129699944085045441": true,
+        "2129700002213876019": false
       },
       "user_id": "1841011241877168128"
     },
@@ -2134,7 +2134,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2129698619204792412",
+      "last_id": "2129700289804685540",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2331,12 +2331,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-05T19:06:10.000Z",
-          "id": "2129291255980888123",
-          "quoted_text": "Ansem is still full conviction on crypto: even Bitcoin sitting at $30-40K for a year wouldn't make him less bullish long term \ud83d\udfe0 $BTC\n\n\u201cI'm still super bullish crypto. I still am full conviction in crypto.\u201d\n\n\u201cIf Bitcoin would go to 30-40K next year and sit there for like a year, that wouldn't make me less bullish on Bitcoin long term.\u201d",
-          "text": "\ud83d\ude80 https://t.co/ozXgnm2IU8"
-        },
-        {
           "created_at": "2026-12-05T19:18:03.000Z",
           "id": "2129294247010693367",
           "images": [
@@ -2457,10 +2451,14 @@
           "created_at": "2026-12-06T22:04:53.000Z",
           "id": "2129698619204792412",
           "text": "yessir"
+        },
+        {
+          "created_at": "2026-12-06T22:11:31.000Z",
+          "id": "2129700289804685540",
+          "text": "ahahahahahah"
         }
       ],
       "reads": {
-        "2129291255980888123": "VIEW bullish on crypto market",
         "2129294247010693367": "No call",
         "2129297211137892862": "No call",
         "2129303983185645994": "No call",
@@ -2479,7 +2477,8 @@
         "2129681283727180016": "No call",
         "2129688725537866040": "No call",
         "2129694207141204297": "No call: bullish on HYPE (60%, too unsure)",
-        "2129698619204792412": "No call"
+        "2129698619204792412": "No call",
+        "2129700289804685540": "No call"
       },
       "replies": [
         {
@@ -2574,10 +2573,6 @@
         }
       ],
       "threads": {
-        "2124368701407269112": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124368899877884252": {
           "alerted": [],
           "self_replies": 0
@@ -2989,10 +2984,13 @@
         "2129698619204792412": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129700289804685540": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129291255980888123": true,
         "2129294247010693367": true,
         "2129297211137892862": true,
         "2129303983185645994": true,
@@ -3026,7 +3024,8 @@
         "2129694207141204297": true,
         "2129697892478656763": true,
         "2129698543376208065": false,
-        "2129698619204792412": false
+        "2129698619204792412": false,
+        "2129700289804685540": false
       },
       "user_id": "973261472"
     },
@@ -8520,5 +8519,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-06",
-  "updated_at": "2026-12-06T22:10:25+00:00"
+  "updated_at": "2026-12-06T22:12:39+00:00"
 }
