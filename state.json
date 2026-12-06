@@ -1120,7 +1120,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2129376059334496373",
+      "last_id": "2129376465389248880",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1315,12 +1315,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-05T22:51:29.000Z",
-          "id": "2129347959473213728",
-          "reply_to_id": "2129347849930326280",
-          "text": "@Baato19 BEER GOOD"
-        },
-        {
           "created_at": "2026-12-05T22:51:48.000Z",
           "id": "2129348037139148870",
           "reply_to_id": "2129347911087702285",
@@ -1421,6 +1415,12 @@
           "id": "2129376059334496373",
           "reply_to_id": "2129375962550730787",
           "text": "@Oxxyy13 Thing is such a shitter lol"
+        },
+        {
+          "created_at": "2026-12-06T00:44:45.000Z",
+          "id": "2129376465389248880",
+          "reply_to_id": "2129376101516317015",
+          "text": "@Zamd87 lmao I could never sell out, I am too blunt/vocal about somethings"
         }
       ],
       "threads": {
@@ -1855,7 +1855,6 @@
         "2129265107263975682": false,
         "2129294749802840557": true,
         "2129332143126155479": true,
-        "2129347959473213728": false,
         "2129348037139148870": true,
         "2129348813035077787": true,
         "2129360042097082463": false,
@@ -1872,7 +1871,8 @@
         "2129371531856007519": false,
         "2129372436068245566": false,
         "2129375687278792933": true,
-        "2129376059334496373": false
+        "2129376059334496373": false,
+        "2129376465389248880": false
       },
       "user_id": "1841011241877168128"
     },
@@ -2159,7 +2159,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2129368975733625122",
+      "last_id": "2129376558544744729",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2356,11 +2356,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-04T22:24:17.000Z",
-          "id": "2128978724687401251",
-          "text": "is that just the following chapter in the saga or"
-        },
-        {
           "created_at": "2026-12-05T05:08:33.000Z",
           "id": "2129080464434753827",
           "images": [
@@ -2488,10 +2483,15 @@
             "https://pbs.twimg.com/amplify_video_thumb/2129296375963922432/img/2J_wGXF7BTl8twt_.jpg"
           ],
           "text": "understanding market psychology is a massive edge in trading\n\neuphoria near market tops typically signals that most buyers are already positioned, while extreme fear near bottoms suggests selling pressure is becoming exhausted\n\nthis is why i pay so much attention to sentiment at major market extremes"
+        },
+        {
+          "created_at": "2026-12-06T00:45:08.000Z",
+          "id": "2129376558544744729",
+          "quoted_text": "I'm somewhat optimistic. Crypto was dying and moping. 0 clarity. agent payments not a thing. privacy = coward narrative. Store of value an idiotic story for something that moves 15% daily. And this is like a shot of adrenaline\n\n\"if you do not make futuristic money, you will die\"",
+          "text": "lmao https://t.co/xVPKGOfAJE"
         }
       ],
       "reads": {
-        "2128978724687401251": "No call",
         "2129080464434753827": "No call: bullish on ZEC (same view as before)",
         "2129100456337297860": "No call: bearish on btc (same view as before)",
         "2129120032286478816": "No call",
@@ -2507,7 +2507,8 @@
         "2129297211137892862": "No call",
         "2129303983185645994": "No call",
         "2129326948631323051": "No call",
-        "2129368975733625122": "No call"
+        "2129368975733625122": "No call",
+        "2129376558544744729": "No call"
       },
       "replies": [
         {
@@ -2605,10 +2606,6 @@
         }
       ],
       "threads": {
-        "2124206090443428006": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124206230809767938": {
           "alerted": [],
           "self_replies": 0
@@ -3018,10 +3015,13 @@
         "2129368975733625122": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129376558544744729": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128978724687401251": false,
         "2129080464434753827": true,
         "2129100456337297860": true,
         "2129117754418688229": true,
@@ -3055,7 +3055,8 @@
         "2129303200301822277": false,
         "2129303983185645994": true,
         "2129326948631323051": true,
-        "2129368975733625122": true
+        "2129368975733625122": true,
+        "2129376558544744729": true
       },
       "user_id": "973261472"
     },
@@ -8548,5 +8549,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-05",
-  "updated_at": "2026-12-06T00:44:22+00:00"
+  "updated_at": "2026-12-06T00:46:23+00:00"
 }
