@@ -1084,6 +1084,15 @@
           "since": "2026-11-26",
           "stance": "bearish",
           "updated_at": "2026-12-01T05:04:32.000Z"
+        },
+        "zec": {
+          "market": "crypto",
+          "post_id": "2129720098999210278",
+          "reason": "Lists ZCash red flags (exploit, backdoor talk) in reply to DMs asking if it's a good buy, and says it 'usually declines into the Halving before bottoming \ud83e\udd2d'.",
+          "scope": "ZEC",
+          "since": "2026-12-06",
+          "stance": "bearish",
+          "updated_at": "2026-12-06T23:30:14.000Z"
         }
       },
       "closed": [
@@ -1119,7 +1128,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2129719459783102583",
+      "last_id": "2129720499857146183",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1157,26 +1166,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-04T23:17:02.000Z",
-          "id": "2128992001031033207",
-          "images": [
-            "https://pbs.twimg.com/media/HYuydJTbYAE8LaJ.jpg",
-            "https://pbs.twimg.com/media/HYuyiujbEAA1jXt.jpg",
-            "https://pbs.twimg.com/media/HYuytNzbMAAwG-9.png",
-            "https://pbs.twimg.com/media/HYuyv1Na4AE6hY6.png"
-          ],
-          "reply_to_id": "2128991997721752013",
-          "text": "https://t.co/x8MzIiiBlo"
-        },
-        {
-          "created_at": "2026-12-04T23:19:47.000Z",
-          "id": "2128992692977951016",
-          "images": [
-            "https://pbs.twimg.com/media/HYuzfTSaUAAppaa.png"
-          ],
-          "text": "BVIV is at 126... @ColeGotTweets @volmexfinance bitcoin:native https://t.co/KzVlVQOKBP"
-        },
         {
           "created_at": "2026-12-04T23:31:27.000Z",
           "id": "2128995627346677829",
@@ -1285,11 +1274,20 @@
           "created_at": "2026-12-06T21:12:56.000Z",
           "id": "2129685545244913876",
           "text": "Before Sundays video..\n\nWhat\u2019s the craziest trade you guys have ever taken?"
+        },
+        {
+          "created_at": "2026-12-06T23:30:14.000Z",
+          "id": "2129720098999210278",
+          "text": "ZCash has an ETF, exchanged listed (study SSN tracking) , got exploited by Claude, is known to have Devs talk about backdoors\n\nAnd people are trying to ask me in my DMs if it\u2019s a good buy\n\nDid you know ZCash usually declines into the Halving before bottoming..? \ud83e\udd2d\n\nBTC 80k 2027"
+        },
+        {
+          "created_at": "2026-12-06T23:31:50.000Z",
+          "id": "2129720499857146183",
+          "reply_to_id": "2129720098999210278",
+          "text": "If it was so private, why can\u2019t Monero XMR be listed anywhere or have an ETF? \n\nWhy does true privacy have such a blacklist ?"
         }
       ],
       "reads": {
-        "2128992001031033207": "Read together with the post it replies to",
-        "2128992692977951016": "No call",
         "2128999667669311636": "No call",
         "2129013221902450779": "No call",
         "2129019812190056626": "No call",
@@ -1304,7 +1302,9 @@
         "2129332143126155479": "No call",
         "2129348813035077787": "No call",
         "2129365720786252004": "No call: bearish on eth (same view as before)",
-        "2129685545244913876": "No call"
+        "2129685545244913876": "No call",
+        "2129720098999210278": "VIEW bearish on ZEC",
+        "2129720499857146183": "Read together with the post it replies to"
       },
       "replies": [
         {
@@ -1399,10 +1399,6 @@
         }
       ],
       "threads": {
-        "2127133222060671080": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2127155391012475072": {
           "alerted": [],
           "self_replies": 0
@@ -1810,11 +1806,15 @@
         "2129685545244913876": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129720098999210278": {
+          "alerted": [
+            "bias:zec:bearish"
+          ],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2128992001031033207": false,
-        "2128992692977951016": true,
         "2128995627346677829": false,
         "2128999667669311636": true,
         "2129013221902450779": true,
@@ -1847,7 +1847,9 @@
         "2129714248754553262": true,
         "2129715704048095692": false,
         "2129716473962889669": false,
-        "2129719459783102583": true
+        "2129719459783102583": true,
+        "2129720098999210278": true,
+        "2129720499857146183": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8517,5 +8519,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-06",
-  "updated_at": "2026-12-06T23:28:32+00:00"
+  "updated_at": "2026-12-06T23:32:23+00:00"
 }
