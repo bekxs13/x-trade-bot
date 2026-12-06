@@ -2160,7 +2160,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2129432468751327743",
+      "last_id": "2129440053294162108",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2357,14 +2357,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-05T06:28:00.000Z",
-          "id": "2129100456337297860",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2128857541430161408/img/jEQqPtP9jTRMGFLn.jpg"
-          ],
-          "text": "i remain bearish on BTC unless we reclaim the $62k-$65k area on the monthly timeframe\n\ni don't feel the need to rush into buying the bottom as there will likely be plenty of time to position\n\nHYPE and ZEC are two assets i'm particularly optimistic about, with ZEC/BTC potentially reaching 0.1 over the next year"
-        },
-        {
           "created_at": "2026-12-05T07:36:44.000Z",
           "id": "2129117754418688229",
           "reply_to_id": "2129117709455794447",
@@ -2487,10 +2479,14 @@
           "created_at": "2026-12-06T00:58:20.000Z",
           "id": "2129379880626491789",
           "text": "they are bidding the fuck out of starknet man"
+        },
+        {
+          "created_at": "2026-12-06T04:57:26.000Z",
+          "id": "2129440053294162108",
+          "text": "i really want to be bullish btc"
         }
       ],
       "reads": {
-        "2129100456337297860": "No call: bearish on btc (same view as before)",
         "2129120032286478816": "No call",
         "2129141759066390720": "No call",
         "2129235416444260747": "No call",
@@ -2506,15 +2502,10 @@
         "2129326948631323051": "No call",
         "2129368975733625122": "No call",
         "2129376558544744729": "No call",
-        "2129379880626491789": "No call: bullish on STRK (55%, too unsure)"
+        "2129379880626491789": "No call: bullish on STRK (55%, too unsure)",
+        "2129440053294162108": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-05T18:50:30.000Z",
-          "id": "2129287312068468789",
-          "reply_to_id": "2129283763700162586",
-          "text": "@swhotch when"
-        },
         {
           "created_at": "2026-12-05T18:52:35.000Z",
           "id": "2129287837170233519",
@@ -2598,13 +2589,15 @@
           "id": "2129432468751327743",
           "reply_to_id": "2129430014282321992",
           "text": "@gammichan yea, i agree with you tho this is a genny opp will only happen once"
+        },
+        {
+          "created_at": "2026-12-06T04:56:55.000Z",
+          "id": "2129439923472105808",
+          "reply_to_id": "2129433166762942836",
+          "text": "@Kaiser100x yo"
         }
       ],
       "threads": {
-        "2124218317808222407": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124231947857846634": {
           "alerted": [],
           "self_replies": 0
@@ -3014,10 +3007,13 @@
         "2129379880626491789": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129440053294162108": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129100456337297860": true,
         "2129117754418688229": true,
         "2129120032286478816": false,
         "2129141759066390720": true,
@@ -3028,7 +3024,6 @@
         "2129273208037859476": false,
         "2129274284157600214": false,
         "2129282485469012009": true,
-        "2129287312068468789": false,
         "2129287837170233519": false,
         "2129288417104310718": true,
         "2129290584695206087": false,
@@ -3051,7 +3046,9 @@
         "2129425674830061969": false,
         "2129429765794975986": true,
         "2129432132552462637": false,
-        "2129432468751327743": true
+        "2129432468751327743": true,
+        "2129439923472105808": false,
+        "2129440053294162108": true
       },
       "user_id": "973261472"
     },
@@ -8547,5 +8544,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-05",
-  "updated_at": "2026-12-06T04:28:19+00:00"
+  "updated_at": "2026-12-06T04:58:23+00:00"
 }
