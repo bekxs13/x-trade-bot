@@ -2134,7 +2134,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2129690680100536808",
+      "last_id": "2129694207141204297",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2331,14 +2331,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-05T18:31:19.000Z",
-          "id": "2129282485469012009",
-          "images": [
-            "https://pbs.twimg.com/media/HYy7Dd6W4AAVrgi.jpg"
-          ],
-          "text": "no need to rush into attempting to buy the bottom, you very likely have some time https://t.co/EJolpW7LJW"
-        },
-        {
           "created_at": "2026-12-05T18:54:53.000Z",
           "id": "2129288417104310718",
           "quoted_text": "Cycles end. Bitcoin doesn't. https://t.co/dNzmnnuoFa",
@@ -2460,10 +2452,15 @@
           "created_at": "2026-12-06T21:25:34.000Z",
           "id": "2129688725537866040",
           "text": "go birds"
+        },
+        {
+          "created_at": "2026-12-06T21:47:21.000Z",
+          "id": "2129694207141204297",
+          "quoted_text": "The US equity market enters a new era of near-continuous trading tonight.\n\nAt 9pm ET, Nasdaq, NYSE Arca, Cboe EDGX, MEMX and 24X are scheduled to move to 23/5 trading, expanding global access to US equities.\n\nThe new structure:\n\n\u2022 Trading runs from Sunday at 9pm ET through Friday at 8pm ET.\n\u2022 A nightly maintenance window runs from 8pm to 9pm ET, Monday through Thursday.\n\u2022 The traditional 9:30am to 4pm ET session and official closing prices remain unchanged.\n\u2022 Markets will remain closed from Frid",
+          "text": "hyperliquid https://t.co/lfhwcWZRHW"
         }
       ],
       "reads": {
-        "2129282485469012009": "No call: bearish on btc (same view as before)",
         "2129288417104310718": "No call",
         "2129291255980888123": "VIEW bullish on crypto market",
         "2129294247010693367": "No call",
@@ -2482,7 +2479,8 @@
         "2129644038261494155": "No call",
         "2129656132268642547": "No call: bearish on stocks/macro (same view as before)",
         "2129681283727180016": "No call",
-        "2129688725537866040": "No call"
+        "2129688725537866040": "No call",
+        "2129694207141204297": "No call: bullish on HYPE (60%, too unsure)"
       },
       "replies": [
         {
@@ -2577,10 +2575,6 @@
         }
       ],
       "threads": {
-        "2124277317782450670": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124343870645260476": {
           "alerted": [],
           "self_replies": 0
@@ -2992,10 +2986,13 @@
         "2129688725537866040": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129694207141204297": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129282485469012009": true,
         "2129288417104310718": true,
         "2129291255980888123": true,
         "2129294247010693367": true,
@@ -3029,7 +3026,8 @@
         "2129685769774059911": true,
         "2129688725537866040": false,
         "2129689622238081397": false,
-        "2129690680100536808": false
+        "2129690680100536808": false,
+        "2129694207141204297": true
       },
       "user_id": "973261472"
     },
@@ -8523,5 +8521,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-06",
-  "updated_at": "2026-12-06T21:40:19+00:00"
+  "updated_at": "2026-12-06T21:48:29+00:00"
 }
