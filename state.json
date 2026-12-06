@@ -172,7 +172,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2129478997834670357",
+      "last_id": "2129482061790712184",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -309,12 +309,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-04T20:36:35.000Z",
-          "id": "2128951624689389652",
-          "reply_to_id": "2128951208501248067",
-          "text": "have runners on 50-40ps for next fri"
-        },
-        {
           "created_at": "2026-12-04T22:12:09.000Z",
           "id": "2128975671838072888",
           "text": "Hilarious that a plurality of conversation about AI rn is about cryptocurrency"
@@ -423,10 +417,14 @@
           "created_at": "2026-12-06T07:20:38.000Z",
           "id": "2129476093031882769",
           "text": "Lottasaggitariusinthebuilding!"
+        },
+        {
+          "created_at": "2026-12-06T07:44:22.000Z",
+          "id": "2129482061790712184",
+          "text": "Better treat me like I\u2019m Shayne Coplan\u2026"
         }
       ],
       "reads": {
-        "2128951624689389652": "Read together with the post it replies to",
         "2128975671838072888": "No call",
         "2129003422494105878": "TRADE LONG BTC",
         "2129003758189466065": "Read together with the post it replies to",
@@ -442,7 +440,8 @@
         "2129356096724983930": "No call",
         "2129457751839416576": "No call",
         "2129467814419517829": "No call",
-        "2129476093031882769": "No call"
+        "2129476093031882769": "No call",
+        "2129482061790712184": "No call"
       },
       "replies": [
         {
@@ -537,10 +536,6 @@
         }
       ],
       "threads": {
-        "2124991905490747800": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125011472287994086": {
           "alerted": [],
           "self_replies": 0
@@ -949,10 +944,13 @@
         "2129476093031882769": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129482061790712184": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128951624689389652": true,
         "2128975671838072888": false,
         "2128985059399250382": true,
         "2129003422494105878": true,
@@ -986,7 +984,8 @@
         "2129457751839416576": false,
         "2129467814419517829": false,
         "2129476093031882769": false,
-        "2129478997834670357": true
+        "2129478997834670357": true,
+        "2129482061790712184": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8532,5 +8531,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-05",
-  "updated_at": "2026-12-06T07:40:33+00:00"
+  "updated_at": "2026-12-06T07:46:17+00:00"
 }
