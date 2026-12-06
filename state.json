@@ -2016,12 +2016,12 @@
         },
         "stocks/macro": {
           "market": "macro",
-          "post_id": "2123814265102499934",
-          "reason": "\"cannot believe the fed is going to hike into this\" signals a hawkish Fed into weakness, consistent with his earlier bearish macro post about Qs breaking down and dollar strength.",
+          "post_id": "2129656132268642547",
+          "reason": "He quotes the 'hikes, accelerate the market nuke, cuts start mid 27' thesis and adds 'generational opps incoming in 2027'. That reads as bearish near term across markets, with buying opportunities to come, which matches his recorded bearish stocks/macro view.",
           "scope": "stocks/macro",
           "since": "2026-10-29",
           "stance": "bearish",
-          "updated_at": "2026-11-20T16:22:34.000Z"
+          "updated_at": "2026-12-06T19:16:03.000Z"
         },
         "vvv": {
           "market": "crypto",
@@ -2150,7 +2150,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2129652966974198096",
+      "last_id": "2129656132268642547",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2347,12 +2347,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-05T16:35:18.000Z",
-          "id": "2129253291158851666",
-          "quoted_text": "Meet the new Delphi: All our research is now open, for everyone. \n\nBuilt for a world abundant in answers but scarce in conviction, Delphi is dedicated to understanding the defining technologies of our time, from crypto and AI to biotech and robotics. \n\nAsk less. Think deeper. https://t.co/8QtW4zZgzY",
-          "text": "some of the best writing in the space this is a gift, should spend some time going through what they have here it is high quality https://t.co/wHIGUZardl"
-        },
-        {
           "created_at": "2026-12-05T17:54:27.000Z",
           "id": "2129273208037859476",
           "reply_to_id": "2129273121114833129",
@@ -2475,10 +2469,15 @@
             "https://pbs.twimg.com/amplify_video_thumb/2129638801383575552/img/MGp9B2ErN9fch2dB.jpg"
           ],
           "text": "i started my investing journey with $100 on Robinhood\n\nmy first stock was Snapchat and i lost most of my money on it, but that experience got me interested in learning how markets work\n\nyou don't need a large portfolio to start learning how to invest. the experience you gain early on is more valuable than the returns"
+        },
+        {
+          "created_at": "2026-12-06T19:16:03.000Z",
+          "id": "2129656132268642547",
+          "quoted_text": "bessent and warsh are boys. theyre setting it all up to look like warsh is mr tough guy who wont bend the knee\n\nhike in dec, hike in jan, accelerate the market nuke, then around mid 27 when money printers turn back on globally warsh declares everything is fine and the cuts start https://t.co/1LguUzYVjE",
+          "text": "generational opps incoming in 2027 https://t.co/ML3m573XSE"
         }
       ],
       "reads": {
-        "2129253291158851666": "No call",
         "2129274284157600214": "No call",
         "2129282485469012009": "No call: bearish on btc (same view as before)",
         "2129288417104310718": "No call",
@@ -2496,7 +2495,8 @@
         "2129637995817119893": "No call",
         "2129638742327517456": "No call",
         "2129642509215412718": "VIEW bearish on crypto market",
-        "2129644038261494155": "No call"
+        "2129644038261494155": "No call",
+        "2129656132268642547": "No call: bearish on stocks/macro (same view as before)"
       },
       "replies": [
         {
@@ -2591,10 +2591,6 @@
         }
       ],
       "threads": {
-        "2124267820049674564": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124269396155682940": {
           "alerted": [],
           "self_replies": 0
@@ -3006,10 +3002,13 @@
         "2129644038261494155": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129656132268642547": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129253291158851666": false,
         "2129273208037859476": false,
         "2129274284157600214": false,
         "2129282485469012009": true,
@@ -3043,7 +3042,8 @@
         "2129647749507285431": false,
         "2129648962978378079": false,
         "2129650628926255324": false,
-        "2129652966974198096": true
+        "2129652966974198096": true,
+        "2129656132268642547": true
       },
       "user_id": "973261472"
     },
@@ -8536,5 +8536,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-06",
-  "updated_at": "2026-12-06T19:04:20+00:00"
+  "updated_at": "2026-12-06T19:16:27+00:00"
 }
