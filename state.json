@@ -1120,7 +1120,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2129371154230210681",
+      "last_id": "2129371531856007519",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1158,12 +1158,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-04T21:27:25.000Z",
-          "id": "2128964414149910831",
-          "quoted_text": "might cook something with @BigTrout300 \n\ngonna be a big year for Pear",
-          "text": "Super Excited. \ud83e\udd2d\ud83e\udd2d\n\n\ud83c\udfe6 https://t.co/qGUUl6THom"
-        },
         {
           "created_at": "2026-12-04T23:17:01.000Z",
           "id": "2128991997721752013",
@@ -1289,10 +1283,18 @@
             "https://pbs.twimg.com/media/HY0GnblbcAAy_pD.jpg"
           ],
           "text": "$ETH Gib\n\n(unless hold higher to prevent lending liquidations..?) https://t.co/SnUJfjDlKQ"
+        },
+        {
+          "created_at": "2026-12-06T00:25:09.000Z",
+          "id": "2129371531856007519",
+          "images": [
+            "https://pbs.twimg.com/media/HY0MH1cbsAATpso.png"
+          ],
+          "reply_to_id": "2129371001150681548",
+          "text": "@0xYyc Sorry I gave you the same image twice. https://t.co/dSJQfeLoxE"
         }
       ],
       "reads": {
-        "2128964414149910831": "No call",
         "2128991997721752013": "No call: bearish on crypto market (same view as before)",
         "2128992001031033207": "Read together with the post it replies to",
         "2128992692977951016": "No call",
@@ -1831,7 +1833,6 @@
         }
       },
       "trading": {
-        "2128964414149910831": true,
         "2128991997721752013": true,
         "2128992001031033207": false,
         "2128992692977951016": true,
@@ -1865,7 +1866,8 @@
         "2129367275555938699": false,
         "2129367543496536418": false,
         "2129371001150681548": true,
-        "2129371154230210681": true
+        "2129371154230210681": true,
+        "2129371531856007519": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8541,5 +8543,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-05",
-  "updated_at": "2026-12-06T00:24:20+00:00"
+  "updated_at": "2026-12-06T00:26:23+00:00"
 }
