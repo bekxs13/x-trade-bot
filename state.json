@@ -1908,12 +1908,12 @@
         },
         "crypto market": {
           "market": "crypto",
-          "post_id": "2129291255980888123",
-          "reason": "He amplifies his own quote 'still super bullish crypto... full conviction' with \ud83d\ude80, a long-term bullish view, while still allowing BTC to sit at 30-40K. This differs from his recorded bearish crypto market view, which was short-term.",
+          "post_id": "2129642509215412718",
+          "reason": "He says 'trend remains down', calls BTC below 56k and ETH below 1500 'major bearish inflection points', and sees a V-bottom as unlikely. He also expects ETH and SOL to catch down, which flips his recorded bullish crypto market view.",
           "scope": "crypto market",
-          "since": "2026-12-05",
-          "stance": "bullish",
-          "updated_at": "2026-12-05T19:06:10.000Z"
+          "since": "2026-12-06",
+          "stance": "bearish",
+          "updated_at": "2026-12-06T18:21:55.000Z"
         },
         "eth": {
           "market": "crypto",
@@ -2150,7 +2150,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2129640296527131134",
+      "last_id": "2129642509215412718",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2347,15 +2347,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-05T15:42:30.000Z",
-          "id": "2129240001942901092",
-          "images": [
-            "https://pbs.twimg.com/media/HYyUXueXsAAOhQC.jpg"
-          ],
-          "quoted_text": "believe nsa + the ginyu force of cryptography experts' quantum warnings accelerated the downside here\n\nlikely low-mid 40ks for bottom if we close weekly &lt; 56k\n\n$ZEC +20% while $BTC -10% is one of clearest cross-asset signals ive seen in awhile, zecbtc to .1 over next ~12 months https://t.co/8DXf5sRbQh https://t.co/maFYzdjJjV",
-          "text": "\u2705 https://t.co/lIz8zNqcT5 https://t.co/rKAxe74Vxa"
-        },
-        {
           "created_at": "2026-12-05T15:57:40.000Z",
           "id": "2129243819510038934",
           "reply_to_id": "2129240699442970717",
@@ -2477,10 +2468,14 @@
           "id": "2129638742327517456",
           "quoted_text": "BREAKING: Major US stock exchanges will officially begin 23-hour trading, 5 days a week, tonight at 9 PM ET.\n\nBoth the Nasdaq and NYSE Arca will transition to the new trading schedule.\n\nThis includes just a 1-hour daily pause from 8 PM to 9 PM ET during the trading week.",
           "text": "wait what https://t.co/GoMSB5vXK0"
+        },
+        {
+          "created_at": "2026-12-06T18:21:55.000Z",
+          "id": "2129642509215412718",
+          "text": "believe market squeezes late shorts early this week, but trend remains down\n\n$BTC breaking 56k & $ETH breaking 1500 convincingly are major bearish inflection points, unlikely V-bottom happens with current macro backdrop + already existing underperformance of crypto\n\nam wrong on weekly closes > 62k & > 1700, would consider that the \"V-bottom\" \n\nthink high hit rate trade will be waiting for Monday's price action & looking for shorts on eth ahead of fomc on wednesday, btc outperformed to the downside past few days, think eth & sol catch down this week, inval somewhere around 1666, swing downside targets 1250, 1150, 888, 714\n\nremaining patient over next few months & making list of things to buy if equities downtrend also continues"
         }
       ],
       "reads": {
-        "2129240001942901092": "No call",
         "2129253291158851666": "No call",
         "2129274284157600214": "No call",
         "2129282485469012009": "No call: bearish on btc (same view as before)",
@@ -2497,7 +2492,8 @@
         "2129502822412726519": "No call",
         "2129637638365757653": "No call",
         "2129637995817119893": "No call",
-        "2129638742327517456": "No call"
+        "2129638742327517456": "No call",
+        "2129642509215412718": "VIEW bearish on crypto market"
       },
       "replies": [
         {
@@ -2592,10 +2588,6 @@
         }
       ],
       "threads": {
-        "2124254615105315265": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124257937887826364": {
           "alerted": [],
           "self_replies": 0
@@ -3005,10 +2997,15 @@
         "2129638742327517456": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129642509215412718": {
+          "alerted": [
+            "bias:crypto market:bearish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129240001942901092": true,
         "2129243819510038934": true,
         "2129253291158851666": false,
         "2129273208037859476": false,
@@ -3042,7 +3039,8 @@
         "2129639795580109271": false,
         "2129639889675465124": true,
         "2129639994797027489": false,
-        "2129640296527131134": false
+        "2129640296527131134": false,
+        "2129642509215412718": true
       },
       "user_id": "973261472"
     },
@@ -8538,5 +8536,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-06",
-  "updated_at": "2026-12-06T18:14:20+00:00"
+  "updated_at": "2026-12-06T18:22:39+00:00"
 }
