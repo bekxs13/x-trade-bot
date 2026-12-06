@@ -2134,7 +2134,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2129694207141204297",
+      "last_id": "2129698619204792412",
       "positions": {
         "BONDS": {
           "asset": "bonds",
@@ -2331,12 +2331,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-05T18:54:53.000Z",
-          "id": "2129288417104310718",
-          "quoted_text": "Cycles end. Bitcoin doesn't. https://t.co/dNzmnnuoFa",
-          "text": "wow https://t.co/XLCacZXPHI"
-        },
-        {
           "created_at": "2026-12-05T19:06:10.000Z",
           "id": "2129291255980888123",
           "quoted_text": "Ansem is still full conviction on crypto: even Bitcoin sitting at $30-40K for a year wouldn't make him less bullish long term \ud83d\udfe0 $BTC\n\n\u201cI'm still super bullish crypto. I still am full conviction in crypto.\u201d\n\n\u201cIf Bitcoin would go to 30-40K next year and sit there for like a year, that wouldn't make me less bullish on Bitcoin long term.\u201d",
@@ -2458,10 +2452,14 @@
           "id": "2129694207141204297",
           "quoted_text": "The US equity market enters a new era of near-continuous trading tonight.\n\nAt 9pm ET, Nasdaq, NYSE Arca, Cboe EDGX, MEMX and 24X are scheduled to move to 23/5 trading, expanding global access to US equities.\n\nThe new structure:\n\n\u2022 Trading runs from Sunday at 9pm ET through Friday at 8pm ET.\n\u2022 A nightly maintenance window runs from 8pm to 9pm ET, Monday through Thursday.\n\u2022 The traditional 9:30am to 4pm ET session and official closing prices remain unchanged.\n\u2022 Markets will remain closed from Frid",
           "text": "hyperliquid https://t.co/lfhwcWZRHW"
+        },
+        {
+          "created_at": "2026-12-06T22:04:53.000Z",
+          "id": "2129698619204792412",
+          "text": "yessir"
         }
       ],
       "reads": {
-        "2129288417104310718": "No call",
         "2129291255980888123": "VIEW bullish on crypto market",
         "2129294247010693367": "No call",
         "2129297211137892862": "No call",
@@ -2480,21 +2478,10 @@
         "2129656132268642547": "No call: bearish on stocks/macro (same view as before)",
         "2129681283727180016": "No call",
         "2129688725537866040": "No call",
-        "2129694207141204297": "No call: bullish on HYPE (60%, too unsure)"
+        "2129694207141204297": "No call: bullish on HYPE (60%, too unsure)",
+        "2129698619204792412": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-06T18:39:33.000Z",
-          "id": "2129646947036283217",
-          "reply_to_id": "2129645799202267412",
-          "text": "@smokingperps wdym, i said down, just said where i am wrong"
-        },
-        {
-          "created_at": "2026-12-06T18:42:45.000Z",
-          "id": "2129647749507285431",
-          "reply_to_id": "2129642302389768337",
-          "text": "@aaalex are they good"
-        },
         {
           "created_at": "2026-12-06T18:47:34.000Z",
           "id": "2129648962978378079",
@@ -2572,13 +2559,21 @@
           "id": "2129690680100536808",
           "reply_to_id": "2129690249936908482",
           "text": "@notthreadguy the only two jobs ai cant replace\n\ntrader &amp; poster"
+        },
+        {
+          "created_at": "2026-12-06T22:02:00.000Z",
+          "id": "2129697892478656763",
+          "reply_to_id": "2129697645018927343",
+          "text": "@ARiHBARi im aware! im saying hl influenced this for sure"
+        },
+        {
+          "created_at": "2026-12-06T22:04:35.000Z",
+          "id": "2129698543376208065",
+          "reply_to_id": "2129666026040140121",
+          "text": "@M_McDonough @HyperliquidX @TheTerminal sick"
         }
       ],
       "threads": {
-        "2124343870645260476": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124368701407269112": {
           "alerted": [],
           "self_replies": 0
@@ -2990,10 +2985,13 @@
         "2129694207141204297": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129698619204792412": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129288417104310718": true,
         "2129291255980888123": true,
         "2129294247010693367": true,
         "2129297211137892862": true,
@@ -3009,8 +3007,6 @@
         "2129638742327517456": true,
         "2129642509215412718": true,
         "2129644038261494155": true,
-        "2129646947036283217": true,
-        "2129647749507285431": false,
         "2129648962978378079": false,
         "2129650628926255324": false,
         "2129652966974198096": true,
@@ -3027,7 +3023,10 @@
         "2129688725537866040": false,
         "2129689622238081397": false,
         "2129690680100536808": false,
-        "2129694207141204297": true
+        "2129694207141204297": true,
+        "2129697892478656763": true,
+        "2129698543376208065": false,
+        "2129698619204792412": false
       },
       "user_id": "973261472"
     },
@@ -8521,5 +8520,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-06",
-  "updated_at": "2026-12-06T22:04:22+00:00"
+  "updated_at": "2026-12-06T22:06:29+00:00"
 }
