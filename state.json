@@ -5920,7 +5920,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2130056311924822466",
+      "last_id": "2130063979493896668",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5956,12 +5956,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-04T23:28:11.000Z",
-          "id": "2128994807028568394",
-          "quoted_text": "yooo gcr now would be a decent time",
-          "text": "yooo @cobie https://t.co/Y8JQbiTsTj"
-        },
         {
           "created_at": "2026-12-04T23:33:37.000Z",
           "id": "2128996176242384967",
@@ -6074,10 +6068,15 @@
             "https://pbs.twimg.com/amplify_video_thumb/2130044352735100928/img/U6ZcDTSiPWovl-yC.jpg"
           ],
           "text": "My full interview with @nic_carter on how long we have to migrate Bitcoin, Satoshi's crucial mistake, and what to do with the Satoshi coins\n\n3:30 is it all just a psyop?\n6:14 history of NSA backdoors\n9:02 the best Bitcoin news in years\n13:28 Bitcoin needs bigger blocks\n16:02 2 years to save BTC\n22:35 nobody proved cryptography is safe\n28:22 who really controls Bitcoin?\n32:23 to freeze or not to freeze\n40:35 cracking the 31,000 $BTC wallet\n42:36 salvaging Satoshi's coins\n48:56 did Bitcoin lose the Blocksize war?\n51:57 how Satoshi screwed up\n53:58 who was Satoshi really?\n55:19 I'm never selling Bitcoin\n1:01:23 Nic Carter vs Clavicular"
+        },
+        {
+          "created_at": "2026-12-07T22:16:42.000Z",
+          "id": "2130063979493896668",
+          "reply_to_id": "2130047138117898294",
+          "text": "watch on youtube! https://t.co/GriNnc6j6w"
         }
       ],
       "reads": {
-        "2128994807028568394": "No call",
         "2128996176242384967": "No call",
         "2129002220423204864": "No call",
         "2129004016667435063": "No call",
@@ -6095,15 +6094,10 @@
         "2129934835745444199": "No call",
         "2129971205671432410": "No call",
         "2129988091456966679": "No call",
-        "2130047138117898294": "No call"
+        "2130047138117898294": "No call",
+        "2130063979493896668": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-07T17:56:24.000Z",
-          "id": "2129998475266032125",
-          "reply_to_id": "2129997198763127147",
-          "text": "@Jakegallen @adamamcbride @MLeeJr iconic"
-        },
         {
           "created_at": "2026-12-07T18:06:00.000Z",
           "id": "2130000889196802487",
@@ -6187,6 +6181,12 @@
           "id": "2130056311924822466",
           "reply_to_id": "2130056060723748983",
           "text": "@MoonOverlord the plumbers are dead"
+        },
+        {
+          "created_at": "2026-12-07T22:16:23.000Z",
+          "id": "2130063903614750996",
+          "reply_to_id": "2130063536055361987",
+          "text": "@isabelfoxenduke @nic_carter https://t.co/GriNnc6j6w"
         }
       ],
       "threads": {
@@ -6590,11 +6590,10 @@
         },
         "2130047138117898294": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2128994807028568394": false,
         "2128996176242384967": true,
         "2129002220423204864": false,
         "2129004016667435063": true,
@@ -6613,7 +6612,6 @@
         "2129934835745444199": true,
         "2129971205671432410": true,
         "2129988091456966679": true,
-        "2129998475266032125": false,
         "2130000889196802487": false,
         "2130005081097732569": false,
         "2130005385197101488": false,
@@ -6628,7 +6626,9 @@
         "2130049178961129794": true,
         "2130050044363702663": false,
         "2130050070242546009": false,
-        "2130056311924822466": false
+        "2130056311924822466": false,
+        "2130063903614750996": false,
+        "2130063979493896668": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8612,5 +8612,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-07T21:54:22+00:00"
+  "updated_at": "2026-12-07T22:18:24+00:00"
 }
