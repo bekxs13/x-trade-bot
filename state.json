@@ -7810,10 +7810,40 @@
           "opened": "",
           "partial": false,
           "structure": ""
+        },
+        {
+          "asset": "NET",
+          "close_price": null,
+          "close_url": "https://x.com/thinkingusd/status/2129958337454412176",
+          "closed": "2026-12-07T15:16:55.000Z",
+          "direction": "",
+          "flipped": false,
+          "market": "stocks",
+          "move": null,
+          "open_price": null,
+          "open_url": "",
+          "opened": "",
+          "partial": false,
+          "structure": ""
+        },
+        {
+          "asset": "PANW",
+          "close_price": null,
+          "close_url": "https://x.com/thinkingusd/status/2129958337454412176",
+          "closed": "2026-12-07T15:16:55.000Z",
+          "direction": "",
+          "flipped": false,
+          "market": "stocks",
+          "move": null,
+          "open_price": null,
+          "open_url": "",
+          "opened": "",
+          "partial": false,
+          "structure": ""
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2129956095229571259",
+      "last_id": "2129958337454412176",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7883,11 +7913,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-04T23:32:33.000Z",
-          "id": "2128995906204610602",
-          "text": "\"We touch down in dark places... we create ORDER\""
-        },
         {
           "created_at": "2026-12-04T23:35:51.000Z",
           "id": "2128996735674376203",
@@ -7987,10 +8012,15 @@
           "id": "2129956095229571259",
           "quoted_text": "Yesterday\u2019s Sunday Spaces by @ThinkingUSD and @SoskaKyle https://t.co/RYN4nrOBEn",
           "text": "One of our listeners was kind enough to record the entire space.\n\nIf you missed it, this was one of our best spaces ever with a full deep dive on Bitcoin Security risk, 2018 lessons and how we're thinking about navigating these next few months. https://t.co/xOZcNeY15X"
+        },
+        {
+          "created_at": "2026-12-07T15:16:55.000Z",
+          "id": "2129958337454412176",
+          "reply_to_id": "2128501087078367562",
+          "text": "SODL these small win +5%"
         }
       ],
       "reads": {
-        "2128995906204610602": "No call",
         "2128996735674376203": "No call: maybe long BTC (60%, too unsure)",
         "2129025807934951933": "No call",
         "2129041601855115576": "No call",
@@ -8009,7 +8039,8 @@
         "2129752712787149083": "No call",
         "2129809036384391454": "No call",
         "2129809295072285109": "No call",
-        "2129956095229571259": "No call"
+        "2129956095229571259": "No call",
+        "2129958337454412176": "TRADE EXIT NET, PANW"
       },
       "replies": [
         {
@@ -8386,8 +8417,10 @@
           "self_replies": 0
         },
         "2128501087078367562": {
-          "alerted": [],
-          "self_replies": 0
+          "alerted": [
+            "trade:NET, PANW:exit"
+          ],
+          "self_replies": 1
         },
         "2128526249949630956": {
           "alerted": [],
@@ -8533,7 +8566,6 @@
         "2128602272712057208": false,
         "2128865686055465067": true,
         "2128870364570685889": false,
-        "2128995906204610602": false,
         "2128996735674376203": true,
         "2129025807934951933": false,
         "2129041601855115576": false,
@@ -8555,7 +8587,8 @@
         "2129752712787149083": false,
         "2129809036384391454": true,
         "2129809295072285109": true,
-        "2129956095229571259": true
+        "2129956095229571259": true,
+        "2129958337454412176": true
       },
       "user_id": "809191427645181952"
     }
@@ -8578,5 +8611,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-07T15:08:22+00:00"
+  "updated_at": "2026-12-07T15:18:25+00:00"
 }
