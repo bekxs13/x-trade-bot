@@ -1137,7 +1137,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130077601377255898",
+      "last_id": "2130087279926583334",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1320,12 +1320,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-07T21:08:09.000Z",
-          "id": "2130046729412350392",
-          "reply_to_id": "2128976802697625622",
-          "text": "@watchbmtv @GraceRemiTV @Blockstream @adam3us Great reporting by Grace as always"
-        },
-        {
           "created_at": "2026-12-07T21:10:05.000Z",
           "id": "2130047216702431647",
           "reply_to_id": "2130047075278860545",
@@ -1408,6 +1402,12 @@
           "id": "2130077601377255898",
           "reply_to_id": "2130077343284936933",
           "text": "@adam3us Good tweet"
+        },
+        {
+          "created_at": "2026-12-07T23:49:17.000Z",
+          "id": "2130087279926583334",
+          "reply_to_id": "2130085219789414438",
+          "text": "@ezcontra bingo"
         }
       ],
       "threads": {
@@ -1846,7 +1846,6 @@
         "2129888261233688592": false,
         "2130032936804380765": true,
         "2130036701670392228": false,
-        "2130046729412350392": false,
         "2130047216702431647": true,
         "2130047766894465406": false,
         "2130048227164762522": true,
@@ -1861,7 +1860,8 @@
         "2130073733213954125": false,
         "2130074439262048447": false,
         "2130077550097617316": false,
-        "2130077601377255898": false
+        "2130077601377255898": false,
+        "2130087279926583334": false
       },
       "user_id": "1841011241877168128"
     },
@@ -5921,7 +5921,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2130086631722139882",
+      "last_id": "2130087488546889999",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5957,11 +5957,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-04T23:57:38.000Z",
-          "id": "2129002220423204864",
-          "text": "computer full crash maybe it is over"
-        },
         {
           "created_at": "2026-12-05T00:04:47.000Z",
           "id": "2129004016667435063",
@@ -6075,10 +6070,15 @@
           "created_at": "2026-12-07T23:26:07.000Z",
           "id": "2130081451316072932",
           "text": "imagine if the big blockers won\u2026.."
+        },
+        {
+          "created_at": "2026-12-07T23:50:07.000Z",
+          "id": "2130087488546889999",
+          "quoted_text": "ANTHROPIC, OPENAI AI MODELS FOUND WEAKNESS IN ELLIPTIC CURVE ENCRYPTION IN OCTOBER WHICH PROMPTED RECENT SECURITY PUSH: NYT https://t.co/UNOk1wlXrN",
+          "text": "three months to destroy the market while we have no idea what\u2019s going on \ud83d\ude10 https://t.co/vzIOgJTLTS"
         }
       ],
       "reads": {
-        "2129002220423204864": "No call",
         "2129004016667435063": "No call",
         "2129004659847377364": "No call",
         "2129008810442571976": "No call",
@@ -6096,7 +6096,8 @@
         "2129988091456966679": "No call",
         "2130047138117898294": "No call",
         "2130063979493896668": "No call",
-        "2130081451316072932": "No call"
+        "2130081451316072932": "No call",
+        "2130087488546889999": "No call"
       },
       "replies": [
         {
@@ -6191,10 +6192,6 @@
         }
       ],
       "threads": {
-        "2122773967278838083": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123436707643044177": {
           "alerted": [],
           "self_replies": 1
@@ -6592,10 +6589,13 @@
         "2130081451316072932": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130087488546889999": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129002220423204864": false,
         "2129004016667435063": true,
         "2129004659847377364": true,
         "2129008810442571976": true,
@@ -6629,7 +6629,8 @@
         "2130070988650168377": false,
         "2130071713920479649": false,
         "2130081451316072932": true,
-        "2130086631722139882": false
+        "2130086631722139882": false,
+        "2130087488546889999": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8613,5 +8614,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-07T23:48:21+00:00"
+  "updated_at": "2026-12-07T23:50:33+00:00"
 }
