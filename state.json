@@ -7790,7 +7790,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2129729112302334383",
+      "last_id": "2129752712787149083",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7860,11 +7860,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-04T19:07:16.000Z",
-          "id": "2128929147405951121",
-          "text": "If you're in crypto and you're not at least considering buying here I honestly question why you're in this space in the first place.\n\nThis is why we always stay liquid."
-        },
         {
           "created_at": "2026-12-04T19:09:34.000Z",
           "id": "2128929723317121530",
@@ -7962,10 +7957,15 @@
           "created_at": "2026-12-07T00:06:03.000Z",
           "id": "2129729112302334383",
           "text": "https://t.co/wN4i6kbn4h"
+        },
+        {
+          "created_at": "2026-12-07T01:39:50.000Z",
+          "id": "2129752712787149083",
+          "reply_to_id": "2129729112302334383",
+          "text": "MASSIVE fumble for no recording the space. I am really sorry. We will be releasing this one with an upped production quality for our year end review and 2027 outlooks!"
         }
       ],
       "reads": {
-        "2128929147405951121": "VIEW bullish on crypto market",
         "2128929723317121530": "TRADE LONG IBIT",
         "2128984663041679627": "No call",
         "2128987178499740022": "No call",
@@ -7984,7 +7984,8 @@
         "2129374885399109930": "No call",
         "2129669187412885879": "No call",
         "2129728224854958371": "No call",
-        "2129729112302334383": "No call"
+        "2129729112302334383": "No call",
+        "2129752712787149083": "No call"
       },
       "replies": [
         {
@@ -8492,7 +8493,7 @@
         },
         "2129729112302334383": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
@@ -8508,7 +8509,6 @@
         "2128602272712057208": false,
         "2128865686055465067": true,
         "2128870364570685889": false,
-        "2128929147405951121": true,
         "2128929723317121530": true,
         "2128984663041679627": false,
         "2128987178499740022": true,
@@ -8530,7 +8530,8 @@
         "2129374885399109930": false,
         "2129669187412885879": true,
         "2129728224854958371": true,
-        "2129729112302334383": false
+        "2129729112302334383": false,
+        "2129752712787149083": false
       },
       "user_id": "809191427645181952"
     }
@@ -8553,5 +8554,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-06",
-  "updated_at": "2026-12-07T01:32:20+00:00"
+  "updated_at": "2026-12-07T01:40:26+00:00"
 }
