@@ -2027,13 +2027,13 @@
           "updated_at": "2026-11-11T16:40:20.000Z"
         },
         "stocks/macro": {
-          "market": "macro",
-          "post_id": "2129656132268642547",
-          "reason": "He quotes the 'hikes, accelerate the market nuke, cuts start mid 27' thesis and adds 'generational opps incoming in 2027'. That reads as bearish near term across markets, with buying opportunities to come, which matches his recorded bearish stocks/macro view.",
+          "market": "stocks",
+          "post_id": "2129973425649172618",
+          "reason": "Says 'equities rolling over' and expects 'equities keep going down' while crypto bottoms first. Crypto view is short-term bearish too ('retest of lows is likely'), matching the recorded crypto market bearish view.",
           "scope": "stocks/macro",
           "since": "2026-10-29",
           "stance": "bearish",
-          "updated_at": "2026-12-06T19:16:03.000Z"
+          "updated_at": "2026-12-07T16:16:52.000Z"
         },
         "vvv": {
           "market": "crypto",
@@ -2162,7 +2162,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2129971236193407155",
+      "last_id": "2129973425649172618",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2376,14 +2376,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-06T09:06:51.000Z",
-          "id": "2129502822412726519",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2129502556149993472/img/7v1YsNbPWbmIZCBm.jpg"
-          ],
-          "text": "bitcoin:native going to $30k-$40k in 2027 and consolidating there for a year wouldn't change my long-term conviction\n\nan extended bear market doesn't invalidate the fundamental properties that make Bitcoin valuable\n\nmy thesis on bitcoin:native has always extended beyond a single market cycle"
-        },
-        {
           "created_at": "2026-12-06T18:02:34.000Z",
           "id": "2129637638365757653",
           "quoted_text": "President Trump Demands Giant Rate Cut, Says High Rates Have Left Housing Market \u201cDead\u201d https://t.co/ch1aNaMYFr",
@@ -2503,10 +2495,18 @@
             "https://pbs.twimg.com/amplify_video_thumb/2129970444048728064/img/MOpVaq09RNg6gorf.jpg"
           ],
           "text": "Market Bubble ep.26: my full conversation\n\non the Bullpen hack, lessons learned, my bearish Bitcoin outlook, key levels for Zcash, HYPE and PUMP, and what's next for $ANSEM\n\n0:00 - Bullpen hack and lessons learned\n7:12 - CT, trading education and creator coins\n24:32 - Cash positioning and BTC to the low $40Ks\n28:44 - Zcash, HYPE and PUMP key levels\n36:00 - Price targets and the future of $ANSEM"
+        },
+        {
+          "created_at": "2026-12-07T16:16:52.000Z",
+          "id": "2129973425649172618",
+          "images": [
+            "https://pbs.twimg.com/media/HY8vHWkX0AApwRT.png"
+          ],
+          "quoted_text": "believe market squeezes late shorts early this week, but trend remains down\n\n$BTC breaking 56k & $ETH breaking 1500 convincingly are major bearish inflection points, unlikely V-bottom happens with current macro backdrop + already existing underperformance of crypto\n\nam wrong on weekly closes > 62k & > 1700, would consider that the \"V-bottom\" \n\nthink high hit rate trade will be waiting for Monday's price action & looking for shorts on eth ahead of fomc on wednesday, btc outperformed to the downsi",
+          "text": "equities rolling over, crypto bouncing from liquidation lows over weekend, ~+20% from the bottom\n\nstill think retest of lows is likely and we'll have time to buy, but crypto should bottom first, so there will be a period where equities keep going down and crypto puts in a HTF higher low, that would be high signal"
         }
       ],
       "reads": {
-        "2129502822412726519": "No call",
         "2129637638365757653": "No call",
         "2129637995817119893": "No call",
         "2129638742327517456": "No call",
@@ -2523,7 +2523,8 @@
         "2129807961631695056": "No call",
         "2129809061650522432": "VIEW bullish on btc",
         "2129820164371968484": "No call",
-        "2129971236193407155": "VIEW bearish on btc"
+        "2129971236193407155": "VIEW bearish on btc",
+        "2129973425649172618": "No call: bearish on stocks/macro (same view as before)"
       },
       "replies": [
         {
@@ -2628,12 +2629,6 @@
         }
       ],
       "threads": {
-        "2124513622273495336": {
-          "alerted": [
-            "bias:btc:bearish"
-          ],
-          "self_replies": 0
-        },
         "2124519879294267771": {
           "alerted": [],
           "self_replies": 0
@@ -3048,10 +3043,13 @@
             "bias:btc:bearish"
           ],
           "self_replies": 0
+        },
+        "2129973425649172618": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129502822412726519": true,
         "2129637638365757653": true,
         "2129637995817119893": true,
         "2129638742327517456": true,
@@ -3085,7 +3083,8 @@
         "2129967118791909822": true,
         "2129967214417543547": false,
         "2129969116387918174": false,
-        "2129971236193407155": true
+        "2129971236193407155": true,
+        "2129973425649172618": true
       },
       "user_id": "973261472"
     },
@@ -8617,5 +8616,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-07T16:08:30+00:00"
+  "updated_at": "2026-12-07T16:18:31+00:00"
 }
