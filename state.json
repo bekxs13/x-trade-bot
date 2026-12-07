@@ -1013,6 +1013,15 @@
           "stance": "bearish",
           "updated_at": "2026-12-05T19:20:03.000Z"
         },
+        "btc forks": {
+          "market": "crypto",
+          "post_id": "2129732864640225449",
+          "reason": "He dismisses the 'fork wars' narrative and says forks like BCH, BTG, BSV and XEC keep getting 'rinsed' while the king goes up. That is bearish on BTC forks relative to BTC, not a change to his bearish BTC view.",
+          "scope": "btc forks",
+          "since": "2026-12-07",
+          "stance": "bearish",
+          "updated_at": "2026-12-07T00:20:58.000Z"
+        },
         "crypto market": {
           "market": "macro",
           "post_id": "2129043493716992506",
@@ -1128,7 +1137,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2129731814831059429",
+      "last_id": "2129732864640225449",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1166,12 +1175,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-04T23:31:27.000Z",
-          "id": "2128995627346677829",
-          "reply_to_id": "2128992324495790197",
-          "text": "@notthreadguy guy hates me idk, anytime I dm him or reply I get ignored"
-        },
         {
           "created_at": "2026-12-04T23:47:30.000Z",
           "id": "2128999667669311636",
@@ -1285,6 +1288,11 @@
           "id": "2129720499857146183",
           "reply_to_id": "2129720098999210278",
           "text": "If it was so private, why can\u2019t Monero XMR be listed anywhere or have an ETF? \n\nWhy does true privacy have such a blacklist ?"
+        },
+        {
+          "created_at": "2026-12-07T00:20:58.000Z",
+          "id": "2129732864640225449",
+          "text": "Video will be out later as I have a last minute dinner to attend. \n\nBut ask yourself this if you believe in the fork wars bullshit. \n\nWhen has a BTC fork ever outperformed BTC? Why does the king always go up, while things like BCH, BTG, BCD, BSV, XEC continue to get rinsed?"
         }
       ],
       "reads": {
@@ -1304,7 +1312,8 @@
         "2129365720786252004": "No call: bearish on eth (same view as before)",
         "2129685545244913876": "No call",
         "2129720098999210278": "VIEW bearish on ZEC",
-        "2129720499857146183": "Read together with the post it replies to"
+        "2129720499857146183": "Read together with the post it replies to",
+        "2129732864640225449": "VIEW bearish on btc forks"
       },
       "replies": [
         {
@@ -1399,10 +1408,6 @@
         }
       ],
       "threads": {
-        "2127155391012475072": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2127164849654514081": {
           "alerted": [],
           "self_replies": 0
@@ -1812,10 +1817,15 @@
             "bias:zec:bearish"
           ],
           "self_replies": 1
+        },
+        "2129732864640225449": {
+          "alerted": [
+            "bias:btc forks:bearish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128995627346677829": false,
         "2128999667669311636": true,
         "2129013221902450779": true,
         "2129019812190056626": false,
@@ -1849,7 +1859,8 @@
         "2129727876018909270": false,
         "2129728458855166459": true,
         "2129729525156364365": true,
-        "2129731814831059429": false
+        "2129731814831059429": false,
+        "2129732864640225449": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8529,5 +8540,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-06",
-  "updated_at": "2026-12-07T00:18:18+00:00"
+  "updated_at": "2026-12-07T00:22:25+00:00"
 }
