@@ -1902,12 +1902,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2129809061650522432",
-          "reason": "Says 2027 lows will be the cheapest BTC for a very long time, a long-term bullish view, though it implies lower prices into 2027 first. Recorded view was bearish.",
+          "post_id": "2129971236193407155",
+          "reason": "States 'my bearish Bitcoin outlook' and 'BTC to the low $40Ks' (BTC now ~47.8k), differing from the recorded bullish btc view (which was long-term bullish after the lows).",
           "scope": "btc",
           "since": "2026-12-07",
-          "stance": "bullish",
-          "updated_at": "2026-12-07T05:23:44.000Z"
+          "stance": "bearish",
+          "updated_at": "2026-12-07T16:08:10.000Z"
         },
         "creator coins": {
           "market": "crypto",
@@ -2162,7 +2162,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2129969116387918174",
+      "last_id": "2129971236193407155",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2376,11 +2376,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-06T04:57:26.000Z",
-          "id": "2129440053294162108",
-          "text": "i really want to be bullish btc"
-        },
-        {
           "created_at": "2026-12-06T09:06:51.000Z",
           "id": "2129502822412726519",
           "images": [
@@ -2500,10 +2495,17 @@
           "id": "2129820164371968484",
           "quoted_text": "This early miner has now moved 200 block rewards mined Dec. 2009-Jan. 2010 worth 10K BTC (~$440M).\n\nThis miner is NOT suspected of being Satoshi, but we have seen him before.\n\nIn 2020, this same miner signed a message stating \u201cCraig Steven Wright is a liar and a fraud. He doesn't have the keys used to sign this message.\u201d",
           "text": "what a chad https://t.co/8Vt29KcEiE"
+        },
+        {
+          "created_at": "2026-12-07T16:08:10.000Z",
+          "id": "2129971236193407155",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2129970444048728064/img/MOpVaq09RNg6gorf.jpg"
+          ],
+          "text": "Market Bubble ep.26: my full conversation\n\non the Bullpen hack, lessons learned, my bearish Bitcoin outlook, key levels for Zcash, HYPE and PUMP, and what's next for $ANSEM\n\n0:00 - Bullpen hack and lessons learned\n7:12 - CT, trading education and creator coins\n24:32 - Cash positioning and BTC to the low $40Ks\n28:44 - Zcash, HYPE and PUMP key levels\n36:00 - Price targets and the future of $ANSEM"
         }
       ],
       "reads": {
-        "2129440053294162108": "No call",
         "2129502822412726519": "No call",
         "2129637638365757653": "No call",
         "2129637995817119893": "No call",
@@ -2520,7 +2522,8 @@
         "2129794925474803879": "TRADE LONG ANSEM \u00b7 VIEW bullish on creator coins",
         "2129807961631695056": "No call",
         "2129809061650522432": "VIEW bullish on btc",
-        "2129820164371968484": "No call"
+        "2129820164371968484": "No call",
+        "2129971236193407155": "VIEW bearish on btc"
       },
       "replies": [
         {
@@ -2625,10 +2628,6 @@
         }
       ],
       "threads": {
-        "2124500054706634908": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124513622273495336": {
           "alerted": [
             "bias:btc:bearish"
@@ -3043,10 +3042,15 @@
         "2129820164371968484": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129971236193407155": {
+          "alerted": [
+            "bias:btc:bearish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129440053294162108": true,
         "2129502822412726519": true,
         "2129637638365757653": true,
         "2129637995817119893": true,
@@ -3080,7 +3084,8 @@
         "2129965762093765096": false,
         "2129967118791909822": true,
         "2129967214417543547": false,
-        "2129969116387918174": false
+        "2129969116387918174": false,
+        "2129971236193407155": true
       },
       "user_id": "973261472"
     },
@@ -5920,7 +5925,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2129967620229366269",
+      "last_id": "2129971205671432410",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5956,11 +5961,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-04T22:56:59.000Z",
-          "id": "2128986954025083243",
-          "text": "every chat right now talking about \u201cany news\u201d\n\nbrother .. \ud83d\ude2d"
-        },
         {
           "created_at": "2026-12-04T23:09:25.000Z",
           "id": "2128990083038462386",
@@ -6070,10 +6070,15 @@
           "created_at": "2026-12-07T13:43:31.000Z",
           "id": "2129934835745444199",
           "text": "Bitcoin is COOL AGAIN, Tesla-SpaceX Merger OFF?!, NSA Backdoor, MSTR &amp; OpenAI Revenue DRAMA https://t.co/tH1SThUDxS"
+        },
+        {
+          "created_at": "2026-12-07T16:08:03.000Z",
+          "id": "2129971205671432410",
+          "quoted_text": "Bitcoin is COOL AGAIN, Tesla-SpaceX Merger OFF?!, NSA Backdoor, MSTR &amp; OpenAI Revenue DRAMA https://t.co/tH1SThUDxS",
+          "text": "LIVE WITH @nic_carter https://t.co/czTdy3xUEg"
         }
       ],
       "reads": {
-        "2128986954025083243": "No call",
         "2128990083038462386": "No call",
         "2128991806100480450": "No call",
         "2128994807028568394": "No call",
@@ -6091,7 +6096,8 @@
         "2129918762765684828": "No call",
         "2129920552487764316": "No call: bullish on btc (60%, too unsure)",
         "2129920973981839442": "No call",
-        "2129934835745444199": "No call"
+        "2129934835745444199": "No call",
+        "2129971205671432410": "No call"
       },
       "replies": [
         {
@@ -6189,10 +6195,6 @@
         }
       ],
       "threads": {
-        "2122718253877539031": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2122732665547956693": {
           "alerted": [],
           "self_replies": 1
@@ -6590,10 +6592,13 @@
         "2129934835745444199": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129971205671432410": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128986954025083243": true,
         "2128990083038462386": true,
         "2128991806100480450": false,
         "2128994807028568394": false,
@@ -6627,7 +6632,8 @@
         "2129920973981839442": true,
         "2129931889297306068": false,
         "2129934835745444199": true,
-        "2129967620229366269": false
+        "2129967620229366269": false,
+        "2129971205671432410": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8611,5 +8617,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-07T16:00:31+00:00"
+  "updated_at": "2026-12-07T16:08:30+00:00"
 }
