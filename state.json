@@ -5916,7 +5916,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2129920771396931853",
+      "last_id": "2129920973981839442",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5952,14 +5952,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-04T21:54:49.000Z",
-          "id": "2128971309459935647",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2128959495598755840/img/PHXcMZLDD7wUm5YH.jpg"
-          ],
-          "text": "My full conversation with @mert and @zkDragon on the cryptography panic, the Bitcoin migration problem, and if crypto can exist without Bitcoin\n\n0:35 the post quantum panic explained\n6:09 what \"cracked\" actually means\n17:22 Satoshi didn't trust the NSA\n22:32 Bitcoin's political problem\n27:06 who are the Bitcoin core devs?\n29:44 the Bitcoin migration problem\n40:40 Is crypto f*cked?\n44:33 Can crypto exist without $BTC?\n54:28 OpenAI stopped looking"
-        },
         {
           "created_at": "2026-12-04T22:53:26.000Z",
           "id": "2128986061812695270",
@@ -6069,10 +6061,15 @@
           "created_at": "2026-12-07T12:46:46.000Z",
           "id": "2129920552487764316",
           "text": "bitcoin is legitimately a cool idea to think about again i can't believe what I'm witnessing"
+        },
+        {
+          "created_at": "2026-12-07T12:48:26.000Z",
+          "id": "2129920973981839442",
+          "reply_to_id": "2129920552487764316",
+          "text": "smart people all coming out in unison to debate cryptography and the future of the bitcoin network"
         }
       ],
       "reads": {
-        "2128971309459935647": "No call",
         "2128986061812695270": "No call",
         "2128986954025083243": "No call",
         "2128990083038462386": "No call",
@@ -6090,7 +6087,8 @@
         "2129718932646862853": "No call",
         "2129719262147490294": "No call",
         "2129918762765684828": "No call",
-        "2129920552487764316": "No call: bullish on btc (60%, too unsure)"
+        "2129920552487764316": "No call: bullish on btc (60%, too unsure)",
+        "2129920973981839442": "No call"
       },
       "replies": [
         {
@@ -6588,11 +6586,10 @@
         },
         "2129920552487764316": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2128971309459935647": true,
         "2128986061812695270": true,
         "2128986954025083243": true,
         "2128990083038462386": true,
@@ -6626,7 +6623,8 @@
         "2129740615269089408": false,
         "2129918762765684828": true,
         "2129920552487764316": true,
-        "2129920771396931853": false
+        "2129920771396931853": false,
+        "2129920973981839442": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8576,5 +8574,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-06",
-  "updated_at": "2026-12-07T12:48:28+00:00"
+  "updated_at": "2026-12-07T12:50:27+00:00"
 }
