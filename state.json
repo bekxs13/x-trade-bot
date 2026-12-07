@@ -7813,7 +7813,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2129809295072285109",
+      "last_id": "2129956095229571259",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7883,11 +7883,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-04T22:57:52.000Z",
-          "id": "2128987178499740022",
-          "text": "Someone on cross margin on Binance clearly just blew up"
-        },
         {
           "created_at": "2026-12-04T23:32:33.000Z",
           "id": "2128995906204610602",
@@ -7986,10 +7981,15 @@
           "created_at": "2026-12-07T05:24:40.000Z",
           "id": "2129809295072285109",
           "text": "Open AI not surviving through 2027 is no longer a hot take it seems"
+        },
+        {
+          "created_at": "2026-12-07T15:08:00.000Z",
+          "id": "2129956095229571259",
+          "quoted_text": "Yesterday\u2019s Sunday Spaces by @ThinkingUSD and @SoskaKyle https://t.co/RYN4nrOBEn",
+          "text": "One of our listeners was kind enough to record the entire space.\n\nIf you missed it, this was one of our best spaces ever with a full deep dive on Bitcoin Security risk, 2018 lessons and how we're thinking about navigating these next few months. https://t.co/xOZcNeY15X"
         }
       ],
       "reads": {
-        "2128987178499740022": "No call",
         "2128995906204610602": "No call",
         "2128996735674376203": "No call: maybe long BTC (60%, too unsure)",
         "2129025807934951933": "No call",
@@ -8008,7 +8008,8 @@
         "2129729112302334383": "No call",
         "2129752712787149083": "No call",
         "2129809036384391454": "No call",
-        "2129809295072285109": "No call"
+        "2129809295072285109": "No call",
+        "2129956095229571259": "No call"
       },
       "replies": [
         {
@@ -8106,10 +8107,6 @@
         }
       ],
       "threads": {
-        "2122861910995652899": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2122927271837053066": {
           "alerted": [],
           "self_replies": 0
@@ -8517,6 +8514,10 @@
         "2129809295072285109": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129956095229571259": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8532,7 +8533,6 @@
         "2128602272712057208": false,
         "2128865686055465067": true,
         "2128870364570685889": false,
-        "2128987178499740022": true,
         "2128995906204610602": false,
         "2128996735674376203": true,
         "2129025807934951933": false,
@@ -8554,7 +8554,8 @@
         "2129729112302334383": false,
         "2129752712787149083": false,
         "2129809036384391454": true,
-        "2129809295072285109": true
+        "2129809295072285109": true,
+        "2129956095229571259": true
       },
       "user_id": "809191427645181952"
     }
@@ -8577,5 +8578,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-07T14:54:22+00:00"
+  "updated_at": "2026-12-07T15:08:22+00:00"
 }
