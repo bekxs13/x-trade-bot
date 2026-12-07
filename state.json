@@ -1137,7 +1137,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2129823726808244371",
+      "last_id": "2129829920226562106",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1175,11 +1175,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-05T01:07:33.000Z",
-          "id": "2129019812190056626",
-          "text": "Rate limited. Trying to followback all the people with mutual right now.\n\nWill try again ina bit!"
-        },
         {
           "created_at": "2026-12-05T02:41:39.000Z",
           "id": "2129043493716992506",
@@ -1299,10 +1294,14 @@
           ],
           "reply_to_id": "2129745806878187984",
           "text": "Banger as well btw https://t.co/6YVhEwMlLm"
+        },
+        {
+          "created_at": "2026-12-07T06:46:37.000Z",
+          "id": "2129829920226562106",
+          "text": "So I was right, the Bitcoin lows weren't in, &amp; we crashed.\n\nIf you're scared, this video is for you. \n\nWhat I think happens from here, areas of interest, dates I am looking for.\n\nTonight's Video:\n\nhttps://t.co/njDYVoskfZ"
         }
       ],
       "reads": {
-        "2129019812190056626": "No call",
         "2129043493716992506": "No call: bearish on crypto market (same view as before)",
         "2129043495759581656": "Read together with the post it replies to",
         "2129048639628874152": "No call",
@@ -1319,7 +1318,8 @@
         "2129720499857146183": "Read together with the post it replies to",
         "2129732864640225449": "VIEW bearish on btc forks",
         "2129745806878187984": "No call",
-        "2129747396682973364": "No call"
+        "2129747396682973364": "No call",
+        "2129829920226562106": "No call: bearish on btc (60%, too unsure)"
       },
       "replies": [
         {
@@ -1414,12 +1414,6 @@
         }
       ],
       "threads": {
-        "2127172414266331228": {
-          "alerted": [
-            "bias:eth:bearish"
-          ],
-          "self_replies": 0
-        },
         "2127235987604668834": {
           "alerted": [],
           "self_replies": 0
@@ -1829,10 +1823,13 @@
         "2129745806878187984": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2129829920226562106": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129019812190056626": false,
         "2129043493716992506": true,
         "2129043495759581656": true,
         "2129048639628874152": false,
@@ -1866,7 +1863,8 @@
         "2129816641362157848": true,
         "2129820389065060805": false,
         "2129821252202410258": true,
-        "2129823726808244371": true
+        "2129823726808244371": true,
+        "2129829920226562106": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8576,5 +8574,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-06",
-  "updated_at": "2026-12-07T06:44:21+00:00"
+  "updated_at": "2026-12-07T06:48:25+00:00"
 }
