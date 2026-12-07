@@ -1897,12 +1897,12 @@
         },
         "ant": {
           "market": "stocks",
-          "post_id": "2130047515605295315",
-          "reason": "\"$ANT might trade sub $75 again by EOY\" with price at $114.52, framed by the critique of Anthropic's politics, slowing revenue growth and insiders dumping shares on IPO day.",
+          "post_id": "2130056994438721925",
+          "reason": "Anthropic (ANT) chart with a drawn path from ~115 down to ~70, matching his earlier 'sub $75 by EOY' call. Already recorded as bearish.",
           "scope": "ANT",
           "since": "2026-12-07",
           "stance": "bearish",
-          "updated_at": "2026-12-07T21:11:16.000Z"
+          "updated_at": "2026-12-07T21:48:56.000Z"
         },
         "btc": {
           "market": "crypto",
@@ -2166,7 +2166,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130052473167790386",
+      "last_id": "2130056994438721925",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2380,14 +2380,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-06T18:28:00.000Z",
-          "id": "2129644038261494155",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2129638801383575552/img/MGp9B2ErN9fch2dB.jpg"
-          ],
-          "text": "i started my investing journey with $100 on Robinhood\n\nmy first stock was Snapchat and i lost most of my money on it, but that experience got me interested in learning how markets work\n\nyou don't need a large portfolio to start learning how to invest. the experience you gain early on is more valuable than the returns"
-        },
-        {
           "created_at": "2026-12-06T19:16:03.000Z",
           "id": "2129656132268642547",
           "quoted_text": "bessent and warsh are boys. theyre setting it all up to look like warsh is mr tough guy who wont bend the knee\n\nhike in dec, hike in jan, accelerate the market nuke, then around mid 27 when money printers turn back on globally warsh declares everything is fine and the cuts start https://t.co/1LguUzYVjE",
@@ -2509,10 +2501,17 @@
           "id": "2130047515605295315",
           "quoted_text": "Holy moly\n\nOf the 23 US Senators who GRILLED Nvidia CEO Jensen Huang at the Senate Banking Committee hearing, 19 took over $1.2 MILLION in political donations tied to rival Anthropic\n\n17 of the 23 senators received $1,100,940 directly from Anthropic employees, $30,000 from Anthropic\u2019s PAC and $74,800 from Anthropic\u2019s registered lobbyists, almost all in the last year\n\nThe senator who told Huang he didn\u2019t believe a word he said, Pete Ricketts, received $234,500\n\nOnly 4 of the 23 senators had no An",
           "text": "so they ousted jensen for being publicly supportive of open source models while fearmongering the death of every cybersecurity system on the internet during a rev growth slowdown into an oversubbed multi-trillion IPO & dumped their shares first day?\n\n$ANT might trade sub $75 again by EOY"
+        },
+        {
+          "created_at": "2026-12-07T21:48:56.000Z",
+          "id": "2130056994438721925",
+          "images": [
+            "https://pbs.twimg.com/media/HY97aSOWUAAOXA-.jpg"
+          ],
+          "text": "machine god flow https://t.co/gw3m5ZBmnQ"
         }
       ],
       "reads": {
-        "2129644038261494155": "No call",
         "2129656132268642547": "No call: bearish on stocks/macro (same view as before)",
         "2129681283727180016": "No call",
         "2129688725537866040": "No call",
@@ -2529,7 +2528,8 @@
         "2130004527990329837": "No call",
         "2130004942412734602": "No call",
         "2130036660780105873": "No call",
-        "2130047515605295315": "VIEW bearish on ANT"
+        "2130047515605295315": "VIEW bearish on ANT",
+        "2130056994438721925": "No call: bearish on ANT (same view as before)"
       },
       "replies": [
         {
@@ -2624,10 +2624,6 @@
         }
       ],
       "threads": {
-        "2124523290228064457": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124547985568907606": {
           "alerted": [],
           "self_replies": 0
@@ -3042,10 +3038,13 @@
             "bias:ant:bearish"
           ],
           "self_replies": 0
+        },
+        "2130056994438721925": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129644038261494155": true,
         "2129656132268642547": true,
         "2129681283727180016": true,
         "2129688725537866040": false,
@@ -3079,7 +3078,8 @@
         "2130048676898934897": false,
         "2130049739169423551": true,
         "2130051500030492689": true,
-        "2130052473167790386": false
+        "2130052473167790386": false,
+        "2130056994438721925": false
       },
       "user_id": "973261472"
     },
@@ -8612,5 +8612,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-07T21:48:20+00:00"
+  "updated_at": "2026-12-07T21:50:24+00:00"
 }
