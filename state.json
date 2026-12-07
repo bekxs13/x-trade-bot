@@ -2162,7 +2162,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130027327232827400",
+      "last_id": "2130030265770602685",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2526,12 +2526,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-07T15:46:25.000Z",
-          "id": "2129965762093765096",
-          "reply_to_id": "2129920552487764316",
-          "text": "@notthreadguy @RonaldMcDollas yea"
-        },
-        {
           "created_at": "2026-12-07T15:51:48.000Z",
           "id": "2129967118791909822",
           "reply_to_id": "2129964872083624411",
@@ -2614,6 +2608,12 @@
           "id": "2130027327232827400",
           "reply_to_id": "2130026535629516990",
           "text": "@BeavisStephen @Tradermayne i am! ive done a poor job in past trying to do too many things at the same time"
+        },
+        {
+          "created_at": "2026-12-07T20:02:44.000Z",
+          "id": "2130030265770602685",
+          "reply_to_id": "2129996776287699426",
+          "text": "@ShaneStoffer hedge with anthropic puts"
         }
       ],
       "threads": {
@@ -3052,7 +3052,6 @@
         "2129807961631695056": true,
         "2129809061650522432": true,
         "2129820164371968484": true,
-        "2129965762093765096": false,
         "2129967118791909822": true,
         "2129967214417543547": false,
         "2129969116387918174": false,
@@ -3070,7 +3069,8 @@
         "2130022877848130012": true,
         "2130025315242320261": false,
         "2130026738679730341": true,
-        "2130027327232827400": false
+        "2130027327232827400": false,
+        "2130030265770602685": true
       },
       "user_id": "973261472"
     },
@@ -8600,5 +8600,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-07T19:52:20+00:00"
+  "updated_at": "2026-12-07T20:04:20+00:00"
 }
