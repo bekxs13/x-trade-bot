@@ -2166,7 +2166,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130085866613661903",
+      "last_id": "2130088050873323699",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2533,12 +2533,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-07T19:51:03.000Z",
-          "id": "2130027327232827400",
-          "reply_to_id": "2130026535629516990",
-          "text": "@BeavisStephen @Tradermayne i am! ive done a poor job in past trying to do too many things at the same time"
-        },
-        {
           "created_at": "2026-12-07T20:02:44.000Z",
           "id": "2130030265770602685",
           "reply_to_id": "2129996776287699426",
@@ -2621,6 +2615,12 @@
           "id": "2130085866613661903",
           "reply_to_id": "2130082989443047741",
           "text": "@DeFimorphosis whats the thesis"
+        },
+        {
+          "created_at": "2026-12-07T23:52:21.000Z",
+          "id": "2130088050873323699",
+          "reply_to_id": "2130087419957633070",
+          "text": "@DeFimorphosis but what problem is bittensor actually solving"
         }
       ],
       "threads": {
@@ -3061,7 +3061,6 @@
         "2129973425649172618": true,
         "2130004527990329837": true,
         "2130004942412734602": true,
-        "2130027327232827400": false,
         "2130030265770602685": true,
         "2130032744470044953": false,
         "2130036660780105873": true,
@@ -3079,7 +3078,8 @@
         "2130081681092833609": false,
         "2130081793223110805": false,
         "2130085252479779156": true,
-        "2130085866613661903": true
+        "2130085866613661903": true,
+        "2130088050873323699": true
       },
       "user_id": "973261472"
     },
@@ -8614,5 +8614,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-07T23:50:33+00:00"
+  "updated_at": "2026-12-07T23:54:25+00:00"
 }
