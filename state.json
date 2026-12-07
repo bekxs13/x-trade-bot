@@ -1914,6 +1914,15 @@
           "stance": "bearish",
           "updated_at": "2026-12-05T18:31:19.000Z"
         },
+        "creator coins": {
+          "market": "crypto",
+          "post_id": "2129794925474803879",
+          "reason": "States conviction that tokenization of creators will eventually work, comparing it to his Solana-after-FTX thesis.",
+          "scope": "creator coins",
+          "since": "2026-12-07",
+          "stance": "bullish",
+          "updated_at": "2026-12-07T04:27:34.000Z"
+        },
         "crypto market": {
           "market": "crypto",
           "post_id": "2129642509215412718",
@@ -2158,8 +2167,25 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2129775986518442192",
+      "last_id": "2129794925474803879",
       "positions": {
+        "ANSEM": {
+          "asset": "ANSEM",
+          "chain": "solana",
+          "confidence": 0.8,
+          "contract_address": "GvmPaRxZRRZobbjU41tas3uLXbnB2d98fWEZ54Wa3JJp",
+          "direction": "long",
+          "entry": "",
+          "horizon": "long term",
+          "last_seen": "2026-12-07T04:27:34.000Z",
+          "market": "crypto",
+          "open_price": 0.3179,
+          "post_id": "2129794925474803879",
+          "reason": "Calls creator coins his 'biggest non-consensus bet rn' and names $ANSEM as the one he wants to prove it, which implies he holds it. ANSEM is not among his open trades on record.",
+          "since": "2026-12-07T04:27:34.000Z",
+          "structure": "spot",
+          "url": "https://x.com/blknoiz06/status/2129794925474803879"
+        },
         "BONDS": {
           "asset": "bonds",
           "chain": "",
@@ -2355,14 +2381,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-05T21:28:00.000Z",
-          "id": "2129326948631323051",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2129294966904254464/img/SPAD5J7QYgcIDnn7.jpg"
-          ],
-          "text": "i don't think most people should trade full-time\n\nhaving a steady source of income is an underrated edge in trading, it gives you the flexibility to sit out unfavorable market conditions and take calculated risks without the pressure of having to make money every day https://t.co/nvI53DGTqy"
-        },
-        {
           "created_at": "2026-12-06T00:15:00.000Z",
           "id": "2129368975733625122",
           "images": [
@@ -2481,10 +2499,17 @@
           ],
           "reply_to_id": "2129725867559723027",
           "text": "@KntOnTrenches @AtlasTradez https://t.co/tnNpIcW9XK"
+        },
+        {
+          "created_at": "2026-12-07T04:27:34.000Z",
+          "id": "2129794925474803879",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2129794831077765121/img/x-B7IFxtb8Sd_bS5.jpg"
+          ],
+          "text": "creator coins are probably my biggest non-consensus bet rn\n\ni believe the convergence of social media, trading and the creator economy will eventually make tokenization of creators work\n\ni have the same conviction in this thesis as i did with Solana after FTX, and i want $ANSEM to be the first to prove it can work long term"
         }
       ],
       "reads": {
-        "2129326948631323051": "No call",
         "2129368975733625122": "No call",
         "2129376558544744729": "No call",
         "2129379880626491789": "No call: bullish on STRK (55%, too unsure)",
@@ -2501,7 +2526,8 @@
         "2129694207141204297": "No call: bullish on HYPE (60%, too unsure)",
         "2129698619204792412": "No call",
         "2129700289804685540": "No call",
-        "2129714411199705461": "No call"
+        "2129714411199705461": "No call",
+        "2129794925474803879": "TRADE LONG ANSEM \u00b7 VIEW bullish on creator coins"
       },
       "replies": [
         {
@@ -2606,10 +2632,6 @@
         }
       ],
       "threads": {
-        "2124495693930721430": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124497063773872582": {
           "alerted": [
             "bias:crypto market:bullish"
@@ -3021,10 +3043,16 @@
         "2129714411199705461": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129794925474803879": {
+          "alerted": [
+            "trade:ANSEM:long",
+            "bias:creator coins:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129326948631323051": true,
         "2129368975733625122": true,
         "2129376558544744729": true,
         "2129379880626491789": true,
@@ -3058,7 +3086,8 @@
         "2129725957829239088": false,
         "2129727577086640377": true,
         "2129737084638277713": false,
-        "2129775986518442192": false
+        "2129775986518442192": false,
+        "2129794925474803879": true
       },
       "user_id": "973261472"
     },
@@ -3482,7 +3511,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2129794248325165232",
+      "last_id": "2129794806079525317",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3683,12 +3712,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-04T22:30:06.000Z",
-          "id": "2128980190256873750",
-          "reply_to_id": "2128980000284266782",
-          "text": "@stableshaman do they have McDonald's in the upside down part of the world or where do you go to work to put the fries in the bag"
-        },
-        {
           "created_at": "2026-12-04T23:00:13.000Z",
           "id": "2128987771163341196",
           "reply_to_id": "2128986061812695270",
@@ -3771,6 +3794,12 @@
           "id": "2129794248325165232",
           "reply_to_id": "2129793421778817099",
           "text": "@Kairoscene @BumrahBachi experiments"
+        },
+        {
+          "created_at": "2026-12-07T04:27:06.000Z",
+          "id": "2129794806079525317",
+          "reply_to_id": "2129793361553056145",
+          "text": "@rhcm123 send the flood tbh"
         }
       ],
       "threads": {
@@ -4184,7 +4213,6 @@
       "trading": {
         "2128977011615977756": true,
         "2128978615408972264": false,
-        "2128980190256873750": false,
         "2128984917954445488": true,
         "2128987771163341196": false,
         "2128988057668088133": false,
@@ -4216,7 +4244,8 @@
         "2129648411829739641": false,
         "2129648814583923008": false,
         "2129744869606244453": false,
-        "2129794248325165232": false
+        "2129794248325165232": false,
+        "2129794806079525317": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8554,5 +8583,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-06",
-  "updated_at": "2026-12-07T04:26:22+00:00"
+  "updated_at": "2026-12-07T04:28:29+00:00"
 }
