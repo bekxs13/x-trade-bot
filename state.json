@@ -1006,12 +1006,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2129294749802840557",
-          "reason": "Disagrees that BTC bottoms before stocks: expects a second equity selloff, gold lows not in, and 'wave 2' after chop, so BTC has not bottomed. He stays long-term bullish ('very bullish Bitcoin future').",
+          "post_id": "2130032936804380765",
+          "reason": "Says BTC is elevating 'before the final sell' and will chop, matching the recorded bearish BTC view; SPX under 7250 'not lookin good' also restates the bearish SPX view.",
           "scope": "btc",
           "since": "2026-12-03",
           "stance": "bearish",
-          "updated_at": "2026-12-05T19:20:03.000Z"
+          "updated_at": "2026-12-07T20:13:20.000Z"
         },
         "btc forks": {
           "market": "crypto",
@@ -1137,7 +1137,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130032373362569488",
+      "last_id": "2130032936804380765",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1175,12 +1175,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-05T02:41:39.000Z",
-          "id": "2129043495759581656",
-          "reply_to_id": "2129043493716992506",
-          "text": "Tether/Bitfinex (iFinex) will step in &amp; save the market, as per usual. \n\nI will run it back for 1 last cycle (8-10 years.) You are all gonna make a lot of money next cycle, I am positive. \n\nPost FOMC&gt; let's get our final flush across the SPX/BTC.\n\nWe are ALL BigTrout."
-        },
         {
           "created_at": "2026-12-05T03:02:06.000Z",
           "id": "2129048639628874152",
@@ -1296,10 +1290,14 @@
           "created_at": "2026-12-07T10:38:27.000Z",
           "id": "2129888261233688592",
           "text": "With great power, comes great responsibility. \n\n300"
+        },
+        {
+          "created_at": "2026-12-07T20:13:20.000Z",
+          "id": "2130032936804380765",
+          "text": "Hey Trouts\n\nGotta be honest,  mechanically if the SPX keeps accepting lower here under 7250 it\u2019s not lookin good\n\nBTC is doing what it always does where it elevates a bit before the final sell, that is normal. \n\nAs a Wyckoff asset, it will consolidate / chop. \n\n(As stated before they must keep it higher for a bit in a smaller liquidity market to prevent too much selling from taking it out too fast. Market Coordination plays very tactical when real liquidity is leaving / entering (study ETFs, hedge funds etc)  )"
         }
       ],
       "reads": {
-        "2129043495759581656": "Read together with the post it replies to",
         "2129048639628874152": "No call",
         "2129050151083986946": "No call",
         "2129248531202666828": "No call",
@@ -1316,7 +1314,8 @@
         "2129745806878187984": "No call",
         "2129747396682973364": "No call",
         "2129829920226562106": "No call: bearish on btc (60%, too unsure)",
-        "2129888261233688592": "No call"
+        "2129888261233688592": "No call",
+        "2130032936804380765": "No call: bearish on btc (same view as before)"
       },
       "replies": [
         {
@@ -1416,10 +1415,6 @@
         }
       ],
       "threads": {
-        "2127236457589023167": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2127254094729585090": {
           "alerted": [],
           "self_replies": 0
@@ -1829,10 +1824,13 @@
         "2129888261233688592": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130032936804380765": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129043495759581656": true,
         "2129048639628874152": false,
         "2129050151083986946": false,
         "2129103243255173564": true,
@@ -1866,7 +1864,8 @@
         "2130032077362065520": false,
         "2130032108198662628": false,
         "2130032264482635907": false,
-        "2130032373362569488": false
+        "2130032373362569488": false,
+        "2130032936804380765": true
       },
       "user_id": "1841011241877168128"
     },
@@ -2162,7 +2161,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130030265770602685",
+      "last_id": "2130032744470044953",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2526,12 +2525,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-07T15:51:48.000Z",
-          "id": "2129967118791909822",
-          "reply_to_id": "2129964872083624411",
-          "text": "@Whiz_puter @Had_daddy it is! some of these are low probability, but directionally if we get ai trade slowdown into btc quantum security upgrades + fed pivot at multi year lows while gold is breaking aths that is enough to make the bitcoin trade interesting again, the other stuff is \"goldilocks\""
-        },
-        {
           "created_at": "2026-12-07T15:52:11.000Z",
           "id": "2129967214417543547",
           "reply_to_id": "2129965179802878052",
@@ -2614,6 +2607,12 @@
           "id": "2130030265770602685",
           "reply_to_id": "2129996776287699426",
           "text": "@ShaneStoffer hedge with anthropic puts"
+        },
+        {
+          "created_at": "2026-12-07T20:12:35.000Z",
+          "id": "2130032744470044953",
+          "reply_to_id": "2130030578024267869",
+          "text": "@tkickon zero upside for me to do so, ppl are either mad im not mentioning their coins or mad when the ones i do mention go down, waste of time and energy"
         }
       ],
       "threads": {
@@ -3052,7 +3051,6 @@
         "2129807961631695056": true,
         "2129809061650522432": true,
         "2129820164371968484": true,
-        "2129967118791909822": true,
         "2129967214417543547": false,
         "2129969116387918174": false,
         "2129971236193407155": true,
@@ -3070,7 +3068,8 @@
         "2130025315242320261": false,
         "2130026738679730341": true,
         "2130027327232827400": false,
-        "2130030265770602685": true
+        "2130030265770602685": true,
+        "2130032744470044953": false
       },
       "user_id": "973261472"
     },
@@ -8600,5 +8599,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-07T20:12:25+00:00"
+  "updated_at": "2026-12-07T20:14:28+00:00"
 }
