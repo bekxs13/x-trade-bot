@@ -7839,7 +7839,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2129958337454412176",
+      "last_id": "2130012843697418618",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7909,11 +7909,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-04T23:35:51.000Z",
-          "id": "2128996735674376203",
-          "text": "Order filled... Order partially filled... Order filled..."
-        },
         {
           "created_at": "2026-12-05T01:31:22.000Z",
           "id": "2129025807934951933",
@@ -8014,10 +8009,14 @@
           "id": "2129958337454412176",
           "reply_to_id": "2128501087078367562",
           "text": "SODL these small win +5%"
+        },
+        {
+          "created_at": "2026-12-07T18:53:30.000Z",
+          "id": "2130012843697418618",
+          "text": "I index my networth in units of BTC.  \n\nIf I take a trade and make $ but less BTC, mentally it's a loss.\n\nWHEN I see my BTC notional wealth peaking I accumulate BTC by selling assets and buying BTC. It's a bit unusual, but it's been a large part of my significant compounding vs. the field."
         }
       ],
       "reads": {
-        "2128996735674376203": "No call: maybe long BTC (60%, too unsure)",
         "2129025807934951933": "No call",
         "2129041601855115576": "No call",
         "2129093200220704910": "No call",
@@ -8036,7 +8035,8 @@
         "2129809036384391454": "No call",
         "2129809295072285109": "No call",
         "2129956095229571259": "No call",
-        "2129958337454412176": "TRADE EXIT NET, PANW"
+        "2129958337454412176": "TRADE EXIT NET, PANW",
+        "2130012843697418618": "No call"
       },
       "replies": [
         {
@@ -8134,10 +8134,6 @@
         }
       ],
       "threads": {
-        "2122927271837053066": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2122930064639889851": {
           "alerted": [],
           "self_replies": 0
@@ -8547,6 +8543,10 @@
         "2129956095229571259": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130012843697418618": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8562,7 +8562,6 @@
         "2128602272712057208": false,
         "2128865686055465067": true,
         "2128870364570685889": false,
-        "2128996735674376203": true,
         "2129025807934951933": false,
         "2129041601855115576": false,
         "2129093200220704910": true,
@@ -8584,7 +8583,8 @@
         "2129809036384391454": true,
         "2129809295072285109": true,
         "2129956095229571259": true,
-        "2129958337454412176": true
+        "2129958337454412176": true,
+        "2130012843697418618": true
       },
       "user_id": "809191427645181952"
     }
@@ -8607,5 +8607,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-07T18:50:22+00:00"
+  "updated_at": "2026-12-07T18:54:25+00:00"
 }
