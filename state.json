@@ -3508,7 +3508,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2129952597864009950",
+      "last_id": "2129987982656495873",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3710,18 +3710,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-04T23:34:43.000Z",
-          "id": "2128996450465874093",
-          "reply_to_id": "2128980401356210639",
-          "text": "@JohnnyPuts happy hannukah johnny puts"
-        },
-        {
-          "created_at": "2026-12-05T02:54:21.000Z",
-          "id": "2129046689012994150",
-          "reply_to_id": "2129032509979799598",
-          "text": "@punished_daniel not only is this slop this is like... 3-5 years late"
-        },
-        {
           "created_at": "2026-12-05T19:37:52.000Z",
           "id": "2129299235308741091",
           "reply_to_id": "2129299085429739538",
@@ -3801,6 +3789,18 @@
           "id": "2129952597864009950",
           "reply_to_id": "2129951484423086463",
           "text": "@travelinverted no"
+        },
+        {
+          "created_at": "2026-12-07T17:14:18.000Z",
+          "id": "2129987880567124204",
+          "reply_to_id": "2129979189323575593",
+          "text": "@kgreifeld wow"
+        },
+        {
+          "created_at": "2026-12-07T17:14:42.000Z",
+          "id": "2129987982656495873",
+          "reply_to_id": "2129732824609800541",
+          "text": "@TW_trades_ lol"
         }
       ],
       "threads": {
@@ -4216,10 +4216,8 @@
         "2128988057668088133": false,
         "2128991706137935961": false,
         "2128994467692556787": false,
-        "2128996450465874093": false,
         "2129012206650220697": false,
         "2129045409439854866": false,
-        "2129046689012994150": false,
         "2129075262008803822": false,
         "2129238236065329165": false,
         "2129298654267908287": true,
@@ -4246,7 +4244,9 @@
         "2129942163819823250": false,
         "2129946089973494193": false,
         "2129948984487645590": true,
-        "2129952597864009950": false
+        "2129952597864009950": false,
+        "2129987880567124204": false,
+        "2129987982656495873": false
       },
       "user_id": "1598545553327067137"
     },
@@ -5924,7 +5924,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2129971205671432410",
+      "last_id": "2129988091456966679",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5960,11 +5960,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-04T23:09:25.000Z",
-          "id": "2128990083038462386",
-          "text": "does that say 42k"
-        },
         {
           "created_at": "2026-12-04T23:16:15.000Z",
           "id": "2128991806100480450",
@@ -6075,10 +6070,14 @@
           "id": "2129971205671432410",
           "quoted_text": "Bitcoin is COOL AGAIN, Tesla-SpaceX Merger OFF?!, NSA Backdoor, MSTR &amp; OpenAI Revenue DRAMA https://t.co/tH1SThUDxS",
           "text": "LIVE WITH @nic_carter https://t.co/czTdy3xUEg"
+        },
+        {
+          "created_at": "2026-12-07T17:15:08.000Z",
+          "id": "2129988091456966679",
+          "text": "everyone has a stance on the satoshi coins until there's 2m bitcoin sell wall looking down your face"
         }
       ],
       "reads": {
-        "2128990083038462386": "No call",
         "2128991806100480450": "No call",
         "2128994807028568394": "No call",
         "2128996176242384967": "No call",
@@ -6096,7 +6095,8 @@
         "2129920552487764316": "No call: bullish on btc (60%, too unsure)",
         "2129920973981839442": "No call",
         "2129934835745444199": "No call",
-        "2129971205671432410": "No call"
+        "2129971205671432410": "No call",
+        "2129988091456966679": "No call"
       },
       "replies": [
         {
@@ -6194,10 +6194,6 @@
         }
       ],
       "threads": {
-        "2122732665547956693": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2122735530165076157": {
           "alerted": [],
           "self_replies": 0
@@ -6595,10 +6591,13 @@
         "2129971205671432410": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129988091456966679": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2128990083038462386": true,
         "2128991806100480450": false,
         "2128994807028568394": false,
         "2128996176242384967": true,
@@ -6632,7 +6631,8 @@
         "2129931889297306068": false,
         "2129934835745444199": true,
         "2129967620229366269": false,
-        "2129971205671432410": true
+        "2129971205671432410": true,
+        "2129988091456966679": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8616,5 +8616,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-07T16:18:31+00:00"
+  "updated_at": "2026-12-07T17:16:30+00:00"
 }
