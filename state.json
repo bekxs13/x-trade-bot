@@ -1907,12 +1907,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2129282485469012009",
-          "reason": "Monthly BTC chart showing past bottoms took 5-9 months, plus 'no need to rush into attempting to buy the bottom, you very likely have some time' means more downside or chop ahead, matching his earlier bearish BTC flows post.",
+          "post_id": "2129809061650522432",
+          "reason": "Says 2027 lows will be the cheapest BTC for a very long time, a long-term bullish view, though it implies lower prices into 2027 first. Recorded view was bearish.",
           "scope": "btc",
-          "since": "2026-11-22",
-          "stance": "bearish",
-          "updated_at": "2026-12-05T18:31:19.000Z"
+          "since": "2026-12-07",
+          "stance": "bullish",
+          "updated_at": "2026-12-07T05:23:44.000Z"
         },
         "creator coins": {
           "market": "crypto",
@@ -2167,7 +2167,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2129807961631695056",
+      "last_id": "2129809061650522432",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2381,12 +2381,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-06T00:45:08.000Z",
-          "id": "2129376558544744729",
-          "quoted_text": "I'm somewhat optimistic. Crypto was dying and moping. 0 clarity. agent payments not a thing. privacy = coward narrative. Store of value an idiotic story for something that moves 15% daily. And this is like a shot of adrenaline\n\n\"if you do not make futuristic money, you will die\"",
-          "text": "lmao https://t.co/xVPKGOfAJE"
-        },
-        {
           "created_at": "2026-12-06T00:58:20.000Z",
           "id": "2129379880626491789",
           "text": "they are bidding the fuck out of starknet man"
@@ -2504,10 +2498,15 @@
           "created_at": "2026-12-07T05:19:22.000Z",
           "id": "2129807961631695056",
           "text": "fastest horse in 2027"
+        },
+        {
+          "created_at": "2026-12-07T05:23:44.000Z",
+          "id": "2129809061650522432",
+          "quoted_text": "Elon Musk says $BTC will be fine despite the encryption panic: \u201cI'm not trying to be a Bitcoin advocate, but I'm just saying you don't need to worry about Bitcoin.\u201d\n\nTim Pool: \"Bitcoin is crashing, people are like, they found vulnerabilities in the encryption?\"\n\nElon Musk: \"That's not actually accurate. I think we've got plenty of time for Bitcoin. But generally things that rely on factoring prime numbers or elliptic curves are more vulnerable than they were in the past.\"\n\n\"So you can always sol",
+          "text": "think whatever the lows are in 2027 is the cheapest you'll get bitcoin for a very long time tbh https://t.co/4xJJZdJwpQ"
         }
       ],
       "reads": {
-        "2129376558544744729": "No call",
         "2129379880626491789": "No call: bullish on STRK (55%, too unsure)",
         "2129440053294162108": "No call",
         "2129502822412726519": "No call",
@@ -2524,7 +2523,8 @@
         "2129700289804685540": "No call",
         "2129714411199705461": "No call",
         "2129794925474803879": "TRADE LONG ANSEM \u00b7 VIEW bullish on creator coins",
-        "2129807961631695056": "No call"
+        "2129807961631695056": "No call",
+        "2129809061650522432": "VIEW bullish on btc"
       },
       "replies": [
         {
@@ -2629,10 +2629,6 @@
         }
       ],
       "threads": {
-        "2124498504143823025": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124498709144797661": {
           "alerted": [],
           "self_replies": 0
@@ -3045,10 +3041,15 @@
         "2129807961631695056": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2129809061650522432": {
+          "alerted": [
+            "bias:btc:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129376558544744729": true,
         "2129379880626491789": true,
         "2129440053294162108": true,
         "2129502822412726519": true,
@@ -3082,7 +3083,8 @@
         "2129737084638277713": false,
         "2129775986518442192": false,
         "2129794925474803879": true,
-        "2129807961631695056": true
+        "2129807961631695056": true,
+        "2129809061650522432": true
       },
       "user_id": "973261472"
     },
@@ -7814,7 +7816,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2129752712787149083",
+      "last_id": "2129809036384391454",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7884,11 +7886,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-04T19:09:34.000Z",
-          "id": "2128929723317121530",
-          "text": "Making moves:\n\nBOT IBIT 70c Jan21'28 \nSLD IBIT 28P Jan15'27\nBOT IBIT Spot"
-        },
         {
           "created_at": "2026-12-04T22:47:52.000Z",
           "id": "2128984663041679627",
@@ -7987,10 +7984,14 @@
           "id": "2129752712787149083",
           "reply_to_id": "2129729112302334383",
           "text": "MASSIVE fumble for no recording the space. I am really sorry. We will be releasing this one with an upped production quality for our year end review and 2027 outlooks!"
+        },
+        {
+          "created_at": "2026-12-07T05:23:38.000Z",
+          "id": "2129809036384391454",
+          "text": "I don\u2019t think OpenAI not making it through 2027 is a hot take anymore."
         }
       ],
       "reads": {
-        "2128929723317121530": "TRADE LONG IBIT",
         "2128984663041679627": "No call",
         "2128987178499740022": "No call",
         "2128995906204610602": "No call",
@@ -8009,7 +8010,8 @@
         "2129669187412885879": "No call",
         "2129728224854958371": "No call",
         "2129729112302334383": "No call",
-        "2129752712787149083": "No call"
+        "2129752712787149083": "No call",
+        "2129809036384391454": "No call"
       },
       "replies": [
         {
@@ -8107,10 +8109,6 @@
         }
       ],
       "threads": {
-        "2122842377631260804": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2122861413576106408": {
           "alerted": [],
           "self_replies": 0
@@ -8518,6 +8516,10 @@
         "2129729112302334383": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2129809036384391454": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8533,7 +8535,6 @@
         "2128602272712057208": false,
         "2128865686055465067": true,
         "2128870364570685889": false,
-        "2128929723317121530": true,
         "2128984663041679627": false,
         "2128987178499740022": true,
         "2128995906204610602": false,
@@ -8555,7 +8556,8 @@
         "2129669187412885879": true,
         "2129728224854958371": true,
         "2129729112302334383": false,
-        "2129752712787149083": false
+        "2129752712787149083": false,
+        "2129809036384391454": true
       },
       "user_id": "809191427645181952"
     }
@@ -8578,5 +8580,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-06",
-  "updated_at": "2026-12-07T05:20:29+00:00"
+  "updated_at": "2026-12-07T05:24:29+00:00"
 }
