@@ -1895,6 +1895,15 @@
           "stance": "bullish",
           "updated_at": "2026-12-04T10:09:22.000Z"
         },
+        "ant": {
+          "market": "stocks",
+          "post_id": "2130047515605295315",
+          "reason": "\"$ANT might trade sub $75 again by EOY\" with price at $114.52, framed by the critique of Anthropic's politics, slowing revenue growth and insiders dumping shares on IPO day.",
+          "scope": "ANT",
+          "since": "2026-12-07",
+          "stance": "bearish",
+          "updated_at": "2026-12-07T21:11:16.000Z"
+        },
         "btc": {
           "market": "crypto",
           "post_id": "2129971236193407155",
@@ -2157,7 +2166,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130036900774006992",
+      "last_id": "2130047515605295315",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2371,11 +2380,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-06T18:21:55.000Z",
-          "id": "2129642509215412718",
-          "text": "believe market squeezes late shorts early this week, but trend remains down\n\n$BTC breaking 56k & $ETH breaking 1500 convincingly are major bearish inflection points, unlikely V-bottom happens with current macro backdrop + already existing underperformance of crypto\n\nam wrong on weekly closes > 62k & > 1700, would consider that the \"V-bottom\" \n\nthink high hit rate trade will be waiting for Monday's price action & looking for shorts on eth ahead of fomc on wednesday, btc outperformed to the downside past few days, think eth & sol catch down this week, inval somewhere around 1666, swing downside targets 1250, 1150, 888, 714\n\nremaining patient over next few months & making list of things to buy if equities downtrend also continues"
-        },
-        {
           "created_at": "2026-12-06T18:28:00.000Z",
           "id": "2129644038261494155",
           "images": [
@@ -2499,10 +2503,15 @@
             "https://pbs.twimg.com/amplify_video_thumb/2130036412598951936/img/OpYtOeJz5TR0GVb-.jpg"
           ],
           "text": "last week, i talked about how i approach technical and fundamental analysis\n\n\"Technical Analysis of the Financial Markets\" by John J. Murphy is the book that laid the foundation for how i trade and identify entries and exits\n\non the fundamental side, tools like Claude and ChatGPT have made it significantly easier to research industries, understand companies and develop investment theses"
+        },
+        {
+          "created_at": "2026-12-07T21:11:16.000Z",
+          "id": "2130047515605295315",
+          "quoted_text": "Holy moly\n\nOf the 23 US Senators who GRILLED Nvidia CEO Jensen Huang at the Senate Banking Committee hearing, 19 took over $1.2 MILLION in political donations tied to rival Anthropic\n\n17 of the 23 senators received $1,100,940 directly from Anthropic employees, $30,000 from Anthropic\u2019s PAC and $74,800 from Anthropic\u2019s registered lobbyists, almost all in the last year\n\nThe senator who told Huang he didn\u2019t believe a word he said, Pete Ricketts, received $234,500\n\nOnly 4 of the 23 senators had no An",
+          "text": "so they ousted jensen for being publicly supportive of open source models while fearmongering the death of every cybersecurity system on the internet during a rev growth slowdown into an oversubbed multi-trillion IPO & dumped their shares first day?\n\n$ANT might trade sub $75 again by EOY"
         }
       ],
       "reads": {
-        "2129642509215412718": "VIEW bearish on crypto market",
         "2129644038261494155": "No call",
         "2129656132268642547": "No call: bearish on stocks/macro (same view as before)",
         "2129681283727180016": "No call",
@@ -2519,7 +2528,8 @@
         "2129973425649172618": "No call: bearish on stocks/macro (same view as before)",
         "2130004527990329837": "No call",
         "2130004942412734602": "No call",
-        "2130036660780105873": "No call"
+        "2130036660780105873": "No call",
+        "2130047515605295315": "VIEW bearish on ANT"
       },
       "replies": [
         {
@@ -2614,10 +2624,6 @@
         }
       ],
       "threads": {
-        "2124522587875066344": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124523290228064457": {
           "alerted": [],
           "self_replies": 0
@@ -3030,10 +3036,15 @@
         "2130036660780105873": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130047515605295315": {
+          "alerted": [
+            "bias:ant:bearish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129642509215412718": true,
         "2129644038261494155": true,
         "2129656132268642547": true,
         "2129681283727180016": true,
@@ -3067,7 +3078,8 @@
         "2130030265770602685": true,
         "2130032744470044953": false,
         "2130036660780105873": true,
-        "2130036900774006992": false
+        "2130036900774006992": false,
+        "2130047515605295315": true
       },
       "user_id": "973261472"
     },
@@ -8600,5 +8612,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-07T21:10:32+00:00"
+  "updated_at": "2026-12-07T21:12:22+00:00"
 }
