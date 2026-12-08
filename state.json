@@ -2212,7 +2212,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130359167668121655",
+      "last_id": "2130361862256746745",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2443,14 +2443,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-07T16:08:10.000Z",
-          "id": "2129971236193407155",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2129970444048728064/img/MOpVaq09RNg6gorf.jpg"
-          ],
-          "text": "Market Bubble ep.26: my full conversation\n\non the Bullpen hack, lessons learned, my bearish Bitcoin outlook, key levels for Zcash, HYPE and PUMP, and what's next for $ANSEM\n\n0:00 - Bullpen hack and lessons learned\n7:12 - CT, trading education and creator coins\n24:32 - Cash positioning and BTC to the low $40Ks\n28:44 - Zcash, HYPE and PUMP key levels\n36:00 - Price targets and the future of $ANSEM"
-        },
-        {
           "created_at": "2026-12-07T16:16:52.000Z",
           "id": "2129973425649172618",
           "images": [
@@ -2566,10 +2558,15 @@
           "id": "2130358045968335117",
           "quoted_text": "machine god flow https://t.co/gw3m5ZBmnQ",
           "text": "think too early on this, gonna wait https://t.co/gCh3rooLS7"
+        },
+        {
+          "created_at": "2026-12-08T18:00:22.000Z",
+          "id": "2130361862256746745",
+          "quoted_text": "Long story short: perps are here.\n\nTrade crypto perpetual futures on Robinhood. 24/7. No expiration. Buy or sell across supported crypto assets. https://t.co/LriLHgVGXt",
+          "text": "robinhood is kinda like the pump app now except they dont give their users 1M/day in incentives https://t.co/W2WgJfLcTk"
         }
       ],
       "reads": {
-        "2129971236193407155": "VIEW bearish on btc",
         "2129973425649172618": "No call: bearish on stocks/macro (same view as before)",
         "2130004527990329837": "No call",
         "2130004942412734602": "No call",
@@ -2586,15 +2583,10 @@
         "2130136226657136914": "No call",
         "2130156641987567815": "No call",
         "2130169059258028484": "TRADE EXIT crypto shorts",
-        "2130358045968335117": "No call"
+        "2130358045968335117": "No call",
+        "2130361862256746745": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-08T03:35:02.000Z",
-          "id": "2130144091505651886",
-          "reply_to_id": "2129976353055531519",
-          "text": "@mhdempsey wym"
-        },
         {
           "created_at": "2026-12-08T04:01:54.000Z",
           "id": "2130150855261233274",
@@ -2678,13 +2670,15 @@
           "id": "2130359167668121655",
           "reply_to_id": "2130196926847144014",
           "text": "@Gemini we buy the bottom soon"
+        },
+        {
+          "created_at": "2026-12-08T17:58:59.000Z",
+          "id": "2130361511650668769",
+          "reply_to_id": "2130354322508496957",
+          "text": "@RobinhoodApp welcome to the arena"
         }
       ],
       "threads": {
-        "2124930802056335438": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124932996654629321": {
           "alerted": [],
           "self_replies": 0
@@ -3103,10 +3097,13 @@
         "2130358045968335117": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130361862256746745": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129971236193407155": true,
         "2129973425649172618": true,
         "2130004527990329837": true,
         "2130004942412734602": true,
@@ -3121,7 +3118,6 @@
         "2130131039615873403": false,
         "2130135588280193043": true,
         "2130136226657136914": false,
-        "2130144091505651886": false,
         "2130150855261233274": true,
         "2130152109790146772": false,
         "2130154459565060175": false,
@@ -3140,7 +3136,9 @@
         "2130356232737157242": true,
         "2130358045968335117": true,
         "2130358896556736768": false,
-        "2130359167668121655": true
+        "2130359167668121655": true,
+        "2130361511650668769": false,
+        "2130361862256746745": true
       },
       "user_id": "973261472"
     },
@@ -8665,5 +8663,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-08T17:50:21+00:00"
+  "updated_at": "2026-12-08T18:00:44+00:00"
 }
