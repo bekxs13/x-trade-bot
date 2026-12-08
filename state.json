@@ -3561,7 +3561,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2130314337969656291",
+      "last_id": "2130314769089675669",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3597,15 +3597,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-05T02:49:16.000Z",
-          "id": "2129045409439854866",
-          "images": [
-            "https://pbs.twimg.com/media/HYvjgxwXAAAQlzP.jpg"
-          ],
-          "quoted_text": "like this post if you agree \u270a\n\nI should make homemade rice pudding",
-          "text": "https://t.co/aNuBjniYuu https://t.co/UM1Bbb8gyx"
-        },
         {
           "created_at": "2026-12-05T04:47:53.000Z",
           "id": "2129075262008803822",
@@ -3740,10 +3731,14 @@
           "id": "2130103187373724055",
           "quoted_text": "dawg you have like 2 years to accumulate capital before the music stops https://t.co/1mR6jKw2DU",
           "text": "self grade: b+, directionally correct https://t.co/j2IMyU2XGI"
+        },
+        {
+          "created_at": "2026-12-08T14:53:14.000Z",
+          "id": "2130314769089675669",
+          "text": "is it me or does ANT have negative SPX beta"
         }
       ],
       "reads": {
-        "2129045409439854866": "No call",
         "2129075262008803822": "No call",
         "2129238236065329165": "No call",
         "2129298654267908287": "No call: bearish on crypto market (60%, too unsure)",
@@ -3761,7 +3756,8 @@
         "2130077850577625514": "No call",
         "2130092266761142675": "No call",
         "2130093017860133094": "No call",
-        "2130103187373724055": "No call"
+        "2130103187373724055": "No call",
+        "2130314769089675669": "No call"
       },
       "replies": [
         {
@@ -3859,10 +3855,6 @@
         }
       ],
       "threads": {
-        "2123905990836044093": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123910200952234237": {
           "alerted": [
             "trade:FTEC:long"
@@ -4264,10 +4256,13 @@
         "2130103187373724055": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130314769089675669": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129045409439854866": false,
         "2129075262008803822": false,
         "2129238236065329165": false,
         "2129298654267908287": true,
@@ -4301,7 +4296,8 @@
         "2130135188953079828": false,
         "2130146286628483178": false,
         "2130155385554100681": false,
-        "2130314337969656291": false
+        "2130314337969656291": false,
+        "2130314769089675669": true
       },
       "user_id": "1598545553327067137"
     },
@@ -8675,5 +8671,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-08T14:52:22+00:00"
+  "updated_at": "2026-12-08T14:54:22+00:00"
 }
