@@ -7842,7 +7842,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2130076626881073608",
+      "last_id": "2130095058674147554",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7912,11 +7912,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-05T02:34:08.000Z",
-          "id": "2129041601855115576",
-          "text": "ENDURE EVERYTHING"
-        },
         {
           "created_at": "2026-12-05T05:59:10.000Z",
           "id": "2129093200220704910",
@@ -8017,10 +8012,14 @@
           "created_at": "2026-12-07T23:06:57.000Z",
           "id": "2130076626881073608",
           "text": "With the advent of 23/5 trading while the options market remains closed until normal trading hours, the shift from options to 24/7 perpetual swaps will rapidly accelerate."
+        },
+        {
+          "created_at": "2026-12-08T00:20:11.000Z",
+          "id": "2130095058674147554",
+          "text": "You can see someone\u2019s soul through their posts"
         }
       ],
       "reads": {
-        "2129041601855115576": "No call",
         "2129093200220704910": "No call",
         "2129095348169687282": "No call",
         "2129098620511109148": "No call: bullish on btc (same view as before)",
@@ -8039,7 +8038,8 @@
         "2129956095229571259": "No call",
         "2129958337454412176": "TRADE EXIT NET, PANW",
         "2130012843697418618": "No call",
-        "2130076626881073608": "No call"
+        "2130076626881073608": "No call",
+        "2130095058674147554": "No call"
       },
       "replies": [
         {
@@ -8137,10 +8137,6 @@
         }
       ],
       "threads": {
-        "2122934965654442133": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123075527531487363": {
           "alerted": [],
           "self_replies": 0
@@ -8550,6 +8546,10 @@
         "2130076626881073608": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130095058674147554": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8565,7 +8565,6 @@
         "2128602272712057208": false,
         "2128865686055465067": true,
         "2128870364570685889": false,
-        "2129041601855115576": false,
         "2129093200220704910": true,
         "2129095348169687282": true,
         "2129098620511109148": true,
@@ -8587,7 +8586,8 @@
         "2129956095229571259": true,
         "2129958337454412176": true,
         "2130012843697418618": true,
-        "2130076626881073608": true
+        "2130076626881073608": true,
+        "2130095058674147554": false
       },
       "user_id": "809191427645181952"
     }
@@ -8610,5 +8610,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-08T00:14:20+00:00"
+  "updated_at": "2026-12-08T00:20:33+00:00"
 }
