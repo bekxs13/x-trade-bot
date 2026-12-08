@@ -172,7 +172,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2130112539291983889",
+      "last_id": "2130116197995753885",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -309,12 +309,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-05T00:03:45.000Z",
-          "id": "2129003758189466065",
-          "reply_to_id": "2129003422494105878",
-          "text": "Hard part for bulls here is treasury co unwind potential and just lack of good bull story + big issues around re org. Really no rush to do anything!"
-        },
-        {
           "created_at": "2026-12-05T00:13:30.000Z",
           "id": "2129006209437204635",
           "reply_to_id": "2129003758189466065",
@@ -424,10 +418,18 @@
           "created_at": "2026-12-08T01:29:39.000Z",
           "id": "2130112539291983889",
           "text": "HoweverIfeelaboutitisjusthowIfeelaboutit"
+        },
+        {
+          "created_at": "2026-12-08T01:44:11.000Z",
+          "id": "2130116197995753885",
+          "images": [
+            "https://pbs.twimg.com/media/HY-xZKOXUAAbxXb.jpg"
+          ],
+          "quoted_text": "a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude.\n1. abc (over number fields, uniform, optimal to first order, Szpiro, \u2026)\n2. effective Roth (subspace, \u2026)\n3. effective Mordell (Shafarevich, \u2026)\n4. Vojta (Bombieri-Lang, \u2026)\n5. effective Zilber-Pink for all mixed Shimura varieties\n6. a plausible candidate notion of absolute shtuki\n7. a new proof of erh, artin, dedekind (i\u2019ve a line towards rh for motives which i believe has worked for E/",
+          "text": "https://t.co/aJWfor0EpO https://t.co/SAOc4OeYDG"
         }
       ],
       "reads": {
-        "2129003758189466065": "Read together with the post it replies to",
         "2129013412562935947": "No call",
         "2129039832017965223": "No call",
         "2129047592256569844": "No call",
@@ -444,7 +446,8 @@
         "2129482061790712184": "No call",
         "2129532203252023632": "No call",
         "2129742353921659054": "No call",
-        "2130112539291983889": "No call"
+        "2130112539291983889": "No call",
+        "2130116197995753885": "No call"
       },
       "replies": [
         {
@@ -539,10 +542,6 @@
         }
       ],
       "threads": {
-        "2125122791938929113": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125133230609453338": {
           "alerted": [],
           "self_replies": 1
@@ -951,10 +950,13 @@
         "2130112539291983889": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130116197995753885": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129003758189466065": true,
         "2129006209437204635": true,
         "2129009040185520207": true,
         "2129009255521083893": true,
@@ -988,7 +990,8 @@
         "2129532203252023632": false,
         "2129742353921659054": false,
         "2129803048415609271": false,
-        "2130112539291983889": false
+        "2130112539291983889": false,
+        "2130116197995753885": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8614,5 +8617,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-08T01:44:19+00:00"
+  "updated_at": "2026-12-08T01:46:25+00:00"
 }
