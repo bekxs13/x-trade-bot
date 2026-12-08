@@ -2169,7 +2169,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130131481838420133",
+      "last_id": "2130135588280193043",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2332,6 +2332,23 @@
           "structure": "spot",
           "url": "https://x.com/blknoiz06/status/2124201919153307945"
         },
+        "STRK": {
+          "asset": "STRK",
+          "chain": "eth",
+          "confidence": 0.88,
+          "contract_address": "0xb39C8A5Dd737D0985BFEBA879f3d3c506d60F08e",
+          "direction": "long",
+          "entry": "$0.0325",
+          "horizon": "",
+          "last_seen": "2026-12-08T03:01:14.000Z",
+          "market": "crypto",
+          "open_price": 0.03251,
+          "post_id": "2130135588280193043",
+          "reason": "\"i have acquired 1M $STRK tokens\" is a stated buy, following his earlier post that starknet should be up 30% on the elliptic curve news. STRK is not among his recorded open trades, so this is a new entry.",
+          "since": "2026-12-08T03:01:14.000Z",
+          "structure": "spot",
+          "url": "https://x.com/blknoiz06/status/2130135588280193043"
+        },
         "VVV": {
           "asset": "VVV",
           "chain": "",
@@ -2382,12 +2399,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-06T22:28:05.000Z",
-          "id": "2129704459131629930",
-          "reply_to_id": "2129704266621223396",
-          "text": "@nic_carter because they already made the necessary announcements of telling people to upgrade security"
-        },
         {
           "created_at": "2026-12-06T23:07:38.000Z",
           "id": "2129714411199705461",
@@ -2509,6 +2520,11 @@
           "created_at": "2026-12-08T02:43:10.000Z",
           "id": "2130131039615873403",
           "text": "so is anyone else concerned that the technology engineers are using to automate writing all of our software is the same technology that's self-iteratively improving itself and breaking all of our existing systems"
+        },
+        {
+          "created_at": "2026-12-08T03:01:14.000Z",
+          "id": "2130135588280193043",
+          "text": "i have acquired 1M $STRK tokens"
         }
       ],
       "reads": {
@@ -2529,7 +2545,8 @@
         "2130101432791527889": "No call",
         "2130126506697318670": "No call: bullish on STRK (60%, too unsure)",
         "2130126851829813339": "No call",
-        "2130131039615873403": "No call"
+        "2130131039615873403": "No call",
+        "2130135588280193043": "TRADE LONG STRK"
       },
       "replies": [
         {
@@ -2624,10 +2641,6 @@
         }
       ],
       "threads": {
-        "2124889222146375710": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124890680996585836": {
           "alerted": [],
           "self_replies": 0
@@ -3042,10 +3055,15 @@
         "2130131039615873403": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130135588280193043": {
+          "alerted": [
+            "trade:STRK:long"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129704459131629930": false,
         "2129714411199705461": false,
         "2129725957829239088": false,
         "2129794925474803879": true,
@@ -3079,7 +3097,8 @@
         "2130129202212901095": true,
         "2130130103648805188": false,
         "2130131039615873403": false,
-        "2130131481838420133": false
+        "2130131481838420133": false,
+        "2130135588280193043": true
       },
       "user_id": "973261472"
     },
@@ -8617,5 +8636,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-08T03:00:33+00:00"
+  "updated_at": "2026-12-08T03:02:23+00:00"
 }
