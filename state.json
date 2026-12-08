@@ -2166,7 +2166,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130100476372828440",
+      "last_id": "2130101432791527889",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2380,11 +2380,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-06T21:25:34.000Z",
-          "id": "2129688725537866040",
-          "text": "go birds"
-        },
-        {
           "created_at": "2026-12-06T21:47:21.000Z",
           "id": "2129694207141204297",
           "quoted_text": "The US equity market enters a new era of near-continuous trading tonight.\n\nAt 9pm ET, Nasdaq, NYSE Arca, Cboe EDGX, MEMX and 24X are scheduled to move to 23/5 trading, expanding global access to US equities.\n\nThe new structure:\n\n\u2022 Trading runs from Sunday at 9pm ET through Friday at 8pm ET.\n\u2022 A nightly maintenance window runs from 8pm to 9pm ET, Monday through Thursday.\n\u2022 The traditional 9:30am to 4pm ET session and official closing prices remain unchanged.\n\u2022 Markets will remain closed from Frid",
@@ -2506,10 +2501,14 @@
           "created_at": "2026-12-08T00:07:24.000Z",
           "id": "2130091840044958041",
           "text": "https://t.co/3nxIDIzaDr"
+        },
+        {
+          "created_at": "2026-12-08T00:45:31.000Z",
+          "id": "2130101432791527889",
+          "text": "just don't die"
         }
       ],
       "reads": {
-        "2129688725537866040": "No call",
         "2129694207141204297": "No call: bullish on HYPE (60%, too unsure)",
         "2129698619204792412": "No call",
         "2129700289804685540": "No call",
@@ -2526,7 +2525,8 @@
         "2130047515605295315": "VIEW bearish on ANT",
         "2130056994438721925": "No call: bearish on ANT (same view as before)",
         "2130057310718583154": "No call",
-        "2130091840044958041": "No call"
+        "2130091840044958041": "No call",
+        "2130101432791527889": "No call"
       },
       "replies": [
         {
@@ -2621,10 +2621,6 @@
         }
       ],
       "threads": {
-        "2124581113540526316": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124655915680895186": {
           "alerted": [],
           "self_replies": 0
@@ -3039,10 +3035,13 @@
         "2130091840044958041": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130101432791527889": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129688725537866040": false,
         "2129694207141204297": true,
         "2129698619204792412": false,
         "2129700289804685540": false,
@@ -3076,7 +3075,8 @@
         "2130085866613661903": true,
         "2130088050873323699": true,
         "2130091840044958041": false,
-        "2130100476372828440": false
+        "2130100476372828440": false,
+        "2130101432791527889": false
       },
       "user_id": "973261472"
     },
@@ -8610,5 +8610,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-08T00:42:17+00:00"
+  "updated_at": "2026-12-08T00:48:26+00:00"
 }
