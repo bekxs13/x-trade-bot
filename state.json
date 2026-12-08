@@ -2215,7 +2215,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130175063198716120",
+      "last_id": "2130176577937752570",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2446,12 +2446,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-07T05:23:44.000Z",
-          "id": "2129809061650522432",
-          "quoted_text": "Elon Musk says $BTC will be fine despite the encryption panic: \u201cI'm not trying to be a Bitcoin advocate, but I'm just saying you don't need to worry about Bitcoin.\u201d\n\nTim Pool: \"Bitcoin is crashing, people are like, they found vulnerabilities in the encryption?\"\n\nElon Musk: \"That's not actually accurate. I think we've got plenty of time for Bitcoin. But generally things that rely on factoring prime numbers or elliptic curves are more vulnerable than they were in the past.\"\n\n\"So you can always sol",
-          "text": "think whatever the lows are in 2027 is the cheapest you'll get bitcoin for a very long time tbh https://t.co/4xJJZdJwpQ"
-        },
-        {
           "created_at": "2026-12-07T06:07:51.000Z",
           "id": "2129820164371968484",
           "quoted_text": "This early miner has now moved 200 block rewards mined Dec. 2009-Jan. 2010 worth 10K BTC (~$440M).\n\nThis miner is NOT suspected of being Satoshi, but we have seen him before.\n\nIn 2020, this same miner signed a message stating \u201cCraig Steven Wright is a liar and a fraud. He doesn't have the keys used to sign this message.\u201d",
@@ -2569,10 +2563,15 @@
           "created_at": "2026-12-08T05:14:15.000Z",
           "id": "2130169059258028484",
           "text": "closed all crypto shorts"
+        },
+        {
+          "created_at": "2026-12-08T05:44:07.000Z",
+          "id": "2130176577937752570",
+          "reply_to_id": "2130175063198716120",
+          "text": "@ai_9684xtpa i think we are much closer to a bottom now than we were a month ago"
         }
       ],
       "reads": {
-        "2129809061650522432": "VIEW bullish on btc",
         "2129820164371968484": "No call",
         "2129971236193407155": "VIEW bearish on btc",
         "2129973425649172618": "No call: bearish on stocks/macro (same view as before)",
@@ -3110,7 +3109,6 @@
         }
       },
       "trading": {
-        "2129809061650522432": true,
         "2129820164371968484": true,
         "2129971236193407155": true,
         "2129973425649172618": true,
@@ -3144,7 +3142,8 @@
         "2130167420006388019": true,
         "2130168871885889887": true,
         "2130169059258028484": true,
-        "2130175063198716120": true
+        "2130175063198716120": true,
+        "2130176577937752570": true
       },
       "user_id": "973261472"
     },
@@ -8682,5 +8681,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-08T05:38:31+00:00"
+  "updated_at": "2026-12-08T05:44:24+00:00"
 }
