@@ -1167,7 +1167,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130414541498630463",
+      "last_id": "2130419817668841752",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1355,12 +1355,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-08T18:39:57.000Z",
-          "id": "2130371822499819549",
-          "reply_to_id": "2130371368663613947",
-          "text": "@bahubali_usd Yeah it\u2019s kinda odd ngl\n\nIf we see the Konegseigg go up for sale I think we got issues"
-        },
-        {
           "created_at": "2026-12-08T19:17:19.000Z",
           "id": "2130381225638678537",
           "reply_to_id": "2130380969677144164",
@@ -1443,6 +1437,12 @@
           "id": "2130414541498630463",
           "reply_to_id": "2130406018030944669",
           "text": "@notthreadguy @Evan_ss6 EvanSS6 groped me in a poker match when calling a bluff"
+        },
+        {
+          "created_at": "2026-12-08T21:50:40.000Z",
+          "id": "2130419817668841752",
+          "reply_to_id": "2130419693416579171",
+          "text": "@wafxles I want shorts at or post FOMC"
         }
       ],
       "threads": {
@@ -1876,7 +1876,6 @@
         "2130185658199310588": false,
         "2130237019884597625": false,
         "2130370698803843535": true,
-        "2130371822499819549": false,
         "2130381225638678537": false,
         "2130386042096423301": true,
         "2130386241766220156": true,
@@ -1894,7 +1893,8 @@
         "2130410035171987629": false,
         "2130410973035102226": false,
         "2130414444547387543": true,
-        "2130414541498630463": false
+        "2130414541498630463": false,
+        "2130419817668841752": true
       },
       "user_id": "1841011241877168128"
     },
@@ -2214,7 +2214,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130408929779696027",
+      "last_id": "2130419254503834053",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2445,11 +2445,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-08T00:45:31.000Z",
-          "id": "2130101432791527889",
-          "text": "just don't die"
-        },
-        {
           "created_at": "2026-12-08T02:25:09.000Z",
           "id": "2130126506697318670",
           "text": "starknet should be like +30% on this elliptic curve news but nobody knows what it actually is"
@@ -2559,10 +2554,17 @@
           "id": "2130408929779696027",
           "reply_to_id": "2130408794286866706",
           "text": "@clementetv_ i dont even think most of CT owns any bitcoin tbh"
+        },
+        {
+          "created_at": "2026-12-08T21:48:26.000Z",
+          "id": "2130419254503834053",
+          "images": [
+            "https://pbs.twimg.com/media/HZDFAHXXkAAdwsb.jpg"
+          ],
+          "text": "https://t.co/ngpP8fYqUd"
         }
       ],
       "reads": {
-        "2130101432791527889": "No call",
         "2130126506697318670": "No call: bullish on STRK (60%, too unsure)",
         "2130126851829813339": "No call",
         "2130131039615873403": "No call",
@@ -2577,7 +2579,8 @@
         "2130383628701938018": "No call",
         "2130394818828493160": "No call: bullish on btc (65%, too unsure)",
         "2130397351617634598": "No call",
-        "2130406706601730256": "No call"
+        "2130406706601730256": "No call",
+        "2130419254503834053": "No call"
       },
       "replies": [
         {
@@ -2672,10 +2675,6 @@
         }
       ],
       "threads": {
-        "2124953388668408046": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124955207574667393": {
           "alerted": [],
           "self_replies": 0
@@ -3096,10 +3095,13 @@
         "2130406706601730256": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130419254503834053": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130101432791527889": false,
         "2130126506697318670": true,
         "2130126851829813339": false,
         "2130131039615873403": false,
@@ -3133,7 +3135,8 @@
         "2130406706601730256": false,
         "2130407546532098346": false,
         "2130408794286866706": true,
-        "2130408929779696027": true
+        "2130408929779696027": true,
+        "2130419254503834053": false
       },
       "user_id": "973261472"
     },
@@ -8658,5 +8661,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-08T21:48:27+00:00"
+  "updated_at": "2026-12-08T21:52:30+00:00"
 }
