@@ -3561,7 +3561,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2130352108146942151",
+      "last_id": "2130352284332945871",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3597,14 +3597,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-05T15:35:29.000Z",
-          "id": "2129238236065329165",
-          "images": [
-            "https://pbs.twimg.com/media/HYyS06hXgAAL1QV.jpg"
-          ],
-          "text": "russia is the only place in the world that could look at gary, indiana and be like \"oh my goodness - how incredible. we need to model a city off of this\"\n\nthis isn't a bit btw i mean this literally https://t.co/oUm1jwTA1s"
-        },
         {
           "created_at": "2026-12-05T19:35:34.000Z",
           "id": "2129298654267908287",
@@ -3735,10 +3727,15 @@
           "created_at": "2026-12-08T17:21:37.000Z",
           "id": "2130352108146942151",
           "text": "great news - getting a refund from charles schwab for all the losing trades in my account this year because actually it was an internal claude model that hacked into my account"
+        },
+        {
+          "created_at": "2026-12-08T17:22:19.000Z",
+          "id": "2130352284332945871",
+          "reply_to_id": "2130352108146942151",
+          "text": "the winning trades were all me, obviously"
         }
       ],
       "reads": {
-        "2129238236065329165": "No call",
         "2129298654267908287": "No call: bearish on crypto market (60%, too unsure)",
         "2129306565693808702": "No call",
         "2129363779574259983": "No call",
@@ -3756,7 +3753,8 @@
         "2130093017860133094": "No call",
         "2130103187373724055": "No call",
         "2130314769089675669": "No call",
-        "2130352108146942151": "No call"
+        "2130352108146942151": "No call",
+        "2130352284332945871": "No call"
       },
       "replies": [
         {
@@ -4253,11 +4251,10 @@
         },
         "2130352108146942151": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2129238236065329165": false,
         "2129298654267908287": true,
         "2129306565693808702": false,
         "2129317827685269967": false,
@@ -4291,7 +4288,8 @@
         "2130314769089675669": true,
         "2130320968614600804": false,
         "2130324802380648696": false,
-        "2130352108146942151": true
+        "2130352108146942151": true,
+        "2130352284332945871": true
       },
       "user_id": "1598545553327067137"
     },
@@ -5969,7 +5967,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2130318327834943589",
+      "last_id": "2130352327400067225",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6005,12 +6003,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-06T21:31:37.000Z",
-          "id": "2129690249936908482",
-          "quoted_text": "Sam Altman says the world doesn\u2019t want AI influencers:\n\n\u201cI'm very confident that people really care for other people and value other people.\"\n\n\"There are many cases where you really want a person and not a machine to do something for you. There are many cases you value the person's taste and judgment that went into something.\u201d\n\n\u201cI don't think the world wants to watch AI influencers. I don't think YouTubers are going to lose their job to AI versions of themselves.\"\n\n\u201cBut if the only jobs for peop",
-          "text": "my career choice is vindicated \ud83d\ude4f https://t.co/g1rZGkQO9l"
-        },
         {
           "created_at": "2026-12-06T23:25:36.000Z",
           "id": "2129718932646862853",
@@ -6121,10 +6113,15 @@
           "id": "2130318327834943589",
           "quoted_text": "LIVE: What Do We Do With SATOSHI\u2019S COINS? OpenAI &amp; Anthropic BREAK Cryptography, Is Bitcoin DOOMED? https://t.co/7kghkd9cts",
           "text": "live with @SoskaKyle https://t.co/9NZXM9ttRR"
+        },
+        {
+          "created_at": "2026-12-08T17:22:29.000Z",
+          "id": "2130352327400067225",
+          "quoted_text": "Kyle Soska says a 2 million Bitcoin sell wall really might not be that bad \n\n\"You guys talked yesterday about the 2 million Bitcoin sell wall. I want to challenge you and say, is it really that bad? Think about what 2 million Bitcoin is.\u201d\n\n\u201cAt $30,000, $40,000 a Bitcoin, a 2 million Bitcoin sell wall is like less money than Anthropic just one shot out of the market on IPO day. It's like less money than the SpaceX one shot.\"\n\n\"And yet that is all it takes to clear like everything in Bitcoin. Like",
+          "text": "don\u2019t touch the satoshi coins. https://t.co/PFFddBpQVc"
         }
       ],
       "reads": {
-        "2129690249936908482": "No call",
         "2129718932646862853": "No call",
         "2129719262147490294": "No call",
         "2129918762765684828": "No call",
@@ -6143,7 +6140,8 @@
         "2130293426163974427": "No call",
         "2130296564446863613": "No call",
         "2130296713915318734": "No call",
-        "2130318327834943589": "No call"
+        "2130318327834943589": "No call",
+        "2130352327400067225": "No call"
       },
       "replies": [
         {
@@ -6241,10 +6239,6 @@
         }
       ],
       "threads": {
-        "2123771089297822188": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123773738680299763": {
           "alerted": [],
           "self_replies": 0
@@ -6642,10 +6636,13 @@
         "2130318327834943589": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130352327400067225": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129690249936908482": false,
         "2129718932646862853": false,
         "2129719262147490294": false,
         "2129918762765684828": true,
@@ -6679,7 +6676,8 @@
         "2130294413809029457": false,
         "2130296564446863613": true,
         "2130296713915318734": false,
-        "2130318327834943589": true
+        "2130318327834943589": true,
+        "2130352327400067225": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8663,5 +8661,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-08T17:22:28+00:00"
+  "updated_at": "2026-12-08T17:24:29+00:00"
 }
