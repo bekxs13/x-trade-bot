@@ -1158,7 +1158,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130166709764215152",
+      "last_id": "2130169219346202698",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1354,12 +1354,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-07T23:49:17.000Z",
-          "id": "2130087279926583334",
-          "reply_to_id": "2130085219789414438",
-          "text": "@ezcontra bingo"
-        },
-        {
           "created_at": "2026-12-08T00:13:14.000Z",
           "id": "2130093307120538045",
           "reply_to_id": "2130089194735513740",
@@ -1442,6 +1436,12 @@
           "id": "2130166709764215152",
           "reply_to_id": "2130166544290443336",
           "text": "@JayBanks2040 @jakecazz None of those dogshit forks have ever performed lol \n\nI dont think they ever will"
+        },
+        {
+          "created_at": "2026-12-08T05:14:53.000Z",
+          "id": "2130169219346202698",
+          "reply_to_id": "2130169133979578558",
+          "text": "@trading_axe Denial-Panic"
         }
       ],
       "threads": {
@@ -1878,7 +1878,6 @@
         "2130032936804380765": true,
         "2130036701670392228": false,
         "2130048227164762522": true,
-        "2130087279926583334": false,
         "2130093307120538045": false,
         "2130095388086661202": false,
         "2130102448673194232": true,
@@ -1895,7 +1894,8 @@
         "2130156595091034501": false,
         "2130158061650358296": false,
         "2130158750103445858": false,
-        "2130166709764215152": true
+        "2130166709764215152": true,
+        "2130169219346202698": true
       },
       "user_id": "1841011241877168128"
     },
@@ -2197,10 +2197,25 @@
           "opened": "2026-11-19T18:56:06.000Z",
           "partial": false,
           "structure": "unknown"
+        },
+        {
+          "asset": "crypto shorts",
+          "close_price": null,
+          "close_url": "https://x.com/blknoiz06/status/2130169059258028484",
+          "closed": "2026-12-08T05:14:15.000Z",
+          "direction": "",
+          "flipped": false,
+          "market": "crypto",
+          "move": null,
+          "open_price": null,
+          "open_url": "",
+          "opened": "",
+          "partial": false,
+          "structure": ""
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130168871885889887",
+      "last_id": "2130169059258028484",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2431,11 +2446,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-07T05:19:22.000Z",
-          "id": "2129807961631695056",
-          "text": "fastest horse in 2027"
-        },
-        {
           "created_at": "2026-12-07T05:23:44.000Z",
           "id": "2129809061650522432",
           "quoted_text": "Elon Musk says $BTC will be fine despite the encryption panic: \u201cI'm not trying to be a Bitcoin advocate, but I'm just saying you don't need to worry about Bitcoin.\u201d\n\nTim Pool: \"Bitcoin is crashing, people are like, they found vulnerabilities in the encryption?\"\n\nElon Musk: \"That's not actually accurate. I think we've got plenty of time for Bitcoin. But generally things that rely on factoring prime numbers or elliptic curves are more vulnerable than they were in the past.\"\n\n\"So you can always sol",
@@ -2554,10 +2564,14 @@
           "id": "2130167420006388019",
           "reply_to_id": "2130166304632111444",
           "text": "this is diff than nvda tho, nvda traders had been conditioned to long every dip for 3 years and at the tail end of a market cycle everybody piled for another free long\n\nstrk in comparison is owned by nobody, down -95%, & one of the only crypto projects w/ tech hardened specifically for this once in a generation event of breaking ecc & accelerating timelines to post-quantum readiness, also with stacked treasury from prev capital raises and runway+team necessary to continue to ship, & catalyst w transition from L2 to L1 in < 2 months"
+        },
+        {
+          "created_at": "2026-12-08T05:14:15.000Z",
+          "id": "2130169059258028484",
+          "text": "closed all crypto shorts"
         }
       ],
       "reads": {
-        "2129807961631695056": "No call",
         "2129809061650522432": "VIEW bullish on btc",
         "2129820164371968484": "No call",
         "2129971236193407155": "VIEW bearish on btc",
@@ -2575,7 +2589,8 @@
         "2130131039615873403": "No call",
         "2130135588280193043": "TRADE LONG STRK",
         "2130136226657136914": "No call",
-        "2130156641987567815": "No call"
+        "2130156641987567815": "No call",
+        "2130169059258028484": "TRADE EXIT crypto shorts"
       },
       "replies": [
         {
@@ -2670,10 +2685,6 @@
         }
       ],
       "threads": {
-        "2124900054104432791": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124902413303964079": {
           "alerted": [],
           "self_replies": 0
@@ -3090,10 +3101,15 @@
         "2130156641987567815": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130169059258028484": {
+          "alerted": [
+            "trade:CRYPTO SHORTS:exit"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129807961631695056": true,
         "2129809061650522432": true,
         "2129820164371968484": true,
         "2129971236193407155": true,
@@ -3127,7 +3143,8 @@
         "2130165845984735551": false,
         "2130166304632111444": true,
         "2130167420006388019": true,
-        "2130168871885889887": true
+        "2130168871885889887": true,
+        "2130169059258028484": true
       },
       "user_id": "973261472"
     },
@@ -8665,5 +8682,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-08T05:14:18+00:00"
+  "updated_at": "2026-12-08T05:16:33+00:00"
 }
