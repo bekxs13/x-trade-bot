@@ -1167,7 +1167,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130381225638678537",
+      "last_id": "2130386241766220156",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1205,12 +1205,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-05T22:54:53.000Z",
-          "id": "2129348813035077787",
-          "reply_to_id": "2129332143126155479",
-          "text": "Can't even pull \"Realized Price/Cap\" for Solana.."
-        },
         {
           "created_at": "2026-12-06T00:02:04.000Z",
           "id": "2129365720786252004",
@@ -1334,10 +1328,14 @@
           "created_at": "2026-12-08T18:35:29.000Z",
           "id": "2130370698803843535",
           "text": "The IB Whale has closed the Jan-Feb 6900/7000-7300 put spreads \n\nHow much emphasis I put on this? Win rate is less than 40%. \n\nPlus, they\u2019re already in the money. \n\nAs for BTC, I don\u2019t think we see a sell again till post CPI / FOMC . Unless we front run lmao"
+        },
+        {
+          "created_at": "2026-12-08T19:36:27.000Z",
+          "id": "2130386042096423301",
+          "text": "Let\u2019s see who gets in trouble at NVDA over the next year\n\n\u2728\ud83d\udc1f"
         }
       ],
       "reads": {
-        "2129348813035077787": "No call",
         "2129365720786252004": "No call: bearish on eth (same view as before)",
         "2129685545244913876": "No call",
         "2129720098999210278": "VIEW bearish on ZEC",
@@ -1355,15 +1353,10 @@
         "2130155926560833588": "Read together with the post it replies to",
         "2130185658199310588": "No call",
         "2130237019884597625": "No call",
-        "2130370698803843535": "No call: neutral on btc (60%, too unsure)"
+        "2130370698803843535": "No call: neutral on btc (60%, too unsure)",
+        "2130386042096423301": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-08T07:53:15.000Z",
-          "id": "2130209075023736860",
-          "reply_to_id": "2130208892542226822",
-          "text": "@0xBarrry Jesus"
-        },
         {
           "created_at": "2026-12-08T08:32:32.000Z",
           "id": "2130218960000090503",
@@ -1447,13 +1440,15 @@
           "id": "2130381225638678537",
           "reply_to_id": "2130380969677144164",
           "text": "@10kLiquid \ud83e\udd2d"
+        },
+        {
+          "created_at": "2026-12-08T19:37:15.000Z",
+          "id": "2130386241766220156",
+          "reply_to_id": "2130385961330855962",
+          "text": "@nicstho No \n\nDifficulty adjustment"
         }
       ],
       "threads": {
-        "2127578740201001228": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2127590454271287334": {
           "alerted": [],
           "self_replies": 0
@@ -1861,10 +1856,13 @@
         "2130370698803843535": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130386042096423301": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129348813035077787": true,
         "2129365720786252004": true,
         "2129371531856007519": false,
         "2129685545244913876": true,
@@ -1882,7 +1880,6 @@
         "2130155924266590704": true,
         "2130155926560833588": false,
         "2130185658199310588": false,
-        "2130209075023736860": false,
         "2130218960000090503": false,
         "2130236905447096779": false,
         "2130237019884597625": false,
@@ -1898,7 +1895,9 @@
         "2130370979776102780": true,
         "2130371099825504359": false,
         "2130371822499819549": false,
-        "2130381225638678537": false
+        "2130381225638678537": false,
+        "2130386042096423301": true,
+        "2130386241766220156": true
       },
       "user_id": "1841011241877168128"
     },
@@ -2218,7 +2217,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130385544039248019",
+      "last_id": "2130386485744660481",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2588,12 +2587,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-08T17:49:40.000Z",
-          "id": "2130359167668121655",
-          "reply_to_id": "2130196926847144014",
-          "text": "@Gemini we buy the bottom soon"
-        },
-        {
           "created_at": "2026-12-08T17:58:59.000Z",
           "id": "2130361511650668769",
           "reply_to_id": "2130354322508496957",
@@ -2676,6 +2669,12 @@
           "id": "2130385544039248019",
           "reply_to_id": "2130318775027134558",
           "text": "@Auri_0x i can sell it if you want!"
+        },
+        {
+          "created_at": "2026-12-08T19:38:13.000Z",
+          "id": "2130386485744660481",
+          "reply_to_id": "2130370614800335236",
+          "text": "@Tradinator33 maybe if we bully them they will!"
         }
       ],
       "threads": {
@@ -3121,7 +3120,6 @@
         "2130169059258028484": true,
         "2130176577937752570": true,
         "2130358045968335117": true,
-        "2130359167668121655": true,
         "2130361511650668769": false,
         "2130361862256746745": true,
         "2130362575758258443": false,
@@ -3140,7 +3138,8 @@
         "2130380004194132187": false,
         "2130381024077210051": true,
         "2130383628701938018": true,
-        "2130385544039248019": false
+        "2130385544039248019": false,
+        "2130386485744660481": false
       },
       "user_id": "973261472"
     },
@@ -5970,7 +5969,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2130383246315974785",
+      "last_id": "2130386127072727175",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6006,11 +6005,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-07T12:46:46.000Z",
-          "id": "2129920552487764316",
-          "text": "bitcoin is legitimately a cool idea to think about again i can't believe what I'm witnessing"
-        },
         {
           "created_at": "2026-12-07T12:48:26.000Z",
           "id": "2129920973981839442",
@@ -6123,10 +6117,15 @@
           "created_at": "2026-12-08T19:25:21.000Z",
           "id": "2130383246315974785",
           "text": "Matthew Prince publicly shamed gods money for a +10% pump on cloudflare. pretty suboptimal trade"
+        },
+        {
+          "created_at": "2026-12-08T19:36:48.000Z",
+          "id": "2130386127072727175",
+          "reply_to_id": "2130383246315974785",
+          "text": "i hate matthew prince"
         }
       ],
       "reads": {
-        "2129920552487764316": "No call: bullish on btc (60%, too unsure)",
         "2129920973981839442": "No call",
         "2129934835745444199": "No call",
         "2129971205671432410": "No call",
@@ -6145,7 +6144,8 @@
         "2130352327400067225": "No call",
         "2130376968856273179": "No call",
         "2130376981464399876": "No call",
-        "2130383246315974785": "No call"
+        "2130383246315974785": "No call",
+        "2130386127072727175": "No call"
       },
       "replies": [
         {
@@ -6640,11 +6640,10 @@
         },
         "2130383246315974785": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2129920552487764316": true,
         "2129920973981839442": true,
         "2129934835745444199": true,
         "2129971205671432410": true,
@@ -6678,7 +6677,8 @@
         "2130376968856273179": true,
         "2130376981464399876": true,
         "2130382038679322914": false,
-        "2130383246315974785": true
+        "2130383246315974785": true,
+        "2130386127072727175": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8663,5 +8663,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-08T19:36:28+00:00"
+  "updated_at": "2026-12-08T19:38:33+00:00"
 }
