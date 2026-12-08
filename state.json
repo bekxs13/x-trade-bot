@@ -5918,7 +5918,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2130095576658194484",
+      "last_id": "2130106235718631843",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -5954,11 +5954,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-05T00:04:47.000Z",
-          "id": "2129004016667435063",
-          "text": "EMERGENCY STREAM: BITCOIN AT $42K https://t.co/G4TPjy7T1y"
-        },
         {
           "created_at": "2026-12-05T00:07:20.000Z",
           "id": "2129004659847377364",
@@ -6073,10 +6068,14 @@
           "id": "2130087488546889999",
           "quoted_text": "ANTHROPIC, OPENAI AI MODELS FOUND WEAKNESS IN ELLIPTIC CURVE ENCRYPTION IN OCTOBER WHICH PROMPTED RECENT SECURITY PUSH: NYT https://t.co/UNOk1wlXrN",
           "text": "three months to destroy the market while we have no idea what\u2019s going on \ud83d\ude10 https://t.co/vzIOgJTLTS"
+        },
+        {
+          "created_at": "2026-12-08T01:04:36.000Z",
+          "id": "2130106235718631843",
+          "text": "i just researched the dao hack for the first time today this shit is genuinely crazy. who is the biggest eth classic bull i can invite on stream?"
         }
       ],
       "reads": {
-        "2129004016667435063": "No call",
         "2129004659847377364": "No call",
         "2129008810442571976": "No call",
         "2129039530640408577": "No call",
@@ -6094,7 +6093,8 @@
         "2130047138117898294": "No call",
         "2130063979493896668": "No call",
         "2130081451316072932": "No call",
-        "2130087488546889999": "No call"
+        "2130087488546889999": "No call",
+        "2130106235718631843": "No call"
       },
       "replies": [
         {
@@ -6189,10 +6189,6 @@
         }
       ],
       "threads": {
-        "2123436707643044177": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2123449349623480328": {
           "alerted": [],
           "self_replies": 0
@@ -6590,10 +6586,13 @@
         "2130087488546889999": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130106235718631843": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129004016667435063": true,
         "2129004659847377364": true,
         "2129008810442571976": true,
         "2129039530640408577": false,
@@ -6627,7 +6626,8 @@
         "2130086631722139882": false,
         "2130087488546889999": true,
         "2130093237100859560": false,
-        "2130095576658194484": false
+        "2130095576658194484": false,
+        "2130106235718631843": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8611,5 +8611,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-08T01:04:21+00:00"
+  "updated_at": "2026-12-08T01:06:21+00:00"
 }
