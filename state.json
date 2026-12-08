@@ -1164,7 +1164,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130371822499819549",
+      "last_id": "2130381225638678537",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1356,12 +1356,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-08T07:18:06.000Z",
-          "id": "2130200227709935752",
-          "reply_to_id": "2130199255415431367",
-          "text": "@SweetcheeksReal \ud83d\udc40"
-        },
-        {
           "created_at": "2026-12-08T07:53:15.000Z",
           "id": "2130209075023736860",
           "reply_to_id": "2130208892542226822",
@@ -1444,6 +1438,12 @@
           "id": "2130371822499819549",
           "reply_to_id": "2130371368663613947",
           "text": "@bahubali_usd Yeah it\u2019s kinda odd ngl\n\nIf we see the Konegseigg go up for sale I think we got issues"
+        },
+        {
+          "created_at": "2026-12-08T19:17:19.000Z",
+          "id": "2130381225638678537",
+          "reply_to_id": "2130380969677144164",
+          "text": "@10kLiquid \ud83e\udd2d"
         }
       ],
       "threads": {
@@ -1879,7 +1879,6 @@
         "2130155924266590704": true,
         "2130155926560833588": false,
         "2130185658199310588": false,
-        "2130200227709935752": false,
         "2130209075023736860": false,
         "2130218960000090503": false,
         "2130236905447096779": false,
@@ -1895,7 +1894,8 @@
         "2130370874989765041": false,
         "2130370979776102780": true,
         "2130371099825504359": false,
-        "2130371822499819549": false
+        "2130371822499819549": false,
+        "2130381225638678537": false
       },
       "user_id": "1841011241877168128"
     },
@@ -1940,12 +1940,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2129971236193407155",
-          "reason": "States 'my bearish Bitcoin outlook' and 'BTC to the low $40Ks' (BTC now ~47.8k), differing from the recorded bullish btc view (which was long-term bullish after the lows).",
+          "post_id": "2130381024077210051",
+          "reason": "\"genny bottom\" (generational bottom) quoting a long-form Bitcoin/crypto thoughts post reads as a contrarian call that BTC is bottoming. It follows his earlier \"much closer to a bottom now\" and flips his recorded bearish btc view.",
           "scope": "btc",
-          "since": "2026-12-07",
-          "stance": "bearish",
-          "updated_at": "2026-12-07T16:08:10.000Z"
+          "since": "2026-12-08",
+          "stance": "bullish",
+          "updated_at": "2026-12-08T19:16:31.000Z"
         },
         "creator coins": {
           "market": "crypto",
@@ -2215,7 +2215,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130380004194132187",
+      "last_id": "2130381024077210051",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2446,12 +2446,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-07T18:22:06.000Z",
-          "id": "2130004942412734602",
-          "quoted_text": "main issues\n\n\u2022 ai equities have given much better returns past few years for investors\n\u2022 restrictive monetary environment due to hikes\n\u2022 quantum fears + institutional selling\n\n----\ngoldilocks scenario for how bitcoin becomes fastest horse again\n\n\u2022 current ai capex is untenable without very aggressive growth in labs revenue, openai & anthropic arr has shown growth slowdown past quarter or so, if this continues into next year then the ai trade becomes a lot more complex\n\n\u2022 trump has already shown ",
-          "text": "believe some combination of these things is how btc would become fastest horse again https://t.co/OgHg3nHKGH"
-        },
-        {
           "created_at": "2026-12-07T20:28:08.000Z",
           "id": "2130036660780105873",
           "images": [
@@ -2564,10 +2558,15 @@
           "id": "2130369503771111514",
           "reply_to_id": "2130368934906048768",
           "text": "any other business that made $1.4B in revenue with another $1.3B in cash from capital raises, with growing user metrics in one of the most profitable verticals would never trade at $2B market cap if it was a public company, the only reason this discount exists is because ppl think memecoins are scams, & outside capital is not aware of the durability of pump as a business"
+        },
+        {
+          "created_at": "2026-12-08T19:16:31.000Z",
+          "id": "2130381024077210051",
+          "quoted_text": "My thoughts on Bitcoin and the long term future of Crypto https://t.co/mruQTX4BYD",
+          "text": "genny bottom https://t.co/QcgriATB9h"
         }
       ],
       "reads": {
-        "2130004942412734602": "No call",
         "2130036660780105873": "No call",
         "2130047515605295315": "VIEW bearish on ANT",
         "2130056994438721925": "No call: bearish on ANT (same view as before)",
@@ -2583,7 +2582,8 @@
         "2130169059258028484": "TRADE EXIT crypto shorts",
         "2130358045968335117": "No call",
         "2130361862256746745": "No call",
-        "2130363092299129043": "No call"
+        "2130363092299129043": "No call",
+        "2130381024077210051": "VIEW bullish on btc"
       },
       "replies": [
         {
@@ -2678,10 +2678,6 @@
         }
       ],
       "threads": {
-        "2124933153492013290": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124933191286808766": {
           "alerted": [],
           "self_replies": 0
@@ -3100,10 +3096,15 @@
         "2130363092299129043": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130381024077210051": {
+          "alerted": [
+            "bias:btc:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130004942412734602": true,
         "2130036660780105873": true,
         "2130047515605295315": true,
         "2130056994438721925": false,
@@ -3137,7 +3138,8 @@
         "2130370944736927797": false,
         "2130374113239728171": false,
         "2130374337685557484": true,
-        "2130380004194132187": false
+        "2130380004194132187": false,
+        "2130381024077210051": true
       },
       "user_id": "973261472"
     },
@@ -8664,5 +8666,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-08T19:14:30+00:00"
+  "updated_at": "2026-12-08T19:18:25+00:00"
 }
