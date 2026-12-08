@@ -172,7 +172,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2129803048415609271",
+      "last_id": "2130112539291983889",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -309,11 +309,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-05T00:02:25.000Z",
-          "id": "2129003422494105878",
-          "text": "Trump liquidation \u2705\n100s vol \u2705\nFew FOMO guys kicked \u2705\n42069 \u2705\n\nThinking now how to best play probably best is don\u2019t play! Bought v small spot btc"
-        },
-        {
           "created_at": "2026-12-05T00:03:45.000Z",
           "id": "2129003758189466065",
           "reply_to_id": "2129003422494105878",
@@ -424,10 +419,14 @@
           "created_at": "2026-12-07T00:58:40.000Z",
           "id": "2129742353921659054",
           "text": "Lil Pump and Clav with the human ghost writers and Saylor spamming 100% Claude"
+        },
+        {
+          "created_at": "2026-12-08T01:29:39.000Z",
+          "id": "2130112539291983889",
+          "text": "HoweverIfeelaboutitisjusthowIfeelaboutit"
         }
       ],
       "reads": {
-        "2129003422494105878": "TRADE LONG BTC",
         "2129003758189466065": "Read together with the post it replies to",
         "2129013412562935947": "No call",
         "2129039832017965223": "No call",
@@ -444,7 +443,8 @@
         "2129476093031882769": "No call",
         "2129482061790712184": "No call",
         "2129532203252023632": "No call",
-        "2129742353921659054": "No call"
+        "2129742353921659054": "No call",
+        "2130112539291983889": "No call"
       },
       "replies": [
         {
@@ -539,10 +539,6 @@
         }
       ],
       "threads": {
-        "2125065886814073214": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125122791938929113": {
           "alerted": [],
           "self_replies": 0
@@ -951,10 +947,13 @@
         "2129742353921659054": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130112539291983889": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129003422494105878": true,
         "2129003758189466065": true,
         "2129006209437204635": true,
         "2129009040185520207": true,
@@ -988,7 +987,8 @@
         "2129482061790712184": false,
         "2129532203252023632": false,
         "2129742353921659054": false,
-        "2129803048415609271": false
+        "2129803048415609271": false,
+        "2130112539291983889": false
       },
       "user_id": "1446541960181858315"
     },
@@ -5918,7 +5918,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2130109663865905334",
+      "last_id": "2130112248731541857",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6098,12 +6098,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-07T21:09:03.000Z",
-          "id": "2130046954961088796",
-          "reply_to_id": "2130046826677952682",
-          "text": "@The_Airmass what about the dats"
-        },
-        {
           "created_at": "2026-12-07T21:17:53.000Z",
           "id": "2130049178961129794",
           "reply_to_id": "2130048093294858739",
@@ -6189,6 +6183,12 @@
           ],
           "reply_to_id": "2130108192915165527",
           "text": "@cooper_kunz @belfordz \"signing with\" is so tuff oh my god https://t.co/nCu2KEv9um"
+        },
+        {
+          "created_at": "2026-12-08T01:28:30.000Z",
+          "id": "2130112248731541857",
+          "reply_to_id": "2130112022612193726",
+          "text": "@BasedMoneyLich ty g"
         }
       ],
       "threads": {
@@ -6610,7 +6610,6 @@
         "2129934835745444199": true,
         "2129971205671432410": true,
         "2129988091456966679": true,
-        "2130046954961088796": true,
         "2130047138117898294": true,
         "2130049178961129794": true,
         "2130050044363702663": false,
@@ -6630,7 +6629,8 @@
         "2130106660970504196": false,
         "2130107603384713418": false,
         "2130108438206132665": false,
-        "2130109663865905334": false
+        "2130109663865905334": false,
+        "2130112248731541857": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8614,5 +8614,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-08T01:20:24+00:00"
+  "updated_at": "2026-12-08T01:30:28+00:00"
 }
