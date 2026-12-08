@@ -5964,7 +5964,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2130399596396376555",
+      "last_id": "2130406018030944669",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6000,12 +6000,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-07T12:48:26.000Z",
-          "id": "2129920973981839442",
-          "reply_to_id": "2129920552487764316",
-          "text": "smart people all coming out in unison to debate cryptography and the future of the bitcoin network"
-        },
         {
           "created_at": "2026-12-07T13:43:31.000Z",
           "id": "2129934835745444199",
@@ -6118,10 +6112,17 @@
           "id": "2130386127072727175",
           "reply_to_id": "2130383246315974785",
           "text": "i hate matthew prince"
+        },
+        {
+          "created_at": "2026-12-08T20:55:50.000Z",
+          "id": "2130406018030944669",
+          "images": [
+            "https://pbs.twimg.com/media/HZC43gkWcAEksgl.jpg"
+          ],
+          "text": "TOMORROW. THE FIRST @Evan_ss6 INTERVIEW.\n\n10:15am EST. LIVE ON ALL PLATFORMS. https://t.co/JclWzBM3hQ"
         }
       ],
       "reads": {
-        "2129920973981839442": "No call",
         "2129934835745444199": "No call",
         "2129971205671432410": "No call",
         "2129988091456966679": "No call",
@@ -6140,7 +6141,8 @@
         "2130376968856273179": "No call",
         "2130376981464399876": "No call",
         "2130383246315974785": "No call",
-        "2130386127072727175": "No call"
+        "2130386127072727175": "No call",
+        "2130406018030944669": "No call"
       },
       "replies": [
         {
@@ -6235,10 +6237,6 @@
         }
       ],
       "threads": {
-        "2123822117523537930": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123825128429490387": {
           "alerted": [],
           "self_replies": 0
@@ -6636,10 +6634,13 @@
         "2130383246315974785": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2130406018030944669": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129920973981839442": true,
         "2129934835745444199": true,
         "2129971205671432410": true,
         "2129988091456966679": true,
@@ -6673,7 +6674,8 @@
         "2130386127072727175": false,
         "2130389142861156517": true,
         "2130392119692890423": false,
-        "2130399596396376555": false
+        "2130399596396376555": false,
+        "2130406018030944669": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8657,5 +8659,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-08T20:52:20+00:00"
+  "updated_at": "2026-12-08T20:56:23+00:00"
 }
