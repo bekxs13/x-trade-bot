@@ -2212,7 +2212,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130356232737157242",
+      "last_id": "2130358045968335117",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2443,12 +2443,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-07T06:07:51.000Z",
-          "id": "2129820164371968484",
-          "quoted_text": "This early miner has now moved 200 block rewards mined Dec. 2009-Jan. 2010 worth 10K BTC (~$440M).\n\nThis miner is NOT suspected of being Satoshi, but we have seen him before.\n\nIn 2020, this same miner signed a message stating \u201cCraig Steven Wright is a liar and a fraud. He doesn't have the keys used to sign this message.\u201d",
-          "text": "what a chad https://t.co/8Vt29KcEiE"
-        },
-        {
           "created_at": "2026-12-07T16:08:10.000Z",
           "id": "2129971236193407155",
           "images": [
@@ -2566,10 +2560,15 @@
           "id": "2130176577937752570",
           "reply_to_id": "2130175063198716120",
           "text": "@ai_9684xtpa i think we are much closer to a bottom now than we were a month ago"
+        },
+        {
+          "created_at": "2026-12-08T17:45:12.000Z",
+          "id": "2130358045968335117",
+          "quoted_text": "machine god flow https://t.co/gw3m5ZBmnQ",
+          "text": "think too early on this, gonna wait https://t.co/gCh3rooLS7"
         }
       ],
       "reads": {
-        "2129820164371968484": "No call",
         "2129971236193407155": "VIEW bearish on btc",
         "2129973425649172618": "No call: bearish on stocks/macro (same view as before)",
         "2130004527990329837": "No call",
@@ -2586,7 +2585,8 @@
         "2130135588280193043": "TRADE LONG STRK",
         "2130136226657136914": "No call",
         "2130156641987567815": "No call",
-        "2130169059258028484": "TRADE EXIT crypto shorts"
+        "2130169059258028484": "TRADE EXIT crypto shorts",
+        "2130358045968335117": "No call"
       },
       "replies": [
         {
@@ -2681,10 +2681,6 @@
         }
       ],
       "threads": {
-        "2124902413303964079": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124930802056335438": {
           "alerted": [],
           "self_replies": 0
@@ -3103,10 +3099,13 @@
             "trade:CRYPTO SHORTS:exit"
           ],
           "self_replies": 0
+        },
+        "2130358045968335117": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129820164371968484": true,
         "2129971236193407155": true,
         "2129973425649172618": true,
         "2130004527990329837": true,
@@ -3140,7 +3139,8 @@
         "2130180846972002644": false,
         "2130335746326409287": false,
         "2130344127128646065": false,
-        "2130356232737157242": true
+        "2130356232737157242": true,
+        "2130358045968335117": true
       },
       "user_id": "973261472"
     },
@@ -8665,5 +8665,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-08T17:44:22+00:00"
+  "updated_at": "2026-12-08T17:46:25+00:00"
 }
