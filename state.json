@@ -12,6 +12,15 @@
           "stance": "neutral",
           "updated_at": "2026-12-05T00:02:25.000Z"
         },
+        "hype": {
+          "market": "crypto",
+          "post_id": "2130157226329317740",
+          "reason": "Calls the builder code thesis 'evolving' and points to a 'secular trend against CEXs' for Hyperliquid, which is a structurally bullish read. He wants a catalyst before acting.",
+          "scope": "HYPE",
+          "since": "2026-12-08",
+          "stance": "bullish",
+          "updated_at": "2026-12-08T04:27:13.000Z"
+        },
         "nvda": {
           "market": "stocks",
           "post_id": "2122810288328376537",
@@ -172,7 +181,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2130151201664573929",
+      "last_id": "2130157226329317740",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -309,12 +318,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-05T02:27:06.000Z",
-          "id": "2129039832017965223",
-          "quoted_text": "Evan Semet (DRW) messages coworkers on Signal about stealing strategies\n\nJuly ~ September 2026 https://t.co/2L50xplwHF",
-          "text": "\u201csignal doesn\u2019t comply with court issued subpoenas\u201d \n\nIn court docs goes crazy https://t.co/DursnDWOgs"
-        },
-        {
           "created_at": "2026-12-05T02:57:56.000Z",
           "id": "2129047592256569844",
           "text": "GCR recommends using leverage between 200-500x on paper trade"
@@ -428,10 +431,18 @@
           "created_at": "2026-12-08T04:03:17.000Z",
           "id": "2130151201664573929",
           "text": "That sol htf chart man\u2026 lol"
+        },
+        {
+          "created_at": "2026-12-08T04:27:13.000Z",
+          "id": "2130157226329317740",
+          "images": [
+            "https://pbs.twimg.com/media/HY_WbOQWQAAkJY4.jpg",
+            "https://pbs.twimg.com/media/HY_WiE9WsAAFbE-.jpg"
+          ],
+          "text": "Builder code thesis evolving with fomo and others (HL will not need to own frontend to win) + continued secular trend against CEXs.\n\nNot super actionable tho for now given PA and positioning would rather have ltd bull catalyst along with https://t.co/rZDzLCri9Y"
         }
       ],
       "reads": {
-        "2129039832017965223": "No call",
         "2129047592256569844": "No call",
         "2129052577341870532": "No call",
         "2129090740223631584": "No call",
@@ -450,7 +461,8 @@
         "2130116197995753885": "No call",
         "2130119783610028166": "No call",
         "2130140045118181457": "No call",
-        "2130151201664573929": "No call"
+        "2130151201664573929": "No call",
+        "2130157226329317740": "VIEW bullish on HYPE"
       },
       "replies": [
         {
@@ -545,10 +557,6 @@
         }
       ],
       "threads": {
-        "2125326823970263338": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2125390527193547260": {
           "alerted": [],
           "self_replies": 0
@@ -957,13 +965,18 @@
         "2130151201664573929": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130157226329317740": {
+          "alerted": [
+            "bias:hype:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
         "2129013553285988763": false,
         "2129013861110128873": false,
         "2129021220549230865": false,
-        "2129039832017965223": false,
         "2129046158773297405": false,
         "2129047592256569844": true,
         "2129052577341870532": true,
@@ -994,7 +1007,8 @@
         "2130119144641061016": false,
         "2130119783610028166": false,
         "2130140045118181457": false,
-        "2130151201664573929": true
+        "2130151201664573929": true,
+        "2130157226329317740": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8653,5 +8667,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-08T04:26:25+00:00"
+  "updated_at": "2026-12-08T04:28:22+00:00"
 }
