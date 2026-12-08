@@ -181,7 +181,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2130219804158210161",
+      "last_id": "2130258394296570231",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -318,12 +318,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-05T05:49:23.000Z",
-          "id": "2129090740223631584",
-          "reply_to_id": "2108074591104926044",
-          "text": "Ok story got bigger 2mo later. Some day we will find a new story"
-        },
-        {
           "created_at": "2026-12-05T08:34:56.000Z",
           "id": "2129132400839979161",
           "text": "I support the fork where all satoshi coins go to the pump fun team"
@@ -441,10 +435,16 @@
           "created_at": "2026-12-08T08:35:53.000Z",
           "id": "2130219804158210161",
           "text": "The purpose of life is to watch as many short form videos as possible"
+        },
+        {
+          "created_at": "2026-12-08T11:09:14.000Z",
+          "id": "2130258394296570231",
+          "quoted_text": "notes and relevant replies\n\nq4 2026 https://t.co/ulSF5NKDBc",
+          "reply_to_id": "2128362959487529289",
+          "text": "ok the kol got a bit overconfident can expect some reversion maybe https://t.co/rCmncYUL7C"
         }
       ],
       "reads": {
-        "2129090740223631584": "No call",
         "2129132400839979161": "No call",
         "2129300625087242748": "No call",
         "2129300819904516497": "No call",
@@ -980,7 +980,6 @@
         "2129046158773297405": false,
         "2129072351568708044": false,
         "2129081594644439083": false,
-        "2129090740223631584": false,
         "2129128993769357400": false,
         "2129129009187315792": false,
         "2129130640482115654": true,
@@ -1009,7 +1008,8 @@
         "2130157226329317740": true,
         "2130157653313626608": true,
         "2130166251909767323": true,
-        "2130219804158210161": false
+        "2130219804158210161": false,
+        "2130258394296570231": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8675,5 +8675,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-08T10:58:19+00:00"
+  "updated_at": "2026-12-08T11:10:23+00:00"
 }
