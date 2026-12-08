@@ -2169,7 +2169,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130135588280193043",
+      "last_id": "2130136226657136914",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2400,11 +2400,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-06T23:07:38.000Z",
-          "id": "2129714411199705461",
-          "text": "wow what a throw"
-        },
-        {
           "created_at": "2026-12-06T23:53:31.000Z",
           "id": "2129725957829239088",
           "images": [
@@ -2525,10 +2520,15 @@
           "created_at": "2026-12-08T03:01:14.000Z",
           "id": "2130135588280193043",
           "text": "i have acquired 1M $STRK tokens"
+        },
+        {
+          "created_at": "2026-12-08T03:03:47.000Z",
+          "id": "2130136226657136914",
+          "quoted_text": "so is anyone else concerned that the technology engineers are using to automate writing all of our software is the same technology that's self-iteratively improving itself and breaking all of our existing systems",
+          "text": "&amp; likely getting nationalized by the government, no? ok https://t.co/0fYKk4qDMh"
         }
       ],
       "reads": {
-        "2129714411199705461": "No call",
         "2129794925474803879": "TRADE LONG ANSEM \u00b7 VIEW bullish on creator coins",
         "2129807961631695056": "No call",
         "2129809061650522432": "VIEW bullish on btc",
@@ -2546,7 +2546,8 @@
         "2130126506697318670": "No call: bullish on STRK (60%, too unsure)",
         "2130126851829813339": "No call",
         "2130131039615873403": "No call",
-        "2130135588280193043": "TRADE LONG STRK"
+        "2130135588280193043": "TRADE LONG STRK",
+        "2130136226657136914": "No call"
       },
       "replies": [
         {
@@ -2641,10 +2642,6 @@
         }
       ],
       "threads": {
-        "2124890680996585836": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124891110757863512": {
           "alerted": [],
           "self_replies": 0
@@ -3061,10 +3058,13 @@
             "trade:STRK:long"
           ],
           "self_replies": 0
+        },
+        "2130136226657136914": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129714411199705461": false,
         "2129725957829239088": false,
         "2129794925474803879": true,
         "2129807961631695056": true,
@@ -3098,7 +3098,8 @@
         "2130130103648805188": false,
         "2130131039615873403": false,
         "2130131481838420133": false,
-        "2130135588280193043": true
+        "2130135588280193043": true,
+        "2130136226657136914": false
       },
       "user_id": "973261472"
     },
@@ -8636,5 +8637,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-08T03:02:23+00:00"
+  "updated_at": "2026-12-08T03:04:27+00:00"
 }
