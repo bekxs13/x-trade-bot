@@ -2169,7 +2169,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130130103648805188",
+      "last_id": "2130131039615873403",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2383,11 +2383,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-06T22:11:31.000Z",
-          "id": "2129700289804685540",
-          "text": "ahahahahahah"
-        },
-        {
           "created_at": "2026-12-06T22:28:05.000Z",
           "id": "2129704459131629930",
           "reply_to_id": "2129704266621223396",
@@ -2509,10 +2504,14 @@
           "id": "2130126851829813339",
           "quoted_text": "first direct confirmation (though via unnamed sources) that the NSA's warning concerns ECC. NYT also implies that it's a general ECC weakness, not just limited to curves like P256. also confirms it's a classical attack. https://t.co/WIANpOhFAP",
           "text": "wild https://t.co/cpHZZB3inn"
+        },
+        {
+          "created_at": "2026-12-08T02:43:10.000Z",
+          "id": "2130131039615873403",
+          "text": "so is anyone else concerned that the technology engineers are using to automate writing all of our software is the same technology that's self-iteratively improving itself and breaking all of our existing systems"
         }
       ],
       "reads": {
-        "2129700289804685540": "No call",
         "2129714411199705461": "No call",
         "2129794925474803879": "TRADE LONG ANSEM \u00b7 VIEW bullish on creator coins",
         "2129807961631695056": "No call",
@@ -2529,7 +2528,8 @@
         "2130091840044958041": "No call",
         "2130101432791527889": "No call",
         "2130126506697318670": "No call: bullish on STRK (60%, too unsure)",
-        "2130126851829813339": "No call"
+        "2130126851829813339": "No call",
+        "2130131039615873403": "No call"
       },
       "replies": [
         {
@@ -2624,10 +2624,6 @@
         }
       ],
       "threads": {
-        "2124824130851889594": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124889222146375710": {
           "alerted": [],
           "self_replies": 0
@@ -3042,10 +3038,13 @@
         "2130126851829813339": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130131039615873403": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129700289804685540": false,
         "2129704459131629930": false,
         "2129714411199705461": false,
         "2129725957829239088": false,
@@ -3079,7 +3078,8 @@
         "2130126506697318670": true,
         "2130126851829813339": false,
         "2130129202212901095": true,
-        "2130130103648805188": false
+        "2130130103648805188": false,
+        "2130131039615873403": false
       },
       "user_id": "973261472"
     },
@@ -8617,5 +8617,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-08T02:42:18+00:00"
+  "updated_at": "2026-12-08T02:44:23+00:00"
 }
