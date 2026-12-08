@@ -181,7 +181,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2130406598371942677",
+      "last_id": "2130432916576706688",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -318,12 +318,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-05T19:43:24.000Z",
-          "id": "2129300625087242748",
-          "quoted_text": "The easiest path to get rich is to never touch individual stocks (and certainly not any of this shit) until you:\n\n- Have 6 month emergency fund \n- No debt \n- Max 401k\n- Max Roth/backdoor\n- Max HSA\n\nBefore that, all of your effort that would be spent on individual stocks should be put to getting paid more",
-          "text": "Take out credit card loans to trade single stop options it will work if you\u2019re divinely protected https://t.co/j5frCl1MpC"
-        },
-        {
           "created_at": "2026-12-05T19:44:10.000Z",
           "id": "2129300819904516497",
           "reply_to_id": "2129300625087242748",
@@ -445,10 +439,15 @@
             "https://pbs.twimg.com/media/HZCMOH7boAEwsN9.jpg"
           ],
           "text": "Beast mode https://t.co/OnoOUlN4Uz"
+        },
+        {
+          "created_at": "2026-12-08T22:42:43.000Z",
+          "id": "2130432916576706688",
+          "quoted_text": "A cryptography breakthrough would be the final nail in the coffin https://t.co/xtOBdxCTjB",
+          "text": "Yay https://t.co/sW7NRl91xd"
         }
       ],
       "reads": {
-        "2129300625087242748": "No call",
         "2129300819904516497": "No call",
         "2129355391167345079": "No call",
         "2129356096724983930": "No call",
@@ -466,7 +465,8 @@
         "2130157226329317740": "VIEW bullish on HYPE",
         "2130157653313626608": "No call",
         "2130219804158210161": "No call",
-        "2130356804844675566": "No call"
+        "2130356804844675566": "No call",
+        "2130432916576706688": "No call"
       },
       "replies": [
         {
@@ -567,10 +567,6 @@
         }
       ],
       "threads": {
-        "2125416479122510015": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2125424065922150780": {
           "alerted": [],
           "self_replies": 1
@@ -981,6 +977,10 @@
         "2130356804844675566": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130432916576706688": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -989,7 +989,6 @@
         "2129130640482115654": true,
         "2129143799624651188": true,
         "2129159778924445911": false,
-        "2129300625087242748": true,
         "2129300819904516497": true,
         "2129355391167345079": false,
         "2129356096724983930": false,
@@ -1018,7 +1017,8 @@
         "2130383453535473907": true,
         "2130399044560375864": false,
         "2130400290230911176": false,
-        "2130406598371942677": false
+        "2130406598371942677": false,
+        "2130432916576706688": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8661,5 +8661,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-08T22:40:25+00:00"
+  "updated_at": "2026-12-08T22:44:26+00:00"
 }
