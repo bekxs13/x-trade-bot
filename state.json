@@ -1161,7 +1161,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130370255168151650",
+      "last_id": "2130370874989765041",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1199,11 +1199,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-05T21:48:38.000Z",
-          "id": "2129332143126155479",
-          "text": "@tradingview Please add updated onchain metrics for ETH, SOL , BTC. \n\nGlassnode, Coinglass, etherscan, solscan, etc... TheBlock data is so outdated. \n\nThings like this could be very useful. (Data from API) https://t.co/hH3NrAr1Le"
-        },
         {
           "created_at": "2026-12-05T22:54:53.000Z",
           "id": "2129348813035077787",
@@ -1328,10 +1323,14 @@
           "created_at": "2026-12-08T09:44:18.000Z",
           "id": "2130237019884597625",
           "text": "Can\u2019t sleep\n\nSomething keeps balls tingling mode on \n\n\u2728\ud83d\udc1f"
+        },
+        {
+          "created_at": "2026-12-08T18:35:29.000Z",
+          "id": "2130370698803843535",
+          "text": "The IB Whale has closed the Jan-Feb 6900/7000-7300 put spreads \n\nHow much emphasis I put on this? Win rate is less than 40%. \n\nPlus, they\u2019re already in the money. \n\nAs for BTC, I don\u2019t think we see a sell again till post CPI / FOMC . Unless we front run lmao"
         }
       ],
       "reads": {
-        "2129332143126155479": "No call",
         "2129348813035077787": "No call",
         "2129365720786252004": "No call: bearish on eth (same view as before)",
         "2129685545244913876": "No call",
@@ -1349,15 +1348,10 @@
         "2130155924266590704": "No call: bearish on btc (same view as before)",
         "2130155926560833588": "Read together with the post it replies to",
         "2130185658199310588": "No call",
-        "2130237019884597625": "No call"
+        "2130237019884597625": "No call",
+        "2130370698803843535": "No call: neutral on btc (60%, too unsure)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-08T06:44:18.000Z",
-          "id": "2130191721933967726",
-          "reply_to_id": "2130169599454797836",
-          "text": "@Stoiiic Legend"
-        },
         {
           "created_at": "2026-12-08T06:52:43.000Z",
           "id": "2130193839277441091",
@@ -1441,13 +1435,15 @@
           "id": "2130370255168151650",
           "reply_to_id": "2130280512996643188",
           "text": "@swingsonly I did not expect to wake up to this"
+        },
+        {
+          "created_at": "2026-12-08T18:36:11.000Z",
+          "id": "2130370874989765041",
+          "reply_to_id": "2130370718227403071",
+          "text": "@swingsonly You get something rising and it ain\u2019t Jesus"
         }
       ],
       "threads": {
-        "2127545857688080836": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2127578740201001228": {
           "alerted": [],
           "self_replies": 0
@@ -1855,10 +1851,13 @@
         "2130237019884597625": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130370698803843535": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129332143126155479": true,
         "2129348813035077787": true,
         "2129365720786252004": true,
         "2129371531856007519": false,
@@ -1877,7 +1876,6 @@
         "2130155924266590704": true,
         "2130155926560833588": false,
         "2130185658199310588": false,
-        "2130191721933967726": false,
         "2130193839277441091": false,
         "2130195197585957277": false,
         "2130196630397952374": false,
@@ -1892,7 +1890,9 @@
         "2130239293948125505": false,
         "2130239383341281786": false,
         "2130239871252066346": true,
-        "2130370255168151650": false
+        "2130370255168151650": false,
+        "2130370698803843535": true,
+        "2130370874989765041": false
       },
       "user_id": "1841011241877168128"
     },
@@ -2212,7 +2212,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130369503771111514",
+      "last_id": "2130370483749269803",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2584,12 +2584,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-08T05:44:35.000Z",
-          "id": "2130176696946925693",
-          "reply_to_id": "2130169021756829871",
-          "text": "@FlamantRoze @lbexplorer well tell them to stop."
-        },
-        {
           "created_at": "2026-12-08T06:01:05.000Z",
           "id": "2130180846972002644",
           "reply_to_id": "2130142762968465830",
@@ -2672,6 +2666,12 @@
           "id": "2130368934906048768",
           "reply_to_id": "2130365496692199508",
           "text": "my pump perps wallet is +1M pnl in the past month, only trading majors & equities, all of the trades were public & most i did callouts for, it is the best reflink system on any social trading platform because the credibility is verifiable, every other social media app just relies on followers as a metric which is not trustworthy & i think that you will only see more traders continue to trade there because the incentive structure makes it +EV to do so\n\ni believe that pump suffers from a trust issue because of the ephemerality of the primary assets that they enable the trading of, memecoins, but the mobile app itself is very good & the team is shipping at an unheard of pace, once it is clear that you can trade all assets there & its apparent that they share over 50% of their revenue directly with users via token buybacks + callout & creator rewards i think their growth numbers skyrocket & this gets rerated very quickly\n\ni honestly don't think robinhood can easily eat their lunch, don't think they are willing to share that much revenue with users, & also there is a lot more upside to owning solana:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn at $2B than there is owning $HOOD at $60B"
+        },
+        {
+          "created_at": "2026-12-08T18:34:38.000Z",
+          "id": "2130370483749269803",
+          "reply_to_id": "2130369877299056701",
+          "text": "@mbubbleSearch almost bottom ticked it, closed half at like 43k i think"
         }
       ],
       "threads": {
@@ -3116,7 +3116,6 @@
         "2130167420006388019": true,
         "2130169059258028484": true,
         "2130176577937752570": true,
-        "2130176696946925693": false,
         "2130180846972002644": false,
         "2130335746326409287": false,
         "2130344127128646065": false,
@@ -3134,7 +3133,8 @@
         "2130366939935429112": true,
         "2130366982717649372": false,
         "2130368934906048768": true,
-        "2130369503771111514": true
+        "2130369503771111514": true,
+        "2130370483749269803": true
       },
       "user_id": "973261472"
     },
@@ -8659,5 +8659,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-08T18:34:19+00:00"
+  "updated_at": "2026-12-08T18:36:30+00:00"
 }
