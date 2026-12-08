@@ -2211,7 +2211,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130407546532098346",
+      "last_id": "2130408929779696027",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2442,11 +2442,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-08T00:07:24.000Z",
-          "id": "2130091840044958041",
-          "text": "https://t.co/3nxIDIzaDr"
-        },
-        {
           "created_at": "2026-12-08T00:45:31.000Z",
           "id": "2130101432791527889",
           "text": "just don't die"
@@ -2555,10 +2550,15 @@
           "created_at": "2026-12-08T20:58:34.000Z",
           "id": "2130406706601730256",
           "text": "anyone else hearing the cloudflare rumors?"
+        },
+        {
+          "created_at": "2026-12-08T21:07:24.000Z",
+          "id": "2130408929779696027",
+          "reply_to_id": "2130408794286866706",
+          "text": "@clementetv_ i dont even think most of CT owns any bitcoin tbh"
         }
       ],
       "reads": {
-        "2130091840044958041": "No call",
         "2130101432791527889": "No call",
         "2130126506697318670": "No call: bullish on STRK (60%, too unsure)",
         "2130126851829813339": "No call",
@@ -2577,12 +2577,6 @@
         "2130406706601730256": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-08T18:20:43.000Z",
-          "id": "2130366982717649372",
-          "reply_to_id": "2130366222596550667",
-          "text": "@taco_eth that is true"
-        },
         {
           "created_at": "2026-12-08T18:28:29.000Z",
           "id": "2130368934906048768",
@@ -2666,6 +2660,12 @@
           "id": "2130407546532098346",
           "reply_to_id": "2130406970779963599",
           "text": "@stanthecup hey stan!"
+        },
+        {
+          "created_at": "2026-12-08T21:06:52.000Z",
+          "id": "2130408794286866706",
+          "reply_to_id": "2130399250240389332",
+          "text": "attention cycle is shifting back to crypto for first time in a very long time, none of these people own any bitcoin, portnoy said himself he didnt have any just recognized that this is where he would usually be selling the bottom like he did previous times\n\nbelieve this is a good thing not bad thing"
         }
       ],
       "threads": {
@@ -3096,7 +3096,6 @@
         }
       },
       "trading": {
-        "2130091840044958041": false,
         "2130101432791527889": false,
         "2130126506697318670": true,
         "2130126851829813339": false,
@@ -3110,7 +3109,6 @@
         "2130358045968335117": true,
         "2130361862256746745": true,
         "2130363092299129043": false,
-        "2130366982717649372": false,
         "2130368934906048768": true,
         "2130369503771111514": true,
         "2130370483749269803": true,
@@ -3130,7 +3128,9 @@
         "2130402311444824200": false,
         "2130404843575525734": true,
         "2130406706601730256": false,
-        "2130407546532098346": false
+        "2130407546532098346": false,
+        "2130408794286866706": true,
+        "2130408929779696027": true
       },
       "user_id": "973261472"
     },
@@ -8655,5 +8655,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-08T21:04:25+00:00"
+  "updated_at": "2026-12-08T21:08:20+00:00"
 }
