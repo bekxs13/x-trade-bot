@@ -1167,7 +1167,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130422059125842317",
+      "last_id": "2130427371090252053",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1355,12 +1355,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-08T19:37:15.000Z",
-          "id": "2130386241766220156",
-          "reply_to_id": "2130385961330855962",
-          "text": "@nicstho No \n\nDifficulty adjustment"
-        },
-        {
           "created_at": "2026-12-08T19:40:26.000Z",
           "id": "2130387044514046347",
           "reply_to_id": "2130386997697036296",
@@ -1443,6 +1437,12 @@
           "id": "2130422059125842317",
           "reply_to_id": "2130420839040401770",
           "text": "@bull_genius Looks like 2019 bro ! We bottom off 1 candle now !"
+        },
+        {
+          "created_at": "2026-12-08T22:20:41.000Z",
+          "id": "2130427371090252053",
+          "reply_to_id": "2130426495172772090",
+          "text": "@_notkali On?"
         }
       ],
       "threads": {
@@ -1877,7 +1877,6 @@
         "2130237019884597625": false,
         "2130370698803843535": true,
         "2130386042096423301": true,
-        "2130386241766220156": true,
         "2130387044514046347": true,
         "2130387324739690515": false,
         "2130388972581069052": false,
@@ -1894,7 +1893,8 @@
         "2130414444547387543": true,
         "2130414541498630463": false,
         "2130419817668841752": true,
-        "2130422059125842317": true
+        "2130422059125842317": true,
+        "2130427371090252053": false
       },
       "user_id": "1841011241877168128"
     },
@@ -2214,7 +2214,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130425223011000365",
+      "last_id": "2130427728621154530",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2445,11 +2445,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-08T02:25:09.000Z",
-          "id": "2130126506697318670",
-          "text": "starknet should be like +30% on this elliptic curve news but nobody knows what it actually is"
-        },
-        {
           "created_at": "2026-12-08T02:26:31.000Z",
           "id": "2130126851829813339",
           "quoted_text": "first direct confirmation (though via unnamed sources) that the NSA's warning concerns ECC. NYT also implies that it's a general ECC weakness, not just limited to curves like P256. also confirms it's a classical attack. https://t.co/WIANpOhFAP",
@@ -2562,10 +2557,15 @@
             "https://pbs.twimg.com/media/HZDFAHXXkAAdwsb.jpg"
           ],
           "text": "https://t.co/ngpP8fYqUd"
+        },
+        {
+          "created_at": "2026-12-08T22:22:06.000Z",
+          "id": "2130427728621154530",
+          "reply_to_id": "2130425223011000365",
+          "text": "next time you see an anon account engagement farming hate for crypto or crypto protocols just go check & see if they have a profile anywhere where they could be getting paid for their ideas, i guarantee you 99% of them do not, & they dont have anything to hide because its not like their personal profiles are attached to these accounts where they're concerned with showing any portfolio because they are anon, its simply because they arent actually invested in anything in the market so the incentive structures for traders dont mean anything to them"
         }
       ],
       "reads": {
-        "2130126506697318670": "No call: bullish on STRK (60%, too unsure)",
         "2130126851829813339": "No call",
         "2130131039615873403": "No call",
         "2130135588280193043": "TRADE LONG STRK",
@@ -3102,7 +3102,6 @@
         }
       },
       "trading": {
-        "2130126506697318670": true,
         "2130126851829813339": false,
         "2130131039615873403": false,
         "2130135588280193043": true,
@@ -3136,7 +3135,8 @@
         "2130408794286866706": true,
         "2130408929779696027": true,
         "2130419254503834053": false,
-        "2130425223011000365": true
+        "2130425223011000365": true,
+        "2130427728621154530": false
       },
       "user_id": "973261472"
     },
@@ -7893,7 +7893,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2130397743860547783",
+      "last_id": "2130427376253145375",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -7963,11 +7963,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-05T06:20:42.000Z",
-          "id": "2129098620511109148",
-          "text": "Buy spot Bitcoin.\n\nHold it in self custody.\n\nHold the fork you ideologically align with, dump the other.\n\nThe market will decide. \n\nI personally like Coins that don\u2019t meet the upgrade -&gt; mining rewards but corpo elites probably just burn them. If you don\u2019t pick they will for you."
-        },
         {
           "created_at": "2026-12-05T06:31:35.000Z",
           "id": "2129101359555223553",
@@ -8068,10 +8063,14 @@
           "created_at": "2026-12-08T20:22:57.000Z",
           "id": "2130397743860547783",
           "text": "What venue is Robinhood perps routing through? Doesn't seem to be the usual suspect based off token reaction?"
+        },
+        {
+          "created_at": "2026-12-08T22:20:42.000Z",
+          "id": "2130427376253145375",
+          "text": "Things are going to suck for a while and then they'll be fine"
         }
       ],
       "reads": {
-        "2129098620511109148": "No call: bullish on btc (same view as before)",
         "2129101359555223553": "No call",
         "2129111321820234087": "No call",
         "2129116642940538885": "No call",
@@ -8090,7 +8089,8 @@
         "2130076626881073608": "No call",
         "2130095058674147554": "No call",
         "2130357396304499012": "No call",
-        "2130397743860547783": "No call"
+        "2130397743860547783": "No call",
+        "2130427376253145375": "No call"
       },
       "replies": [
         {
@@ -8188,10 +8188,6 @@
         }
       ],
       "threads": {
-        "2123205495146078330": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123262576486470124": {
           "alerted": [],
           "self_replies": 0
@@ -8601,6 +8597,10 @@
         "2130397743860547783": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130427376253145375": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8616,7 +8616,6 @@
         "2128602272712057208": false,
         "2128865686055465067": true,
         "2128870364570685889": false,
-        "2129098620511109148": true,
         "2129100794658263430": false,
         "2129101359555223553": true,
         "2129111321820234087": false,
@@ -8638,7 +8637,8 @@
         "2130076626881073608": true,
         "2130095058674147554": false,
         "2130357396304499012": true,
-        "2130397743860547783": true
+        "2130397743860547783": true,
+        "2130427376253145375": false
       },
       "user_id": "809191427645181952"
     }
@@ -8661,5 +8661,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-08T22:18:20+00:00"
+  "updated_at": "2026-12-08T22:22:25+00:00"
 }
