@@ -181,7 +181,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2130399044560375864",
+      "last_id": "2130400290230911176",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -470,12 +470,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-05T04:36:19.000Z",
-          "id": "2129072351568708044",
-          "reply_to_id": "2127621533195772403",
-          "text": "@DegenPing Bro tweeted both 10/10s"
-        },
-        {
           "created_at": "2026-12-05T05:13:03.000Z",
           "id": "2129081594644439083",
           "reply_to_id": "2129080830161264869",
@@ -564,6 +558,12 @@
           "id": "2130399044560375864",
           "reply_to_id": "2130389384507601115",
           "text": "@P_Remarks #yeah. Debating if the ai search data release they did is good enough meme to drive this conclusion for ppl locally"
+        },
+        {
+          "created_at": "2026-12-08T20:33:04.000Z",
+          "id": "2130400290230911176",
+          "reply_to_id": "2130397743860547783",
+          "text": "@ThinkingUSD Bitstamp"
         }
       ],
       "threads": {
@@ -984,7 +984,6 @@
         }
       },
       "trading": {
-        "2129072351568708044": false,
         "2129081594644439083": false,
         "2129128993769357400": false,
         "2129129009187315792": false,
@@ -1018,7 +1017,8 @@
         "2130356804844675566": false,
         "2130378066124005776": false,
         "2130383453535473907": true,
-        "2130399044560375864": false
+        "2130399044560375864": false,
+        "2130400290230911176": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8657,5 +8657,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-08T20:32:23+00:00"
+  "updated_at": "2026-12-08T20:34:26+00:00"
 }
