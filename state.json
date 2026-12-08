@@ -1012,12 +1012,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2130032936804380765",
-          "reason": "Says BTC is elevating 'before the final sell' and will chop, matching the recorded bearish BTC view; SPX under 7250 'not lookin good' also restates the bearish SPX view.",
+          "post_id": "2130155924266590704",
+          "reason": "Quotes and highlights Bitfinex's \"It is likely that we still have further to go\" on $BTC, with a red arrow on it, matching his existing bearish BTC view.",
           "scope": "btc",
           "since": "2026-12-03",
           "stance": "bearish",
-          "updated_at": "2026-12-07T20:13:20.000Z"
+          "updated_at": "2026-12-08T04:22:03.000Z"
         },
         "btc forks": {
           "market": "crypto",
@@ -1143,7 +1143,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130151604221546522",
+      "last_id": "2130155926560833588",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1181,16 +1181,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-05T16:16:24.000Z",
-          "id": "2129248531202666828",
-          "text": "What\u2019s your favourite food?"
-        },
-        {
-          "created_at": "2026-12-05T17:00:45.000Z",
-          "id": "2129259694997045272",
-          "text": "Very cool stuff! Thanks for having me. \n\nLong live Bitfinex &amp; Tether ! https://t.co/gyMWo7ZCdn"
-        },
         {
           "created_at": "2026-12-05T17:22:16.000Z",
           "id": "2129265107263975682",
@@ -1301,11 +1291,32 @@
           "created_at": "2026-12-08T03:28:21.000Z",
           "id": "2130142408994361494",
           "text": "Surprised no one has said \"Wow Bitcoin's 2nd biggest bear BigTrout hasn't been bearish cuz of Quantum\""
+        },
+        {
+          "created_at": "2026-12-08T04:22:03.000Z",
+          "id": "2130155924266590704",
+          "images": [
+            "https://pbs.twimg.com/media/HY_SpCZbwAEaFdf.png",
+            "https://pbs.twimg.com/media/HY_UVeVbMAAnCuD.png",
+            "https://pbs.twimg.com/media/HY_Uj2AaAAAmc4F.png",
+            "https://pbs.twimg.com/media/HY_Uu-GaMAAbRdQ.png"
+          ],
+          "text": "Bitfinex: \"It is likely that we still have further to go.\" $BTC https://t.co/7FVViuyhdQ"
+        },
+        {
+          "created_at": "2026-12-08T04:22:03.000Z",
+          "id": "2130155926560833588",
+          "images": [
+            "https://pbs.twimg.com/media/HY_U0XUaUAAeQ1E.png",
+            "https://pbs.twimg.com/media/HY_U4yFbQAA8Gq1.png",
+            "https://pbs.twimg.com/media/HY_VB9pbcAAggUT.png",
+            "https://pbs.twimg.com/media/HY_VhS4acAAD_83.png"
+          ],
+          "reply_to_id": "2130155924266590704",
+          "text": "https://t.co/fzTG17yMUu"
         }
       ],
       "reads": {
-        "2129248531202666828": "No call",
-        "2129259694997045272": "No call",
         "2129265107263975682": "No call",
         "2129294749802840557": "No call: bearish on btc (same view as before)",
         "2129332143126155479": "No call",
@@ -1322,7 +1333,9 @@
         "2130032936804380765": "No call: bearish on btc (same view as before)",
         "2130036701670392228": "No call",
         "2130048227164762522": "No call",
-        "2130142408994361494": "No call"
+        "2130142408994361494": "No call",
+        "2130155924266590704": "No call: bearish on btc (same view as before)",
+        "2130155926560833588": "Read together with the post it replies to"
       },
       "replies": [
         {
@@ -1417,10 +1430,6 @@
         }
       ],
       "threads": {
-        "2127485103085637822": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2127527556228452450": {
           "alerted": [
             "bias:btc:bullish"
@@ -1830,11 +1839,13 @@
         "2130142408994361494": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130155924266590704": {
+          "alerted": [],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2129248531202666828": false,
-        "2129259694997045272": false,
         "2129265107263975682": false,
         "2129294749802840557": true,
         "2129332143126155479": true,
@@ -1867,7 +1878,9 @@
         "2130146109540708413": true,
         "2130146155346710748": true,
         "2130150428138746013": false,
-        "2130151604221546522": true
+        "2130151604221546522": true,
+        "2130155924266590704": true,
+        "2130155926560833588": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8640,5 +8653,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-08T04:20:24+00:00"
+  "updated_at": "2026-12-08T04:22:31+00:00"
 }
