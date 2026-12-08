@@ -2214,7 +2214,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130434239543808162",
+      "last_id": "2130445961272992199",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2328,6 +2328,23 @@
           "since": "2026-11-10T23:26:47.000Z",
           "structure": "spot",
           "url": "https://x.com/blknoiz06/status/2120297144431284707"
+        },
+        "NET": {
+          "asset": "NET",
+          "chain": "",
+          "confidence": 0.8,
+          "contract_address": "",
+          "direction": "short",
+          "entry": "~376",
+          "horizon": "until next market-wide drawdown",
+          "last_seen": "2026-12-08T23:34:33.000Z",
+          "market": "stocks",
+          "open_price": null,
+          "post_id": "2130445961272992199",
+          "reason": "The quoted post says \"have put on a short cloudflare position\". His own chart, created by blknoiz on TradingView, projects an ~82% drop in NET, and he teased \"cloudflare rumors\" earlier today, so the quote is most likely his own post.",
+          "since": "2026-12-08T23:34:33.000Z",
+          "structure": "unknown",
+          "url": "https://x.com/blknoiz06/status/2130445961272992199"
         },
         "OIL": {
           "asset": "oil",
@@ -2445,12 +2462,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-08T02:26:31.000Z",
-          "id": "2130126851829813339",
-          "quoted_text": "first direct confirmation (though via unnamed sources) that the NSA's warning concerns ECC. NYT also implies that it's a general ECC weakness, not just limited to curves like P256. also confirms it's a classical attack. https://t.co/WIANpOhFAP",
-          "text": "wild https://t.co/cpHZZB3inn"
-        },
-        {
           "created_at": "2026-12-08T02:43:10.000Z",
           "id": "2130131039615873403",
           "text": "so is anyone else concerned that the technology engineers are using to automate writing all of our software is the same technology that's self-iteratively improving itself and breaking all of our existing systems"
@@ -2563,10 +2574,18 @@
           "id": "2130427728621154530",
           "reply_to_id": "2130425223011000365",
           "text": "next time you see an anon account engagement farming hate for crypto or crypto protocols just go check & see if they have a profile anywhere where they could be getting paid for their ideas, i guarantee you 99% of them do not, & they dont have anything to hide because its not like their personal profiles are attached to these accounts where they're concerned with showing any portfolio because they are anon, its simply because they arent actually invested in anything in the market so the incentive structures for traders dont mean anything to them"
+        },
+        {
+          "created_at": "2026-12-08T23:34:33.000Z",
+          "id": "2130445961272992199",
+          "images": [
+            "https://pbs.twimg.com/media/HZDdTbqWIAAdvWy.png"
+          ],
+          "quoted_text": "have put on a short cloudflare position \n\n- has run a gaap net loss every quarter since ipo and deteriorating every year \n\n- generated nine-month free cash flow of only about $222 million. that is less than half of the stock comp expense\n\n- gross margin fell 3% yoy\n\n- is financing itself with $4.5 billion of face-value convertible notes\n\n- facing intense competition from akamai and fastly, zscaler, palo alto networks, and most importantly, the hyperscalers (aws cloudfront, microsoft azure front ",
+          "text": "https://t.co/ifGNYyx0yI https://t.co/jKqOvD2ZL2"
         }
       ],
       "reads": {
-        "2130126851829813339": "No call",
         "2130131039615873403": "No call",
         "2130135588280193043": "TRADE LONG STRK",
         "2130136226657136914": "No call",
@@ -2580,7 +2599,8 @@
         "2130394818828493160": "No call: bullish on btc (65%, too unsure)",
         "2130397351617634598": "No call",
         "2130406706601730256": "No call",
-        "2130419254503834053": "No call"
+        "2130419254503834053": "No call",
+        "2130445961272992199": "TRADE SHORT NET"
       },
       "replies": [
         {
@@ -2678,10 +2698,6 @@
         }
       ],
       "threads": {
-        "2124955207574667393": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124974939728199879": {
           "alerted": [],
           "self_replies": 0
@@ -3102,10 +3118,15 @@
         "2130419254503834053": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130445961272992199": {
+          "alerted": [
+            "trade:NET:short"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130126851829813339": false,
         "2130131039615873403": false,
         "2130135588280193043": true,
         "2130136226657136914": false,
@@ -3139,7 +3160,8 @@
         "2130427728621154530": false,
         "2130427889581744521": false,
         "2130429859604414901": false,
-        "2130434239543808162": true
+        "2130434239543808162": true,
+        "2130445961272992199": true
       },
       "user_id": "973261472"
     },
@@ -8664,5 +8686,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-08T23:28:23+00:00"
+  "updated_at": "2026-12-08T23:36:28+00:00"
 }
