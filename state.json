@@ -1143,7 +1143,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130133792241467899",
+      "last_id": "2130142408994361494",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1181,12 +1181,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-05T06:39:04.000Z",
-          "id": "2129103243255173564",
-          "reply_to_id": "2129103216755519676",
-          "text": "@bruhbearr @koolkrypto223 Weird correlation there"
-        },
         {
           "created_at": "2026-12-05T16:16:24.000Z",
           "id": "2129248531202666828",
@@ -1302,6 +1296,11 @@
           "created_at": "2026-12-07T21:14:06.000Z",
           "id": "2130048227164762522",
           "text": "Yall remember all the bros who said BTC cycle was broken cuz we hit an ATH before the Halving?\n\nWe should put them in a cuck chair!"
+        },
+        {
+          "created_at": "2026-12-08T03:28:21.000Z",
+          "id": "2130142408994361494",
+          "text": "Surprised no one has said \"Wow Bitcoin's 2nd biggest bear BigTrout hasn't been bearish cuz of Quantum\""
         }
       ],
       "reads": {
@@ -1322,7 +1321,8 @@
         "2129888261233688592": "No call",
         "2130032936804380765": "No call: bearish on btc (same view as before)",
         "2130036701670392228": "No call",
-        "2130048227164762522": "No call"
+        "2130048227164762522": "No call",
+        "2130142408994361494": "No call"
       },
       "replies": [
         {
@@ -1417,10 +1417,6 @@
         }
       ],
       "threads": {
-        "2127437328537047183": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2127485103085637822": {
           "alerted": [],
           "self_replies": 0
@@ -1830,10 +1826,13 @@
         "2130048227164762522": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130142408994361494": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129103243255173564": true,
         "2129248531202666828": false,
         "2129259694997045272": false,
         "2129265107263975682": false,
@@ -1867,7 +1866,8 @@
         "2130095388086661202": false,
         "2130102448673194232": true,
         "2130113117422330246": false,
-        "2130133792241467899": false
+        "2130133792241467899": false,
+        "2130142408994361494": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8640,5 +8640,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-08T03:20:25+00:00"
+  "updated_at": "2026-12-08T03:30:30+00:00"
 }
