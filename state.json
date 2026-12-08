@@ -181,7 +181,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2130166251909767323",
+      "last_id": "2130219804158210161",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -318,11 +318,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-05T03:17:44.000Z",
-          "id": "2129052577341870532",
-          "text": "For OpenAi bankruptcy do my SPV pass through fees still apply to claims?"
-        },
-        {
           "created_at": "2026-12-05T05:49:23.000Z",
           "id": "2129090740223631584",
           "reply_to_id": "2108074591104926044",
@@ -441,10 +436,14 @@
           "id": "2130157653313626608",
           "reply_to_id": "2130157226329317740",
           "text": "usdc margining headline today for CME along wit disclosures on PURR ownership all marginally bullish headlines, equity perps continue up only as well. overall still the best story out likely"
+        },
+        {
+          "created_at": "2026-12-08T08:35:53.000Z",
+          "id": "2130219804158210161",
+          "text": "The purpose of life is to watch as many short form videos as possible"
         }
       ],
       "reads": {
-        "2129052577341870532": "No call",
         "2129090740223631584": "No call",
         "2129132400839979161": "No call",
         "2129300625087242748": "No call",
@@ -463,7 +462,8 @@
         "2130140045118181457": "No call",
         "2130151201664573929": "No call",
         "2130157226329317740": "VIEW bullish on HYPE",
-        "2130157653313626608": "No call"
+        "2130157653313626608": "No call",
+        "2130219804158210161": "No call"
       },
       "replies": [
         {
@@ -558,10 +558,6 @@
         }
       ],
       "threads": {
-        "2125390527193547260": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125410086055248010": {
           "alerted": [],
           "self_replies": 0
@@ -972,13 +968,16 @@
             "bias:hype:bullish"
           ],
           "self_replies": 1
+        },
+        "2130219804158210161": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
         "2129013861110128873": false,
         "2129021220549230865": false,
         "2129046158773297405": false,
-        "2129052577341870532": true,
         "2129072351568708044": false,
         "2129081594644439083": false,
         "2129090740223631584": false,
@@ -1009,7 +1008,8 @@
         "2130151201664573929": true,
         "2130157226329317740": true,
         "2130157653313626608": true,
-        "2130166251909767323": true
+        "2130166251909767323": true,
+        "2130219804158210161": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8676,5 +8676,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-07",
-  "updated_at": "2026-12-08T08:34:20+00:00"
+  "updated_at": "2026-12-08T08:36:28+00:00"
 }
