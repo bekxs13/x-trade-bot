@@ -5964,7 +5964,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2130367597073903959",
+      "last_id": "2130376981464399876",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6000,18 +6000,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-06T23:25:36.000Z",
-          "id": "2129718932646862853",
-          "quoted_text": "Have to agree with Clav's take on Bitcoin and quantum upgradeability. My own research into the field has led to similar conclusions. The potential PQ-Lattice and ECC breaks as well as theoretical RSA weaknesses means the time to act absolutely is now, and we have less of a runway for building the upgrade than we previously assumed.\n\nMy view on this topic is that we absolutely need real post-quantum signatures implemented on Bitcoin ASAP, which closes the 2021 Taproot exposure. Bitcoin should abs",
-          "text": "pretty hilarious to see the \u201cmainstream\u201d world farm crypto for views. still clearly the most valuable niche of the internet https://t.co/0hAlnJFfO3"
-        },
-        {
-          "created_at": "2026-12-06T23:26:55.000Z",
-          "id": "2129719262147490294",
-          "reply_to_id": "2129718932646862853",
-          "text": "crypto is cool you\u2019re a pussy and i hate you"
-        },
         {
           "created_at": "2026-12-07T12:39:39.000Z",
           "id": "2129918762765684828",
@@ -6116,11 +6104,23 @@
           "id": "2130352327400067225",
           "quoted_text": "Kyle Soska says a 2 million Bitcoin sell wall really might not be that bad \n\n\"You guys talked yesterday about the 2 million Bitcoin sell wall. I want to challenge you and say, is it really that bad? Think about what 2 million Bitcoin is.\u201d\n\n\u201cAt $30,000, $40,000 a Bitcoin, a 2 million Bitcoin sell wall is like less money than Anthropic just one shot out of the market on IPO day. It's like less money than the SpaceX one shot.\"\n\n\"And yet that is all it takes to clear like everything in Bitcoin. Like",
           "text": "don\u2019t touch the satoshi coins. https://t.co/PFFddBpQVc"
+        },
+        {
+          "created_at": "2026-12-08T19:00:24.000Z",
+          "id": "2130376968856273179",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2130374358946492416/img/49j3QgpIt4mhiUJQ.jpg"
+          ],
+          "text": "My full interview with @SoskaKyle on the Bitcoin civil war, why the AI labs want to crack Satoshi's keys, and Bitcoin lore\n\n2:12 Chinese Bitcoin miner cabal \n5:01 Roger Ver's Bitcoin Cash went to 0\n7:38 Soska's invisible $BCH trade\n11:13 should Satoshi keep his coins?\n16:10 Nic Carter was right\n18:57 Anthropic will break Satoshi\n20:48 crack the keys, go short, sell\n24:43 frontrunning the end of encryption\n26:32 what side will BlackRock choose?\n31:13 is a 2 million $BTC sell wall that bad?\n35:41 $BTC at $190K without quantum\n38:13 \"get me out of 80,000 Bitcoins\"\n44:15 what if China cracked it first?\n58:43 Arthur Hayes' Chad move"
+        },
+        {
+          "created_at": "2026-12-08T19:00:27.000Z",
+          "id": "2130376981464399876",
+          "quoted_text": "*MICHAEL BURRY SAYS HE'S SHORT PALO ALTO AND CROWDSTRIKE SHARES\n\nHard to argue with this\n\n$PANW at 30x sales, $CRWD at 45x sales",
+          "text": "even the biggest bears fear matthew prince how is this possible https://t.co/QprTQOiVki"
         }
       ],
       "reads": {
-        "2129718932646862853": "No call",
-        "2129719262147490294": "No call",
         "2129918762765684828": "No call",
         "2129920552487764316": "No call: bullish on btc (60%, too unsure)",
         "2129920973981839442": "No call",
@@ -6138,7 +6138,9 @@
         "2130296564446863613": "No call",
         "2130296713915318734": "No call",
         "2130318327834943589": "No call",
-        "2130352327400067225": "No call"
+        "2130352327400067225": "No call",
+        "2130376968856273179": "No call",
+        "2130376981464399876": "No call"
       },
       "replies": [
         {
@@ -6236,14 +6238,6 @@
         }
       ],
       "threads": {
-        "2123773738680299763": {
-          "alerted": [],
-          "self_replies": 0
-        },
-        "2123797243082006860": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2123813855151157432": {
           "alerted": [],
           "self_replies": 0
@@ -6637,11 +6631,17 @@
         "2130352327400067225": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130376968856273179": {
+          "alerted": [],
+          "self_replies": 0
+        },
+        "2130376981464399876": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129718932646862853": false,
-        "2129719262147490294": false,
         "2129918762765684828": true,
         "2129920552487764316": true,
         "2129920973981839442": true,
@@ -6674,7 +6674,9 @@
         "2130355485379326019": true,
         "2130356222779957681": true,
         "2130357762743833009": false,
-        "2130367597073903959": false
+        "2130367597073903959": false,
+        "2130376968856273179": true,
+        "2130376981464399876": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8659,5 +8661,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-08T18:50:24+00:00"
+  "updated_at": "2026-12-08T19:02:26+00:00"
 }
