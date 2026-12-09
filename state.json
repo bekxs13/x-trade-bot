@@ -1932,13 +1932,13 @@
           "updated_at": "2026-12-04T10:09:22.000Z"
         },
         "ant": {
-          "market": "stocks",
-          "post_id": "2130056994438721925",
-          "reason": "Anthropic (ANT) chart with a drawn path from ~115 down to ~70, matching his earlier 'sub $75 by EOY' call. Already recorded as bearish.",
+          "market": "crypto",
+          "post_id": "2130709814351479109",
+          "reason": "Points to ~100B of investor unlock sell pressure hitting ANT until Jan 19, a bearish read that matches the recorded bearish ANT view.",
           "scope": "ANT",
           "since": "2026-12-07",
           "stance": "bearish",
-          "updated_at": "2026-12-07T21:48:56.000Z"
+          "updated_at": "2026-12-09T17:03:01.000Z"
         },
         "btc": {
           "market": "crypto",
@@ -2217,7 +2217,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130708253604520157",
+      "last_id": "2130709814351479109",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2466,12 +2466,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-08T18:30:44.000Z",
-          "id": "2130369503771111514",
-          "reply_to_id": "2130368934906048768",
-          "text": "any other business that made $1.4B in revenue with another $1.3B in cash from capital raises, with growing user metrics in one of the most profitable verticals would never trade at $2B market cap if it was a public company, the only reason this discount exists is because ppl think memecoins are scams, & outside capital is not aware of the durability of pump as a business"
-        },
-        {
           "created_at": "2026-12-08T19:16:31.000Z",
           "id": "2130381024077210051",
           "quoted_text": "My thoughts on Bitcoin and the long term future of Crypto https://t.co/mruQTX4BYD",
@@ -2585,6 +2579,11 @@
             "https://pbs.twimg.com/media/HZHKWieXYAELYkl.jpg"
           ],
           "text": "anthropic discovered cryptography vulnerability in october, bitcoin down only no bounces all of q4 with open interest ramped, etf flows -6B, nsa announces urgency to upgrade to post-quantum security last week, $BTC nukes to $40k during low liquidity weekend hours\n\nthe next week:\n\n\u2022 Bitcoin ETFs inflows green for first time in 3 months\n\u2022 crypto approved to be held in everyone's 401ks\n\u2022 stablecoin supply rises $2,000,000,000 for first time in months\n\u2022 at the same time Bitcoin's American Reserve Modernization Act is amended & revisited \n\nok"
+        },
+        {
+          "created_at": "2026-12-09T17:03:01.000Z",
+          "id": "2130709814351479109",
+          "text": "ant has ~100B of sell pressure hitting the market from now till jan 19 through investor unlocks"
         }
       ],
       "reads": {
@@ -2603,7 +2602,8 @@
         "2130671625947287771": "No call",
         "2130671651440484721": "No call",
         "2130672360265023590": "TRADE LONG BTC",
-        "2130706869987459486": "No call: bullish on btc (same view as before)"
+        "2130706869987459486": "No call: bullish on btc (same view as before)",
+        "2130709814351479109": "No call: bearish on ANT (same view as before)"
       },
       "replies": [
         {
@@ -2701,10 +2701,6 @@
         }
       ],
       "threads": {
-        "2128583633594102023": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128590685020606589": {
           "alerted": [],
           "self_replies": 0
@@ -3129,10 +3125,13 @@
         "2130706869987459486": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130709814351479109": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130369503771111514": true,
         "2130381024077210051": true,
         "2130383628701938018": true,
         "2130394818828493160": true,
@@ -3166,7 +3165,8 @@
         "2130701945748771274": true,
         "2130703505325240326": false,
         "2130706869987459486": true,
-        "2130708253604520157": true
+        "2130708253604520157": true,
+        "2130709814351479109": true
       },
       "user_id": "973261472"
     },
@@ -8688,5 +8688,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-09T17:00:40+00:00"
+  "updated_at": "2026-12-09T17:04:20+00:00"
 }
