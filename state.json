@@ -1962,12 +1962,12 @@
         },
         "crypto market": {
           "market": "crypto",
-          "post_id": "2129642509215412718",
-          "reason": "He says 'trend remains down', calls BTC below 56k and ETH below 1500 'major bearish inflection points', and sees a V-bottom as unlikely. He also expects ETH and SOL to catch down, which flips his recorded bullish crypto market view.",
+          "post_id": "2130720262538559630",
+          "reason": "\"if you're in ai pivot to crypto\" with BTC bouncing vs Anthropic chart, plus recent bullish crypto flow posts, flips his recorded bearish crypto market view.",
           "scope": "crypto market",
-          "since": "2026-12-06",
-          "stance": "bearish",
-          "updated_at": "2026-12-06T18:21:55.000Z"
+          "since": "2026-12-09",
+          "stance": "bullish",
+          "updated_at": "2026-12-09T17:44:32.000Z"
         },
         "eth": {
           "market": "crypto",
@@ -2219,7 +2219,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130717135009685802",
+      "last_id": "2130720262538559630",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2468,12 +2468,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-08T19:16:31.000Z",
-          "id": "2130381024077210051",
-          "quoted_text": "My thoughts on Bitcoin and the long term future of Crypto https://t.co/mruQTX4BYD",
-          "text": "genny bottom https://t.co/QcgriATB9h"
-        },
-        {
           "created_at": "2026-12-08T19:26:52.000Z",
           "id": "2130383628701938018",
           "quoted_text": "This seems like the most likely scenario for btc. https://t.co/TXEE8sZAzW",
@@ -2586,10 +2580,17 @@
           "created_at": "2026-12-09T17:03:01.000Z",
           "id": "2130709814351479109",
           "text": "ant has ~100B of sell pressure hitting the market from now till jan 19 through investor unlocks"
+        },
+        {
+          "created_at": "2026-12-09T17:44:32.000Z",
+          "id": "2130720262538559630",
+          "images": [
+            "https://pbs.twimg.com/media/HZHWx1dWQAA_D2o.jpg"
+          ],
+          "text": "if you're in ai pivot to crypto https://t.co/vVGSffTnDR"
         }
       ],
       "reads": {
-        "2130381024077210051": "VIEW bullish on btc",
         "2130383628701938018": "No call",
         "2130394818828493160": "No call: bullish on btc (65%, too unsure)",
         "2130397351617634598": "No call",
@@ -2605,7 +2606,8 @@
         "2130671651440484721": "No call",
         "2130672360265023590": "TRADE LONG BTC",
         "2130706869987459486": "No call: bullish on btc (same view as before)",
-        "2130709814351479109": "No call: bearish on ANT (same view as before)"
+        "2130709814351479109": "No call: bearish on ANT (same view as before)",
+        "2130720262538559630": "VIEW bullish on crypto market"
       },
       "replies": [
         {
@@ -2703,10 +2705,6 @@
         }
       ],
       "threads": {
-        "2128590685020606589": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128596341496647741": {
           "alerted": [],
           "self_replies": 0
@@ -3131,10 +3129,15 @@
         "2130709814351479109": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130720262538559630": {
+          "alerted": [
+            "bias:crypto market:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130381024077210051": true,
         "2130383628701938018": true,
         "2130394818828493160": true,
         "2130397351617634598": true,
@@ -3168,7 +3171,8 @@
         "2130708253604520157": true,
         "2130709814351479109": true,
         "2130716888925639114": true,
-        "2130717135009685802": false
+        "2130717135009685802": false,
+        "2130720262538559630": true
       },
       "user_id": "973261472"
     },
@@ -8688,5 +8692,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-09T17:42:20+00:00"
+  "updated_at": "2026-12-09T17:46:25+00:00"
 }
