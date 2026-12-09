@@ -181,7 +181,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2130532449730154909",
+      "last_id": "2130561222290620675",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -202,19 +202,19 @@
         "BTC": {
           "asset": "BTC",
           "chain": "",
-          "confidence": 0.88,
+          "confidence": 0.85,
           "contract_address": "",
           "direction": "long",
-          "entry": "42069",
+          "entry": "47630",
           "horizon": "",
-          "last_seen": "2026-12-05T00:02:25.000Z",
+          "last_seen": "2026-12-09T07:12:33.000Z",
           "market": "crypto",
           "open_price": 45241.5,
-          "post_id": "2129003422494105878",
-          "reason": "\"Bought v small spot btc\" after checking off a flush to 42069; a new small spot long against the recorded BTC short.",
+          "post_id": "2130561222290620675",
+          "reason": "Hyperliquid card shows a BTC LONG 40X perp entered at 47,630, and the reply says vol has him 'trying perps over calls again'. BTC long is already on record since 12-05, but this is a new 40x perp at a new entry, so it counts as a fresh entry or add.",
           "since": "2026-12-05T00:02:25.000Z",
-          "structure": "spot",
-          "url": "https://x.com/based16z/status/2129003422494105878"
+          "structure": "perp",
+          "url": "https://x.com/based16z/status/2130561222290620675"
         },
         "GOOGL": {
           "asset": "GOOGL",
@@ -317,11 +317,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-06T07:20:38.000Z",
-          "id": "2129476093031882769",
-          "text": "Lottasaggitariusinthebuilding!"
-        },
         {
           "created_at": "2026-12-06T07:44:22.000Z",
           "id": "2129482061790712184",
@@ -443,10 +438,18 @@
           "id": "2130526687393931539",
           "quoted_text": "The entire economy for the last year has been fake\nAnthropic ran a ponzi scheme that went all the way to creating fake businesses to take loans from the federal reserve and cause hyperinflation\nElon figured it out and joined w/ spacex IPO\nAfter midterms datacenter ponzi collapsed due to bans, Anthropic paid off half of congress\n\n$2-3 Trillion will rip into BTC in one hour\nAll equities markets will panic sell off overnight\nCongress will be forced to backstop the dollar with silk road btc\nThey cry",
           "text": "The only guy schizo bull posting btc rn ain\u2019t even on ct! https://t.co/vg9aOPUCMf"
+        },
+        {
+          "created_at": "2026-12-09T07:12:33.000Z",
+          "id": "2130561222290620675",
+          "images": [
+            "https://pbs.twimg.com/media/HZFGIWRWQAAxHLG.jpg"
+          ],
+          "reply_to_id": "2130526687393931539",
+          "text": "vol got me trying perps over calls again (already down terribly https://t.co/UHEV0zZdf6"
         }
       ],
       "reads": {
-        "2129476093031882769": "No call",
         "2129482061790712184": "No call",
         "2129532203252023632": "No call",
         "2129742353921659054": "No call",
@@ -464,7 +467,8 @@
         "2130483005265502294": "No call",
         "2130498835143397722": "No call",
         "2130510014683173110": "No call",
-        "2130526687393931539": "No call"
+        "2130526687393931539": "No call",
+        "2130561222290620675": "TRADE LONG BTC"
       },
       "replies": [
         {
@@ -977,12 +981,13 @@
           "self_replies": 0
         },
         "2130526687393931539": {
-          "alerted": [],
-          "self_replies": 0
+          "alerted": [
+            "trade:BTC:long"
+          ],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2129476093031882769": false,
         "2129482061790712184": false,
         "2129532203252023632": false,
         "2129742353921659054": false,
@@ -1016,7 +1021,8 @@
         "2130510014683173110": false,
         "2130512501523804522": true,
         "2130526687393931539": true,
-        "2130532449730154909": true
+        "2130532449730154909": true,
+        "2130561222290620675": true
       },
       "user_id": "1446541960181858315"
     },
@@ -2217,7 +2223,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130546978518176178",
+      "last_id": "2130561354230579626",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2465,12 +2471,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-08T05:07:44.000Z",
-          "id": "2130167420006388019",
-          "reply_to_id": "2130166304632111444",
-          "text": "this is diff than nvda tho, nvda traders had been conditioned to long every dip for 3 years and at the tail end of a market cycle everybody piled for another free long\n\nstrk in comparison is owned by nobody, down -95%, & one of the only crypto projects w/ tech hardened specifically for this once in a generation event of breaking ecc & accelerating timelines to post-quantum readiness, also with stacked treasury from prev capital raises and runway+team necessary to continue to ship, & catalyst w transition from L2 to L1 in < 2 months"
-        },
-        {
           "created_at": "2026-12-08T05:14:15.000Z",
           "id": "2130169059258028484",
           "text": "closed all crypto shorts"
@@ -2585,6 +2585,11 @@
           "id": "2130508541811400938",
           "reply_to_id": "2130508054835654849",
           "text": "@munchPRMR i think the outcome that would be the worst for bitcoin is if anthropic has blowout q1 earnings &amp; the economy continues chugging along well enough that the fed does not feel its necessary to cut rates"
+        },
+        {
+          "created_at": "2026-12-09T07:13:05.000Z",
+          "id": "2130561354230579626",
+          "text": "yep"
         }
       ],
       "reads": {
@@ -2601,7 +2606,8 @@
         "2130445961272992199": "TRADE SHORT NET",
         "2130453078025679062": "No call",
         "2130458771709210888": "No call",
-        "2130488059296694391": "No call"
+        "2130488059296694391": "No call",
+        "2130561354230579626": "No call"
       },
       "replies": [
         {
@@ -2696,10 +2702,6 @@
         }
       ],
       "threads": {
-        "2125081599280582807": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125182437063790806": {
           "alerted": [],
           "self_replies": 0
@@ -3122,10 +3124,13 @@
         "2130488059296694391": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130561354230579626": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130167420006388019": true,
         "2130169059258028484": true,
         "2130176577937752570": true,
         "2130358045968335117": true,
@@ -3159,7 +3164,8 @@
         "2130518348614017413": false,
         "2130532456373882923": false,
         "2130543096463004075": false,
-        "2130546978518176178": false
+        "2130546978518176178": false,
+        "2130561354230579626": false
       },
       "user_id": "973261472"
     },
@@ -8689,5 +8695,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-09T07:08:25+00:00"
+  "updated_at": "2026-12-09T07:14:37+00:00"
 }
