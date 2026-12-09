@@ -181,7 +181,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2130499381069774991",
+      "last_id": "2130510014683173110",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -318,11 +318,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-06T06:07:46.000Z",
-          "id": "2129457751839416576",
-          "text": "\u2018This girl I was talking to was with Travis last night\u2019 \n\n\u2018\u2026That\u2019s not good\u2019"
-        },
-        {
           "created_at": "2026-12-06T06:47:45.000Z",
           "id": "2129467814419517829",
           "quoted_text": "taste, vision, agency, judgement",
@@ -439,10 +434,18 @@
           "created_at": "2026-12-09T03:04:39.000Z",
           "id": "2130498835143397722",
           "text": "Better vol adjusted short here"
+        },
+        {
+          "created_at": "2026-12-09T03:49:05.000Z",
+          "id": "2130510014683173110",
+          "images": [
+            "https://pbs.twimg.com/media/HZEXkPKaUAAEWEa.jpg"
+          ],
+          "quoted_text": "Together, we will tax the rich to cut our costs.\n\nWe will tax the rich for free childcare. We will tax the rich for fast and free buses. We will tax the rich for housing we can actually afford. And we will tax the rich to pay workers the wages they deserve. https://t.co/nfpMGn54dt",
+          "text": "Long LA MIA SF https://t.co/dm9pOxEKoU https://t.co/lnPe5RqNZo"
         }
       ],
       "reads": {
-        "2129457751839416576": "No call",
         "2129467814419517829": "No call",
         "2129476093031882769": "No call",
         "2129482061790712184": "No call",
@@ -460,7 +463,8 @@
         "2130432916576706688": "No call",
         "2130473827427926368": "No call",
         "2130483005265502294": "No call",
-        "2130498835143397722": "No call"
+        "2130498835143397722": "No call",
+        "2130510014683173110": "No call"
       },
       "replies": [
         {
@@ -561,10 +565,6 @@
         }
       ],
       "threads": {
-        "2125483186268590517": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125487682981916804": {
           "alerted": [],
           "self_replies": 0
@@ -975,11 +975,14 @@
         "2130498835143397722": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130510014683173110": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
         "2129357321432162318": true,
-        "2129457751839416576": false,
         "2129467814419517829": false,
         "2129476093031882769": false,
         "2129478997834670357": true,
@@ -1012,7 +1015,8 @@
         "2130480792338096156": true,
         "2130483005265502294": true,
         "2130498835143397722": true,
-        "2130499381069774991": false
+        "2130499381069774991": false,
+        "2130510014683173110": false
       },
       "user_id": "1446541960181858315"
     },
@@ -2207,7 +2211,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130508981814612427",
+      "last_id": "2130509985662534133",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2595,12 +2599,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-08T22:30:34.000Z",
-          "id": "2130429859604414901",
-          "reply_to_id": "2130419363857743915",
-          "text": "@0xBriann wow!"
-        },
-        {
           "created_at": "2026-12-08T22:47:58.000Z",
           "id": "2130434239543808162",
           "images": [
@@ -2686,6 +2684,12 @@
           "id": "2130508981814612427",
           "reply_to_id": "2130508588422504934",
           "text": "@munchPRMR i think we buy spot bitcoin now &amp; through h1 2027 &amp; win pretty hard in 2028"
+        },
+        {
+          "created_at": "2026-12-09T03:48:58.000Z",
+          "id": "2130509985662534133",
+          "reply_to_id": "2130509119341879492",
+          "text": "no, ive traded ant both directions & have no exposure to openai, but i believe it will make sense to also own the labs during peak negative sentiment against them even if fundamentals & revenues are \"bad\" because the chance that they cure cancer or something crazy just goes up exponentially over time as long as they have enough money to fund the buildout\n\nfeels like down before up tho"
         }
       ],
       "threads": {
@@ -3133,7 +3137,6 @@
         "2130408929779696027": true,
         "2130419254503834053": false,
         "2130427728621154530": false,
-        "2130429859604414901": false,
         "2130434239543808162": true,
         "2130445961272992199": true,
         "2130448276902289704": true,
@@ -3152,7 +3155,8 @@
         "2130506979118608663": false,
         "2130508054835654849": true,
         "2130508541811400938": true,
-        "2130508981814612427": true
+        "2130508981814612427": true,
+        "2130509985662534133": true
       },
       "user_id": "973261472"
     },
@@ -8679,5 +8683,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-09T03:46:22+00:00"
+  "updated_at": "2026-12-09T03:50:29+00:00"
 }
