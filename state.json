@@ -1164,7 +1164,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130467051747889575",
+      "last_id": "2130490960098525249",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1202,12 +1202,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-06T23:31:50.000Z",
-          "id": "2129720499857146183",
-          "reply_to_id": "2129720098999210278",
-          "text": "If it was so private, why can\u2019t Monero XMR be listed anywhere or have an ETF? \n\nWhy does true privacy have such a blacklist ?"
-        },
         {
           "created_at": "2026-12-07T00:20:58.000Z",
           "id": "2129732864640225449",
@@ -1327,10 +1321,14 @@
           "created_at": "2026-12-08T23:39:57.000Z",
           "id": "2130447318000529519",
           "text": "Cloudflare situation is like peak GME squeeze \n\nThis would be so fuckin funny if it plays out"
+        },
+        {
+          "created_at": "2026-12-09T02:33:22.000Z",
+          "id": "2130490960098525249",
+          "text": "Trout Capital Market Update Into FOMC https://t.co/yDInJUXpkt"
         }
       ],
       "reads": {
-        "2129720499857146183": "Read together with the post it replies to",
         "2129732864640225449": "VIEW bearish on btc forks",
         "2129745806878187984": "No call",
         "2129747396682973364": "No call",
@@ -1348,7 +1346,8 @@
         "2130386042096423301": "No call",
         "2130406310336450852": "No call: bearish on SPX (same view as before)",
         "2130414444547387543": "No call",
-        "2130447318000529519": "No call: bullish on NET (50%, too unsure)"
+        "2130447318000529519": "No call: bullish on NET (50%, too unsure)",
+        "2130490960098525249": "No call"
       },
       "replies": [
         {
@@ -1443,10 +1442,6 @@
         }
       ],
       "threads": {
-        "2127769538502840829": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2127779034209890655": {
           "alerted": [],
           "self_replies": 0
@@ -1854,10 +1849,13 @@
         "2130447318000529519": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130490960098525249": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129720499857146183": true,
         "2129732864640225449": true,
         "2129745806878187984": true,
         "2129747396682973364": false,
@@ -1891,7 +1889,8 @@
         "2130422059125842317": true,
         "2130427371090252053": false,
         "2130447318000529519": true,
-        "2130467051747889575": true
+        "2130467051747889575": true,
+        "2130490960098525249": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8687,5 +8686,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-09T02:32:32+00:00"
+  "updated_at": "2026-12-09T02:34:27+00:00"
 }
