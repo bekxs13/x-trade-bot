@@ -181,7 +181,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2130483005265502294",
+      "last_id": "2130498835143397722",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -318,14 +318,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-05T23:23:49.000Z",
-          "id": "2129356096724983930",
-          "images": [
-            "https://pbs.twimg.com/media/HYz-FKIWIAA3mgx.jpg"
-          ],
-          "text": "https://t.co/BFwXIAXtMV"
-        },
-        {
           "created_at": "2026-12-06T06:07:46.000Z",
           "id": "2129457751839416576",
           "text": "\u2018This girl I was talking to was with Travis last night\u2019 \n\n\u2018\u2026That\u2019s not good\u2019"
@@ -442,10 +434,14 @@
           "id": "2130483005265502294",
           "quoted_text": "i\u2019ve been quiet for a few days.\n\ni acquired a controlling stake in a NASDAQ-listed company. $4.8M market cap, trading at $0.12/share with a crazy 92.3% short interest. $6.2M in debt against $380K ARR, everyone thinks its dead\n\nit cost me $1,800,000 for 37.4% of the total shares. bought OTC over 3 weeks through two brokers so the I didn\u2019t spike the price\n\ni\u2019m tokenizing the equity on Robinhood chain - then i\u2019m pairing a memecoin with the tokenized stock\n\nthis isn\u2019t apple or nvidia, nor even GME (",
           "text": "Robinhood chain was great https://t.co/JpaCqPYFq5"
+        },
+        {
+          "created_at": "2026-12-09T03:04:39.000Z",
+          "id": "2130498835143397722",
+          "text": "Better vol adjusted short here"
         }
       ],
       "reads": {
-        "2129356096724983930": "No call",
         "2129457751839416576": "No call",
         "2129467814419517829": "No call",
         "2129476093031882769": "No call",
@@ -463,7 +459,8 @@
         "2130356804844675566": "No call",
         "2130432916576706688": "No call",
         "2130473827427926368": "No call",
-        "2130483005265502294": "No call"
+        "2130483005265502294": "No call",
+        "2130498835143397722": "No call"
       },
       "replies": [
         {
@@ -564,10 +561,6 @@
         }
       ],
       "threads": {
-        "2125429784629133823": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125483186268590517": {
           "alerted": [],
           "self_replies": 0
@@ -978,11 +971,14 @@
         "2130483005265502294": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130498835143397722": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
         "2129159778924445911": false,
-        "2129356096724983930": false,
         "2129357321432162318": true,
         "2129457751839416576": false,
         "2129467814419517829": false,
@@ -1015,7 +1011,8 @@
         "2130444172348002326": true,
         "2130473827427926368": true,
         "2130480792338096156": true,
-        "2130483005265502294": true
+        "2130483005265502294": true,
+        "2130498835143397722": true
       },
       "user_id": "1446541960181858315"
     },
@@ -1164,7 +1161,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130497860907184437",
+      "last_id": "2130499050009161869",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1351,18 +1348,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-08T21:15:31.000Z",
-          "id": "2130410973035102226",
-          "reply_to_id": "2130410667844993199",
-          "text": "@0xChurch ?"
-        },
-        {
-          "created_at": "2026-12-08T21:29:42.000Z",
-          "id": "2130414541498630463",
-          "reply_to_id": "2130406018030944669",
-          "text": "@notthreadguy @Evan_ss6 EvanSS6 groped me in a poker match when calling a bluff"
-        },
-        {
           "created_at": "2026-12-08T21:50:40.000Z",
           "id": "2130419817668841752",
           "reply_to_id": "2130419693416579171",
@@ -1439,6 +1424,18 @@
           "id": "2130497860907184437",
           "reply_to_id": "2130497775637082405",
           "text": "@latent0x BTM!"
+        },
+        {
+          "created_at": "2026-12-09T03:05:27.000Z",
+          "id": "2130499037233295690",
+          "reply_to_id": "2130498926834753640",
+          "text": "@dgelja Ty"
+        },
+        {
+          "created_at": "2026-12-09T03:05:30.000Z",
+          "id": "2130499050009161869",
+          "reply_to_id": "2130498945159938210",
+          "text": "@whenlamboser Ty!"
         }
       ],
       "threads": {
@@ -1872,9 +1869,7 @@
         "2130386042096423301": true,
         "2130399427542278279": true,
         "2130406310336450852": true,
-        "2130410973035102226": false,
         "2130414444547387543": true,
-        "2130414541498630463": false,
         "2130419817668841752": true,
         "2130422059125842317": true,
         "2130427371090252053": false,
@@ -1890,7 +1885,9 @@
         "2130494745260728607": false,
         "2130496251074576661": true,
         "2130497632518930587": false,
-        "2130497860907184437": true
+        "2130497860907184437": true,
+        "2130499037233295690": false,
+        "2130499050009161869": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8685,5 +8682,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-09T03:02:21+00:00"
+  "updated_at": "2026-12-09T03:06:31+00:00"
 }
