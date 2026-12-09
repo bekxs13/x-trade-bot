@@ -2214,7 +2214,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130452636864503935",
+      "last_id": "2130453322356384024",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2462,11 +2462,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-08T02:43:10.000Z",
-          "id": "2130131039615873403",
-          "text": "so is anyone else concerned that the technology engineers are using to automate writing all of our software is the same technology that's self-iteratively improving itself and breaking all of our existing systems"
-        },
-        {
           "created_at": "2026-12-08T03:01:14.000Z",
           "id": "2130135588280193043",
           "text": "i have acquired 1M $STRK tokens"
@@ -2583,10 +2578,15 @@
           ],
           "quoted_text": "have put on a short cloudflare position \n\n- has run a gaap net loss every quarter since ipo and deteriorating every year \n\n- generated nine-month free cash flow of only about $222 million. that is less than half of the stock comp expense\n\n- gross margin fell 3% yoy\n\n- is financing itself with $4.5 billion of face-value convertible notes\n\n- facing intense competition from akamai and fastly, zscaler, palo alto networks, and most importantly, the hyperscalers (aws cloudfront, microsoft azure front ",
           "text": "https://t.co/ifGNYyx0yI https://t.co/jKqOvD2ZL2"
+        },
+        {
+          "created_at": "2026-12-09T00:02:50.000Z",
+          "id": "2130453078025679062",
+          "quoted_text": "Kyle Soska believes hundreds of people knew about the quantum breakthroughs before they went public and calls it rotten behavior that they saw it as a trading opportunity \n\n\u201cThey chose not to say, \u2018Look, we need to keep this tight and really protect people.\u2019 They said, \u2018Yo, we can bang a huge trade off this\u2019\u201d\n\n\u201cThat is like rotten behavior. I mean, that is awful\u201d\n\n\u201cI thought it was an interesting coincidence that the ETF flows were historically bad every day. $300M, $500M, $700M\u201d\n\n\u201cThe day that ",
+          "text": "jokes aside next year how all of this is handled is going to be very important, hopefully everybody aligns in the best way possible https://t.co/jeChNDMJmY"
         }
       ],
       "reads": {
-        "2130131039615873403": "No call",
         "2130135588280193043": "TRADE LONG STRK",
         "2130136226657136914": "No call",
         "2130156641987567815": "No call",
@@ -2600,15 +2600,10 @@
         "2130397351617634598": "No call",
         "2130406706601730256": "No call",
         "2130419254503834053": "No call",
-        "2130445961272992199": "TRADE SHORT NET"
+        "2130445961272992199": "TRADE SHORT NET",
+        "2130453078025679062": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-08T19:34:29.000Z",
-          "id": "2130385544039248019",
-          "reply_to_id": "2130318775027134558",
-          "text": "@Auri_0x i can sell it if you want!"
-        },
         {
           "created_at": "2026-12-08T19:38:13.000Z",
           "id": "2130386485744660481",
@@ -2695,13 +2690,15 @@
           "id": "2130452636864503935",
           "reply_to_id": "2130444889762693466",
           "text": "@artsch00lreject lmao"
+        },
+        {
+          "created_at": "2026-12-09T00:03:48.000Z",
+          "id": "2130453322356384024",
+          "reply_to_id": "2130406018030944669",
+          "text": "@notthreadguy @Evan_ss6 oh wow"
         }
       ],
       "threads": {
-        "2124974939728199879": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125044944658423857": {
           "alerted": [],
           "self_replies": 0
@@ -3124,10 +3121,13 @@
             "trade:NET:short"
           ],
           "self_replies": 0
+        },
+        "2130453078025679062": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130131039615873403": false,
         "2130135588280193043": true,
         "2130136226657136914": false,
         "2130156641987567815": true,
@@ -3140,7 +3140,6 @@
         "2130369503771111514": true,
         "2130381024077210051": true,
         "2130383628701938018": true,
-        "2130385544039248019": false,
         "2130386485744660481": false,
         "2130386981008130162": true,
         "2130394818828493160": true,
@@ -3161,7 +3160,9 @@
         "2130434239543808162": true,
         "2130445961272992199": true,
         "2130448276902289704": true,
-        "2130452636864503935": false
+        "2130452636864503935": false,
+        "2130453078025679062": true,
+        "2130453322356384024": false
       },
       "user_id": "973261472"
     },
@@ -8688,5 +8689,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-09T00:02:22+00:00"
+  "updated_at": "2026-12-09T00:04:33+00:00"
 }
