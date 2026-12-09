@@ -3586,7 +3586,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2130431918747656482",
+      "last_id": "2130457325211124126",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3622,15 +3622,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-05T19:35:34.000Z",
-          "id": "2129298654267908287",
-          "images": [
-            "https://pbs.twimg.com/media/HYzJ1QRXgAAJixY.jpg"
-          ],
-          "quoted_text": "https://t.co/8njnlLb9Sp",
-          "text": "we are in the everyone in crypto twitter is giving pep talks to each other stage https://t.co/cACXohoFnZ https://t.co/lKpMJKBivp"
-        },
         {
           "created_at": "2026-12-05T20:07:00.000Z",
           "id": "2129306565693808702",
@@ -3758,10 +3749,18 @@
           "id": "2130352284332945871",
           "reply_to_id": "2130352108146942151",
           "text": "the winning trades were all me, obviously"
+        },
+        {
+          "created_at": "2026-12-09T00:19:42.000Z",
+          "id": "2130457325211124126",
+          "images": [
+            "https://pbs.twimg.com/tweet_video_thumb/HZDno9rXwAA7Zid.jpg"
+          ],
+          "reply_to_id": "2130457150011146563",
+          "text": "@DKokotajlo the worst part is my initial gut reaction was more like this https://t.co/Ou7QXFa9XB"
         }
       ],
       "reads": {
-        "2129298654267908287": "No call: bearish on crypto market (60%, too unsure)",
         "2129306565693808702": "No call",
         "2129363779574259983": "No call",
         "2129365626313703572": "No call",
@@ -3782,12 +3781,6 @@
         "2130352284332945871": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-07T17:14:18.000Z",
-          "id": "2129987880567124204",
-          "reply_to_id": "2129979189323575593",
-          "text": "@kgreifeld wow"
-        },
         {
           "created_at": "2026-12-07T17:14:42.000Z",
           "id": "2129987982656495873",
@@ -3871,6 +3864,12 @@
           "id": "2130431918747656482",
           "reply_to_id": "2130406666051174715",
           "text": "@AndrewCurran_ its been a lot longer than 3 weeks for me and i feel worse and worse when does the better come"
+        },
+        {
+          "created_at": "2026-12-09T00:19:01.000Z",
+          "id": "2130457150011146563",
+          "reply_to_id": "2130413881667555551",
+          "text": "@DKokotajlo oh yikes"
         }
       ],
       "threads": {
@@ -4280,7 +4279,6 @@
         }
       },
       "trading": {
-        "2129298654267908287": true,
         "2129306565693808702": false,
         "2129317827685269967": false,
         "2129363779574259983": false,
@@ -4292,7 +4290,6 @@
         "2129744869606244453": false,
         "2129942163819823250": false,
         "2129948984487645590": true,
-        "2129987880567124204": false,
         "2129987982656495873": false,
         "2129989024416674224": false,
         "2129993810578903241": true,
@@ -4314,7 +4311,9 @@
         "2130324802380648696": false,
         "2130352108146942151": true,
         "2130352284332945871": true,
-        "2130431918747656482": false
+        "2130431918747656482": false,
+        "2130457150011146563": false,
+        "2130457325211124126": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8686,5 +8685,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-09T00:18:18+00:00"
+  "updated_at": "2026-12-09T00:20:23+00:00"
 }
