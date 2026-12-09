@@ -1044,12 +1044,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2130688698136273347",
-          "reason": "Says a DVOL spike 'does not mean there is a clear bottom', in line with his recent calls for BTC to drop hard after CPI. Matches his recorded bearish BTC view.",
+          "post_id": "2130743641216020817",
+          "reason": "'Do you understand now' brags about earlier calls to finish lower with put spreads near 50-52k, matching his existing bearish BTC view.",
           "scope": "btc",
           "since": "2026-12-03",
           "stance": "bearish",
-          "updated_at": "2026-12-09T15:39:06.000Z"
+          "updated_at": "2026-12-09T19:17:26.000Z"
         },
         "btc forks": {
           "market": "crypto",
@@ -1175,7 +1175,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130735470191813087",
+      "last_id": "2130743641216020817",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1213,18 +1213,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-08T04:22:03.000Z",
-          "id": "2130155926560833588",
-          "images": [
-            "https://pbs.twimg.com/media/HY_U0XUaUAAeQ1E.png",
-            "https://pbs.twimg.com/media/HY_U4yFbQAA8Gq1.png",
-            "https://pbs.twimg.com/media/HY_VB9pbcAAggUT.png",
-            "https://pbs.twimg.com/media/HY_VhS4acAAD_83.png"
-          ],
-          "reply_to_id": "2130155924266590704",
-          "text": "https://t.co/fzTG17yMUu"
-        },
         {
           "created_at": "2026-12-08T06:20:12.000Z",
           "id": "2130185658199310588",
@@ -1332,10 +1320,18 @@
           ],
           "reply_to_id": "2130712259899097493",
           "text": "It's a real move sorta. \n\nNeed more Spot Delta bid, need less Perp Long Delta to be super safe.. some Longs are unwinding as we grind higher tho. There is a real thick wall at 51.6-52k lol \n\nDepth is really really bad up here for passive absorption. Smells like BTC on FOMC! https://t.co/Y0IJduP9Cw"
+        },
+        {
+          "created_at": "2026-12-09T19:17:26.000Z",
+          "id": "2130743641216020817",
+          "images": [
+            "https://pbs.twimg.com/media/HZHr_2abUAAzv5e.png"
+          ],
+          "quoted_text": "Next 48hrs https://t.co/rKslTMMJ2h",
+          "text": "Do you understand now\n\nTEAROUT WHEN SHORT, TRANCE WHEN LONG https://t.co/nj8jLLFF9O https://t.co/gPKazqtxjV"
         }
       ],
       "reads": {
-        "2130155926560833588": "Read together with the post it replies to",
         "2130185658199310588": "No call",
         "2130237019884597625": "No call",
         "2130370698803843535": "No call: neutral on btc (60%, too unsure)",
@@ -1353,7 +1349,8 @@
         "2130688698136273347": "No call: bearish on btc (same view as before)",
         "2130689251004305472": "No call",
         "2130712259899097493": "No call",
-        "2130712757410648296": "No call"
+        "2130712757410648296": "No call",
+        "2130743641216020817": "No call: bearish on btc (same view as before)"
       },
       "replies": [
         {
@@ -1454,10 +1451,6 @@
         }
       ],
       "threads": {
-        "2128088859682697294": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128101682827632793": {
           "alerted": [],
           "self_replies": 0
@@ -1865,10 +1858,13 @@
         "2130712259899097493": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2130743641216020817": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130155926560833588": false,
         "2130185658199310588": false,
         "2130237019884597625": false,
         "2130370698803843535": true,
@@ -1902,7 +1898,8 @@
         "2130730058402959626": false,
         "2130730106767450317": false,
         "2130734886202028225": false,
-        "2130735470191813087": false
+        "2130735470191813087": false,
+        "2130743641216020817": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8689,5 +8686,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-09T18:58:21+00:00"
+  "updated_at": "2026-12-09T19:18:25+00:00"
 }
