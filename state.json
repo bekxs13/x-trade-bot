@@ -1175,7 +1175,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130766009611235655",
+      "last_id": "2130766961353335295",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1213,11 +1213,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-08T18:35:29.000Z",
-          "id": "2130370698803843535",
-          "text": "The IB Whale has closed the Jan-Feb 6900/7000-7300 put spreads \n\nHow much emphasis I put on this? Win rate is less than 40%. \n\nPlus, they\u2019re already in the money. \n\nAs for BTC, I don\u2019t think we see a sell again till post CPI / FOMC . Unless we front run lmao"
-        },
         {
           "created_at": "2026-12-08T19:36:27.000Z",
           "id": "2130386042096423301",
@@ -1337,10 +1332,15 @@
             "https://pbs.twimg.com/media/HZIAXPebIAA1USz.png"
           ],
           "text": "I hope this rewires some peoples brains when trading , specifically cattered to $BTC here https://t.co/z5epvKzwwq"
+        },
+        {
+          "created_at": "2026-12-09T20:48:51.000Z",
+          "id": "2130766648466624818",
+          "reply_to_id": "2130766009611235655",
+          "text": "the point is.. stop shorting lows, stop longing highs.\n\nIn an explosive trend (up or down) you do not chase the end of a move. \n\nYou step back , look for retests for an entry (are you shorting highs or longing lows?) \n\nyou do not be the FOMO chaser."
         }
       ],
       "reads": {
-        "2130370698803843535": "No call: neutral on btc (60%, too unsure)",
         "2130386042096423301": "No call",
         "2130406310336450852": "No call: bearish on SPX (same view as before)",
         "2130414444547387543": "No call",
@@ -1358,24 +1358,10 @@
         "2130712757410648296": "No call",
         "2130743641216020817": "No call: bearish on btc (same view as before)",
         "2130761290918637585": "No call: bearish on btc (same view as before)",
-        "2130766009611235655": "No call: bearish on btc (same view as before)"
+        "2130766009611235655": "No call: bearish on btc (same view as before)",
+        "2130766648466624818": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-09T18:00:02.000Z",
-          "id": "2130724165426782469",
-          "reply_to_id": "2130724056949272648",
-          "text": "@joao_wedson @Alphractal thanks quant"
-        },
-        {
-          "created_at": "2026-12-09T18:23:27.000Z",
-          "id": "2130730058402959626",
-          "images": [
-            "https://pbs.twimg.com/media/HZHfsOFbgAEuAjC.png"
-          ],
-          "reply_to_id": "2130728935000281196",
-          "text": "@0xSrM3ta Should it? https://t.co/IqVCSxSlcq"
-        },
         {
           "created_at": "2026-12-09T18:23:39.000Z",
           "id": "2130730106767450317",
@@ -1460,6 +1446,18 @@
           "id": "2130764175685365885",
           "reply_to_id": "2130764055707111789",
           "text": "@cedosalah bigger than mine"
+        },
+        {
+          "created_at": "2026-12-09T20:49:10.000Z",
+          "id": "2130766726757584940",
+          "reply_to_id": "2130766602991710679",
+          "text": "@Oxxyy13 Not anymore. I am waiting for a 50-55m EMA lol \n\nI want Gold in Q1 I think."
+        },
+        {
+          "created_at": "2026-12-09T20:50:05.000Z",
+          "id": "2130766961353335295",
+          "reply_to_id": "2130766785221693731",
+          "text": "@Oxxyy13 I like 2800-3150 if I am greedy, 3300 is also a cool spot.\n\nI just dont think Gold lows are in personally"
         }
       ],
       "threads": {
@@ -1873,11 +1871,10 @@
         },
         "2130766009611235655": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2130370698803843535": true,
         "2130386042096423301": true,
         "2130399427542278279": true,
         "2130406310336450852": true,
@@ -1894,8 +1891,6 @@
         "2130689251004305472": true,
         "2130712259899097493": true,
         "2130712757410648296": true,
-        "2130724165426782469": false,
-        "2130730058402959626": false,
         "2130730106767450317": false,
         "2130734886202028225": false,
         "2130735470191813087": false,
@@ -1911,7 +1906,10 @@
         "2130762685369430149": false,
         "2130763484157940168": true,
         "2130764175685365885": false,
-        "2130766009611235655": true
+        "2130766009611235655": true,
+        "2130766648466624818": true,
+        "2130766726757584940": true,
+        "2130766961353335295": true
       },
       "user_id": "1841011241877168128"
     },
@@ -2231,7 +2229,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130738718516588661",
+      "last_id": "2130766577066737974",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2625,12 +2623,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-09T16:31:45.000Z",
-          "id": "2130701945748771274",
-          "reply_to_id": "2130700682445615198",
-          "text": "@ShaneStoffer you are really going to enjoy perps once you discover them"
-        },
-        {
           "created_at": "2026-12-09T16:37:56.000Z",
           "id": "2130703505325240326",
           "reply_to_id": "2130696634774237687",
@@ -2713,6 +2705,12 @@
           "id": "2130738718516588661",
           "reply_to_id": "2130738283323805897",
           "text": "@frontrunpro yea was wrong, this was my update https://t.co/K6RFuGFuUS"
+        },
+        {
+          "created_at": "2026-12-09T20:48:34.000Z",
+          "id": "2130766577066737974",
+          "reply_to_id": "2130730226670096634",
+          "text": "@Andrey_10gwei lol i bought it on a public wallet you can literally see me buy right before the tweet and you can see that i havent sold"
         }
       ],
       "threads": {
@@ -3164,7 +3162,6 @@
         "2130671625947287771": true,
         "2130671651440484721": false,
         "2130672360265023590": true,
-        "2130701945748771274": true,
         "2130703505325240326": false,
         "2130706869987459486": true,
         "2130708253604520157": true,
@@ -3183,7 +3180,8 @@
         "2130736392326033468": true,
         "2130736539059556523": false,
         "2130736908988776783": true,
-        "2130738718516588661": true
+        "2130738718516588661": true,
+        "2130766577066737974": true
       },
       "user_id": "973261472"
     },
@@ -8694,5 +8692,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-09T20:48:24+00:00"
+  "updated_at": "2026-12-09T20:50:25+00:00"
 }
