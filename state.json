@@ -2243,7 +2243,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130769798858715192",
+      "last_id": "2130770118367940792",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2284,16 +2284,16 @@
           "confidence": 0.85,
           "contract_address": "",
           "direction": "long",
-          "entry": "~48k",
-          "horizon": "intraday into FOMC",
-          "last_seen": "2026-12-09T14:34:11.000Z",
+          "entry": "~50,100",
+          "horizon": "",
+          "last_seen": "2026-12-09T21:02:38.000Z",
           "market": "crypto",
           "open_price": 63042.23,
-          "post_id": "2130672360265023590",
-          "reason": "At 14:22 he posted 'lets go', at 14:31 'i am long bitcoin', and here he lays out the setup: it shouldn't spend time below 48k, shorts are offside, and holding through a hawkish FOMC would be a strong signal. This reads as a fresh intraday long entry today, separate from the long on record since 11-18.",
+          "post_id": "2130770118367940792",
+          "reason": "\"we will buy here and pray\" after a hawkish presser, with BTC -50% in a month. This is a fresh buy or add on BTC at about $50.1k, not just a reminder of the existing long.",
           "since": "2026-11-18T18:00:36.000Z",
-          "structure": "unknown",
-          "url": "https://x.com/blknoiz06/status/2130672360265023590"
+          "structure": "spot",
+          "url": "https://x.com/blknoiz06/status/2130770118367940792"
         },
         "DRV": {
           "asset": "DRV",
@@ -2492,14 +2492,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-08T21:48:26.000Z",
-          "id": "2130419254503834053",
-          "images": [
-            "https://pbs.twimg.com/media/HZDFAHXXkAAdwsb.jpg"
-          ],
-          "text": "https://t.co/ngpP8fYqUd"
-        },
-        {
           "created_at": "2026-12-08T22:22:06.000Z",
           "id": "2130427728621154530",
           "reply_to_id": "2130425223011000365",
@@ -2612,10 +2604,14 @@
           "created_at": "2026-12-09T21:01:22.000Z",
           "id": "2130769798858715192",
           "text": "gold is ripping"
+        },
+        {
+          "created_at": "2026-12-09T21:02:38.000Z",
+          "id": "2130770118367940792",
+          "text": "if this presser happened while bitcoin was at 80k i wouldve max shorted, HOWEVER, it is -50% in a month and ppl are saying its dead because of supercomputers that dont exist yet, therefore we will buy here and pray"
         }
       ],
       "reads": {
-        "2130419254503834053": "No call",
         "2130445961272992199": "TRADE SHORT NET",
         "2130453078025679062": "No call",
         "2130458771709210888": "No call",
@@ -2632,7 +2628,8 @@
         "2130736908988776783": "No call: neutral on sol (60%, too unsure)",
         "2130768822470852656": "No call",
         "2130769766348398675": "VIEW bullish on crypto vs equities",
-        "2130769798858715192": "No call"
+        "2130769798858715192": "No call",
+        "2130770118367940792": "TRADE LONG BTC"
       },
       "replies": [
         {
@@ -2727,10 +2724,6 @@
         }
       ],
       "threads": {
-        "2128613634087825915": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128626835546394727": {
           "alerted": [],
           "self_replies": 0
@@ -3159,10 +3152,15 @@
         "2130769798858715192": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130770118367940792": {
+          "alerted": [
+            "trade:BTC:long"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130419254503834053": false,
         "2130427728621154530": false,
         "2130445961272992199": true,
         "2130453078025679062": true,
@@ -3196,7 +3194,8 @@
         "2130768822470852656": true,
         "2130769334091870643": true,
         "2130769766348398675": true,
-        "2130769798858715192": true
+        "2130769798858715192": true,
+        "2130770118367940792": true
       },
       "user_id": "973261472"
     },
@@ -8707,5 +8706,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-09T21:02:26+00:00"
+  "updated_at": "2026-12-09T21:04:26+00:00"
 }
