@@ -1175,7 +1175,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130676199060127856",
+      "last_id": "2130676827194790199",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1213,11 +1213,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-07T20:13:20.000Z",
-          "id": "2130032936804380765",
-          "text": "Hey Trouts\n\nGotta be honest,  mechanically if the SPX keeps accepting lower here under 7250 it\u2019s not lookin good\n\nBTC is doing what it always does where it elevates a bit before the final sell, that is normal. \n\nAs a Wyckoff asset, it will consolidate / chop. \n\n(As stated before they must keep it higher for a bit in a smaller liquidity market to prevent too much selling from taking it out too fast. Market Coordination plays very tactical when real liquidity is leaving / entering (study ETFs, hedge funds etc)  )"
-        },
         {
           "created_at": "2026-12-07T20:28:18.000Z",
           "id": "2130036701670392228",
@@ -1333,10 +1328,14 @@
           "created_at": "2026-12-09T14:09:17.000Z",
           "id": "2130666095220813954",
           "text": "7250 SPX\n\n50-52k for BTC\n\nVIX 20 \n\nTells everything over the next 30 days, above or below\n\nSincerely, BigTrout (and no I am not Satoshi!)"
+        },
+        {
+          "created_at": "2026-12-09T14:51:56.000Z",
+          "id": "2130676827194790199",
+          "text": "Where do we stop on the SPX today? Winner gets me for 45 minutes \n\n(My guess is we revert to flat / open by end of day)"
         }
       ],
       "reads": {
-        "2130032936804380765": "No call: bearish on btc (same view as before)",
         "2130036701670392228": "No call",
         "2130048227164762522": "No call",
         "2130142408994361494": "No call",
@@ -1354,7 +1353,8 @@
         "2130527487709106412": "No call",
         "2130650617156943903": "No call: bearish on btc (same view as before)",
         "2130661978263978383": "No call",
-        "2130666095220813954": "No call"
+        "2130666095220813954": "No call",
+        "2130676827194790199": "No call"
       },
       "replies": [
         {
@@ -1449,10 +1449,6 @@
         }
       ],
       "threads": {
-        "2127907180141809789": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128049785307623604": {
           "alerted": [],
           "self_replies": 0
@@ -1860,10 +1856,13 @@
         "2130666095220813954": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130676827194790199": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130032936804380765": true,
         "2130036701670392228": false,
         "2130048227164762522": true,
         "2130142408994361494": true,
@@ -1897,7 +1896,8 @@
         "2130672736712446105": false,
         "2130673075113083375": false,
         "2130673680053424171": false,
-        "2130676199060127856": true
+        "2130676199060127856": true,
+        "2130676827194790199": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8691,5 +8691,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-09T14:50:28+00:00"
+  "updated_at": "2026-12-09T14:52:27+00:00"
 }
