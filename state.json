@@ -1175,7 +1175,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130712259899097493",
+      "last_id": "2130712757410648296",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1213,17 +1213,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-08T04:22:03.000Z",
-          "id": "2130155924266590704",
-          "images": [
-            "https://pbs.twimg.com/media/HY_SpCZbwAEaFdf.png",
-            "https://pbs.twimg.com/media/HY_UVeVbMAAnCuD.png",
-            "https://pbs.twimg.com/media/HY_Uj2AaAAAmc4F.png",
-            "https://pbs.twimg.com/media/HY_Uu-GaMAAbRdQ.png"
-          ],
-          "text": "Bitfinex: \"It is likely that we still have further to go.\" $BTC https://t.co/7FVViuyhdQ"
-        },
         {
           "created_at": "2026-12-08T04:22:03.000Z",
           "id": "2130155926560833588",
@@ -1333,10 +1322,19 @@
           "created_at": "2026-12-09T17:12:44.000Z",
           "id": "2130712259899097493",
           "text": "They're gonna try and push BTC into 51.5k right into the meeting aren't they lmao"
+        },
+        {
+          "created_at": "2026-12-09T17:14:42.000Z",
+          "id": "2130712757410648296",
+          "images": [
+            "https://pbs.twimg.com/media/HZHPulSa0AAY8Mg.jpg",
+            "https://pbs.twimg.com/media/HZHPvzsaYAEhIc3.jpg"
+          ],
+          "reply_to_id": "2130712259899097493",
+          "text": "It's a real move sorta. \n\nNeed more Spot Delta bid, need less Perp Long Delta to be super safe.. some Longs are unwinding as we grind higher tho. There is a real thick wall at 51.6-52k lol \n\nDepth is really really bad up here for passive absorption. Smells like BTC on FOMC! https://t.co/Y0IJduP9Cw"
         }
       ],
       "reads": {
-        "2130155924266590704": "No call: bearish on btc (same view as before)",
         "2130155926560833588": "Read together with the post it replies to",
         "2130185658199310588": "No call",
         "2130237019884597625": "No call",
@@ -1354,7 +1352,8 @@
         "2130676827194790199": "No call",
         "2130688698136273347": "No call: bearish on btc (same view as before)",
         "2130689251004305472": "No call",
-        "2130712259899097493": "No call"
+        "2130712259899097493": "No call",
+        "2130712757410648296": "No call"
       },
       "replies": [
         {
@@ -1859,11 +1858,10 @@
         },
         "2130712259899097493": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2130155924266590704": true,
         "2130155926560833588": false,
         "2130185658199310588": false,
         "2130237019884597625": false,
@@ -1897,7 +1895,8 @@
         "2130708873287983258": false,
         "2130710832715878546": false,
         "2130711914531680562": false,
-        "2130712259899097493": true
+        "2130712259899097493": true,
+        "2130712757410648296": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8687,5 +8686,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-09T17:14:27+00:00"
+  "updated_at": "2026-12-09T17:16:23+00:00"
 }
