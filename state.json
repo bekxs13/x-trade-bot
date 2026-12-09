@@ -1051,12 +1051,12 @@
         },
         "crypto market": {
           "market": "macro",
-          "post_id": "2129043493716992506",
-          "reason": "Reply says 'Post FOMC let's get our final flush across the SPX/BTC', which is a near-term bearish view on both SPX and BTC, matching his recorded bearish views. The longer-term hope ('next cycle') is a bottoming outlook, not a call to buy yet.",
+          "post_id": "2130493287538766238",
+          "reason": "\"Where are the buyers? For everything?\" and \"don't see how it is time to degen\" signal a cautious/bearish read across markets, matching prior bearish views.",
           "scope": "crypto market",
           "since": "2026-12-03",
           "stance": "bearish",
-          "updated_at": "2026-12-05T02:41:39.000Z"
+          "updated_at": "2026-12-09T02:42:37.000Z"
         },
         "dxy": {
           "market": "macro",
@@ -1164,7 +1164,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130491949677502476",
+      "last_id": "2130493287538766238",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1202,11 +1202,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-07T00:20:58.000Z",
-          "id": "2129732864640225449",
-          "text": "Video will be out later as I have a last minute dinner to attend. \n\nBut ask yourself this if you believe in the fork wars bullshit. \n\nWhen has a BTC fork ever outperformed BTC? Why does the king always go up, while things like BCH, BTG, BCD, BSV, XEC continue to get rinsed?"
-        },
         {
           "created_at": "2026-12-07T01:12:23.000Z",
           "id": "2129745806878187984",
@@ -1326,10 +1321,14 @@
           "created_at": "2026-12-09T02:33:22.000Z",
           "id": "2130490960098525249",
           "text": "Trout Capital Market Update Into FOMC https://t.co/yDInJUXpkt"
+        },
+        {
+          "created_at": "2026-12-09T02:42:37.000Z",
+          "id": "2130493287538766238",
+          "text": "Only thing I can say is.. Where are the buyers? For everything?\n\nAnd why is the strength not like early 2025/2026? \n\nI just don't see how it is time to degen in just yet with risks still unresolved/pending events."
         }
       ],
       "reads": {
-        "2129732864640225449": "VIEW bearish on btc forks",
         "2129745806878187984": "No call",
         "2129747396682973364": "No call",
         "2129829920226562106": "No call: bearish on btc (60%, too unsure)",
@@ -1347,7 +1346,8 @@
         "2130406310336450852": "No call: bearish on SPX (same view as before)",
         "2130414444547387543": "No call",
         "2130447318000529519": "No call: bullish on NET (50%, too unsure)",
-        "2130490960098525249": "No call"
+        "2130490960098525249": "No call",
+        "2130493287538766238": "No call: bearish on crypto market (same view as before)"
       },
       "replies": [
         {
@@ -1442,10 +1442,6 @@
         }
       ],
       "threads": {
-        "2127779034209890655": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2127828981160587377": {
           "alerted": [],
           "self_replies": 0
@@ -1853,10 +1849,13 @@
         "2130490960098525249": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130493287538766238": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129732864640225449": true,
         "2129745806878187984": true,
         "2129747396682973364": false,
         "2129829920226562106": true,
@@ -1890,7 +1889,8 @@
         "2130447318000529519": true,
         "2130467051747889575": true,
         "2130490960098525249": true,
-        "2130491949677502476": false
+        "2130491949677502476": false,
+        "2130493287538766238": true
       },
       "user_id": "1841011241877168128"
     },
@@ -5985,7 +5985,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2130488988846711116",
+      "last_id": "2130493528253816930",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6170,24 +6170,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-08T21:47:19.000Z",
-          "id": "2130418976219922842",
-          "reply_to_id": "2130418886483079554",
-          "text": "@cryptunez @Cloudflare thanks for the heads up"
-        },
-        {
-          "created_at": "2026-12-08T22:14:15.000Z",
-          "id": "2130425754571903127",
-          "reply_to_id": "2130425622103007351",
-          "text": "@krewe_x @MarketBubble movie"
-        },
-        {
-          "created_at": "2026-12-08T22:16:42.000Z",
-          "id": "2130426367695008169",
-          "reply_to_id": "2130413953649942988",
-          "text": "@cameron @winklevosscap @Gemini chad"
-        },
-        {
           "created_at": "2026-12-08T22:18:04.000Z",
           "id": "2130426715033731485",
           "reply_to_id": "2130415810384634064",
@@ -6261,6 +6243,24 @@
           "id": "2130488988846711116",
           "reply_to_id": "2130488914511106310",
           "text": "@Recently_Rugged fuck yeah"
+        },
+        {
+          "created_at": "2026-12-09T02:42:25.000Z",
+          "id": "2130493239853560258",
+          "reply_to_id": "2130493171734032646",
+          "text": "@mildyVolatile ty"
+        },
+        {
+          "created_at": "2026-12-09T02:42:50.000Z",
+          "id": "2130493343222157771",
+          "reply_to_id": "2130493279632572452",
+          "text": "@0xfoobar thanks man"
+        },
+        {
+          "created_at": "2026-12-09T02:43:34.000Z",
+          "id": "2130493528253816930",
+          "reply_to_id": "2130491433950093423",
+          "text": "@mk4_lul don\u2019t touch the fuck g coins"
         }
       ],
       "threads": {
@@ -6681,9 +6681,6 @@
         "2130386127072727175": false,
         "2130406018030944669": false,
         "2130407398825161130": false,
-        "2130418976219922842": false,
-        "2130425754571903127": false,
-        "2130426367695008169": false,
         "2130426715033731485": false,
         "2130430978447622291": false,
         "2130433530136076330": false,
@@ -6702,7 +6699,10 @@
         "2130483223637458986": false,
         "2130486828960448825": false,
         "2130487199607234859": false,
-        "2130488988846711116": false
+        "2130488988846711116": false,
+        "2130493239853560258": false,
+        "2130493343222157771": false,
+        "2130493528253816930": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8686,5 +8686,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-09T02:40:33+00:00"
+  "updated_at": "2026-12-09T02:44:24+00:00"
 }
