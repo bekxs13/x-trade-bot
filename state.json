@@ -1942,12 +1942,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2130381024077210051",
-          "reason": "\"genny bottom\" (generational bottom) quoting a long-form Bitcoin/crypto thoughts post reads as a contrarian call that BTC is bottoming. It follows his earlier \"much closer to a bottom now\" and flips his recorded bearish btc view.",
+          "post_id": "2130706869987459486",
+          "reason": "Contrasts the fear-driven nuke to $40k with a week of bullish news (ETF inflows, 401k approval, stablecoin growth, reserve act) and ends with 'ok', implying the bottom is in. This matches his recorded bullish BTC view.",
           "scope": "btc",
           "since": "2026-12-08",
           "stance": "bullish",
-          "updated_at": "2026-12-08T19:16:31.000Z"
+          "updated_at": "2026-12-09T16:51:19.000Z"
         },
         "creator coins": {
           "market": "crypto",
@@ -2217,7 +2217,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130703505325240326",
+      "last_id": "2130706869987459486",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2466,12 +2466,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-08T18:05:16.000Z",
-          "id": "2130363092299129043",
-          "quoted_text": "Anthropic has updated their usage policy:\n\n'Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.' https://t.co/VUOqHXvX6Q https://t.co/9eTTymaF2I",
-          "text": "can we get some crypto ppl added to the anthropic x nsa cabal? im certain crypto protocols will move faster to upgrade security than banks &amp; everyone else except the top tech cos https://t.co/lXdfN89OyR"
-        },
-        {
           "created_at": "2026-12-08T18:30:44.000Z",
           "id": "2130369503771111514",
           "reply_to_id": "2130368934906048768",
@@ -2583,10 +2577,17 @@
           "id": "2130672360265023590",
           "quoted_text": "https://t.co/ngpP8fYqUd",
           "text": "this is the idea, shouldnt spend much time back below 48k today if this is gonna play, think shorts are offsides here and the move down was very thin, dunno how many of them have closed already but there was a very large oi increase when that nsa cryptography news hit\n\nfomc today also and likely that warsh leans hawkish so believe consensus is likely bearish here, if this sustains even with a hike + bearish dot plots would be strong signal\n\ngl"
+        },
+        {
+          "created_at": "2026-12-09T16:51:19.000Z",
+          "id": "2130706869987459486",
+          "images": [
+            "https://pbs.twimg.com/media/HZHKWieXYAELYkl.jpg"
+          ],
+          "text": "anthropic discovered cryptography vulnerability in october, bitcoin down only no bounces all of q4 with open interest ramped, etf flows -6B, nsa announces urgency to upgrade to post-quantum security last week, $BTC nukes to $40k during low liquidity weekend hours\n\nthe next week:\n\n\u2022 Bitcoin ETFs inflows green for first time in 3 months\n\u2022 crypto approved to be held in everyone's 401ks\n\u2022 stablecoin supply rises $2,000,000,000 for first time in months\n\u2022 at the same time Bitcoin's American Reserve Modernization Act is amended & revisited \n\nok"
         }
       ],
       "reads": {
-        "2130363092299129043": "No call",
         "2130381024077210051": "VIEW bullish on btc",
         "2130383628701938018": "No call",
         "2130394818828493160": "No call: bullish on btc (65%, too unsure)",
@@ -2601,7 +2602,8 @@
         "2130669520486551660": "No call",
         "2130671625947287771": "No call",
         "2130671651440484721": "No call",
-        "2130672360265023590": "TRADE LONG BTC"
+        "2130672360265023590": "TRADE LONG BTC",
+        "2130706869987459486": "No call: bullish on btc (same view as before)"
       },
       "replies": [
         {
@@ -2699,10 +2701,6 @@
         }
       ],
       "threads": {
-        "2128582937620906355": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128583633594102023": {
           "alerted": [],
           "self_replies": 0
@@ -3127,10 +3125,13 @@
             "trade:BTC:long"
           ],
           "self_replies": 0
+        },
+        "2130706869987459486": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130363092299129043": false,
         "2130369503771111514": true,
         "2130381024077210051": true,
         "2130383628701938018": true,
@@ -3164,7 +3165,8 @@
         "2130696589324755224": true,
         "2130697906890174529": true,
         "2130701945748771274": true,
-        "2130703505325240326": false
+        "2130703505325240326": false,
+        "2130706869987459486": true
       },
       "user_id": "973261472"
     },
@@ -8689,5 +8691,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-09T16:38:19+00:00"
+  "updated_at": "2026-12-09T16:52:24+00:00"
 }
