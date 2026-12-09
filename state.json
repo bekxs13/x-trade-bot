@@ -3587,7 +3587,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2130457325211124126",
+      "last_id": "2130468003682902418",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3623,14 +3623,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-05T20:07:00.000Z",
-          "id": "2129306565693808702",
-          "images": [
-            "https://pbs.twimg.com/media/HYzRCBCWMAAcr6U.png"
-          ],
-          "text": "everything will be ok! https://t.co/hBduWFv09V"
-        },
         {
           "created_at": "2026-12-05T20:51:45.000Z",
           "id": "2129317827685269967",
@@ -3759,10 +3751,17 @@
           ],
           "reply_to_id": "2130457150011146563",
           "text": "@DKokotajlo the worst part is my initial gut reaction was more like this https://t.co/Ou7QXFa9XB"
+        },
+        {
+          "created_at": "2026-12-09T01:02:08.000Z",
+          "id": "2130468003682902418",
+          "images": [
+            "https://pbs.twimg.com/media/HZDxQFTXIAEusO6.jpg"
+          ],
+          "text": "can levent just let the community have this one https://t.co/fwSUXaL7G8"
         }
       ],
       "reads": {
-        "2129306565693808702": "No call",
         "2129363779574259983": "No call",
         "2129365626313703572": "No call",
         "2129406948860743813": "No call",
@@ -3779,7 +3778,8 @@
         "2130103187373724055": "No call",
         "2130314769089675669": "No call",
         "2130352108146942151": "No call",
-        "2130352284332945871": "No call"
+        "2130352284332945871": "No call",
+        "2130468003682902418": "No call"
       },
       "replies": [
         {
@@ -3874,10 +3874,6 @@
         }
       ],
       "threads": {
-        "2123911555209433425": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123928519906394521": {
           "alerted": [],
           "self_replies": 0
@@ -4277,10 +4273,13 @@
         "2130352108146942151": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2130468003682902418": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129306565693808702": false,
         "2129317827685269967": false,
         "2129363779574259983": false,
         "2129365626313703572": true,
@@ -4314,7 +4313,8 @@
         "2130352284332945871": true,
         "2130431918747656482": false,
         "2130457150011146563": false,
-        "2130457325211124126": false
+        "2130457325211124126": false,
+        "2130468003682902418": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8692,5 +8692,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-09T01:00:33+00:00"
+  "updated_at": "2026-12-09T01:04:22+00:00"
 }
