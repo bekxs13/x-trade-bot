@@ -1984,6 +1984,15 @@
           "stance": "bullish",
           "updated_at": "2026-12-09T17:44:32.000Z"
         },
+        "crypto vs equities": {
+          "market": "macro",
+          "post_id": "2130769766348398675",
+          "reason": "'the fabled long crypto short equities trade' after a hawkish Fed comment signals a view that crypto outperforms stocks, consistent with his bullish crypto and bearish stocks/macro views.",
+          "scope": "crypto vs equities",
+          "since": "2026-12-09",
+          "stance": "bullish",
+          "updated_at": "2026-12-09T21:01:14.000Z"
+        },
         "eth": {
           "market": "crypto",
           "post_id": "2114719900367466659",
@@ -2234,7 +2243,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130769334091870643",
+      "last_id": "2130769798858715192",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2483,17 +2492,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-08T20:58:34.000Z",
-          "id": "2130406706601730256",
-          "text": "anyone else hearing the cloudflare rumors?"
-        },
-        {
-          "created_at": "2026-12-08T21:07:24.000Z",
-          "id": "2130408929779696027",
-          "reply_to_id": "2130408794286866706",
-          "text": "@clementetv_ i dont even think most of CT owns any bitcoin tbh"
-        },
-        {
           "created_at": "2026-12-08T21:48:26.000Z",
           "id": "2130419254503834053",
           "images": [
@@ -2604,10 +2602,19 @@
           "created_at": "2026-12-09T20:57:29.000Z",
           "id": "2130768822470852656",
           "text": "i dont think he couldve been any more hawkish than that i mean jeez"
+        },
+        {
+          "created_at": "2026-12-09T21:01:14.000Z",
+          "id": "2130769766348398675",
+          "text": "the fabled long crypto short equities trade can we pull it off again lets see"
+        },
+        {
+          "created_at": "2026-12-09T21:01:22.000Z",
+          "id": "2130769798858715192",
+          "text": "gold is ripping"
         }
       ],
       "reads": {
-        "2130406706601730256": "No call",
         "2130419254503834053": "No call",
         "2130445961272992199": "TRADE SHORT NET",
         "2130453078025679062": "No call",
@@ -2623,7 +2630,9 @@
         "2130720262538559630": "VIEW bullish on crypto market",
         "2130727262509036005": "No call",
         "2130736908988776783": "No call: neutral on sol (60%, too unsure)",
-        "2130768822470852656": "No call"
+        "2130768822470852656": "No call",
+        "2130769766348398675": "VIEW bullish on crypto vs equities",
+        "2130769798858715192": "No call"
       },
       "replies": [
         {
@@ -2718,14 +2727,6 @@
         }
       ],
       "threads": {
-        "2128603626633388181": {
-          "alerted": [],
-          "self_replies": 0
-        },
-        "2128606907590185160": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128613634087825915": {
           "alerted": [],
           "self_replies": 0
@@ -3148,11 +3149,19 @@
         "2130768822470852656": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130769766348398675": {
+          "alerted": [
+            "bias:crypto vs equities:bullish"
+          ],
+          "self_replies": 0
+        },
+        "2130769798858715192": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130406706601730256": false,
-        "2130408929779696027": true,
         "2130419254503834053": false,
         "2130427728621154530": false,
         "2130445961272992199": true,
@@ -3185,7 +3194,9 @@
         "2130738718516588661": true,
         "2130766577066737974": true,
         "2130768822470852656": true,
-        "2130769334091870643": true
+        "2130769334091870643": true,
+        "2130769766348398675": true,
+        "2130769798858715192": true
       },
       "user_id": "973261472"
     },
@@ -8696,5 +8707,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-09T21:00:32+00:00"
+  "updated_at": "2026-12-09T21:02:26+00:00"
 }
