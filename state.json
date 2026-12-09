@@ -1175,7 +1175,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130763484157940168",
+      "last_id": "2130764175685365885",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1357,12 +1357,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-09T17:41:51.000Z",
-          "id": "2130719589021675704",
-          "reply_to_id": "2130718471839522995",
-          "text": "@c2mtrading market coordination"
-        },
-        {
           "created_at": "2026-12-09T18:00:02.000Z",
           "id": "2130724165426782469",
           "reply_to_id": "2130724056949272648",
@@ -1455,6 +1449,12 @@
           "id": "2130763484157940168",
           "reply_to_id": "2130762783272861809",
           "text": "@Bravestone_OG i stg you guys are either blind or you don't listen or maybe somehow whats in TG vs X is not possible. I put out a full article for you to read, very detailed. \n\nI am not looking for more uptrend passed 52k."
+        },
+        {
+          "created_at": "2026-12-09T20:39:01.000Z",
+          "id": "2130764175685365885",
+          "reply_to_id": "2130764055707111789",
+          "text": "@cedosalah bigger than mine"
         }
       ],
       "threads": {
@@ -1890,7 +1890,6 @@
         "2130689251004305472": true,
         "2130712259899097493": true,
         "2130712757410648296": true,
-        "2130719589021675704": true,
         "2130724165426782469": false,
         "2130730058402959626": false,
         "2130730106767450317": false,
@@ -1906,7 +1905,8 @@
         "2130762200432460006": false,
         "2130762456209527020": true,
         "2130762685369430149": false,
-        "2130763484157940168": true
+        "2130763484157940168": true,
+        "2130764175685365885": false
       },
       "user_id": "1841011241877168128"
     },
@@ -3602,7 +3602,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2130744069978558569",
+      "last_id": "2130764288239317408",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3638,15 +3638,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-06T17:16:13.000Z",
-          "id": "2129625973050282146",
-          "images": [
-            "https://pbs.twimg.com/media/HY3zecDWcAEIa1g.png",
-            "https://pbs.twimg.com/media/HY3ziJRWQAAvfsY.png"
-          ],
-          "text": "https://t.co/tdX6cDxTvA"
-        },
         {
           "created_at": "2026-12-06T17:30:26.000Z",
           "id": "2129629550241800631",
@@ -3767,10 +3758,18 @@
             "https://pbs.twimg.com/media/HZHlnM3WEAAg0v-.jpg"
           ],
           "text": "cool website https://t.co/CNQIiyCDoY"
+        },
+        {
+          "created_at": "2026-12-09T20:39:28.000Z",
+          "id": "2130764288239317408",
+          "images": [
+            "https://pbs.twimg.com/media/HZH-u-FXYAAVJEN.png"
+          ],
+          "quoted_text": "can levent just let the community have this one https://t.co/fwSUXaL7G8",
+          "text": "so is this reduction roughly as hard as collatz itself? time to find out https://t.co/PMIbdDjlyX https://t.co/GC9YFnUqgR"
         }
       ],
       "reads": {
-        "2129625973050282146": "No call",
         "2129629550241800631": "No call",
         "2129648411829739641": "No call",
         "2129744869606244453": "No call",
@@ -3788,7 +3787,8 @@
         "2130482197807157443": "No call",
         "2130693207512306130": "No call",
         "2130709036316365115": "No call",
-        "2130736568314802328": "No call"
+        "2130736568314802328": "No call",
+        "2130764288239317408": "No call"
       },
       "replies": [
         {
@@ -3886,10 +3886,6 @@
         }
       ],
       "threads": {
-        "2124001290762047674": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124008458756432215": {
           "alerted": [],
           "self_replies": 0
@@ -4289,10 +4285,13 @@
         "2130736568314802328": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130764288239317408": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129625973050282146": false,
         "2129629550241800631": true,
         "2129648411829739641": false,
         "2129744869606244453": false,
@@ -4326,7 +4325,8 @@
         "2130710682345840856": false,
         "2130711994810441948": false,
         "2130736568314802328": false,
-        "2130744069978558569": false
+        "2130744069978558569": false,
+        "2130764288239317408": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8689,5 +8689,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-09T20:38:20+00:00"
+  "updated_at": "2026-12-09T20:40:30+00:00"
 }
