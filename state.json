@@ -5992,7 +5992,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2130459641633005878",
+      "last_id": "2130460033594925307",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6028,12 +6028,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-07T23:50:07.000Z",
-          "id": "2130087488546889999",
-          "quoted_text": "ANTHROPIC, OPENAI AI MODELS FOUND WEAKNESS IN ELLIPTIC CURVE ENCRYPTION IN OCTOBER WHICH PROMPTED RECENT SECURITY PUSH: NYT https://t.co/UNOk1wlXrN",
-          "text": "three months to destroy the market while we have no idea what\u2019s going on \ud83d\ude10 https://t.co/vzIOgJTLTS"
-        },
         {
           "created_at": "2026-12-08T01:04:36.000Z",
           "id": "2130106235718631843",
@@ -6153,10 +6147,14 @@
           ],
           "quoted_text": "@realcolegood @vercel Honestly it's just been sad and disappointing to see Matthew let down the internet, customers, ecosystem and his own team\u2026 and double down on his mistakes. He's been erratic and unstable in all our interactions, so I'm not surprised.",
           "text": "https://t.co/06s9bbWw67 https://t.co/PfROILOSGH"
+        },
+        {
+          "created_at": "2026-12-09T00:30:28.000Z",
+          "id": "2130460033594925307",
+          "text": "markets are about to get really, really weird"
         }
       ],
       "reads": {
-        "2130087488546889999": "No call",
         "2130106235718631843": "No call",
         "2130106660970504196": "No call",
         "2130276096469762266": "No call",
@@ -6173,7 +6171,8 @@
         "2130450154679361701": "No call: bearish on NET (60%, too unsure)",
         "2130454515275227480": "No call",
         "2130455701789065479": "No call",
-        "2130457788656898053": "No call"
+        "2130457788656898053": "No call",
+        "2130460033594925307": "No call"
       },
       "replies": [
         {
@@ -6271,10 +6270,6 @@
         }
       ],
       "threads": {
-        "2123859424334799336": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123861753809318229": {
           "alerted": [],
           "self_replies": 0
@@ -6672,10 +6667,13 @@
         "2130457788656898053": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130460033594925307": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130087488546889999": true,
         "2130106235718631843": true,
         "2130106660970504196": false,
         "2130276096469762266": true,
@@ -6709,7 +6707,8 @@
         "2130455701789065479": false,
         "2130456201641267218": false,
         "2130457788656898053": false,
-        "2130459641633005878": false
+        "2130459641633005878": false,
+        "2130460033594925307": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8693,5 +8692,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-09T00:30:23+00:00"
+  "updated_at": "2026-12-09T00:32:27+00:00"
 }
