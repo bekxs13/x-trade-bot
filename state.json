@@ -1175,7 +1175,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130671758881726953",
+      "last_id": "2130672736712446105",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1358,21 +1358,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-09T14:10:01.000Z",
-          "id": "2130666280265109529",
-          "reply_to_id": "2130625940958957677",
-          "text": "@thagoat168 Hold the fuck on. I liked this without looking closer\n\nWho am I here?"
-        },
-        {
-          "created_at": "2026-12-09T14:10:38.000Z",
-          "id": "2130666434607100257",
-          "images": [
-            "https://pbs.twimg.com/tweet_video_thumb/HZGl08zbUAARE-_.jpg"
-          ],
-          "reply_to_id": "2130666341904392245",
-          "text": "@testdumbass https://t.co/z6l2OYiqK3"
-        },
-        {
           "created_at": "2026-12-09T14:11:27.000Z",
           "id": "2130666638412558355",
           "reply_to_id": "2130666493449003073",
@@ -1449,6 +1434,18 @@
           "id": "2130671758881726953",
           "reply_to_id": "2130671430605934982",
           "text": "@buyerofponzi And that\u2019s how BigTrout did the reveal . Crazy."
+        },
+        {
+          "created_at": "2026-12-09T14:35:13.000Z",
+          "id": "2130672622258336107",
+          "reply_to_id": "2130672212981985445",
+          "text": "@itsminutess Why"
+        },
+        {
+          "created_at": "2026-12-09T14:35:41.000Z",
+          "id": "2130672736712446105",
+          "reply_to_id": "2130672309342003628",
+          "text": "@alphaticaio Financial advice !"
         }
       ],
       "threads": {
@@ -1886,8 +1883,6 @@
         "2130650617156943903": true,
         "2130661978263978383": true,
         "2130666095220813954": true,
-        "2130666280265109529": false,
-        "2130666434607100257": false,
         "2130666638412558355": false,
         "2130666791169143155": false,
         "2130666817014444316": false,
@@ -1900,7 +1895,9 @@
         "2130668906218184847": false,
         "2130670846637400120": false,
         "2130671106361377045": false,
-        "2130671758881726953": false
+        "2130671758881726953": false,
+        "2130672622258336107": false,
+        "2130672736712446105": false
       },
       "user_id": "1841011241877168128"
     },
@@ -2220,7 +2217,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130671651440484721",
+      "last_id": "2130672822439793095",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2258,18 +2255,19 @@
         "BTC": {
           "asset": "BTC",
           "chain": "",
-          "confidence": 0.75,
+          "confidence": 0.85,
           "contract_address": "",
           "direction": "long",
-          "entry": "",
-          "horizon": "bounce into end of year",
+          "entry": "~48k",
+          "horizon": "intraday into FOMC",
+          "last_seen": "2026-12-09T14:34:11.000Z",
           "market": "crypto",
           "open_price": 63042.23,
-          "post_id": "2124201919153307945",
-          "reason": "\"gonna try to bid for a bounce this week\" followed by a basket list of DRV, VVV, ZEC, HYPE, PUMP, BTC and PEARL. It is stated intent to buy the basket for a bounce, which also flips the recorded HYPE short.",
+          "post_id": "2130672360265023590",
+          "reason": "At 14:22 he posted 'lets go', at 14:31 'i am long bitcoin', and here he lays out the setup: it shouldn't spend time below 48k, shorts are offside, and holding through a hawkish FOMC would be a strong signal. This reads as a fresh intraday long entry today, separate from the long on record since 11-18.",
           "since": "2026-11-18T18:00:36.000Z",
-          "structure": "spot",
-          "url": "https://x.com/blknoiz06/status/2124201919153307945"
+          "structure": "unknown",
+          "url": "https://x.com/blknoiz06/status/2130672360265023590"
         },
         "DRV": {
           "asset": "DRV",
@@ -2468,12 +2466,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-08T18:00:22.000Z",
-          "id": "2130361862256746745",
-          "quoted_text": "Long story short: perps are here.\n\nTrade crypto perpetual futures on Robinhood. 24/7. No expiration. Buy or sell across supported crypto assets. https://t.co/LriLHgVGXt",
-          "text": "robinhood is kinda like the pump app now except they dont give their users 1M/day in incentives https://t.co/W2WgJfLcTk"
-        },
-        {
           "created_at": "2026-12-08T18:05:16.000Z",
           "id": "2130363092299129043",
           "quoted_text": "Anthropic has updated their usage policy:\n\n'Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.' https://t.co/VUOqHXvX6Q https://t.co/9eTTymaF2I",
@@ -2585,10 +2577,15 @@
           "created_at": "2026-12-09T14:31:22.000Z",
           "id": "2130671651440484721",
           "text": "lets see"
+        },
+        {
+          "created_at": "2026-12-09T14:34:11.000Z",
+          "id": "2130672360265023590",
+          "quoted_text": "https://t.co/ngpP8fYqUd",
+          "text": "this is the idea, shouldnt spend much time back below 48k today if this is gonna play, think shorts are offsides here and the move down was very thin, dunno how many of them have closed already but there was a very large oi increase when that nsa cryptography news hit\n\nfomc today also and likely that warsh leans hawkish so believe consensus is likely bearish here, if this sustains even with a hike + bearish dot plots would be strong signal\n\ngl"
         }
       ],
       "reads": {
-        "2130361862256746745": "No call",
         "2130363092299129043": "No call",
         "2130381024077210051": "VIEW bullish on btc",
         "2130383628701938018": "No call",
@@ -2603,27 +2600,10 @@
         "2130561354230579626": "No call",
         "2130669520486551660": "No call",
         "2130671625947287771": "No call",
-        "2130671651440484721": "No call"
+        "2130671651440484721": "No call",
+        "2130672360265023590": "TRADE LONG BTC"
       },
       "replies": [
-        {
-          "created_at": "2026-12-09T01:28:54.000Z",
-          "id": "2130474737092505765",
-          "reply_to_id": "2130473827427926368",
-          "text": "@based16z LMAO"
-        },
-        {
-          "created_at": "2026-12-09T02:28:20.000Z",
-          "id": "2130489695737925876",
-          "reply_to_id": "2130489635046388103",
-          "text": "@RAP3MEFR hayes new article"
-        },
-        {
-          "created_at": "2026-12-09T02:30:24.000Z",
-          "id": "2130490214401638689",
-          "reply_to_id": "2130489228719190444",
-          "text": "the EA crowd has shown they are willing to get money in the door by any means necessary, sbf put 500M intro anthropic in 2021\n\n& it kinda makes sense if they believe that this machine intelligence which can either save or destroy humanity requires them to invest trillions into its creation, their morals are already compromised because they believe their mission is more important than anything else"
-        },
         {
           "created_at": "2026-12-09T02:39:24.000Z",
           "id": "2130492480839942214",
@@ -2695,13 +2675,27 @@
           "id": "2130592913474113755",
           "reply_to_id": "2130585513006448973",
           "text": "@AGCypher @Pumpfun many of you seem to think i am an idiot and im just not exactly sure how you all keep coming to this conclusion"
+        },
+        {
+          "created_at": "2026-12-09T14:35:28.000Z",
+          "id": "2130672683625156957",
+          "reply_to_id": "2130671759791972414",
+          "text": "@bitcoinlfgo i was buying spot last night also"
+        },
+        {
+          "created_at": "2026-12-09T14:35:51.000Z",
+          "id": "2130672778860720428",
+          "reply_to_id": "2130672149706752063",
+          "text": "@nokoiner bitcoin does not have you miscreants to sell into my tweets."
+        },
+        {
+          "created_at": "2026-12-09T14:36:01.000Z",
+          "id": "2130672822439793095",
+          "reply_to_id": "2130671854360699023",
+          "text": "@0x48M gl!"
         }
       ],
       "threads": {
-        "2126126899516854617": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128582937620906355": {
           "alerted": [],
           "self_replies": 0
@@ -3124,10 +3118,15 @@
         "2130671651440484721": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130672360265023590": {
+          "alerted": [
+            "trade:BTC:long"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130361862256746745": true,
         "2130363092299129043": false,
         "2130369503771111514": true,
         "2130381024077210051": true,
@@ -3141,10 +3140,7 @@
         "2130445961272992199": true,
         "2130453078025679062": true,
         "2130458771709210888": false,
-        "2130474737092505765": false,
         "2130488059296694391": false,
-        "2130489695737925876": true,
-        "2130490214401638689": false,
         "2130492480839942214": false,
         "2130506979118608663": false,
         "2130508054835654849": true,
@@ -3161,7 +3157,11 @@
         "2130592913474113755": false,
         "2130669520486551660": false,
         "2130671625947287771": true,
-        "2130671651440484721": false
+        "2130671651440484721": false,
+        "2130672360265023590": true,
+        "2130672683625156957": true,
+        "2130672778860720428": true,
+        "2130672822439793095": false
       },
       "user_id": "973261472"
     },
@@ -8688,5 +8688,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-09T14:32:36+00:00"
+  "updated_at": "2026-12-09T14:36:29+00:00"
 }
