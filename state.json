@@ -1175,7 +1175,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130688698136273347",
+      "last_id": "2130689251004305472",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1213,11 +1213,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-07T21:14:06.000Z",
-          "id": "2130048227164762522",
-          "text": "Yall remember all the bros who said BTC cycle was broken cuz we hit an ATH before the Halving?\n\nWe should put them in a cuck chair!"
-        },
         {
           "created_at": "2026-12-08T03:28:21.000Z",
           "id": "2130142408994361494",
@@ -1332,10 +1327,15 @@
           "created_at": "2026-12-09T15:39:06.000Z",
           "id": "2130688698136273347",
           "text": "I see a lot of \u201cDVOL\u201d Bitcoin Volatility index posts\n\nYou guys are not understanding this is tied to Options implied VOL, not the asset itself \n\nIt is not exactly the VIX. \n\nJust cuz there is a high spike, does not mean there is a clear bottom. Also.. those indexes topped in 2024"
+        },
+        {
+          "created_at": "2026-12-09T15:41:18.000Z",
+          "id": "2130689251004305472",
+          "reply_to_id": "2130688698136273347",
+          "text": "\u201cWhy did they top in Mar 2024?\u201d \n\nBecause call skew was cranked."
         }
       ],
       "reads": {
-        "2130048227164762522": "No call",
         "2130142408994361494": "No call",
         "2130155924266590704": "No call: bearish on btc (same view as before)",
         "2130155926560833588": "Read together with the post it replies to",
@@ -1353,7 +1353,8 @@
         "2130661978263978383": "No call",
         "2130666095220813954": "No call",
         "2130676827194790199": "No call",
-        "2130688698136273347": "No call: bearish on btc (same view as before)"
+        "2130688698136273347": "No call: bearish on btc (same view as before)",
+        "2130689251004305472": "No call"
       },
       "replies": [
         {
@@ -1858,11 +1859,10 @@
         },
         "2130688698136273347": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2130048227164762522": true,
         "2130142408994361494": true,
         "2130155924266590704": true,
         "2130155926560833588": false,
@@ -1896,7 +1896,8 @@
         "2130679681691336986": true,
         "2130686076843143307": false,
         "2130688391109136866": true,
-        "2130688698136273347": true
+        "2130688698136273347": true,
+        "2130689251004305472": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8688,5 +8689,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-09T15:40:30+00:00"
+  "updated_at": "2026-12-09T15:42:25+00:00"
 }
