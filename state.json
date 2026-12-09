@@ -181,7 +181,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2130480792338096156",
+      "last_id": "2130483005265502294",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -318,14 +318,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-05T23:21:01.000Z",
-          "id": "2129355391167345079",
-          "images": [
-            "https://pbs.twimg.com/media/HYz9cPBWAAAwOVB.jpg"
-          ],
-          "text": "10 trillion well spent https://t.co/14Ik7l6dj1"
-        },
-        {
           "created_at": "2026-12-05T23:23:49.000Z",
           "id": "2129356096724983930",
           "images": [
@@ -444,10 +436,15 @@
           "created_at": "2026-12-09T01:25:17.000Z",
           "id": "2130473827427926368",
           "text": "Bitcoin community gives up on pumping bitcoin (too hard), pivots to fudding cloudlfare"
+        },
+        {
+          "created_at": "2026-12-09T02:01:45.000Z",
+          "id": "2130483005265502294",
+          "quoted_text": "i\u2019ve been quiet for a few days.\n\ni acquired a controlling stake in a NASDAQ-listed company. $4.8M market cap, trading at $0.12/share with a crazy 92.3% short interest. $6.2M in debt against $380K ARR, everyone thinks its dead\n\nit cost me $1,800,000 for 37.4% of the total shares. bought OTC over 3 weeks through two brokers so the I didn\u2019t spike the price\n\ni\u2019m tokenizing the equity on Robinhood chain - then i\u2019m pairing a memecoin with the tokenized stock\n\nthis isn\u2019t apple or nvidia, nor even GME (",
+          "text": "Robinhood chain was great https://t.co/JpaCqPYFq5"
         }
       ],
       "reads": {
-        "2129355391167345079": "No call",
         "2129356096724983930": "No call",
         "2129457751839416576": "No call",
         "2129467814419517829": "No call",
@@ -465,7 +462,8 @@
         "2130219804158210161": "No call",
         "2130356804844675566": "No call",
         "2130432916576706688": "No call",
-        "2130473827427926368": "No call"
+        "2130473827427926368": "No call",
+        "2130483005265502294": "No call"
       },
       "replies": [
         {
@@ -566,10 +564,6 @@
         }
       ],
       "threads": {
-        "2125428175740297363": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125429784629133823": {
           "alerted": [],
           "self_replies": 0
@@ -980,11 +974,14 @@
         "2130473827427926368": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130483005265502294": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
         "2129159778924445911": false,
-        "2129355391167345079": false,
         "2129356096724983930": false,
         "2129357321432162318": true,
         "2129457751839416576": false,
@@ -1017,7 +1014,8 @@
         "2130441596655288741": true,
         "2130444172348002326": true,
         "2130473827427926368": true,
-        "2130480792338096156": true
+        "2130480792338096156": true,
+        "2130483005265502294": true
       },
       "user_id": "1446541960181858315"
     },
@@ -3586,7 +3584,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2130482197807157443",
+      "last_id": "2130483042276028873",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3780,12 +3778,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-07T17:14:42.000Z",
-          "id": "2129987982656495873",
-          "reply_to_id": "2129732824609800541",
-          "text": "@TW_trades_ lol"
-        },
-        {
           "created_at": "2026-12-07T17:18:51.000Z",
           "id": "2129989024416674224",
           "reply_to_id": "2129914969701724198",
@@ -3868,6 +3860,12 @@
           "id": "2130457150011146563",
           "reply_to_id": "2130413881667555551",
           "text": "@DKokotajlo oh yikes"
+        },
+        {
+          "created_at": "2026-12-09T02:01:54.000Z",
+          "id": "2130483042276028873",
+          "reply_to_id": "2130482949414170976",
+          "text": "@AndrewCurran_ it's been 4 or so years"
         }
       ],
       "threads": {
@@ -4286,7 +4284,6 @@
         "2129744869606244453": false,
         "2129942163819823250": false,
         "2129948984487645590": true,
-        "2129987982656495873": false,
         "2129989024416674224": false,
         "2129993810578903241": true,
         "2130040574158020740": true,
@@ -4311,7 +4308,8 @@
         "2130457150011146563": false,
         "2130457325211124126": false,
         "2130468003682902418": false,
-        "2130482197807157443": true
+        "2130482197807157443": true,
+        "2130483042276028873": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8689,5 +8687,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-09T02:00:29+00:00"
+  "updated_at": "2026-12-09T02:02:26+00:00"
 }
