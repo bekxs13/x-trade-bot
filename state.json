@@ -1044,12 +1044,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2130650617156943903",
-          "reason": "'Near 50k by open', then 'drop hard after CPI over the few weeks' fits his BTC talk around FOMC/CPI and his earlier 50-52k reply. It is bearish over the coming weeks, matching his recorded bearish BTC view.",
+          "post_id": "2130688698136273347",
+          "reason": "Says a DVOL spike 'does not mean there is a clear bottom', in line with his recent calls for BTC to drop hard after CPI. Matches his recorded bearish BTC view.",
           "scope": "btc",
           "since": "2026-12-03",
           "stance": "bearish",
-          "updated_at": "2026-12-09T13:07:47.000Z"
+          "updated_at": "2026-12-09T15:39:06.000Z"
         },
         "btc forks": {
           "market": "crypto",
@@ -1175,7 +1175,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130688391109136866",
+      "last_id": "2130688698136273347",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1213,12 +1213,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-07T20:28:18.000Z",
-          "id": "2130036701670392228",
-          "quoted_text": "I think the last few months have rekt not only traders this time but those who own the platforms too.\n\nFor instance, Bybit owes me like 30 grand & ghosts every time with \u2018checking with finance\u2019 whenever I ask them to pay up\ud83d\ude06\nMy BD (head of bybit affiliates) doesn\u2019t even respond anymore, like he got yoinked away in a candle.\n\nHard times, harder for exchanges I guess\ud83e\udee2",
-          "text": "Friendly reminder, a former ByBit employee scammed me $30,000. When I emailed them and asked, they said I\u2019d have to get law enforcement involved. \n\nThey did jack shit and the BDs reaching out for a partnership never replied when I asked for help. https://t.co/2h8in9Kx9J"
-        },
         {
           "created_at": "2026-12-07T21:14:06.000Z",
           "id": "2130048227164762522",
@@ -1333,10 +1327,14 @@
           "created_at": "2026-12-09T14:51:56.000Z",
           "id": "2130676827194790199",
           "text": "Where do we stop on the SPX today? Winner gets me for 45 minutes \n\n(My guess is we revert to flat / open by end of day)"
+        },
+        {
+          "created_at": "2026-12-09T15:39:06.000Z",
+          "id": "2130688698136273347",
+          "text": "I see a lot of \u201cDVOL\u201d Bitcoin Volatility index posts\n\nYou guys are not understanding this is tied to Options implied VOL, not the asset itself \n\nIt is not exactly the VIX. \n\nJust cuz there is a high spike, does not mean there is a clear bottom. Also.. those indexes topped in 2024"
         }
       ],
       "reads": {
-        "2130036701670392228": "No call",
         "2130048227164762522": "No call",
         "2130142408994361494": "No call",
         "2130155924266590704": "No call: bearish on btc (same view as before)",
@@ -1354,7 +1352,8 @@
         "2130650617156943903": "No call: bearish on btc (same view as before)",
         "2130661978263978383": "No call",
         "2130666095220813954": "No call",
-        "2130676827194790199": "No call"
+        "2130676827194790199": "No call",
+        "2130688698136273347": "No call: bearish on btc (same view as before)"
       },
       "replies": [
         {
@@ -1449,10 +1448,6 @@
         }
       ],
       "threads": {
-        "2128049785307623604": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128063400551022833": {
           "alerted": [],
           "self_replies": 1
@@ -1860,10 +1855,13 @@
         "2130676827194790199": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130688698136273347": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130036701670392228": false,
         "2130048227164762522": true,
         "2130142408994361494": true,
         "2130155924266590704": true,
@@ -1897,7 +1895,8 @@
         "2130676827194790199": true,
         "2130679681691336986": true,
         "2130686076843143307": false,
-        "2130688391109136866": true
+        "2130688391109136866": true,
+        "2130688698136273347": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8689,5 +8688,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-09T15:38:24+00:00"
+  "updated_at": "2026-12-09T15:40:30+00:00"
 }
