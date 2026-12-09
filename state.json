@@ -5992,7 +5992,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2130454378213482877",
+      "last_id": "2130454515275227480",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6028,11 +6028,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-07T17:15:08.000Z",
-          "id": "2129988091456966679",
-          "text": "everyone has a stance on the satoshi coins until there's 2m bitcoin sell wall looking down your face"
-        },
         {
           "created_at": "2026-12-07T21:09:46.000Z",
           "id": "2130047138117898294",
@@ -6151,10 +6146,14 @@
             "https://pbs.twimg.com/media/HZDhH5hXIAAE8Wo.jpg"
           ],
           "text": "what? https://t.co/O79wEC1b6Z"
+        },
+        {
+          "created_at": "2026-12-09T00:08:33.000Z",
+          "id": "2130454515275227480",
+          "text": "some pr firm is about to make eight figures writing matthew princes next post lmao"
         }
       ],
       "reads": {
-        "2129988091456966679": "No call",
         "2130047138117898294": "No call",
         "2130063979493896668": "No call",
         "2130081451316072932": "No call",
@@ -6172,7 +6171,8 @@
         "2130383246315974785": "No call",
         "2130386127072727175": "No call",
         "2130406018030944669": "No call",
-        "2130450154679361701": "No call: bearish on NET (60%, too unsure)"
+        "2130450154679361701": "No call: bearish on NET (60%, too unsure)",
+        "2130454515275227480": "No call"
       },
       "replies": [
         {
@@ -6267,10 +6267,6 @@
         }
       ],
       "threads": {
-        "2123830359657943066": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123836458637119971": {
           "alerted": [],
           "self_replies": 0
@@ -6668,10 +6664,13 @@
         "2130450154679361701": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130454515275227480": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129988091456966679": true,
         "2130047138117898294": true,
         "2130063979493896668": false,
         "2130081451316072932": true,
@@ -6705,7 +6704,8 @@
         "2130433530136076330": false,
         "2130444028705431801": false,
         "2130450154679361701": false,
-        "2130454378213482877": false
+        "2130454378213482877": false,
+        "2130454515275227480": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8689,5 +8689,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-09T00:08:19+00:00"
+  "updated_at": "2026-12-09T00:10:24+00:00"
 }
