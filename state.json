@@ -2207,7 +2207,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130508054835654849",
+      "last_id": "2130508541811400938",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2455,14 +2455,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-08T04:24:54.000Z",
-          "id": "2130156641987567815",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2130156414975041536/img/saZ6_P8xtnD-d5Fp.jpg"
-          ],
-          "text": "2026 has been one of my better years as a trader despite everything that's happened recently\n\ni talked with @fintechfrank last week about the disconnect between public perception of me and my actual trading performance\n\ni caught the downside into the summer lows, flipped bullish near the bottom and turned bearish again near the top\n\ndespite having one of the toughest months of my life, i've genuinely been enjoying trading again"
-        },
-        {
           "created_at": "2026-12-08T05:07:44.000Z",
           "id": "2130167420006388019",
           "reply_to_id": "2130166304632111444",
@@ -2577,10 +2569,15 @@
           "created_at": "2026-12-09T02:21:50.000Z",
           "id": "2130488059296694391",
           "text": "https://t.co/NBOFM9P4F6"
+        },
+        {
+          "created_at": "2026-12-09T03:43:13.000Z",
+          "id": "2130508541811400938",
+          "reply_to_id": "2130508054835654849",
+          "text": "@munchPRMR i think the outcome that would be the worst for bitcoin is if anthropic has blowout q1 earnings &amp; the economy continues chugging along well enough that the fed does not feel its necessary to cut rates"
         }
       ],
       "reads": {
-        "2130156641987567815": "No call",
         "2130169059258028484": "TRADE EXIT crypto shorts",
         "2130358045968335117": "No call",
         "2130361862256746745": "No call",
@@ -3121,7 +3118,6 @@
         }
       },
       "trading": {
-        "2130156641987567815": true,
         "2130167420006388019": true,
         "2130169059258028484": true,
         "2130176577937752570": true,
@@ -3155,7 +3151,8 @@
         "2130490214401638689": false,
         "2130492480839942214": false,
         "2130506979118608663": false,
-        "2130508054835654849": true
+        "2130508054835654849": true,
+        "2130508541811400938": true
       },
       "user_id": "973261472"
     },
@@ -8682,5 +8679,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-09T03:42:31+00:00"
+  "updated_at": "2026-12-09T03:44:25+00:00"
 }
