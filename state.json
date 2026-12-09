@@ -1044,12 +1044,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2130743641216020817",
-          "reason": "'Do you understand now' brags about earlier calls to finish lower with put spreads near 50-52k, matching his existing bearish BTC view.",
+          "post_id": "2130761290918637585",
+          "reason": "Calls it 'a bearish trend' and the move to 50k a 'failed breakout attempt' to reshort, matching the recorded bearish BTC view.",
           "scope": "btc",
           "since": "2026-12-03",
           "stance": "bearish",
-          "updated_at": "2026-12-09T19:17:26.000Z"
+          "updated_at": "2026-12-09T20:27:34.000Z"
         },
         "btc forks": {
           "market": "crypto",
@@ -1175,7 +1175,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130755808841662874",
+      "last_id": "2130761290918637585",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1213,11 +1213,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-08T06:20:12.000Z",
-          "id": "2130185658199310588",
-          "text": "How to be BigTrout:\n\nBe cool with everyone &amp; don't post weird controversial shit that no one trying to learn markets wants to read \n\nSincerely, 300"
-        },
         {
           "created_at": "2026-12-08T09:44:18.000Z",
           "id": "2130237019884597625",
@@ -1329,10 +1324,17 @@
           ],
           "quoted_text": "Next 48hrs https://t.co/rKslTMMJ2h",
           "text": "Do you understand now\n\nTEAROUT WHEN SHORT, TRANCE WHEN LONG https://t.co/nj8jLLFF9O https://t.co/gPKazqtxjV"
+        },
+        {
+          "created_at": "2026-12-09T20:27:34.000Z",
+          "id": "2130761290918637585",
+          "images": [
+            "https://pbs.twimg.com/media/HZH73hRaAAAq_yc.jpg"
+          ],
+          "text": "Whoever top blasted this 2k BTC long into 50k to completely reverse it, godbless you. \n\nYou are loved by many degen bulls in a bearish trend where price was creating a perfect scalp long into a reshort failed breakout attempt.\n\nMay you rest in Troutopia. https://t.co/iKtvkBlsI6"
         }
       ],
       "reads": {
-        "2130185658199310588": "No call",
         "2130237019884597625": "No call",
         "2130370698803843535": "No call: neutral on btc (60%, too unsure)",
         "2130386042096423301": "No call",
@@ -1350,7 +1352,8 @@
         "2130689251004305472": "No call",
         "2130712259899097493": "No call",
         "2130712757410648296": "No call",
-        "2130743641216020817": "No call: bearish on btc (same view as before)"
+        "2130743641216020817": "No call: bearish on btc (same view as before)",
+        "2130761290918637585": "No call: bearish on btc (same view as before)"
       },
       "replies": [
         {
@@ -1454,10 +1457,6 @@
         }
       ],
       "threads": {
-        "2128101682827632793": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128192884126191718": {
           "alerted": [],
           "self_replies": 0
@@ -1865,10 +1864,13 @@
         "2130743641216020817": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130761290918637585": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130185658199310588": false,
         "2130237019884597625": false,
         "2130370698803843535": true,
         "2130386042096423301": true,
@@ -1902,7 +1904,8 @@
         "2130748036293030378": false,
         "2130750058467611134": false,
         "2130753277260366250": true,
-        "2130755808841662874": false
+        "2130755808841662874": false,
+        "2130761290918637585": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8685,5 +8688,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-09T20:20:23+00:00"
+  "updated_at": "2026-12-09T20:28:22+00:00"
 }
