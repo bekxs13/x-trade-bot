@@ -5991,7 +5991,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2130456201641267218",
+      "last_id": "2130457788656898053",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6027,11 +6027,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-07T23:26:07.000Z",
-          "id": "2130081451316072932",
-          "text": "imagine if the big blockers won\u2026.."
-        },
         {
           "created_at": "2026-12-07T23:50:07.000Z",
           "id": "2130087488546889999",
@@ -6148,10 +6143,18 @@
           "id": "2130456201641267218",
           "reply_to_id": "2130455701789065479",
           "text": "he can\u2019t tweet we\u2019re fine because everyone\u2019s gonna fucking freak out lmao"
+        },
+        {
+          "created_at": "2026-12-09T00:21:33.000Z",
+          "id": "2130457788656898053",
+          "images": [
+            "https://pbs.twimg.com/media/HZDoEH8WwAI0AF9.jpg"
+          ],
+          "quoted_text": "@realcolegood @vercel Honestly it's just been sad and disappointing to see Matthew let down the internet, customers, ecosystem and his own team\u2026 and double down on his mistakes. He's been erratic and unstable in all our interactions, so I'm not surprised.",
+          "text": "https://t.co/06s9bbWw67 https://t.co/PfROILOSGH"
         }
       ],
       "reads": {
-        "2130081451316072932": "No call",
         "2130087488546889999": "No call",
         "2130106235718631843": "No call",
         "2130106660970504196": "No call",
@@ -6168,7 +6171,8 @@
         "2130406018030944669": "No call",
         "2130450154679361701": "No call: bearish on NET (60%, too unsure)",
         "2130454515275227480": "No call",
-        "2130455701789065479": "No call"
+        "2130455701789065479": "No call",
+        "2130457788656898053": "No call"
       },
       "replies": [
         {
@@ -6263,10 +6267,6 @@
         }
       ],
       "threads": {
-        "2123836458637119971": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123859424334799336": {
           "alerted": [],
           "self_replies": 0
@@ -6664,10 +6664,13 @@
         "2130454515275227480": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2130457788656898053": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130081451316072932": true,
         "2130087488546889999": true,
         "2130106235718631843": true,
         "2130106660970504196": false,
@@ -6701,7 +6704,8 @@
         "2130454378213482877": false,
         "2130454515275227480": false,
         "2130455701789065479": false,
-        "2130456201641267218": false
+        "2130456201641267218": false,
+        "2130457788656898053": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8685,5 +8689,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-09T00:20:23+00:00"
+  "updated_at": "2026-12-09T00:22:26+00:00"
 }
