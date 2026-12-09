@@ -1044,12 +1044,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2130155924266590704",
-          "reason": "Quotes and highlights Bitfinex's \"It is likely that we still have further to go\" on $BTC, with a red arrow on it, matching his existing bearish BTC view.",
+          "post_id": "2130650617156943903",
+          "reason": "'Near 50k by open', then 'drop hard after CPI over the few weeks' fits his BTC talk around FOMC/CPI and his earlier 50-52k reply. It is bearish over the coming weeks, matching his recorded bearish BTC view.",
           "scope": "btc",
           "since": "2026-12-03",
           "stance": "bearish",
-          "updated_at": "2026-12-08T04:22:03.000Z"
+          "updated_at": "2026-12-09T13:07:47.000Z"
         },
         "btc forks": {
           "market": "crypto",
@@ -1175,7 +1175,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130576303824974263",
+      "last_id": "2130650617156943903",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1213,15 +1213,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-07T01:18:42.000Z",
-          "id": "2129747396682973364",
-          "images": [
-            "https://pbs.twimg.com/media/HY5h9j2WwAAkHG-.jpg"
-          ],
-          "reply_to_id": "2129745806878187984",
-          "text": "Banger as well btw https://t.co/6YVhEwMlLm"
-        },
         {
           "created_at": "2026-12-07T06:46:37.000Z",
           "id": "2129829920226562106",
@@ -1337,10 +1328,14 @@
             "https://pbs.twimg.com/media/HZEnY1xbgAAHdQI.jpg"
           ],
           "text": "Next 48hrs https://t.co/rKslTMMJ2h"
+        },
+        {
+          "created_at": "2026-12-09T13:07:47.000Z",
+          "id": "2130650617156943903",
+          "text": "Good morning\n\nThe 25bps itself means nothing\n\nWhat matters is stance, any guidance / expectation\n\nDot plot mixed/potentially signalling for further raises \n\nI expect to be near 50k by open , drop mid day and then rally into late day, drop hard after CPI over the few weeks\n\nGL"
         }
       ],
       "reads": {
-        "2129747396682973364": "No call",
         "2129829920226562106": "No call: bearish on btc (60%, too unsure)",
         "2129888261233688592": "No call",
         "2130032936804380765": "No call: bearish on btc (same view as before)",
@@ -1358,15 +1353,10 @@
         "2130447318000529519": "No call: bullish on NET (50%, too unsure)",
         "2130490960098525249": "No call",
         "2130493287538766238": "No call: bearish on crypto market (same view as before)",
-        "2130527487709106412": "No call"
+        "2130527487709106412": "No call",
+        "2130650617156943903": "No call: bearish on btc (same view as before)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-09T03:39:09.000Z",
-          "id": "2130507516773888417",
-          "reply_to_id": "2130507352801710560",
-          "text": "@ghettostomper1 hi"
-        },
         {
           "created_at": "2026-12-09T04:39:08.000Z",
           "id": "2130522613672030276",
@@ -1456,13 +1446,15 @@
           "id": "2130576303824974263",
           "reply_to_id": "2130505536852701212",
           "text": "@justusclark_ Love"
+        },
+        {
+          "created_at": "2026-12-09T13:06:28.000Z",
+          "id": "2130650285504930289",
+          "reply_to_id": "2130640107673989337",
+          "text": "@ferrumdeauratum @variational_io Never used it! Seems nice"
         }
       ],
       "threads": {
-        "2127851836854202772": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2127877388650610719": {
           "alerted": [],
           "self_replies": 0
@@ -1870,10 +1862,13 @@
         "2130527487709106412": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130650617156943903": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129747396682973364": false,
         "2129829920226562106": true,
         "2129888261233688592": false,
         "2130032936804380765": true,
@@ -1892,7 +1887,6 @@
         "2130447318000529519": true,
         "2130490960098525249": true,
         "2130493287538766238": true,
-        "2130507516773888417": false,
         "2130522613672030276": true,
         "2130522679908483440": false,
         "2130523073610957294": false,
@@ -1907,7 +1901,9 @@
         "2130564773494603877": true,
         "2130567687944417304": false,
         "2130569263769583917": false,
-        "2130576303824974263": false
+        "2130576303824974263": false,
+        "2130650285504930289": false,
+        "2130650617156943903": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8699,5 +8695,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-09T13:00:32+00:00"
+  "updated_at": "2026-12-09T13:08:31+00:00"
 }
