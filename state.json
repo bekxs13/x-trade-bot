@@ -2219,7 +2219,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130724047507890681",
+      "last_id": "2130727262509036005",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2468,12 +2468,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-08T19:26:52.000Z",
-          "id": "2130383628701938018",
-          "quoted_text": "This seems like the most likely scenario for btc. https://t.co/TXEE8sZAzW",
-          "text": "agree https://t.co/6CoR8DL7iJ"
-        },
-        {
           "created_at": "2026-12-08T20:11:20.000Z",
           "id": "2130394818828493160",
           "quoted_text": "This is one of the most confounding periods in business I\u2019ve ever seen. \n\nSome thoughts:\n\n1. The most performant pair trade right now is long AI + long cryptography + short crypto. Why? Because AI will continue to hill climb on math and knock over everything in its sight. This trade is saying that current methods of encryption will fall, compromising privacy and security as we know it.\n\n2. The broader market is feverishly trying to figure out if AI is a real, sustainable productivity boom or if ",
@@ -2588,10 +2582,15 @@
             "https://pbs.twimg.com/media/HZHWx1dWQAA_D2o.jpg"
           ],
           "text": "if you're in ai pivot to crypto https://t.co/vVGSffTnDR"
+        },
+        {
+          "created_at": "2026-12-09T18:12:21.000Z",
+          "id": "2130727262509036005",
+          "quoted_text": "crypto bro 2026: \"these labs are horrible for talking about cryptography breaking\"\n\ncrypto bros 2027: \"cryptography is broken, our coins are the only safe place to put your money\"",
+          "text": "frontier labs have one of the most important roles in society next few years, how they coordinate w govt & other top tech cos & crypto protocols will make meaningful difference in how we upgrade all systems\n\nthe only correct take is the optimistic one that everyone aligns & improves as quickly as possible"
         }
       ],
       "reads": {
-        "2130383628701938018": "No call",
         "2130394818828493160": "No call: bullish on btc (65%, too unsure)",
         "2130397351617634598": "No call",
         "2130406706601730256": "No call",
@@ -2607,7 +2606,8 @@
         "2130672360265023590": "TRADE LONG BTC",
         "2130706869987459486": "No call: bullish on btc (same view as before)",
         "2130709814351479109": "No call: bearish on ANT (same view as before)",
-        "2130720262538559630": "VIEW bullish on crypto market"
+        "2130720262538559630": "VIEW bullish on crypto market",
+        "2130727262509036005": "No call"
       },
       "replies": [
         {
@@ -2705,10 +2705,6 @@
         }
       ],
       "threads": {
-        "2128596341496647741": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128599694087733251": {
           "alerted": [],
           "self_replies": 0
@@ -3135,10 +3131,13 @@
             "bias:crypto market:bullish"
           ],
           "self_replies": 0
+        },
+        "2130727262509036005": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130383628701938018": true,
         "2130394818828493160": true,
         "2130397351617634598": true,
         "2130406706601730256": false,
@@ -3172,7 +3171,8 @@
         "2130720262538559630": true,
         "2130722758753431812": true,
         "2130723591524393187": false,
-        "2130724047507890681": false
+        "2130724047507890681": false,
+        "2130727262509036005": false
       },
       "user_id": "973261472"
     },
@@ -8689,5 +8689,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-09T18:08:27+00:00"
+  "updated_at": "2026-12-09T18:14:29+00:00"
 }
