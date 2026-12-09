@@ -1175,7 +1175,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130711914531680562",
+      "last_id": "2130712259899097493",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1213,11 +1213,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-08T03:28:21.000Z",
-          "id": "2130142408994361494",
-          "text": "Surprised no one has said \"Wow Bitcoin's 2nd biggest bear BigTrout hasn't been bearish cuz of Quantum\""
-        },
         {
           "created_at": "2026-12-08T04:22:03.000Z",
           "id": "2130155924266590704",
@@ -1333,10 +1328,14 @@
           "id": "2130689251004305472",
           "reply_to_id": "2130688698136273347",
           "text": "\u201cWhy did they top in Mar 2024?\u201d \n\nBecause call skew was cranked."
+        },
+        {
+          "created_at": "2026-12-09T17:12:44.000Z",
+          "id": "2130712259899097493",
+          "text": "They're gonna try and push BTC into 51.5k right into the meeting aren't they lmao"
         }
       ],
       "reads": {
-        "2130142408994361494": "No call",
         "2130155924266590704": "No call: bearish on btc (same view as before)",
         "2130155926560833588": "Read together with the post it replies to",
         "2130185658199310588": "No call",
@@ -1354,7 +1353,8 @@
         "2130666095220813954": "No call",
         "2130676827194790199": "No call",
         "2130688698136273347": "No call: bearish on btc (same view as before)",
-        "2130689251004305472": "No call"
+        "2130689251004305472": "No call",
+        "2130712259899097493": "No call"
       },
       "replies": [
         {
@@ -1449,10 +1449,6 @@
         }
       ],
       "threads": {
-        "2128063400551022833": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2128088859682697294": {
           "alerted": [],
           "self_replies": 0
@@ -1860,10 +1856,13 @@
         "2130688698136273347": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2130712259899097493": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130142408994361494": true,
         "2130155924266590704": true,
         "2130155926560833588": false,
         "2130185658199310588": false,
@@ -1897,7 +1896,8 @@
         "2130702979510718968": false,
         "2130708873287983258": false,
         "2130710832715878546": false,
-        "2130711914531680562": false
+        "2130711914531680562": false,
+        "2130712259899097493": true
       },
       "user_id": "1841011241877168128"
     },
@@ -5990,7 +5990,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2130712059058753796",
+      "last_id": "2130712478216605877",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6171,12 +6171,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-09T02:43:34.000Z",
-          "id": "2130493528253816930",
-          "reply_to_id": "2130491433950093423",
-          "text": "@mk4_lul don\u2019t touch the fuck g coins"
-        },
-        {
           "created_at": "2026-12-09T02:44:20.000Z",
           "id": "2130493721380610555",
           "reply_to_id": "2130492479837471172",
@@ -6262,6 +6256,12 @@
           "id": "2130701325725733324",
           "reply_to_id": "2130699919140999629",
           "text": "@goodalexander @rasmr_eth wish you'd start"
+        },
+        {
+          "created_at": "2026-12-09T17:13:36.000Z",
+          "id": "2130712478216605877",
+          "reply_to_id": "2130712151937745209",
+          "text": "@Evan_ss6 L host"
         }
       ],
       "threads": {
@@ -6684,7 +6684,6 @@
         "2130457788656898053": false,
         "2130460033594925307": true,
         "2130486828960448825": false,
-        "2130493528253816930": true,
         "2130493721380610555": false,
         "2130493842705338672": false,
         "2130494805771723186": false,
@@ -6703,7 +6702,8 @@
         "2130693825483968873": true,
         "2130696703628198123": false,
         "2130701325725733324": false,
-        "2130712059058753796": false
+        "2130712059058753796": false,
+        "2130712478216605877": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8687,5 +8687,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-09T17:12:31+00:00"
+  "updated_at": "2026-12-09T17:14:27+00:00"
 }
