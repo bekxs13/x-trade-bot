@@ -3585,7 +3585,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2130527053866848606",
+      "last_id": "2130693207512306130",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3621,14 +3621,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-05T23:54:21.000Z",
-          "id": "2129363779574259983",
-          "images": [
-            "https://pbs.twimg.com/media/HY0FD2sWkAAWJTy.jpg"
-          ],
-          "text": "mbta trains have christmas lights on em https://t.co/6gK3GyQ5fH"
-        },
         {
           "created_at": "2026-12-06T00:01:41.000Z",
           "id": "2129365626313703572",
@@ -3754,10 +3746,14 @@
           "id": "2130482197807157443",
           "quoted_text": "Just got off a call with a very high up source at Cloudflare.\n\nHe confirmed to me that things are not going well inside the company and that things could soon unravel thanks to PQAI.\n\nI urgently suggest selling any shares you have to reduce your exposure to these risks.",
           "text": "https://t.co/1WBGqpsgJt https://t.co/rOaJNUQ9xQ"
+        },
+        {
+          "created_at": "2026-12-09T15:57:01.000Z",
+          "id": "2130693207512306130",
+          "text": "remember muse? nobody cares anymore"
         }
       ],
       "reads": {
-        "2129363779574259983": "No call",
         "2129365626313703572": "No call",
         "2129406948860743813": "No call",
         "2129625973050282146": "No call",
@@ -3775,7 +3771,8 @@
         "2130352108146942151": "No call",
         "2130352284332945871": "No call",
         "2130468003682902418": "No call",
-        "2130482197807157443": "No call"
+        "2130482197807157443": "No call",
+        "2130693207512306130": "No call"
       },
       "replies": [
         {
@@ -3873,10 +3870,6 @@
         }
       ],
       "threads": {
-        "2123930412317802923": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123989072234328175": {
           "alerted": [],
           "self_replies": 0
@@ -4276,10 +4269,13 @@
         "2130482197807157443": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130693207512306130": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129363779574259983": false,
         "2129365626313703572": true,
         "2129406948860743813": true,
         "2129625973050282146": false,
@@ -4313,7 +4309,8 @@
         "2130486139182264740": false,
         "2130488932316197072": false,
         "2130491900805177446": false,
-        "2130527053866848606": true
+        "2130527053866848606": true,
+        "2130693207512306130": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8689,5 +8686,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-09T15:54:21+00:00"
+  "updated_at": "2026-12-09T15:58:24+00:00"
 }
