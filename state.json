@@ -6000,7 +6000,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2130750065094361320",
+      "last_id": "2130751504789164462",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6036,14 +6036,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-08T20:55:50.000Z",
-          "id": "2130406018030944669",
-          "images": [
-            "https://pbs.twimg.com/media/HZC43gkWcAEksgl.jpg"
-          ],
-          "text": "TOMORROW. THE FIRST @Evan_ss6 INTERVIEW.\n\n10:15am EST. LIVE ON ALL PLATFORMS. https://t.co/JclWzBM3hQ"
-        },
         {
           "created_at": "2026-12-08T21:01:19.000Z",
           "id": "2130407398825161130",
@@ -6153,10 +6145,14 @@
           "created_at": "2026-12-09T19:42:57.000Z",
           "id": "2130750065094361320",
           "text": "does kevin warsh intentionally breathe into the mic like that?"
+        },
+        {
+          "created_at": "2026-12-09T19:48:40.000Z",
+          "id": "2130751504789164462",
+          "text": "Kevin \"I don't give a fuck about your stocks\" Warsh"
         }
       ],
       "reads": {
-        "2130406018030944669": "No call",
         "2130450154679361701": "No call: bearish on NET (60%, too unsure)",
         "2130454515275227480": "No call",
         "2130455701789065479": "No call",
@@ -6171,7 +6167,8 @@
         "2130731190613311683": "No call",
         "2130736953767203326": "No call",
         "2130746961611669517": "No call",
-        "2130750065094361320": "No call"
+        "2130750065094361320": "No call",
+        "2130751504789164462": "No call"
       },
       "replies": [
         {
@@ -6266,10 +6263,6 @@
         }
       ],
       "threads": {
-        "2125300092240289998": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2125309507580366987": {
           "alerted": [],
           "self_replies": 0
@@ -6667,10 +6660,13 @@
         "2130750065094361320": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130751504789164462": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130406018030944669": false,
         "2130407398825161130": false,
         "2130450154679361701": false,
         "2130454515275227480": false,
@@ -6704,7 +6700,8 @@
         "2130731190613311683": true,
         "2130736953767203326": true,
         "2130746961611669517": true,
-        "2130750065094361320": false
+        "2130750065094361320": false,
+        "2130751504789164462": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8688,5 +8685,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-09T19:44:24+00:00"
+  "updated_at": "2026-12-09T19:50:31+00:00"
 }
