@@ -181,7 +181,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2130607504585564481",
+      "last_id": "2130609483097477603",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -318,11 +318,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-07T00:58:40.000Z",
-          "id": "2129742353921659054",
-          "text": "Lil Pump and Clav with the human ghost writers and Saylor spamming 100% Claude"
-        },
-        {
           "created_at": "2026-12-08T01:29:39.000Z",
           "id": "2130112539291983889",
           "text": "HoweverIfeelaboutitisjusthowIfeelaboutit"
@@ -445,10 +440,15 @@
           "created_at": "2026-12-09T07:41:24.000Z",
           "id": "2130568480823095634",
           "text": "Generally the only good times to allocate any money to cryptocurrency are when it's in a strong uptrend or considered dead"
+        },
+        {
+          "created_at": "2026-12-09T10:24:20.000Z",
+          "id": "2130609483097477603",
+          "quoted_text": "SHRINCS is optimized Lamport, hash-based sigs like NIST SLH-DSA. quantum has no advantage against hashes over classical (other than obvious O(n^{1/2}) from entangled q-bits, IFF they can be built at scale).\n\nTL;DR: SHRINCS is the robust long-term defense for both AI and quantum.",
+          "text": "- nerd posting again\n- high vol asset again\n- 70% discount \n Ba da ba ba bum https://t.co/CnJg2zy5yi"
         }
       ],
       "reads": {
-        "2129742353921659054": "No call",
         "2130112539291983889": "No call",
         "2130116197995753885": "No call",
         "2130119783610028166": "No call",
@@ -466,7 +466,8 @@
         "2130526687393931539": "No call",
         "2130561222290620675": "TRADE LONG BTC",
         "2130563126177444306": "No call",
-        "2130568480823095634": "No call"
+        "2130568480823095634": "No call",
+        "2130609483097477603": "No call"
       },
       "replies": [
         {
@@ -567,10 +568,6 @@
         }
       ],
       "threads": {
-        "2125672668016124410": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125709014621434004": {
           "alerted": [],
           "self_replies": 0
@@ -983,10 +980,13 @@
         "2130568480823095634": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130609483097477603": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129742353921659054": false,
         "2130112539291983889": false,
         "2130116197995753885": false,
         "2130119783610028166": false,
@@ -1020,7 +1020,8 @@
         "2130563642236240218": false,
         "2130568480823095634": true,
         "2130570962227605543": true,
-        "2130607504585564481": true
+        "2130607504585564481": true,
+        "2130609483097477603": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8693,5 +8694,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-08",
-  "updated_at": "2026-12-09T10:18:20+00:00"
+  "updated_at": "2026-12-09T10:26:44+00:00"
 }
