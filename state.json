@@ -7939,7 +7939,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2130427376253145375",
+      "last_id": "2130808581012521040",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -8140,12 +8140,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-11-24T20:31:06.000Z",
-          "id": "2125326362080629148",
-          "reply_to_id": "2125289758569922708",
-          "text": "@swansonbenson0 The goal is not to make money, the goal is to be nice"
-        },
-        {
           "created_at": "2026-11-24T21:09:07.000Z",
           "id": "2125335931414569009",
           "reply_to_id": "2125318556057555077",
@@ -8231,6 +8225,12 @@
           "id": "2129334093313708427",
           "reply_to_id": "2129331750144786613",
           "text": "@CobraBitcoin Why not increase blocksize? Who cares if they say I told you so."
+        },
+        {
+          "created_at": "2026-12-09T23:35:28.000Z",
+          "id": "2130808581012521040",
+          "reply_to_id": "2130700682445615198",
+          "text": "@ShaneStoffer Hyperliquid, although it might be too complicated for you"
         }
       ],
       "threads": {
@@ -8650,7 +8650,6 @@
         }
       },
       "trading": {
-        "2125326362080629148": false,
         "2125335931414569009": true,
         "2125602083231670687": true,
         "2125701305192665359": false,
@@ -8684,7 +8683,8 @@
         "2130095058674147554": false,
         "2130357396304499012": true,
         "2130397743860547783": true,
-        "2130427376253145375": false
+        "2130427376253145375": false,
+        "2130808581012521040": true
       },
       "user_id": "809191427645181952"
     }
@@ -8707,5 +8707,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-09T23:18:18+00:00"
+  "updated_at": "2026-12-09T23:36:24+00:00"
 }
