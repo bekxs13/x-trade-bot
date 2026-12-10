@@ -190,7 +190,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2130862803007549935",
+      "last_id": "2130893189255241945",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -327,12 +327,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-08T04:28:55.000Z",
-          "id": "2130157653313626608",
-          "reply_to_id": "2130157226329317740",
-          "text": "usdc margining headline today for CME along wit disclosures on PURR ownership all marginally bullish headlines, equity perps continue up only as well. overall still the best story out likely"
-        },
-        {
           "created_at": "2026-12-08T08:35:53.000Z",
           "id": "2130219804158210161",
           "text": "The purpose of life is to watch as many short form videos as possible"
@@ -455,10 +449,14 @@
           "created_at": "2026-12-10T01:04:52.000Z",
           "id": "2130831076809658739",
           "text": "https://t.co/3ixRmXmzAf"
+        },
+        {
+          "created_at": "2026-12-10T05:11:41.000Z",
+          "id": "2130893189255241945",
+          "text": "Might just chase SQQQ instead of gettin too cute with puts"
         }
       ],
       "reads": {
-        "2130157653313626608": "No call",
         "2130219804158210161": "No call",
         "2130356804844675566": "No call",
         "2130432916576706688": "No call",
@@ -474,7 +472,8 @@
         "2130629258603356634": "VIEW bearish on crypto market",
         "2130786730798465407": "No call",
         "2130795600648253490": "No call",
-        "2130831076809658739": "No call"
+        "2130831076809658739": "No call",
+        "2130893189255241945": "No call: maybe short SQQQ (55%, too unsure)"
       },
       "replies": [
         {
@@ -569,10 +568,6 @@
         }
       ],
       "threads": {
-        "2125766545028849759": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125767869359423785": {
           "alerted": [],
           "self_replies": 0
@@ -987,10 +982,13 @@
         "2130831076809658739": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130893189255241945": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130157653313626608": true,
         "2130219804158210161": false,
         "2130258394296570231": true,
         "2130356804844675566": false,
@@ -1024,7 +1022,8 @@
         "2130833257814266236": false,
         "2130859137047425209": false,
         "2130860781667565807": false,
-        "2130862803007549935": false
+        "2130862803007549935": false,
+        "2130893189255241945": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8700,5 +8699,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-10T04:52:19+00:00"
+  "updated_at": "2026-12-10T05:12:28+00:00"
 }
