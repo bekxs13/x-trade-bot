@@ -1172,7 +1172,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130994157661614550",
+      "last_id": "2130994776086593611",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1210,14 +1210,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-09T04:58:31.000Z",
-          "id": "2130527487709106412",
-          "images": [
-            "https://pbs.twimg.com/media/HZEnY1xbgAAHdQI.jpg"
-          ],
-          "text": "Next 48hrs https://t.co/rKslTMMJ2h"
-        },
         {
           "created_at": "2026-12-09T13:07:47.000Z",
           "id": "2130650617156943903",
@@ -1348,10 +1340,14 @@
           ],
           "quoted_text": "@BigTrout300 Gtrout are we gonna se new low today ?",
           "text": "My view on $BTC Today \n\nStill bearish from 50-52k , we are testing important area now into CPI. https://t.co/4ol8tQg4kH https://t.co/bLC9cOI5zK"
+        },
+        {
+          "created_at": "2026-12-10T11:54:45.000Z",
+          "id": "2130994627004252570",
+          "text": "Things to watch coming up:\n\nOracle Earnings\n\nSam Altman (does the Koenigsegg go up for sale?)\n\nMetaplanet \n\nCPI (I seriously think in 2 weeks the market is somehow going to tell the Fed wrong call)"
         }
       ],
       "reads": {
-        "2130527487709106412": "No call",
         "2130650617156943903": "No call: bearish on btc (same view as before)",
         "2130661978263978383": "No call",
         "2130666095220813954": "No call",
@@ -1370,21 +1366,10 @@
         "2130841355622494277": "No call",
         "2130946792758108220": "No call",
         "2130952103040536859": "No call",
-        "2130960547911016526": "No call: bearish on btc (same view as before)"
+        "2130960547911016526": "No call: bearish on btc (same view as before)",
+        "2130994627004252570": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-10T09:50:53.000Z",
-          "id": "2130963452936192452",
-          "reply_to_id": "2130963356328870026",
-          "text": "@soldaXBT I like breakydowny"
-        },
-        {
-          "created_at": "2026-12-10T09:53:36.000Z",
-          "id": "2130964138998595995",
-          "reply_to_id": "2130964093347488020",
-          "text": "@0xjune_ \ud83e\udd1d"
-        },
         {
           "created_at": "2026-12-10T10:09:27.000Z",
           "id": "2130968126963822799",
@@ -1462,13 +1447,21 @@
           "id": "2130994157661614550",
           "reply_to_id": "2130993741351567872",
           "text": "@14uplus @pinkpilledHQ ?"
+        },
+        {
+          "created_at": "2026-12-10T11:55:12.000Z",
+          "id": "2130994739701039493",
+          "reply_to_id": "2130994657568145825",
+          "text": "@profitendgamer ok"
+        },
+        {
+          "created_at": "2026-12-10T11:55:21.000Z",
+          "id": "2130994776086593611",
+          "reply_to_id": "2130994704061808763",
+          "text": "@medonchain \ud83d\ude0d"
         }
       ],
       "threads": {
-        "2128269110740189265": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2128303060942500258": {
           "alerted": [],
           "self_replies": 0
@@ -1876,10 +1869,13 @@
         "2130960547911016526": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130994627004252570": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130527487709106412": true,
         "2130650617156943903": true,
         "2130661978263978383": true,
         "2130666095220813954": true,
@@ -1899,8 +1895,6 @@
         "2130946792758108220": false,
         "2130952103040536859": true,
         "2130960547911016526": true,
-        "2130963452936192452": true,
-        "2130964138998595995": false,
         "2130968126963822799": false,
         "2130969125417861134": true,
         "2130970317380305099": false,
@@ -1913,7 +1907,10 @@
         "2130979695911198996": false,
         "2130983788708761932": false,
         "2130992029740265827": false,
-        "2130994157661614550": false
+        "2130994157661614550": false,
+        "2130994627004252570": true,
+        "2130994739701039493": false,
+        "2130994776086593611": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8733,5 +8730,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-10T11:54:19+00:00"
+  "updated_at": "2026-12-10T11:56:22+00:00"
 }
