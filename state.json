@@ -1984,12 +1984,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2130706869987459486",
-          "reason": "Contrasts the fear-driven nuke to $40k with a week of bullish news (ETF inflows, 401k approval, stablecoin growth, reserve act) and ends with 'ok', implying the bottom is in. This matches his recorded bullish BTC view.",
+          "post_id": "2131174991899312199",
+          "reason": "\"my long-term thesis on Bitcoin hasn't changed\" and BTC \"has significant room to grow\" restate his recorded bullish BTC view despite the drawdown.",
           "scope": "btc",
           "since": "2026-12-08",
           "stance": "bullish",
-          "updated_at": "2026-12-09T16:51:19.000Z"
+          "updated_at": "2026-12-10T23:51:28.000Z"
         },
         "creator coins": {
           "market": "crypto",
@@ -2283,7 +2283,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2131164129784115474",
+      "last_id": "2131174991899312199",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2532,12 +2532,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-09T18:12:21.000Z",
-          "id": "2130727262509036005",
-          "quoted_text": "crypto bro 2026: \"these labs are horrible for talking about cryptography breaking\"\n\ncrypto bros 2027: \"cryptography is broken, our coins are the only safe place to put your money\"",
-          "text": "frontier labs have one of the most important roles in society next few years, how they coordinate w govt & other top tech cos & crypto protocols will make meaningful difference in how we upgrade all systems\n\nthe only correct take is the optimistic one that everyone aligns & improves as quickly as possible"
-        },
-        {
           "created_at": "2026-12-09T18:50:40.000Z",
           "id": "2130736908988776783",
           "images": [
@@ -2657,10 +2651,17 @@
           "created_at": "2026-12-10T23:08:18.000Z",
           "id": "2131164129784115474",
           "text": "who was a more famous person"
+        },
+        {
+          "created_at": "2026-12-10T23:51:28.000Z",
+          "id": "2131174991899312199",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2131174787049545728/img/qlt03D_rEAWEXwXw.jpg"
+          ],
+          "text": "my long-term thesis on Bitcoin hasn't changed\n\nearly Bitcoin holders taking profits into institutional demand makes sense after generating generational wealth\n\nas the world becomes increasingly digital, i still believe $BTC is a better version of gold and has significant room to grow as a hedge against monetary debasement"
         }
       ],
       "reads": {
-        "2130727262509036005": "No call",
         "2130736908988776783": "No call: neutral on sol (60%, too unsure)",
         "2130768822470852656": "No call",
         "2130769766348398675": "VIEW bullish on crypto vs equities",
@@ -2679,7 +2680,8 @@
         "2131137145943265566": "No call",
         "2131139353925890392": "No call",
         "2131140083499593773": "No call",
-        "2131164129784115474": "No call"
+        "2131164129784115474": "No call",
+        "2131174991899312199": "No call: bullish on btc (same view as before)"
       },
       "replies": [
         {
@@ -2774,10 +2776,6 @@
         }
       ],
       "threads": {
-        "2128891076954005872": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128903246869860485": {
           "alerted": [],
           "self_replies": 0
@@ -3206,10 +3204,13 @@
         "2131164129784115474": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131174991899312199": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130727262509036005": false,
         "2130736908988776783": true,
         "2130768822470852656": true,
         "2130769766348398675": true,
@@ -3243,7 +3244,8 @@
         "2131138980389499231": false,
         "2131139353925890392": true,
         "2131140083499593773": false,
-        "2131164129784115474": false
+        "2131164129784115474": false,
+        "2131174991899312199": true
       },
       "user_id": "973261472"
     },
@@ -8761,5 +8763,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-10T23:36:23+00:00"
+  "updated_at": "2026-12-10T23:52:21+00:00"
 }
