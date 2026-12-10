@@ -2235,7 +2235,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130936873123975468",
+      "last_id": "2130955685559242970",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2501,11 +2501,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-09T07:13:05.000Z",
-          "id": "2130561354230579626",
-          "text": "yep"
-        },
-        {
           "created_at": "2026-12-09T14:22:54.000Z",
           "id": "2130669520486551660",
           "text": "lets go"
@@ -2624,10 +2619,14 @@
           ],
           "quoted_text": "hyperliquid has held previous range lows area of low 50s extremely well during this selloff, didnt make a lower low when btc went -30% in 3 days which is notable, similar to price action in January when majors also fell through the floor and hype held around $20\n\nbelieve that druckenmiller & co have realized the durability of hyperliquid as a product enabling 24/7 trading of perpetual futures of all asset classes, and you will see bids here that you wont see as clearly on other crypto protocols\n",
           "text": "hype/btc pair weekly is pretty wild https://t.co/dlO1YF0Lpk https://t.co/pEm03a6cFU"
+        },
+        {
+          "created_at": "2026-12-10T09:20:01.000Z",
+          "id": "2130955685559242970",
+          "text": "it appears ive been trapped"
         }
       ],
       "reads": {
-        "2130561354230579626": "No call",
         "2130669520486551660": "No call",
         "2130671625947287771": "No call",
         "2130671651440484721": "No call",
@@ -2646,7 +2645,8 @@
         "2130910030534938911": "No call",
         "2130910192619438483": "TRADE SHORT ANT",
         "2130914533040693272": "No call",
-        "2130936873123975468": "No call: bullish on HYPE (same view as before)"
+        "2130936873123975468": "No call: bullish on HYPE (same view as before)",
+        "2130955685559242970": "No call"
       },
       "replies": [
         {
@@ -2741,10 +2741,6 @@
         }
       ],
       "threads": {
-        "2128677619688480956": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128703853822693463": {
           "alerted": [],
           "self_replies": 0
@@ -3177,10 +3173,13 @@
         "2130936873123975468": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130955685559242970": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130561354230579626": false,
         "2130669520486551660": false,
         "2130671625947287771": true,
         "2130671651440484721": false,
@@ -3214,7 +3213,8 @@
         "2130914533040693272": true,
         "2130918091429155012": false,
         "2130918525170516296": false,
-        "2130936873123975468": true
+        "2130936873123975468": true,
+        "2130955685559242970": true
       },
       "user_id": "973261472"
     },
@@ -8726,5 +8726,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-10T09:08:24+00:00"
+  "updated_at": "2026-12-10T09:20:32+00:00"
 }
