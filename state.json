@@ -2284,7 +2284,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2131137145943265566",
+      "last_id": "2131139353925890392",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2533,14 +2533,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-09T16:51:19.000Z",
-          "id": "2130706869987459486",
-          "images": [
-            "https://pbs.twimg.com/media/HZHKWieXYAELYkl.jpg"
-          ],
-          "text": "anthropic discovered cryptography vulnerability in october, bitcoin down only no bounces all of q4 with open interest ramped, etf flows -6B, nsa announces urgency to upgrade to post-quantum security last week, $BTC nukes to $40k during low liquidity weekend hours\n\nthe next week:\n\n\u2022 Bitcoin ETFs inflows green for first time in 3 months\n\u2022 crypto approved to be held in everyone's 401ks\n\u2022 stablecoin supply rises $2,000,000,000 for first time in months\n\u2022 at the same time Bitcoin's American Reserve Modernization Act is amended & revisited \n\nok"
-        },
-        {
           "created_at": "2026-12-09T17:03:01.000Z",
           "id": "2130709814351479109",
           "text": "ant has ~100B of sell pressure hitting the market from now till jan 19 through investor unlocks"
@@ -2660,10 +2652,18 @@
           "created_at": "2026-12-10T21:21:04.000Z",
           "id": "2131137145943265566",
           "text": "remember to remain an optimist"
+        },
+        {
+          "created_at": "2026-12-10T21:29:51.000Z",
+          "id": "2131139353925890392",
+          "images": [
+            "https://pbs.twimg.com/media/HZNT8rZXQAAG4Lc.jpg",
+            "https://pbs.twimg.com/media/HZNT8rPWEAA8pPL.jpg"
+          ],
+          "text": "trading the beginning of 2026 vs. trading the end of 2026 https://t.co/Y520Qp9KMe"
         }
       ],
       "reads": {
-        "2130706869987459486": "No call: bullish on btc (same view as before)",
         "2130709814351479109": "No call: bearish on ANT (same view as before)",
         "2130720262538559630": "VIEW bullish on crypto market",
         "2130727262509036005": "No call",
@@ -2682,15 +2682,10 @@
         "2131094091358449781": "No call",
         "2131095048754204890": "No call: bearish on stocks/macro (60%, too unsure)",
         "2131095585667359133": "TRADE EXIT BTC",
-        "2131137145943265566": "No call"
+        "2131137145943265566": "No call",
+        "2131139353925890392": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-10T19:12:04.000Z",
-          "id": "2131104681178931419",
-          "reply_to_id": "2131095714533126453",
-          "text": "@FinanceFreeman LMAO"
-        },
         {
           "created_at": "2026-12-10T19:12:44.000Z",
           "id": "2131104847974039935",
@@ -2774,13 +2769,15 @@
           "id": "2131132390613323991",
           "reply_to_id": "2131125493210792435",
           "text": "@aevoxyz thx"
+        },
+        {
+          "created_at": "2026-12-10T21:28:22.000Z",
+          "id": "2131138980389499231",
+          "reply_to_id": "2131138191256121482",
+          "text": "@AIpeai we are!"
         }
       ],
       "threads": {
-        "2128844450860568577": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128880164058914874": {
           "alerted": [
             "bias:hype:bullish"
@@ -3211,10 +3208,13 @@
         "2131137145943265566": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131139353925890392": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130706869987459486": true,
         "2130709814351479109": true,
         "2130720262538559630": true,
         "2130727262509036005": false,
@@ -3233,7 +3233,6 @@
         "2131094091358449781": true,
         "2131095048754204890": true,
         "2131095585667359133": true,
-        "2131104681178931419": false,
         "2131104847974039935": false,
         "2131106527708631115": false,
         "2131110874152579543": true,
@@ -3248,7 +3247,9 @@
         "2131117972316139703": false,
         "2131120868281688411": true,
         "2131132390613323991": false,
-        "2131137145943265566": false
+        "2131137145943265566": false,
+        "2131138980389499231": false,
+        "2131139353925890392": true
       },
       "user_id": "973261472"
     },
@@ -8767,5 +8768,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-10T21:22:33+00:00"
+  "updated_at": "2026-12-10T21:30:33+00:00"
 }
