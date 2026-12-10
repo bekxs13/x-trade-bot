@@ -7965,7 +7965,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2131043682308555093",
+      "last_id": "2131061760383676496",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -8035,12 +8035,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-07T00:02:31.000Z",
-          "id": "2129728224854958371",
-          "quoted_text": "Comfy sunday spaces will return this sunday December 6th at 7pm EST.\n\nWith my cohost @SoskaKyle and I talking mainly about BTC and game theory around these new disclosures.",
-          "text": "Uncomfy Sunday Spaces returns momentarily see you there! https://t.co/y5Jn1HyHvK"
-        },
         {
           "created_at": "2026-12-07T00:06:03.000Z",
           "id": "2129729112302334383",
@@ -8142,10 +8136,14 @@
             "https://pbs.twimg.com/media/HZL86_kXAAA0UCg.jpg"
           ],
           "text": "Some light morning reading https://t.co/vpDRnaZ9LF"
+        },
+        {
+          "created_at": "2026-12-10T16:21:31.000Z",
+          "id": "2131061760383676496",
+          "text": "Grokbot x Robinhood MCP wallet is the easiest way to manage a simplified equities portfolio. \n\nCan even set rules about dip buying / DCA and forget about it. It\u2019s not perfect but we\u2019re not far off from better implementations."
         }
       ],
       "reads": {
-        "2129728224854958371": "No call",
         "2129729112302334383": "No call",
         "2129752712787149083": "No call",
         "2129809036384391454": "No call",
@@ -8164,7 +8162,8 @@
         "2130874941121638711": "No call",
         "2130897916579709010": "No call",
         "2131041027850928197": "No call",
-        "2131043682308555093": "No call"
+        "2131043682308555093": "No call",
+        "2131061760383676496": "No call"
       },
       "replies": [
         {
@@ -8265,10 +8264,6 @@
         }
       ],
       "threads": {
-        "2123463995097288708": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123467163675816329": {
           "alerted": [],
           "self_replies": 0
@@ -8678,6 +8673,10 @@
         "2131043682308555093": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131061760383676496": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8694,7 +8693,6 @@
         "2129100794658263430": false,
         "2129278262673035340": true,
         "2129334093313708427": false,
-        "2129728224854958371": true,
         "2129729112302334383": false,
         "2129752712787149083": false,
         "2129809036384391454": true,
@@ -8715,7 +8713,8 @@
         "2130874941121638711": false,
         "2130897916579709010": false,
         "2131041027850928197": false,
-        "2131043682308555093": false
+        "2131043682308555093": false,
+        "2131061760383676496": true
       },
       "user_id": "809191427645181952"
     }
@@ -8738,5 +8737,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-10T15:26:26+00:00"
+  "updated_at": "2026-12-10T16:22:25+00:00"
 }
