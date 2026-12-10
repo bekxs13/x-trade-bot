@@ -6073,7 +6073,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2131134462926659792",
+      "last_id": "2131141206499348503",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6246,12 +6246,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-10T03:39:30.000Z",
-          "id": "2130869991490961465",
-          "reply_to_id": "2130865903646769412",
-          "text": "@Evan_ss6 @mydegendiary dude wtf i thought this was for me"
-        },
-        {
           "created_at": "2026-12-10T03:39:46.000Z",
           "id": "2130870058385543522",
           "reply_to_id": "2130868387895275761",
@@ -6337,6 +6331,12 @@
           "id": "2131134462926659792",
           "reply_to_id": "2131103164745331031",
           "text": "@Milsss4z @frankdegods try it brother"
+        },
+        {
+          "created_at": "2026-12-10T21:37:12.000Z",
+          "id": "2131141206499348503",
+          "reply_to_id": "2131141078522949690",
+          "text": "@ThinkingUSD hello Mr flood!"
         }
       ],
       "threads": {
@@ -6759,7 +6759,6 @@
         "2130762067909222416": true,
         "2130840392245395553": false,
         "2130842999068254556": false,
-        "2130869991490961465": false,
         "2130870058385543522": false,
         "2131000217444966434": false,
         "2131002115330035761": false,
@@ -6778,7 +6777,8 @@
         "2131118443315302498": false,
         "2131119554881585631": false,
         "2131127698781073798": false,
-        "2131134462926659792": false
+        "2131134462926659792": false,
+        "2131141206499348503": false
       },
       "user_id": "1426732252768182281"
     },
@@ -7994,7 +7994,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2131114638905590040",
+      "last_id": "2131141078522949690",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -8064,12 +8064,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-07T01:39:50.000Z",
-          "id": "2129752712787149083",
-          "reply_to_id": "2129729112302334383",
-          "text": "MASSIVE fumble for no recording the space. I am really sorry. We will be releasing this one with an upped production quality for our year end review and 2027 outlooks!"
-        },
         {
           "created_at": "2026-12-07T05:23:38.000Z",
           "id": "2129809036384391454",
@@ -8170,10 +8164,14 @@
           "created_at": "2026-12-10T17:02:57.000Z",
           "id": "2131072187289481475",
           "text": "Anyone with a trading mobile app in the app store that's a defunct hyperliquid wrapper project? If you're winding down operations, or second guessing your competitive prospects reach out I have something for you"
+        },
+        {
+          "created_at": "2026-12-10T21:36:42.000Z",
+          "id": "2131141078522949690",
+          "text": "Hi"
         }
       ],
       "reads": {
-        "2129752712787149083": "No call",
         "2129809036384391454": "No call",
         "2129809295072285109": "No call",
         "2129956095229571259": "No call",
@@ -8192,7 +8190,8 @@
         "2131041027850928197": "No call",
         "2131043682308555093": "No call",
         "2131061760383676496": "No call",
-        "2131072187289481475": "No call"
+        "2131072187289481475": "No call",
+        "2131141078522949690": "No call"
       },
       "replies": [
         {
@@ -8293,10 +8292,6 @@
         }
       ],
       "threads": {
-        "2123469176194891948": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123495373830250733": {
           "alerted": [],
           "self_replies": 0
@@ -8706,6 +8701,10 @@
         "2131072187289481475": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131141078522949690": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8721,7 +8720,6 @@
         "2129100794658263430": false,
         "2129278262673035340": true,
         "2129334093313708427": false,
-        "2129752712787149083": false,
         "2129809036384391454": true,
         "2129809295072285109": true,
         "2129956095229571259": true,
@@ -8743,7 +8741,8 @@
         "2131043682308555093": false,
         "2131061760383676496": true,
         "2131072187289481475": true,
-        "2131114638905590040": false
+        "2131114638905590040": false,
+        "2131141078522949690": false
       },
       "user_id": "809191427645181952"
     }
@@ -8766,5 +8765,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-10T21:34:24+00:00"
+  "updated_at": "2026-12-10T21:38:21+00:00"
 }
