@@ -190,7 +190,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2131104313183523074",
+      "last_id": "2131105918222000399",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -344,11 +344,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-09T01:25:17.000Z",
-          "id": "2130473827427926368",
-          "text": "Bitcoin community gives up on pumping bitcoin (too hard), pivots to fudding cloudlfare"
-        },
-        {
           "created_at": "2026-12-09T02:01:45.000Z",
           "id": "2130483005265502294",
           "quoted_text": "i\u2019ve been quiet for a few days.\n\ni acquired a controlling stake in a NASDAQ-listed company. $4.8M market cap, trading at $0.12/share with a crazy 92.3% short interest. $6.2M in debt against $380K ARR, everyone thinks its dead\n\nit cost me $1,800,000 for 37.4% of the total shares. bought OTC over 3 weeks through two brokers so the I didn\u2019t spike the price\n\ni\u2019m tokenizing the equity on Robinhood chain - then i\u2019m pairing a memecoin with the tokenized stock\n\nthis isn\u2019t apple or nvidia, nor even GME (",
@@ -475,10 +470,15 @@
             "https://pbs.twimg.com/media/HZMz9ybaoAEXQBo.jpg"
           ],
           "text": "St Barts (1648-2025) https://t.co/J8Y8xPBDu2"
+        },
+        {
+          "created_at": "2026-12-10T19:16:59.000Z",
+          "id": "2131105918222000399",
+          "reply_to_id": "2131102675240730835",
+          "text": "Added 400 6700p dec14 p for the bit based on the Twitter meme fuck it"
         }
       ],
       "reads": {
-        "2130473827427926368": "No call",
         "2130483005265502294": "No call",
         "2130498835143397722": "No call",
         "2130510014683173110": "No call",
@@ -1013,7 +1013,6 @@
         }
       },
       "trading": {
-        "2130473827427926368": true,
         "2130483005265502294": true,
         "2130498835143397722": true,
         "2130510014683173110": false,
@@ -1047,7 +1046,8 @@
         "2131069360177627364": false,
         "2131079691541078031": true,
         "2131102675240730835": true,
-        "2131104313183523074": false
+        "2131104313183523074": false,
+        "2131105918222000399": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8768,5 +8768,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-10T19:14:21+00:00"
+  "updated_at": "2026-12-10T19:18:19+00:00"
 }
