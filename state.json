@@ -2252,7 +2252,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2131094091358449781",
+      "last_id": "2131095127317946760",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2518,11 +2518,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-09T14:31:16.000Z",
-          "id": "2130671625947287771",
-          "text": "i am long bitcoin"
-        },
-        {
           "created_at": "2026-12-09T14:31:22.000Z",
           "id": "2130671651440484721",
           "text": "lets see"
@@ -2642,10 +2637,15 @@
           "id": "2131094091358449781",
           "quoted_text": "Bro @Pumpfun really should\u2019ve airdropped $PUMP to 30 million dead Solana wallets owned by multi-wallet farmers and ruggers\n\ninstead they give 15-30m dollars a month to people who are actually trading in the trenches\n\nunbelievably lame of them",
           "text": "lol https://t.co/K05bbQiftT"
+        },
+        {
+          "created_at": "2026-12-10T18:33:48.000Z",
+          "id": "2131095048754204890",
+          "quoted_text": "give me an iran low sweep (~520) to omega long tqqq in q1 with 10x leverage on hyperliquid and log off for next year https://t.co/QtJWbqgxi8",
+          "text": "affirm https://t.co/0WEyPuzlWj"
         }
       ],
       "reads": {
-        "2130671625947287771": "No call",
         "2130671651440484721": "No call",
         "2130672360265023590": "TRADE LONG BTC",
         "2130706869987459486": "No call: bullish on btc (same view as before)",
@@ -2664,15 +2664,10 @@
         "2130914533040693272": "No call",
         "2130936873123975468": "No call: bullish on HYPE (same view as before)",
         "2130955685559242970": "No call",
-        "2131094091358449781": "No call"
+        "2131094091358449781": "No call",
+        "2131095048754204890": "No call: bearish on stocks/macro (60%, too unsure)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-09T18:49:12.000Z",
-          "id": "2130736539059556523",
-          "reply_to_id": "2130735469927522612",
-          "text": "@absurdplayz @deepvaluedude when do you get it, &amp; do you plan on selling it lol"
-        },
         {
           "created_at": "2026-12-09T18:57:52.000Z",
           "id": "2130738718516588661",
@@ -2759,15 +2754,15 @@
           ],
           "reply_to_id": "2131050214471405690",
           "text": "@CryptoGodJohn us vs. all of SV https://t.co/3QMvGZzW4q"
+        },
+        {
+          "created_at": "2026-12-10T18:34:06.000Z",
+          "id": "2131095127317946760",
+          "reply_to_id": "2131089390793281953",
+          "text": "@davidonchainx nice!"
         }
       ],
       "threads": {
-        "2128711124388651139": {
-          "alerted": [
-            "bias:crypto market:bearish"
-          ],
-          "self_replies": 0
-        },
         "2128793780195340732": {
           "alerted": [
             "bias:ansem:bullish"
@@ -3198,17 +3193,19 @@
         "2131094091358449781": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131095048754204890": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130671625947287771": true,
         "2130671651440484721": false,
         "2130672360265023590": true,
         "2130706869987459486": true,
         "2130709814351479109": true,
         "2130720262538559630": true,
         "2130727262509036005": false,
-        "2130736539059556523": false,
         "2130736908988776783": true,
         "2130738718516588661": true,
         "2130766577066737974": true,
@@ -3235,7 +3232,9 @@
         "2130966512093610083": false,
         "2131090859710087624": false,
         "2131093422324822479": false,
-        "2131094091358449781": true
+        "2131094091358449781": true,
+        "2131095048754204890": true,
+        "2131095127317946760": false
       },
       "user_id": "973261472"
     },
@@ -8746,5 +8745,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-10T18:32:23+00:00"
+  "updated_at": "2026-12-10T18:34:27+00:00"
 }
