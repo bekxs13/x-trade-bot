@@ -190,7 +190,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2131117239353159767",
+      "last_id": "2131120434733293615",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -344,15 +344,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-09T07:12:33.000Z",
-          "id": "2130561222290620675",
-          "images": [
-            "https://pbs.twimg.com/media/HZFGIWRWQAAxHLG.jpg"
-          ],
-          "reply_to_id": "2130526687393931539",
-          "text": "vol got me trying perps over calls again (already down terribly https://t.co/UHEV0zZdf6"
-        },
-        {
           "created_at": "2026-12-09T07:20:07.000Z",
           "id": "2130563126177444306",
           "quoted_text": "There's money and then there's @cognition x @a16z super yacht money at NeurIPS https://t.co/RAuYtjoTzR",
@@ -476,10 +467,14 @@
           "created_at": "2026-12-10T19:59:50.000Z",
           "id": "2131116700070486347",
           "text": "Complex options structure where I buy short dated put options and then buy even more, even further out of the money, short dated put options"
+        },
+        {
+          "created_at": "2026-12-10T20:14:40.000Z",
+          "id": "2131120434733293615",
+          "text": "Kevin Warsh, people\u2019s champ"
         }
       ],
       "reads": {
-        "2130561222290620675": "TRADE LONG BTC",
         "2130563126177444306": "No call",
         "2130568480823095634": "No call",
         "2130609483097477603": "No call",
@@ -495,7 +490,8 @@
         "2131110250065625284": "No call",
         "2131114534371024983": "No call",
         "2131115702065193395": "No call: bearish on stocks/macro (65%, too unsure)",
-        "2131116700070486347": "No call"
+        "2131116700070486347": "No call",
+        "2131120434733293615": "No call"
       },
       "replies": [
         {
@@ -593,10 +589,6 @@
         }
       ],
       "threads": {
-        "2126399924166434991": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2126448911963529382": {
           "alerted": [],
           "self_replies": 0
@@ -1013,11 +1005,14 @@
         "2131116700070486347": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131120434733293615": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
         "2130532449730154909": true,
-        "2130561222290620675": true,
         "2130563126177444306": false,
         "2130563642236240218": false,
         "2130568480823095634": true,
@@ -1050,7 +1045,8 @@
         "2131114534371024983": false,
         "2131115702065193395": false,
         "2131116700070486347": true,
-        "2131117239353159767": false
+        "2131117239353159767": false,
+        "2131120434733293615": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8767,5 +8763,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-10T20:14:24+00:00"
+  "updated_at": "2026-12-10T20:16:30+00:00"
 }
