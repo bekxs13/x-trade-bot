@@ -1042,12 +1042,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2130766009611235655",
-          "reason": "Chart notes the fast rally into FOMC 'COULD be a short' and flags 'lack of delta + spot bid', which matches the recorded bearish BTC view.",
+          "post_id": "2130834588973089090",
+          "reason": "\"I am not confident in this Bitcoin rally at all\" plus short-gamma warnings matches his existing bearish BTC view.",
           "scope": "btc",
           "since": "2026-12-03",
           "stance": "bearish",
-          "updated_at": "2026-12-09T20:46:19.000Z"
+          "updated_at": "2026-12-10T01:18:49.000Z"
         },
         "btc forks": {
           "market": "crypto",
@@ -1173,7 +1173,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130812227947290742",
+      "last_id": "2130834588973089090",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1211,11 +1211,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-08T20:57:00.000Z",
-          "id": "2130406310336450852",
-          "text": "Everyone seems delusionally confident on a vshape, there is no risk, recovery\n\nAnd that\u2019s a little bit to why balls are tingly still I think"
-        },
         {
           "created_at": "2026-12-08T21:29:19.000Z",
           "id": "2130414444547387543",
@@ -1341,10 +1336,14 @@
           "id": "2130774870795620818",
           "quoted_text": "The closest comparison I can make for you all visually right now\n\nThat one Lana Rhodes scene where she\u2019s rubbing the balls a bit too much and then the scene pretty much stops after that \n\nThat\u2019s where you\u2019re at in the trend rn, that\u2019s where the uncertainty is",
           "text": "Ah yes. The day of FOMC, back to flat like October.\n\nWhat came after Sept &amp; Oct?\n\nWhat does Japan do now? \n\nWhat does NVDA say/do..?\n\nIs the risk fully gone? Or does the China trade war start? https://t.co/KaTa7O3mRa"
+        },
+        {
+          "created_at": "2026-12-10T01:18:49.000Z",
+          "id": "2130834588973089090",
+          "text": "Tonight's video, a quick midweek update. \n\nI am not confident in this Bitcoin rally at all. \n\nA lot of people are calling for the DXY top, Gold breakout, SPX/QQQ Go Up. We are in the Longest negative gamma \"short gamma\" to date. NVDA tripled commitments.\n\nhttps://t.co/Z0XKDMmw3N"
         }
       ],
       "reads": {
-        "2130406310336450852": "No call: bearish on SPX (same view as before)",
         "2130414444547387543": "No call",
         "2130447318000529519": "No call: bullish on NET (50%, too unsure)",
         "2130490960098525249": "No call",
@@ -1363,7 +1362,8 @@
         "2130766009611235655": "No call: bearish on btc (same view as before)",
         "2130766648466624818": "No call",
         "2130768927643021567": "No call",
-        "2130774870795620818": "No call"
+        "2130774870795620818": "No call",
+        "2130834588973089090": "No call: bearish on btc (same view as before)"
       },
       "replies": [
         {
@@ -1458,10 +1458,6 @@
         }
       ],
       "threads": {
-        "2128236393445159042": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2128237899946791292": {
           "alerted": [],
           "self_replies": 0
@@ -1869,10 +1865,13 @@
         "2130774870795620818": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130834588973089090": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130406310336450852": true,
         "2130414444547387543": true,
         "2130447318000529519": true,
         "2130490960098525249": true,
@@ -1906,7 +1905,8 @@
         "2130809295625503019": false,
         "2130810086448836915": false,
         "2130810542466236849": false,
-        "2130812227947290742": false
+        "2130812227947290742": false,
+        "2130834588973089090": true
       },
       "user_id": "1841011241877168128"
     },
@@ -6015,7 +6015,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2130833050812698825",
+      "last_id": "2130834691615859038",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6187,12 +6187,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-09T18:04:30.000Z",
-          "id": "2130725290229817715",
-          "reply_to_id": "2130724782488588455",
-          "text": "@izebel_eth wow bitcoin mentioned"
-        },
-        {
           "created_at": "2026-12-09T18:07:03.000Z",
           "id": "2130725931656634471",
           "reply_to_id": "2130724262860267893",
@@ -6275,6 +6269,12 @@
           "id": "2130833050812698825",
           "reply_to_id": "2130832726924165487",
           "text": "@sjf_keef you won\u2019t bet though"
+        },
+        {
+          "created_at": "2026-12-10T01:19:14.000Z",
+          "id": "2130834691615859038",
+          "reply_to_id": "2130729318565220784",
+          "text": "@MaryMargOlohan @SecRubio insane listen"
         }
       ],
       "threads": {
@@ -6695,7 +6695,6 @@
         "2130712059058753796": false,
         "2130713244717252856": false,
         "2130717667451351367": true,
-        "2130725290229817715": false,
         "2130725931656634471": false,
         "2130729326525960666": false,
         "2130729952387682604": false,
@@ -6716,7 +6715,8 @@
         "2130831155322663120": false,
         "2130831213514437010": false,
         "2130831860557135894": true,
-        "2130833050812698825": false
+        "2130833050812698825": false,
+        "2130834691615859038": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8703,5 +8703,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-10T01:14:24+00:00"
+  "updated_at": "2026-12-10T01:20:29+00:00"
 }
