@@ -1173,7 +1173,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130841355622494277",
+      "last_id": "2130843475562393834",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1367,30 +1367,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-09T20:59:35.000Z",
-          "id": "2130769348193353912",
-          "reply_to_id": "2130769284234436658",
-          "text": "@Shishir42069 I was so fuckin tilted dude"
-        },
-        {
-          "created_at": "2026-12-09T21:05:45.000Z",
-          "id": "2130770903604863052",
-          "reply_to_id": "2130770723912507868",
-          "text": "@TradeBrigadeCo Did the exact same move in Oct.\n\nSwept highs, fell down mid / end of day, rallied to flat by end of day lol"
-        },
-        {
-          "created_at": "2026-12-09T21:08:49.000Z",
-          "id": "2130771672089395249",
-          "reply_to_id": "2130771594998079517",
-          "text": "@VolSignals Its almost like the data works.. the guys running it know a thing.."
-        },
-        {
-          "created_at": "2026-12-09T21:18:47.000Z",
-          "id": "2130774180157423735",
-          "reply_to_id": "2130774044341662176",
-          "text": "@bull_genius view aligned"
-        },
-        {
           "created_at": "2026-12-09T21:22:01.000Z",
           "id": "2130774997539102832",
           "reply_to_id": "2130774217612464414",
@@ -1455,6 +1431,30 @@
           "id": "2130839038626287764",
           "reply_to_id": "2130838720169292096",
           "text": "@whodoneit21 Might go down a digit thats for sure!"
+        },
+        {
+          "created_at": "2026-12-10T01:52:15.000Z",
+          "id": "2130843003950624988",
+          "reply_to_id": "2130842748563677422",
+          "text": "@cornd0gman I'd have that face too if a nuclear monster was tearing thru my city"
+        },
+        {
+          "created_at": "2026-12-10T01:52:20.000Z",
+          "id": "2130843024565649833",
+          "reply_to_id": "2130842989039903051",
+          "text": "@Oscar69969 BTM"
+        },
+        {
+          "created_at": "2026-12-10T01:53:27.000Z",
+          "id": "2130843302853550544",
+          "reply_to_id": "2130843124402700703",
+          "text": "@VolSignals I am dying my hair blue for this"
+        },
+        {
+          "created_at": "2026-12-10T01:54:08.000Z",
+          "id": "2130843475562393834",
+          "reply_to_id": "2130843366527271048",
+          "text": "@soldaXBT @logtradez @KobeissiLetter Ye I like that 200w EMA zone"
         }
       ],
       "threads": {
@@ -1889,10 +1889,6 @@
         "2130766009611235655": true,
         "2130766648466624818": true,
         "2130768927643021567": true,
-        "2130769348193353912": false,
-        "2130770903604863052": true,
-        "2130771672089395249": true,
-        "2130774180157423735": false,
         "2130774870795620818": true,
         "2130774997539102832": false,
         "2130777468957249566": false,
@@ -1906,7 +1902,11 @@
         "2130837998329864457": false,
         "2130838027094348079": false,
         "2130839038626287764": true,
-        "2130841355622494277": false
+        "2130841355622494277": false,
+        "2130843003950624988": false,
+        "2130843024565649833": false,
+        "2130843302853550544": false,
+        "2130843475562393834": true
       },
       "user_id": "1841011241877168128"
     },
@@ -6016,7 +6016,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2130840715173441932",
+      "last_id": "2130842999068254556",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6052,12 +6052,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-09T00:13:15.000Z",
-          "id": "2130455701789065479",
-          "reply_to_id": "2130454515275227480",
-          "text": "i\u2019m sure that next board meeting will be entertaining"
-        },
         {
           "created_at": "2026-12-09T00:15:15.000Z",
           "id": "2130456201641267218",
@@ -6165,10 +6159,15 @@
           "created_at": "2026-12-10T01:41:53.000Z",
           "id": "2130840392245395553",
           "text": "Matthew Prince\u2026"
+        },
+        {
+          "created_at": "2026-12-10T01:52:14.000Z",
+          "id": "2130842999068254556",
+          "reply_to_id": "2130840392245395553",
+          "text": "yenlats curse"
         }
       ],
       "reads": {
-        "2130455701789065479": "No call",
         "2130457788656898053": "No call",
         "2130460033594925307": "No call",
         "2130486828960448825": "No call",
@@ -6184,7 +6183,8 @@
         "2130751504789164462": "No call",
         "2130755773336842724": "No call",
         "2130762067909222416": "No call",
-        "2130840392245395553": "No call"
+        "2130840392245395553": "No call",
+        "2130842999068254556": "No call"
       },
       "replies": [
         {
@@ -6679,11 +6679,10 @@
         },
         "2130840392245395553": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2130455701789065479": false,
         "2130456201641267218": false,
         "2130457788656898053": false,
         "2130460033594925307": true,
@@ -6717,7 +6716,8 @@
         "2130839848563171447": false,
         "2130840392245395553": false,
         "2130840686605881655": false,
-        "2130840715173441932": false
+        "2130840715173441932": false,
+        "2130842999068254556": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8704,5 +8704,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-10T01:52:21+00:00"
+  "updated_at": "2026-12-10T01:54:26+00:00"
 }
