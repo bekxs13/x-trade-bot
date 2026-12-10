@@ -190,7 +190,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2130918064351019512",
+      "last_id": "2131069360177627364",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -327,11 +327,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-08T08:35:53.000Z",
-          "id": "2130219804158210161",
-          "text": "The purpose of life is to watch as many short form videos as possible"
-        },
-        {
           "created_at": "2026-12-08T11:09:14.000Z",
           "id": "2130258394296570231",
           "quoted_text": "notes and relevant replies\n\nq4 2026 https://t.co/ulSF5NKDBc",
@@ -454,10 +449,17 @@
           "created_at": "2026-12-10T05:11:41.000Z",
           "id": "2130893189255241945",
           "text": "Might just chase SQQQ instead of gettin too cute with puts"
+        },
+        {
+          "created_at": "2026-12-10T16:51:43.000Z",
+          "id": "2131069360177627364",
+          "images": [
+            "https://pbs.twimg.com/media/HZMUSCxbcAEUMKu.jpg"
+          ],
+          "text": "https://t.co/5WwA4QrQ8v"
         }
       ],
       "reads": {
-        "2130219804158210161": "No call",
         "2130356804844675566": "No call",
         "2130432916576706688": "No call",
         "2130473827427926368": "No call",
@@ -473,7 +475,8 @@
         "2130786730798465407": "No call",
         "2130795600648253490": "No call",
         "2130831076809658739": "No call",
-        "2130893189255241945": "No call: maybe short SQQQ (55%, too unsure)"
+        "2130893189255241945": "No call: maybe short SQQQ (55%, too unsure)",
+        "2131069360177627364": "No call"
       },
       "replies": [
         {
@@ -568,10 +571,6 @@
         }
       ],
       "threads": {
-        "2125767869359423785": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125827890260709468": {
           "alerted": [],
           "self_replies": 0
@@ -986,10 +985,13 @@
         "2130893189255241945": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131069360177627364": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130219804158210161": false,
         "2130258394296570231": true,
         "2130356804844675566": false,
         "2130432916576706688": false,
@@ -1023,7 +1025,8 @@
         "2130893189255241945": true,
         "2130894704384635086": true,
         "2130914039912091822": true,
-        "2130918064351019512": true
+        "2130918064351019512": true,
+        "2131069360177627364": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8737,5 +8740,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-10T16:50:33+00:00"
+  "updated_at": "2026-12-10T16:52:34+00:00"
 }
