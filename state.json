@@ -190,7 +190,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2131079691541078031",
+      "last_id": "2131102675240730835",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -307,6 +307,23 @@
           "structure": "long puts",
           "url": "https://x.com/based16z/status/2128868875437834675"
         },
+        "SQQQ": {
+          "asset": "SQQQ",
+          "chain": "",
+          "confidence": 0.9,
+          "contract_address": "",
+          "direction": "long",
+          "entry": "",
+          "horizon": "",
+          "last_seen": "2026-12-10T19:04:06.000Z",
+          "market": "stocks",
+          "open_price": null,
+          "post_id": "2131102675240730835",
+          "reason": "\"Ended up jamming SQQQ\" confirms he bought the inverse Nasdaq ETF, which is short Nasdaq exposure. He also added smaller SPX 6950 puts.",
+          "since": "2026-12-10T19:04:06.000Z",
+          "structure": "spot",
+          "url": "https://x.com/based16z/status/2131102675240730835"
+        },
         "STOCKS (LIKELY QQQ/SPX PUTS)": {
           "asset": "stocks (likely QQQ/SPX puts)",
           "chain": "",
@@ -326,14 +343,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-08T17:40:17.000Z",
-          "id": "2130356804844675566",
-          "images": [
-            "https://pbs.twimg.com/media/HZCMOH7boAEwsN9.jpg"
-          ],
-          "text": "Beast mode https://t.co/OnoOUlN4Uz"
-        },
         {
           "created_at": "2026-12-08T22:42:43.000Z",
           "id": "2130432916576706688",
@@ -458,10 +467,15 @@
             "https://pbs.twimg.com/media/HZMdreQaAAAKlHz.jpg"
           ],
           "text": "Yeah I\u2019m in a concentrated AI thematic basket. Sp500 or smth https://t.co/GVYr5g8LZU"
+        },
+        {
+          "created_at": "2026-12-10T19:04:06.000Z",
+          "id": "2131102675240730835",
+          "reply_to_id": "2130893189255241945",
+          "text": "Ended up jamming SQQQ and then lighter spx 6950p woke up a bit late after open f"
         }
       ],
       "reads": {
-        "2130356804844675566": "No call",
         "2130432916576706688": "No call",
         "2130473827427926368": "No call",
         "2130483005265502294": "No call",
@@ -478,7 +492,8 @@
         "2130831076809658739": "No call",
         "2130893189255241945": "No call: maybe short SQQQ (55%, too unsure)",
         "2131069360177627364": "No call",
-        "2131079691541078031": "No call"
+        "2131079691541078031": "No call",
+        "2131102675240730835": "TRADE LONG SQQQ"
       },
       "replies": [
         {
@@ -981,8 +996,10 @@
           "self_replies": 0
         },
         "2130893189255241945": {
-          "alerted": [],
-          "self_replies": 0
+          "alerted": [
+            "trade:SQQQ:long"
+          ],
+          "self_replies": 1
         },
         "2131069360177627364": {
           "alerted": [],
@@ -994,7 +1011,6 @@
         }
       },
       "trading": {
-        "2130356804844675566": false,
         "2130432916576706688": false,
         "2130473827427926368": true,
         "2130483005265502294": true,
@@ -1028,7 +1044,8 @@
         "2130914039912091822": true,
         "2130918064351019512": true,
         "2131069360177627364": false,
-        "2131079691541078031": true
+        "2131079691541078031": true,
+        "2131102675240730835": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8746,5 +8763,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-10T19:00:31+00:00"
+  "updated_at": "2026-12-10T19:04:24+00:00"
 }
