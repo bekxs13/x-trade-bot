@@ -2234,7 +2234,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130908023656976715",
+      "last_id": "2130910192619438483",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2252,6 +2252,23 @@
           "since": "2026-12-07T04:27:34.000Z",
           "structure": "spot",
           "url": "https://x.com/blknoiz06/status/2129794925474803879"
+        },
+        "ANT": {
+          "asset": "ANT",
+          "chain": "",
+          "confidence": 0.8,
+          "contract_address": "",
+          "direction": "short",
+          "entry": "118.65",
+          "horizon": "days to ~2 weeks",
+          "last_seen": "2026-12-10T06:19:14.000Z",
+          "market": "stocks",
+          "open_price": null,
+          "post_id": "2130910192619438483",
+          "reason": "\"ok lets gamble\" on an Anthropic (NASDAQ) 15m chart with a short position box drawn from ~118.65, stop ~124, target ~94, after earlier saying it was too early and he'd wait.",
+          "since": "2026-12-10T06:19:14.000Z",
+          "structure": "unknown",
+          "url": "https://x.com/blknoiz06/status/2130910192619438483"
         },
         "BONDS": {
           "asset": "bonds",
@@ -2483,18 +2500,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-09T00:02:50.000Z",
-          "id": "2130453078025679062",
-          "quoted_text": "Kyle Soska believes hundreds of people knew about the quantum breakthroughs before they went public and calls it rotten behavior that they saw it as a trading opportunity \n\n\u201cThey chose not to say, \u2018Look, we need to keep this tight and really protect people.\u2019 They said, \u2018Yo, we can bang a huge trade off this\u2019\u201d\n\n\u201cThat is like rotten behavior. I mean, that is awful\u201d\n\n\u201cI thought it was an interesting coincidence that the ETF flows were historically bad every day. $300M, $500M, $700M\u201d\n\n\u201cThe day that ",
-          "text": "jokes aside next year how all of this is handled is going to be very important, hopefully everybody aligns in the best way possible https://t.co/jeChNDMJmY"
-        },
-        {
-          "created_at": "2026-12-09T00:25:27.000Z",
-          "id": "2130458771709210888",
-          "quoted_text": "can you guys recommend me your favorite house music sets",
-          "text": "there's infinite bangers in here https://t.co/ixQG0Xbtty"
-        },
-        {
           "created_at": "2026-12-09T02:21:50.000Z",
           "id": "2130488059296694391",
           "text": "https://t.co/NBOFM9P4F6"
@@ -2599,11 +2604,24 @@
             "https://pbs.twimg.com/media/HZJr5cnXEAEMaaW.jpg"
           ],
           "text": "hyperliquid has held previous range lows area of low 50s extremely well during this selloff, didnt make a lower low when btc went -30% in 3 days which is notable, similar to price action in January when majors also fell through the floor and hype held around $20\n\nbelieve that druckenmiller & co have realized the durability of hyperliquid as a product enabling 24/7 trading of perpetual futures of all asset classes, and you will see bids here that you wont see as clearly on other crypto protocols\n\nnext year we should start to see hyperliquid's revenue start to inflect upwards again as equity perps become more popular & legal in the United States, have already seen an increase in HIP-3 volumes through mobile frontends like pump & fomo, will continue to see teams build in that space as well as large exchanges looking to use $HYPE as critical infrastructure\n\ncurrent macro backdrop is definitely bearish w/ FED continuing to be aggressive w/ responding to inflation, & would bet on equities pulling back further over next two quarters, but believe accumulating $HYPE here at these prices consistently over the next 6 months will payout handsomely if you have an extended timeframe, in a situation where all risk nukes extremely hard you might get 40s again but would not bet all of your chips on that, think you can dollar cost average buys into this weekly from here"
+        },
+        {
+          "created_at": "2026-12-10T06:18:36.000Z",
+          "id": "2130910030534938911",
+          "quoted_text": "this is the idea, shouldnt spend much time back below 48k today if this is gonna play, think shorts are offsides here and the move down was very thin, dunno how many of them have closed already but there was a very large oi increase when that nsa cryptography news hit\n\nfomc today also and likely that warsh leans hawkish so believe consensus is likely bearish here, if this sustains even with a hike + bearish dot plots would be strong signal\n\ngl",
+          "text": "will hold or cut this depending on pa post-cpi tm morning https://t.co/TwHepmlnAZ"
+        },
+        {
+          "created_at": "2026-12-10T06:19:14.000Z",
+          "id": "2130910192619438483",
+          "images": [
+            "https://pbs.twimg.com/media/HZKDhEIXYAArK5D.jpg"
+          ],
+          "quoted_text": "think too early on this, gonna wait https://t.co/gCh3rooLS7",
+          "text": "ok lets gamble https://t.co/V4eA2vv8Jo https://t.co/WiXY5N4DIl"
         }
       ],
       "reads": {
-        "2130453078025679062": "No call",
-        "2130458771709210888": "No call",
         "2130488059296694391": "No call",
         "2130561354230579626": "No call",
         "2130669520486551660": "No call",
@@ -2620,7 +2638,9 @@
         "2130769798858715192": "No call",
         "2130770118367940792": "TRADE LONG BTC",
         "2130777338669666475": "No call",
-        "2130884522455552189": "No call: bearish on stocks/macro (same view as before)"
+        "2130884522455552189": "No call: bearish on stocks/macro (same view as before)",
+        "2130910030534938911": "No call",
+        "2130910192619438483": "TRADE SHORT ANT"
       },
       "replies": [
         {
@@ -2715,14 +2735,6 @@
         }
       ],
       "threads": {
-        "2128636876693094456": {
-          "alerted": [],
-          "self_replies": 0
-        },
-        "2128642941618999784": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128649592681935330": {
           "alerted": [],
           "self_replies": 0
@@ -3149,11 +3161,19 @@
         "2130884522455552189": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130910030534938911": {
+          "alerted": [],
+          "self_replies": 0
+        },
+        "2130910192619438483": {
+          "alerted": [
+            "trade:ANT:short"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130453078025679062": true,
-        "2130458771709210888": false,
         "2130488059296694391": false,
         "2130508541811400938": true,
         "2130561354230579626": false,
@@ -3186,7 +3206,9 @@
         "2130777338669666475": true,
         "2130884522455552189": true,
         "2130888231050698971": false,
-        "2130908023656976715": false
+        "2130908023656976715": false,
+        "2130910030534938911": true,
+        "2130910192619438483": true
       },
       "user_id": "973261472"
     },
@@ -8698,5 +8720,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-10T06:12:24+00:00"
+  "updated_at": "2026-12-10T06:20:29+00:00"
 }
