@@ -2102,13 +2102,13 @@
           "updated_at": "2026-11-11T16:40:20.000Z"
         },
         "stocks/macro": {
-          "market": "macro",
-          "post_id": "2130884522455552189",
-          "reason": "\"current macro backdrop is definitely bearish\" and \"would bet on equities pulling back further over next two quarters\"; this matches the recorded bearish view. The bullish HYPE accumulation thesis also restates the recorded HYPE view.",
+          "market": "stocks",
+          "post_id": "2131095585667359133",
+          "reason": "\"equities sliding again\" plus an NQ (US 100) chart with a drawn path from about 26,050 down to 24,907 shows a bearish view on equities.",
           "scope": "stocks/macro",
           "since": "2026-10-29",
           "stance": "bearish",
-          "updated_at": "2026-12-10T04:37:14.000Z"
+          "updated_at": "2026-12-10T18:35:56.000Z"
         },
         "vvv": {
           "market": "crypto",
@@ -2249,10 +2249,25 @@
           "opened": "",
           "partial": false,
           "structure": ""
+        },
+        {
+          "asset": "BTC",
+          "close_price": 47424.25,
+          "close_url": "https://x.com/blknoiz06/status/2131095585667359133",
+          "closed": "2026-12-10T18:35:56.000Z",
+          "direction": "long",
+          "flipped": false,
+          "market": "crypto",
+          "move": -24.8,
+          "open_price": 63042.23,
+          "open_url": "https://x.com/blknoiz06/status/2130770118367940792",
+          "opened": "2026-11-18T18:00:36.000Z",
+          "partial": false,
+          "structure": "spot"
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2131095127317946760",
+      "last_id": "2131095585667359133",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2303,23 +2318,6 @@
           "since": "2026-11-12T19:48:38.000Z",
           "structure": "unknown",
           "url": "https://x.com/blknoiz06/status/2120967022272008380"
-        },
-        "BTC": {
-          "asset": "BTC",
-          "chain": "",
-          "confidence": 0.85,
-          "contract_address": "",
-          "direction": "long",
-          "entry": "~50,100",
-          "horizon": "",
-          "last_seen": "2026-12-09T21:02:38.000Z",
-          "market": "crypto",
-          "open_price": 63042.23,
-          "post_id": "2130770118367940792",
-          "reason": "\"we will buy here and pray\" after a hawkish presser, with BTC -50% in a month. This is a fresh buy or add on BTC at about $50.1k, not just a reminder of the existing long.",
-          "since": "2026-11-18T18:00:36.000Z",
-          "structure": "spot",
-          "url": "https://x.com/blknoiz06/status/2130770118367940792"
         },
         "DRV": {
           "asset": "DRV",
@@ -2518,11 +2516,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-09T14:31:22.000Z",
-          "id": "2130671651440484721",
-          "text": "lets see"
-        },
-        {
           "created_at": "2026-12-09T14:34:11.000Z",
           "id": "2130672360265023590",
           "quoted_text": "https://t.co/ngpP8fYqUd",
@@ -2643,10 +2636,17 @@
           "id": "2131095048754204890",
           "quoted_text": "give me an iran low sweep (~520) to omega long tqqq in q1 with 10x leverage on hyperliquid and log off for next year https://t.co/QtJWbqgxi8",
           "text": "affirm https://t.co/0WEyPuzlWj"
+        },
+        {
+          "created_at": "2026-12-10T18:35:56.000Z",
+          "id": "2131095585667359133",
+          "images": [
+            "https://pbs.twimg.com/media/HZMsCEZXkAAe20G.jpg"
+          ],
+          "text": "was wrong on the btc long &amp; equities sliding again now, back to cash &amp; relax https://t.co/1s5kD346rO"
         }
       ],
       "reads": {
-        "2130671651440484721": "No call",
         "2130672360265023590": "TRADE LONG BTC",
         "2130706869987459486": "No call: bullish on btc (same view as before)",
         "2130709814351479109": "No call: bearish on ANT (same view as before)",
@@ -2665,7 +2665,8 @@
         "2130936873123975468": "No call: bullish on HYPE (same view as before)",
         "2130955685559242970": "No call",
         "2131094091358449781": "No call",
-        "2131095048754204890": "No call: bearish on stocks/macro (60%, too unsure)"
+        "2131095048754204890": "No call: bearish on stocks/macro (60%, too unsure)",
+        "2131095585667359133": "TRADE EXIT BTC"
       },
       "replies": [
         {
@@ -2763,12 +2764,6 @@
         }
       ],
       "threads": {
-        "2128793780195340732": {
-          "alerted": [
-            "bias:ansem:bullish"
-          ],
-          "self_replies": 0
-        },
         "2128814871294972001": {
           "alerted": [],
           "self_replies": 0
@@ -3197,10 +3192,15 @@
         "2131095048754204890": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131095585667359133": {
+          "alerted": [
+            "trade:BTC:exit"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130671651440484721": false,
         "2130672360265023590": true,
         "2130706869987459486": true,
         "2130709814351479109": true,
@@ -3234,7 +3234,8 @@
         "2131093422324822479": false,
         "2131094091358449781": true,
         "2131095048754204890": true,
-        "2131095127317946760": false
+        "2131095127317946760": false,
+        "2131095585667359133": true
       },
       "user_id": "973261472"
     },
@@ -6058,7 +6059,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2131087475099545602",
+      "last_id": "2131095476539949092",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6228,12 +6229,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-10T01:12:42.000Z",
-          "id": "2130833050812698825",
-          "reply_to_id": "2130832726924165487",
-          "text": "@sjf_keef you won\u2019t bet though"
-        },
-        {
           "created_at": "2026-12-10T01:19:14.000Z",
           "id": "2130834691615859038",
           "reply_to_id": "2130729318565220784",
@@ -6316,6 +6311,12 @@
           "id": "2131087475099545602",
           "reply_to_id": "2131086032225304973",
           "text": "@Evan_ss6 max pain is up"
+        },
+        {
+          "created_at": "2026-12-10T18:35:30.000Z",
+          "id": "2131095476539949092",
+          "reply_to_id": "2131090503781290355",
+          "text": "@stogolp lol"
         }
       ],
       "threads": {
@@ -6737,7 +6738,6 @@
         "2130751504789164462": true,
         "2130755773336842724": false,
         "2130762067909222416": true,
-        "2130833050812698825": false,
         "2130834691615859038": false,
         "2130837170797809681": false,
         "2130839848563171447": false,
@@ -6757,7 +6757,8 @@
         "2131045586136957195": true,
         "2131077327874605464": false,
         "2131084581705044080": false,
-        "2131087475099545602": true
+        "2131087475099545602": true,
+        "2131095476539949092": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8745,5 +8746,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-10T18:34:27+00:00"
+  "updated_at": "2026-12-10T18:36:32+00:00"
 }
