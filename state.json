@@ -3649,7 +3649,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2131038344960418259",
+      "last_id": "2131047540216795612",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3685,11 +3685,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-07T14:12:38.000Z",
-          "id": "2129942163819823250",
-          "text": "Chat didn\u2019t load\nCheck your connection, then try again. Some browser extensions can block chat."
-        },
         {
           "created_at": "2026-12-07T14:39:45.000Z",
           "id": "2129948984487645590",
@@ -3816,10 +3811,14 @@
           ],
           "quoted_text": "santa needs his magic potion to get through the day today https://t.co/2rGZmZbA6I",
           "text": "bump https://t.co/83kpbZHN0q https://t.co/8WW6Jjy5zM"
+        },
+        {
+          "created_at": "2026-12-10T15:25:01.000Z",
+          "id": "2131047540216795612",
+          "text": "lol healthy price action"
         }
       ],
       "reads": {
-        "2129942163819823250": "No call",
         "2129948984487645590": "No call",
         "2129993810578903241": "No call",
         "2130077850577625514": "No call",
@@ -3837,7 +3836,8 @@
         "2130764288239317408": "No call",
         "2130813744263635246": "No call",
         "2130814297466909157": "No call",
-        "2130837061045280884": "No call"
+        "2130837061045280884": "No call",
+        "2131047540216795612": "No call"
       },
       "replies": [
         {
@@ -3932,10 +3932,6 @@
         }
       ],
       "threads": {
-        "2124539904994824298": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2124679947050426577": {
           "alerted": [],
           "self_replies": 0
@@ -4335,10 +4331,13 @@
         "2130837061045280884": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131047540216795612": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129942163819823250": false,
         "2129948984487645590": true,
         "2129993810578903241": true,
         "2130077850577625514": false,
@@ -4372,7 +4371,8 @@
         "2130871990835609724": false,
         "2130872229302845669": false,
         "2130872615380074738": false,
-        "2131038344960418259": false
+        "2131038344960418259": false,
+        "2131047540216795612": true
       },
       "user_id": "1598545553327067137"
     },
@@ -8738,5 +8738,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-10T15:18:26+00:00"
+  "updated_at": "2026-12-10T15:26:26+00:00"
 }
