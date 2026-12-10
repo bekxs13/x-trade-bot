@@ -1995,12 +1995,12 @@
         },
         "hype": {
           "market": "crypto",
-          "post_id": "2128880164058914874",
-          "reason": "Quotes 'HYPE is gonna keep printing highs vs btc' with 'hyperliquid', and earlier today named Hyperliquid as a selective pick; the recorded view is bearish.",
+          "post_id": "2130936873123975468",
+          "reason": "\"hype/btc pair weekly is pretty wild\" with a chart of HYPE breaking out against BTC repeats the bullish HYPE view already on record.",
           "scope": "HYPE",
           "since": "2026-12-04",
           "stance": "bullish",
-          "updated_at": "2026-12-04T15:52:38.000Z"
+          "updated_at": "2026-12-10T08:05:16.000Z"
         },
         "memecoins": {
           "market": "crypto",
@@ -2234,7 +2234,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2130918525170516296",
+      "last_id": "2130936873123975468",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2500,12 +2500,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-09T03:43:13.000Z",
-          "id": "2130508541811400938",
-          "reply_to_id": "2130508054835654849",
-          "text": "@munchPRMR i think the outcome that would be the worst for bitcoin is if anthropic has blowout q1 earnings &amp; the economy continues chugging along well enough that the fed does not feel its necessary to cut rates"
-        },
-        {
           "created_at": "2026-12-09T07:13:05.000Z",
           "id": "2130561354230579626",
           "text": "yep"
@@ -2620,6 +2614,15 @@
           "id": "2130914533040693272",
           "quoted_text": "***Latest Permabulltard Hopium***\n\nThink we're getting close to a situation where the entire Federal Reserve / Interest Rates variable becomes wildly asymmetric...\n\nBecause...\n\nWe're gonna be at a spot where there's little or no room to raise them higher (because if they do the cost of servicing the national debt will literally be more than all tax revenue)... \n\nBut there will be MASSIVE room to lower them...\n\nAgain, my thesis is that, as simplistic and banal as it sounds, interest rates really ",
           "text": "survive https://t.co/z5XYC1ig8W"
+        },
+        {
+          "created_at": "2026-12-10T08:05:16.000Z",
+          "id": "2130936873123975468",
+          "images": [
+            "https://pbs.twimg.com/media/HZKbxNQXMAE-DlO.jpg"
+          ],
+          "quoted_text": "hyperliquid has held previous range lows area of low 50s extremely well during this selloff, didnt make a lower low when btc went -30% in 3 days which is notable, similar to price action in January when majors also fell through the floor and hype held around $20\n\nbelieve that druckenmiller & co have realized the durability of hyperliquid as a product enabling 24/7 trading of perpetual futures of all asset classes, and you will see bids here that you wont see as clearly on other crypto protocols\n",
+          "text": "hype/btc pair weekly is pretty wild https://t.co/dlO1YF0Lpk https://t.co/pEm03a6cFU"
         }
       ],
       "reads": {
@@ -2641,7 +2644,8 @@
         "2130884522455552189": "No call: bearish on stocks/macro (same view as before)",
         "2130910030534938911": "No call",
         "2130910192619438483": "TRADE SHORT ANT",
-        "2130914533040693272": "No call"
+        "2130914533040693272": "No call",
+        "2130936873123975468": "No call: bullish on HYPE (same view as before)"
       },
       "replies": [
         {
@@ -2736,10 +2740,6 @@
         }
       ],
       "threads": {
-        "2128677163897401844": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128677619688480956": {
           "alerted": [],
           "self_replies": 0
@@ -3172,10 +3172,13 @@
         "2130914533040693272": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130936873123975468": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130508541811400938": true,
         "2130561354230579626": false,
         "2130669520486551660": false,
         "2130671625947287771": true,
@@ -3209,7 +3212,8 @@
         "2130910192619438483": true,
         "2130914533040693272": true,
         "2130918091429155012": false,
-        "2130918525170516296": false
+        "2130918525170516296": false,
+        "2130936873123975468": true
       },
       "user_id": "973261472"
     },
@@ -8721,5 +8725,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-10T07:52:18+00:00"
+  "updated_at": "2026-12-10T08:06:27+00:00"
 }
