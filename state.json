@@ -190,7 +190,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2131102675240730835",
+      "last_id": "2131104313183523074",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -344,12 +344,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-08T22:42:43.000Z",
-          "id": "2130432916576706688",
-          "quoted_text": "A cryptography breakthrough would be the final nail in the coffin https://t.co/xtOBdxCTjB",
-          "text": "Yay https://t.co/sW7NRl91xd"
-        },
-        {
           "created_at": "2026-12-09T01:25:17.000Z",
           "id": "2130473827427926368",
           "text": "Bitcoin community gives up on pumping bitcoin (too hard), pivots to fudding cloudlfare"
@@ -473,10 +467,17 @@
           "id": "2131102675240730835",
           "reply_to_id": "2130893189255241945",
           "text": "Ended up jamming SQQQ and then lighter spx 6950p woke up a bit late after open f"
+        },
+        {
+          "created_at": "2026-12-10T19:10:36.000Z",
+          "id": "2131104313183523074",
+          "images": [
+            "https://pbs.twimg.com/media/HZMz9ybaoAEXQBo.jpg"
+          ],
+          "text": "St Barts (1648-2025) https://t.co/J8Y8xPBDu2"
         }
       ],
       "reads": {
-        "2130432916576706688": "No call",
         "2130473827427926368": "No call",
         "2130483005265502294": "No call",
         "2130498835143397722": "No call",
@@ -493,7 +494,8 @@
         "2130893189255241945": "No call: maybe short SQQQ (55%, too unsure)",
         "2131069360177627364": "No call",
         "2131079691541078031": "No call",
-        "2131102675240730835": "TRADE LONG SQQQ"
+        "2131102675240730835": "TRADE LONG SQQQ",
+        "2131104313183523074": "No call"
       },
       "replies": [
         {
@@ -588,10 +590,6 @@
         }
       ],
       "threads": {
-        "2125834403356328261": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125835327084568593": {
           "alerted": [],
           "self_replies": 0
@@ -1008,10 +1006,13 @@
         "2131079691541078031": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131104313183523074": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130432916576706688": false,
         "2130473827427926368": true,
         "2130483005265502294": true,
         "2130498835143397722": true,
@@ -1045,7 +1046,8 @@
         "2130918064351019512": true,
         "2131069360177627364": false,
         "2131079691541078031": true,
-        "2131102675240730835": true
+        "2131102675240730835": true,
+        "2131104313183523074": false
       },
       "user_id": "1446541960181858315"
     },
@@ -2284,7 +2286,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2131103793005707491",
+      "last_id": "2131104681178931419",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2687,12 +2689,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-09T21:07:59.000Z",
-          "id": "2130771463028228403",
-          "reply_to_id": "2130770112374563072",
-          "text": "@MomentumKevin we're scared bro"
-        },
-        {
           "created_at": "2026-12-09T21:11:22.000Z",
           "id": "2130772314069557564",
           "reply_to_id": "2130771126599188764",
@@ -2778,6 +2774,12 @@
           "id": "2131103793005707491",
           "reply_to_id": "2131102004323721594",
           "text": "@magicponzitoken @Evan_ss6 niggas is me"
+        },
+        {
+          "created_at": "2026-12-10T19:12:04.000Z",
+          "id": "2131104681178931419",
+          "reply_to_id": "2131095714533126453",
+          "text": "@FinanceFreeman LMAO"
         }
       ],
       "threads": {
@@ -3228,7 +3230,6 @@
         "2130769766348398675": true,
         "2130769798858715192": true,
         "2130770118367940792": true,
-        "2130771463028228403": false,
         "2130772314069557564": true,
         "2130773383415828526": true,
         "2130777338669666475": true,
@@ -3252,7 +3253,8 @@
         "2131098901721817366": false,
         "2131101638962421940": true,
         "2131101686068297865": false,
-        "2131103793005707491": false
+        "2131103793005707491": false,
+        "2131104681178931419": false
       },
       "user_id": "973261472"
     },
@@ -8766,5 +8768,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-10T19:10:28+00:00"
+  "updated_at": "2026-12-10T19:12:30+00:00"
 }
