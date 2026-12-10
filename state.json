@@ -2284,7 +2284,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2131139353925890392",
+      "last_id": "2131140083499593773",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2533,11 +2533,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-09T17:03:01.000Z",
-          "id": "2130709814351479109",
-          "text": "ant has ~100B of sell pressure hitting the market from now till jan 19 through investor unlocks"
-        },
-        {
           "created_at": "2026-12-09T17:44:32.000Z",
           "id": "2130720262538559630",
           "images": [
@@ -2661,10 +2656,14 @@
             "https://pbs.twimg.com/media/HZNT8rPWEAA8pPL.jpg"
           ],
           "text": "trading the beginning of 2026 vs. trading the end of 2026 https://t.co/Y520Qp9KMe"
+        },
+        {
+          "created_at": "2026-12-10T21:32:45.000Z",
+          "id": "2131140083499593773",
+          "text": "IT'S OVER...AGAIN w/ @banks - Presented by @Polymarket https://t.co/MSzmHqShKn"
         }
       ],
       "reads": {
-        "2130709814351479109": "No call: bearish on ANT (same view as before)",
         "2130720262538559630": "VIEW bullish on crypto market",
         "2130727262509036005": "No call",
         "2130736908988776783": "No call: neutral on sol (60%, too unsure)",
@@ -2683,7 +2682,8 @@
         "2131095048754204890": "No call: bearish on stocks/macro (60%, too unsure)",
         "2131095585667359133": "TRADE EXIT BTC",
         "2131137145943265566": "No call",
-        "2131139353925890392": "No call"
+        "2131139353925890392": "No call",
+        "2131140083499593773": "No call"
       },
       "replies": [
         {
@@ -2778,12 +2778,6 @@
         }
       ],
       "threads": {
-        "2128880164058914874": {
-          "alerted": [
-            "bias:hype:bullish"
-          ],
-          "self_replies": 0
-        },
         "2128887802867622162": {
           "alerted": [],
           "self_replies": 1
@@ -3212,10 +3206,13 @@
         "2131139353925890392": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131140083499593773": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130709814351479109": true,
         "2130720262538559630": true,
         "2130727262509036005": false,
         "2130736908988776783": true,
@@ -3249,7 +3246,8 @@
         "2131132390613323991": false,
         "2131137145943265566": false,
         "2131138980389499231": false,
-        "2131139353925890392": true
+        "2131139353925890392": true,
+        "2131140083499593773": false
       },
       "user_id": "973261472"
     },
@@ -8768,5 +8766,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-10T21:30:33+00:00"
+  "updated_at": "2026-12-10T21:34:24+00:00"
 }
