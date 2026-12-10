@@ -1172,7 +1172,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2130933290072932723",
+      "last_id": "2130947100687192188",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1210,11 +1210,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-08T23:39:57.000Z",
-          "id": "2130447318000529519",
-          "text": "Cloudflare situation is like peak GME squeeze \n\nThis would be so fuckin funny if it plays out"
-        },
         {
           "created_at": "2026-12-09T02:33:22.000Z",
           "id": "2130490960098525249",
@@ -1340,10 +1335,14 @@
             "https://pbs.twimg.com/amplify_video_thumb/2130841202539008000/img/pY06s1az1v6z7ouv.jpg"
           ],
           "text": "BigTrout Mode https://t.co/1h74eVT4CQ"
+        },
+        {
+          "created_at": "2026-12-10T08:44:41.000Z",
+          "id": "2130946792758108220",
+          "text": "GTrout to all!"
         }
       ],
       "reads": {
-        "2130447318000529519": "No call: bullish on NET (50%, too unsure)",
         "2130490960098525249": "No call",
         "2130493287538766238": "No call: bearish on crypto market (same view as before)",
         "2130527487709106412": "No call",
@@ -1362,21 +1361,10 @@
         "2130768927643021567": "No call",
         "2130774870795620818": "No call",
         "2130834588973089090": "No call: bearish on btc (same view as before)",
-        "2130841355622494277": "No call"
+        "2130841355622494277": "No call",
+        "2130946792758108220": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-09T23:43:16.000Z",
-          "id": "2130810542466236849",
-          "reply_to_id": "2130810439823204446",
-          "text": "@papexyz Ok so I don\u2019t qualify , noted"
-        },
-        {
-          "created_at": "2026-12-09T23:49:58.000Z",
-          "id": "2130812227947290742",
-          "reply_to_id": "2130812163413418195",
-          "text": "@cuse_5 You dm me"
-        },
         {
           "created_at": "2026-12-10T01:32:22.000Z",
           "id": "2130837998329864457",
@@ -1454,13 +1442,21 @@
           "id": "2130933290072932723",
           "reply_to_id": "2130932421856047557",
           "text": "@JardineCash There is 0 value to invest if something doesn\u2019t perform. Why would you hold something not yielding return"
+        },
+        {
+          "created_at": "2026-12-10T08:45:49.000Z",
+          "id": "2130947077631078402",
+          "reply_to_id": "2130946918582812925",
+          "text": "@_Reezo_ Yo yo"
+        },
+        {
+          "created_at": "2026-12-10T08:45:54.000Z",
+          "id": "2130947100687192188",
+          "reply_to_id": "2130946988376224254",
+          "text": "@Metakiddo Mornin boss have a good day"
         }
       ],
       "threads": {
-        "2128244859710648773": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128263234868433079": {
           "alerted": [],
           "self_replies": 0
@@ -1868,10 +1864,13 @@
         "2130841355622494277": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2130946792758108220": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130447318000529519": true,
         "2130490960098525249": true,
         "2130493287538766238": true,
         "2130527487709106412": true,
@@ -1889,8 +1888,6 @@
         "2130766648466624818": true,
         "2130768927643021567": true,
         "2130774870795620818": true,
-        "2130810542466236849": false,
-        "2130812227947290742": false,
         "2130834588973089090": true,
         "2130837998329864457": false,
         "2130838027094348079": false,
@@ -1905,7 +1902,10 @@
         "2130845669149860244": true,
         "2130855611059282017": false,
         "2130926976609460486": false,
-        "2130933290072932723": true
+        "2130933290072932723": true,
+        "2130946792758108220": false,
+        "2130947077631078402": false,
+        "2130947100687192188": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8725,5 +8725,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-09",
-  "updated_at": "2026-12-10T08:06:27+00:00"
+  "updated_at": "2026-12-10T08:46:25+00:00"
 }
