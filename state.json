@@ -190,7 +190,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2131069360177627364",
+      "last_id": "2131079691541078031",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -327,13 +327,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-08T11:09:14.000Z",
-          "id": "2130258394296570231",
-          "quoted_text": "notes and relevant replies\n\nq4 2026 https://t.co/ulSF5NKDBc",
-          "reply_to_id": "2128362959487529289",
-          "text": "ok the kol got a bit overconfident can expect some reversion maybe https://t.co/rCmncYUL7C"
-        },
-        {
           "created_at": "2026-12-08T17:40:17.000Z",
           "id": "2130356804844675566",
           "images": [
@@ -457,6 +450,14 @@
             "https://pbs.twimg.com/media/HZMUSCxbcAEUMKu.jpg"
           ],
           "text": "https://t.co/5WwA4QrQ8v"
+        },
+        {
+          "created_at": "2026-12-10T17:32:46.000Z",
+          "id": "2131079691541078031",
+          "images": [
+            "https://pbs.twimg.com/media/HZMdreQaAAAKlHz.jpg"
+          ],
+          "text": "Yeah I\u2019m in a concentrated AI thematic basket. Sp500 or smth https://t.co/GVYr5g8LZU"
         }
       ],
       "reads": {
@@ -476,7 +477,8 @@
         "2130795600648253490": "No call",
         "2130831076809658739": "No call",
         "2130893189255241945": "No call: maybe short SQQQ (55%, too unsure)",
-        "2131069360177627364": "No call"
+        "2131069360177627364": "No call",
+        "2131079691541078031": "No call"
       },
       "replies": [
         {
@@ -571,10 +573,6 @@
         }
       ],
       "threads": {
-        "2125827890260709468": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125834403356328261": {
           "alerted": [],
           "self_replies": 0
@@ -989,10 +987,13 @@
         "2131069360177627364": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131079691541078031": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130258394296570231": true,
         "2130356804844675566": false,
         "2130432916576706688": false,
         "2130473827427926368": true,
@@ -1026,7 +1027,8 @@
         "2130894704384635086": true,
         "2130914039912091822": true,
         "2130918064351019512": true,
-        "2131069360177627364": false
+        "2131069360177627364": false,
+        "2131079691541078031": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8740,5 +8742,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-10T17:24:21+00:00"
+  "updated_at": "2026-12-10T17:34:23+00:00"
 }
