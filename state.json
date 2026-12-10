@@ -7965,7 +7965,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2130897916579709010",
+      "last_id": "2131041027850928197",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -8035,11 +8035,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-06T00:38:29.000Z",
-          "id": "2129374885399109930",
-          "text": "To reach truly dynastic levels of wealth you must possess the mandate of heaven."
-        },
         {
           "created_at": "2026-12-06T20:07:56.000Z",
           "id": "2129669187412885879",
@@ -8139,10 +8134,14 @@
           "created_at": "2026-12-10T05:30:28.000Z",
           "id": "2130897916579709010",
           "text": "Disregard anything anyone ever tells you about how to live your life unless you\u2019d swap places with them today and be happy."
+        },
+        {
+          "created_at": "2026-12-10T14:59:08.000Z",
+          "id": "2131041027850928197",
+          "text": "I don\u2019t know anything other than brutal honesty"
         }
       ],
       "reads": {
-        "2129374885399109930": "No call",
         "2129669187412885879": "No call",
         "2129728224854958371": "No call",
         "2129729112302334383": "No call",
@@ -8161,7 +8160,8 @@
         "2130842863273758768": "No call",
         "2130863429405872428": "No call",
         "2130874941121638711": "No call",
-        "2130897916579709010": "No call"
+        "2130897916579709010": "No call",
+        "2131041027850928197": "No call"
       },
       "replies": [
         {
@@ -8262,10 +8262,6 @@
         }
       ],
       "threads": {
-        "2123454955981832294": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123463255267889350": {
           "alerted": [],
           "self_replies": 0
@@ -8675,6 +8671,10 @@
         "2130897916579709010": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131041027850928197": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8691,7 +8691,6 @@
         "2129100794658263430": false,
         "2129278262673035340": true,
         "2129334093313708427": false,
-        "2129374885399109930": false,
         "2129669187412885879": true,
         "2129728224854958371": true,
         "2129729112302334383": false,
@@ -8712,7 +8711,8 @@
         "2130842863273758768": true,
         "2130863429405872428": false,
         "2130874941121638711": false,
-        "2130897916579709010": false
+        "2130897916579709010": false,
+        "2131041027850928197": false
       },
       "user_id": "809191427645181952"
     }
@@ -8735,5 +8735,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-10T14:50:24+00:00"
+  "updated_at": "2026-12-10T15:00:35+00:00"
 }
