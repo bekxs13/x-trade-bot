@@ -190,7 +190,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2131120434733293615",
+      "last_id": "2131124083408683228",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -344,12 +344,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-09T07:20:07.000Z",
-          "id": "2130563126177444306",
-          "quoted_text": "There's money and then there's @cognition x @a16z super yacht money at NeurIPS https://t.co/RAuYtjoTzR",
-          "text": "Sf dudes get 80 billion dollars and throw 80 dudes on\na boat with no helipad https://t.co/wuu6SFptEL"
-        },
-        {
           "created_at": "2026-12-09T07:41:24.000Z",
           "id": "2130568480823095634",
           "text": "Generally the only good times to allocate any money to cryptocurrency are when it's in a strong uptrend or considered dead"
@@ -472,10 +466,17 @@
           "created_at": "2026-12-10T20:14:40.000Z",
           "id": "2131120434733293615",
           "text": "Kevin Warsh, people\u2019s champ"
+        },
+        {
+          "created_at": "2026-12-10T20:29:10.000Z",
+          "id": "2131124083408683228",
+          "images": [
+            "https://pbs.twimg.com/media/HZNGDe4bIAANcJm.jpg"
+          ],
+          "text": "Yeah we\u2019re just gonna cook this side of the biz and run up the ai stuff. Don\u2019t worry about it. https://t.co/VeTHZFrSoK"
         }
       ],
       "reads": {
-        "2130563126177444306": "No call",
         "2130568480823095634": "No call",
         "2130609483097477603": "No call",
         "2130629258603356634": "VIEW bearish on crypto market",
@@ -491,7 +492,8 @@
         "2131114534371024983": "No call",
         "2131115702065193395": "No call: bearish on stocks/macro (65%, too unsure)",
         "2131116700070486347": "No call",
-        "2131120434733293615": "No call"
+        "2131120434733293615": "No call",
+        "2131124083408683228": "No call: bearish on GOOGL (60%, too unsure)"
       },
       "replies": [
         {
@@ -589,10 +591,6 @@
         }
       ],
       "threads": {
-        "2126448911963529382": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2126473777563475995": {
           "alerted": [],
           "self_replies": 1
@@ -1009,11 +1007,14 @@
         "2131120434733293615": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131124083408683228": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
         "2130532449730154909": true,
-        "2130563126177444306": false,
         "2130563642236240218": false,
         "2130568480823095634": true,
         "2130570962227605543": true,
@@ -1046,7 +1047,8 @@
         "2131115702065193395": false,
         "2131116700070486347": true,
         "2131117239353159767": false,
-        "2131120434733293615": false
+        "2131120434733293615": false,
+        "2131124083408683228": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8763,5 +8765,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-10T20:20:28+00:00"
+  "updated_at": "2026-12-10T20:30:38+00:00"
 }
