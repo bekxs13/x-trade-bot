@@ -1974,12 +1974,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2131174991899312199",
-          "reason": "\"my long-term thesis on Bitcoin hasn't changed\" and BTC \"has significant room to grow\" restate his recorded bullish BTC view despite the drawdown.",
+          "post_id": "2131241276658135529",
+          "reason": "\"$BTC looks bearish on the monthly unless we reclaim $57k-$58k\" and \"$30k is more likely than $65k\", which flips the recorded bullish btc view (he stays bullish long-term).",
           "scope": "btc",
-          "since": "2026-12-08",
-          "stance": "bullish",
-          "updated_at": "2026-12-10T23:51:28.000Z"
+          "since": "2026-12-11",
+          "stance": "bearish",
+          "updated_at": "2026-12-11T04:14:51.000Z"
         },
         "creator coins": {
           "market": "crypto",
@@ -2273,7 +2273,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2131232539972944235",
+      "last_id": "2131241276658135529",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2522,12 +2522,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-10T06:18:36.000Z",
-          "id": "2130910030534938911",
-          "quoted_text": "this is the idea, shouldnt spend much time back below 48k today if this is gonna play, think shorts are offsides here and the move down was very thin, dunno how many of them have closed already but there was a very large oi increase when that nsa cryptography news hit\n\nfomc today also and likely that warsh leans hawkish so believe consensus is likely bearish here, if this sustains even with a hike + bearish dot plots would be strong signal\n\ngl",
-          "text": "will hold or cut this depending on pa post-cpi tm morning https://t.co/TwHepmlnAZ"
-        },
-        {
           "created_at": "2026-12-10T06:19:14.000Z",
           "id": "2130910192619438483",
           "images": [
@@ -2658,10 +2652,17 @@
           "id": "2131232539972944235",
           "quoted_text": "a $1.8 trillion 401(k) provider has been down for 8+ days\u2026\n\nno account access, no transactions, no call center, no information about the impact\n\nAnd\u2026 no one is really talking about it? The stock is down\u2026 a bit?? It\u2019s all cool??? https://t.co/dFkLv09jxO",
           "text": "?? https://t.co/dhYxzGCp26"
+        },
+        {
+          "created_at": "2026-12-11T04:14:51.000Z",
+          "id": "2131241276658135529",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2131241016166588416/img/QO-lLxpCHJ9etSay.jpg"
+          ],
+          "text": "$BTC looks bearish on the monthly unless we reclaim $57k-$58k\n\ni think $30k is more likely than $65k rn given the downside momentum, with $25k-$30k being my worst-case scenario\n\nif December closes below key support, i'd expect several months of consolidation before a new uptrend begins"
         }
       ],
       "reads": {
-        "2130910030534938911": "No call",
         "2130910192619438483": "TRADE SHORT ANT",
         "2130914533040693272": "No call",
         "2130936873123975468": "No call: bullish on HYPE (same view as before)",
@@ -2680,7 +2681,8 @@
         "2131194252948549639": "No call: bearish on stocks/macro (same view as before)",
         "2131204513470242920": "No call",
         "2131207023089926557": "No call",
-        "2131232539972944235": "No call"
+        "2131232539972944235": "No call",
+        "2131241276658135529": "VIEW bearish on btc"
       },
       "replies": [
         {
@@ -2775,10 +2777,6 @@
         }
       ],
       "threads": {
-        "2129100456337297860": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129141759066390720": {
           "alerted": [],
           "self_replies": 0
@@ -3213,10 +3211,15 @@
         "2131232539972944235": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131241276658135529": {
+          "alerted": [
+            "bias:btc:bearish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130910030534938911": true,
         "2130910192619438483": true,
         "2130914533040693272": true,
         "2130936873123975468": true,
@@ -3250,7 +3253,8 @@
         "2131204513470242920": true,
         "2131207023089926557": true,
         "2131211802654413233": false,
-        "2131232539972944235": true
+        "2131232539972944235": true,
+        "2131241276658135529": true
       },
       "user_id": "973261472"
     },
@@ -8779,5 +8783,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-11T04:12:29+00:00"
+  "updated_at": "2026-12-11T04:16:21+00:00"
 }
