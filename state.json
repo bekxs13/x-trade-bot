@@ -1225,7 +1225,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2131427829514707029",
+      "last_id": "2131428684011872749",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1415,12 +1415,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-11T14:55:12.000Z",
-          "id": "2131402426813206920",
-          "reply_to_id": "2131402264632033644",
-          "text": "@Trader_XO https://t.co/FvGALp5K31"
-        },
-        {
           "created_at": "2026-12-11T15:01:51.000Z",
           "id": "2131404101338697946",
           "reply_to_id": "2131404052562952350",
@@ -1503,6 +1497,12 @@
           "id": "2131427829514707029",
           "reply_to_id": "2131427563604221955",
           "text": "@bronis___ why is this anchored from February"
+        },
+        {
+          "created_at": "2026-12-11T16:39:32.000Z",
+          "id": "2131428684011872749",
+          "reply_to_id": "2131428398715314413",
+          "text": "@bronis___ I guess but there isn't more than really a years worth of data, you may as well swing it from the highest high (the initial launch)"
         }
       ],
       "threads": {
@@ -1939,7 +1939,6 @@
         "2131362384077836415": true,
         "2131364902401151091": true,
         "2131383729302253695": true,
-        "2131402426813206920": false,
         "2131404101338697946": false,
         "2131404566092714196": false,
         "2131406394951963074": true,
@@ -1954,7 +1953,8 @@
         "2131417095443550596": false,
         "2131418863699202444": false,
         "2131420790285619399": true,
-        "2131427829514707029": true
+        "2131427829514707029": true,
+        "2131428684011872749": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8801,5 +8801,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-11",
-  "updated_at": "2026-12-11T16:38:18+00:00"
+  "updated_at": "2026-12-11T16:40:27+00:00"
 }
