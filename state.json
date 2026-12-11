@@ -1200,7 +1200,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2131178674041069982",
+      "last_id": "2131179174400508109",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1393,12 +1393,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-10T22:25:33.000Z",
-          "id": "2131153370752991691",
-          "reply_to_id": "2131153097074336027",
-          "text": "@ThePumponomics There is someone who gets liquidated quite hard at 16-18 area.. \n\ngood luck ; )"
-        },
-        {
           "created_at": "2026-12-10T22:56:38.000Z",
           "id": "2131161195755581441",
           "reply_to_id": "2131161043552416149",
@@ -1484,6 +1478,12 @@
           "id": "2131178674041069982",
           "reply_to_id": "2131178520164315463",
           "text": "@krisk9ine what lmao?"
+        },
+        {
+          "created_at": "2026-12-11T00:08:05.000Z",
+          "id": "2131179174400508109",
+          "reply_to_id": "2131179093538324551",
+          "text": "@ferrumdeauratum https://t.co/IYMFV8OBR4"
         }
       ],
       "threads": {
@@ -1919,7 +1919,6 @@
         "2131113465918247399": true,
         "2131116649600450989": true,
         "2131149876100764034": true,
-        "2131153370752991691": true,
         "2131161195755581441": true,
         "2131161229754524125": true,
         "2131162428381741525": true,
@@ -1935,7 +1934,8 @@
         "2131178049253339365": true,
         "2131178316040470938": false,
         "2131178423863390457": false,
-        "2131178674041069982": false
+        "2131178674041069982": false,
+        "2131179174400508109": false
       },
       "user_id": "1841011241877168128"
     },
@@ -2097,12 +2097,12 @@
         },
         "sol": {
           "market": "crypto",
-          "post_id": "2120009419820007926",
-          "reason": "The chapter titles 'SOL monthly bearish signals and $125 resistance' and 'daily weakness' point to a bearish SOL read, which differs from the recorded bullish view.",
+          "post_id": "2131178901854630143",
+          "reason": "'still bullish on $SOL long term and will likely revisit it once... crypto has found a bottom' is a long-term bullish view on SOL, against the recorded bearish one. He also flags 'L1 value accrual remains a concern' and is waiting for a crypto bottom, so the near-term read is cautious.",
           "scope": "sol",
-          "since": "2026-11-10",
-          "stance": "bearish",
-          "updated_at": "2026-11-10T04:23:28.000Z"
+          "since": "2026-12-11",
+          "stance": "bullish",
+          "updated_at": "2026-12-11T00:07:00.000Z"
         },
         "solana memes": {
           "market": "crypto",
@@ -2279,7 +2279,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2131174991899312199",
+      "last_id": "2131178901854630143",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2528,14 +2528,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-09T18:50:40.000Z",
-          "id": "2130736908988776783",
-          "images": [
-            "https://pbs.twimg.com/media/HZHl5VMWcAEI-go.jpg"
-          ],
-          "text": "if solana can get back above ~$75, i will buyback https://t.co/aTmXdtmPP2"
-        },
-        {
           "created_at": "2026-12-09T20:57:29.000Z",
           "id": "2130768822470852656",
           "text": "i dont think he couldve been any more hawkish than that i mean jeez"
@@ -2655,10 +2647,17 @@
             "https://pbs.twimg.com/amplify_video_thumb/2131174787049545728/img/qlt03D_rEAWEXwXw.jpg"
           ],
           "text": "my long-term thesis on Bitcoin hasn't changed\n\nearly Bitcoin holders taking profits into institutional demand makes sense after generating generational wealth\n\nas the world becomes increasingly digital, i still believe $BTC is a better version of gold and has significant room to grow as a hedge against monetary debasement"
+        },
+        {
+          "created_at": "2026-12-11T00:07:00.000Z",
+          "id": "2131178901854630143",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2131177429180051456/img/9nFEc67XJQcDMbJM.jpg"
+          ],
+          "text": "still heavily short $ANT from $118-$119 and holding puts, i expect the stock to go significantly lower\n\non Solana, i agree with @goodalexander on its post-quantum thesis. Solana has one of the strongest technical teams in crypto, but L1 value accrual remains a concern\n\ni'm still bullish on $SOL long term and will likely revisit it once i believe crypto has found a bottom"
         }
       ],
       "reads": {
-        "2130736908988776783": "No call: neutral on sol (60%, too unsure)",
         "2130768822470852656": "No call",
         "2130769766348398675": "VIEW bullish on crypto vs equities",
         "2130769798858715192": "No call",
@@ -2677,7 +2676,8 @@
         "2131139353925890392": "No call",
         "2131140083499593773": "No call",
         "2131164129784115474": "No call",
-        "2131174991899312199": "No call: bullish on btc (same view as before)"
+        "2131174991899312199": "No call: bullish on btc (same view as before)",
+        "2131178901854630143": "VIEW bullish on sol"
       },
       "replies": [
         {
@@ -2772,10 +2772,6 @@
         }
       ],
       "threads": {
-        "2128903246869860485": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128921335334326381": {
           "alerted": [],
           "self_replies": 0
@@ -3204,10 +3200,15 @@
         "2131174991899312199": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131178901854630143": {
+          "alerted": [
+            "bias:sol:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130736908988776783": true,
         "2130768822470852656": true,
         "2130769766348398675": true,
         "2130769798858715192": true,
@@ -3241,7 +3242,8 @@
         "2131139353925890392": true,
         "2131140083499593773": false,
         "2131164129784115474": false,
-        "2131174991899312199": true
+        "2131174991899312199": true,
+        "2131178901854630143": true
       },
       "user_id": "973261472"
     },
@@ -8759,5 +8761,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-11T00:06:28+00:00"
+  "updated_at": "2026-12-11T00:08:24+00:00"
 }
