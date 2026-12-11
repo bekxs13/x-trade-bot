@@ -6133,10 +6133,25 @@
           "opened": "2026-10-21T01:00:05.000Z",
           "partial": false,
           "structure": "spot"
+        },
+        {
+          "asset": "NET",
+          "close_price": null,
+          "close_url": "https://x.com/notthreadguy/status/2131497011761304011",
+          "closed": "2026-12-11T21:11:03.000Z",
+          "direction": "",
+          "flipped": false,
+          "market": "stocks",
+          "move": null,
+          "open_price": null,
+          "open_url": "",
+          "opened": "",
+          "partial": false,
+          "structure": ""
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2131475337217556792",
+      "last_id": "2131497011761304011",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6172,11 +6187,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-10T01:41:53.000Z",
-          "id": "2130840392245395553",
-          "text": "Matthew Prince\u2026"
-        },
         {
           "created_at": "2026-12-10T01:52:14.000Z",
           "id": "2130842999068254556",
@@ -6294,10 +6304,18 @@
           "id": "2131474728733041043",
           "reply_to_id": "2131474503180095653",
           "text": "@ezcontra can matthew prince stay sober for two consecutive weekend nights with 0 tweets? let\u2019s play"
+        },
+        {
+          "created_at": "2026-12-11T21:11:03.000Z",
+          "id": "2131497011761304011",
+          "images": [
+            "https://pbs.twimg.com/media/HZSZO6UXcAEmYAR.jpg",
+            "https://pbs.twimg.com/media/HZSZO8-XcAALVY5.jpg"
+          ],
+          "text": "thank you for your contributions to the cryptocurrency industry, Matthew Prince. https://t.co/G82AiPJGXn"
         }
       ],
       "reads": {
-        "2130840392245395553": "No call",
         "2130842999068254556": "No call",
         "2131019464099692598": "No call",
         "2131021272914043010": "No call",
@@ -6312,7 +6330,8 @@
         "2131470694265634867": "No call",
         "2131470904127586663": "Read together with the post it replies to",
         "2131473308319428833": "No call",
-        "2131474019362701636": "No call"
+        "2131474019362701636": "No call",
+        "2131497011761304011": "TRADE EXIT NET"
       },
       "replies": [
         {
@@ -6410,10 +6429,6 @@
         }
       ],
       "threads": {
-        "2127543493631586669": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2127759481496817999": {
           "alerted": [],
           "self_replies": 0
@@ -6811,10 +6826,15 @@
         "2131473308319428833": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2131497011761304011": {
+          "alerted": [
+            "trade:NET:exit"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130840392245395553": false,
         "2130842999068254556": false,
         "2131019464099692598": false,
         "2131021272914043010": true,
@@ -6848,7 +6868,8 @@
         "2131474019362701636": true,
         "2131474503180095653": false,
         "2131474728733041043": false,
-        "2131475337217556792": false
+        "2131475337217556792": false,
+        "2131497011761304011": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8838,5 +8859,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-11",
-  "updated_at": "2026-12-11T21:08:21+00:00"
+  "updated_at": "2026-12-11T21:12:31+00:00"
 }
