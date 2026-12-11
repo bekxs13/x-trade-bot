@@ -1225,7 +1225,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2131475119960990034",
+      "last_id": "2131475478959800709",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1413,18 +1413,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-11T17:31:13.000Z",
-          "id": "2131441687163806202",
-          "reply_to_id": "2131441648144130456",
-          "text": "@0xcollagen @InsilicoTrading \ud83d\udc1f\u2728\u2665\ufe0f"
-        },
-        {
-          "created_at": "2026-12-11T17:54:09.000Z",
-          "id": "2131447461973774708",
-          "reply_to_id": "2131447042262376629",
-          "text": "@Garypacks @pvpenjoyor @shitcoin_maxxi @eth_exy if you have $500k in financial markets and you cant find a way to make $5m+ you need to seriously get help"
-        },
-        {
           "created_at": "2026-12-11T17:58:57.000Z",
           "id": "2131448667110564254",
           "reply_to_id": "2131448600525988238",
@@ -1504,6 +1492,18 @@
           "id": "2131474904679923921",
           "reply_to_id": "2131474741739638836",
           "text": "@flowingintent True, and tbh I never really believed the decentralized shit\n\nall of us onramp/offramp kyc anyways\n\njust like the protocols personally"
+        },
+        {
+          "created_at": "2026-12-11T19:44:23.000Z",
+          "id": "2131475199744966804",
+          "reply_to_id": "2131474995092058298",
+          "text": "@Perpetual_long @grok This is an old snapshot, but it isnt on the website anymore"
+        },
+        {
+          "created_at": "2026-12-11T19:45:29.000Z",
+          "id": "2131475478959800709",
+          "reply_to_id": "2131474760148353369",
+          "text": "@intheworldex ifinex, coinbase, binance, justin sun (trx/htx), market maker firms like WM/Cumberland"
         }
       ],
       "threads": {
@@ -1936,8 +1936,6 @@
         "2131364902401151091": true,
         "2131383729302253695": true,
         "2131406394951963074": true,
-        "2131441687163806202": false,
-        "2131447461973774708": true,
         "2131448667110564254": true,
         "2131452477161742419": false,
         "2131452687329919258": false,
@@ -1955,7 +1953,9 @@
         "2131473831521079333": true,
         "2131474517759586349": true,
         "2131474904679923921": false,
-        "2131475119960990034": true
+        "2131475119960990034": true,
+        "2131475199744966804": false,
+        "2131475478959800709": true
       },
       "user_id": "1841011241877168128"
     },
@@ -6108,7 +6108,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2131474728733041043",
+      "last_id": "2131475337217556792",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6288,12 +6288,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-11T03:06:36.000Z",
-          "id": "2131224101301682337",
-          "reply_to_id": "2131112663681777723",
-          "text": "@RichardPtardio @goodalexander lmfao"
-        },
-        {
           "created_at": "2026-12-11T12:22:42.000Z",
           "id": "2131364048641912916",
           "reply_to_id": "2131314959648973118",
@@ -6379,6 +6373,12 @@
           "id": "2131474503180095653",
           "reply_to_id": "2131474438268870921",
           "text": "@ezcontra i love this game"
+        },
+        {
+          "created_at": "2026-12-11T19:44:55.000Z",
+          "id": "2131475337217556792",
+          "reply_to_id": "2131474858609459366",
+          "text": "@youngstar898 ya but they have an undo function so too bad"
         }
       ],
       "threads": {
@@ -6795,7 +6795,6 @@
         "2131103612348829788": true,
         "2131178274952757579": false,
         "2131185140466651370": false,
-        "2131224101301682337": false,
         "2131364048641912916": false,
         "2131364534082281527": false,
         "2131383831080882458": true,
@@ -6820,7 +6819,8 @@
         "2131473465278660920": false,
         "2131474019362701636": true,
         "2131474503180095653": false,
-        "2131474728733041043": false
+        "2131474728733041043": false,
+        "2131475337217556792": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8810,5 +8810,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-11",
-  "updated_at": "2026-12-11T19:44:26+00:00"
+  "updated_at": "2026-12-11T19:46:25+00:00"
 }
