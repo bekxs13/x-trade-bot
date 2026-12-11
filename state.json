@@ -1222,10 +1222,25 @@
           "opened": "2026-11-24T18:49:06.000Z",
           "partial": false,
           "structure": "long calls"
+        },
+        {
+          "asset": "SPX",
+          "close_price": null,
+          "close_url": "https://x.com/bigtrout300/status/2131494071889981942",
+          "closed": "2026-12-11T20:59:22.000Z",
+          "direction": "",
+          "flipped": false,
+          "market": "stocks",
+          "move": null,
+          "open_price": null,
+          "open_url": "",
+          "opened": "",
+          "partial": false,
+          "structure": ""
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2131487355827839361",
+      "last_id": "2131494075065143764",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1263,17 +1278,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-10T18:16:54.000Z",
-          "id": "2131090796590092634",
-          "reply_to_id": "2131089998502047906",
-          "text": "@intheworldex wtf\n\n6300 not 3000 LMAo\n\nsorry that is inaccurate"
-        },
-        {
-          "created_at": "2026-12-10T19:46:59.000Z",
-          "id": "2131113465918247399",
-          "text": "So I was right.. the DXY was not topped LMAO"
-        },
         {
           "created_at": "2026-12-10T19:59:38.000Z",
           "id": "2131116649600450989",
@@ -1391,10 +1395,27 @@
           "id": "2131482405655777655",
           "reply_to_id": "2131482230614835458",
           "text": "@agtrader Whoops sorry, ment OpenAI. Forgot to include. \n\nI assume Ant is trying to boost their Stock value."
+        },
+        {
+          "created_at": "2026-12-11T20:59:22.000Z",
+          "id": "2131494071889981942",
+          "images": [
+            "https://pbs.twimg.com/media/HZSVZvmaQAAH-c3.jpg",
+            "https://pbs.twimg.com/media/HZSVp_Sa0AA_AjW.png",
+            "https://pbs.twimg.com/media/HZSVypCboAAyA3Z.png",
+            "https://pbs.twimg.com/media/HZSWW6YbAAA53b8.png"
+          ],
+          "quoted_text": "Probs no break today.\n\nTook a few Ps as we got to 7070... thing went straight down since. \n\nNot expecting much on low volume Friday. Probs chops around between 7000-7100. Condor maybe or sell credits above. \n\nGonna just hangout &amp; yap with anyone in my inbox! \ud83d\ude01 https://t.co/31ecK8y0O1",
+          "text": "Took the Condor today as specified in the TG.\n\nWe actually overextended this morning which caught me off-guard. Thankfully, the @VolSignals framework, worked. \n\n7125 rotated smack back down into the range we wanted. \n\nThe data, positions work. 10% off! https://t.co/Cm3OhYsiws https://t.co/3YpFjYQWp7 https://t.co/CpvRwsRhRm"
+        },
+        {
+          "created_at": "2026-12-11T20:59:23.000Z",
+          "id": "2131494075065143764",
+          "reply_to_id": "2131494071889981942",
+          "text": "The short off the 7075 worked into 7030 early morning as well. Overall, great Friday with 0 losses. You could have played the long &amp; short today, which is extremely beneficial to scalpers. \n\nHappy to be here with you all! Hopefully everyone's learning more &amp; more."
         }
       ],
       "reads": {
-        "2131113465918247399": "No call: bullish on DXY (same view as before)",
         "2131116649600450989": "No call: bearish on btc (same view as before)",
         "2131149876100764034": "No call: bearish on VVV (same view as before)",
         "2131161229754524125": "No call",
@@ -1409,7 +1430,9 @@
         "2131461646044610584": "No call",
         "2131466113477460094": "No call: bearish on WLFI (65%, too unsure)",
         "2131473831521079333": "No call: bearish on crypto market (same view as before)",
-        "2131474517759586349": "No call"
+        "2131474517759586349": "No call",
+        "2131494071889981942": "TRADE EXIT SPX",
+        "2131494075065143764": "Read together with the post it replies to"
       },
       "replies": [
         {
@@ -1507,10 +1530,6 @@
         }
       ],
       "threads": {
-        "2128380742011134424": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2128382731675443368": {
           "alerted": [],
           "self_replies": 1
@@ -1918,11 +1937,15 @@
         "2131473831521079333": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2131494071889981942": {
+          "alerted": [
+            "trade:SPX:exit"
+          ],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2131090796590092634": true,
-        "2131113465918247399": true,
         "2131116649600450989": true,
         "2131149876100764034": true,
         "2131161229754524125": true,
@@ -1955,7 +1978,9 @@
         "2131483311226900934": true,
         "2131483832138510580": false,
         "2131486694226702798": true,
-        "2131487355827839361": false
+        "2131487355827839361": false,
+        "2131494071889981942": true,
+        "2131494075065143764": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8810,5 +8835,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-11",
-  "updated_at": "2026-12-11T20:34:21+00:00"
+  "updated_at": "2026-12-11T21:00:32+00:00"
 }
