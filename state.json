@@ -190,7 +190,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2131190185878569127",
+      "last_id": "2131194280735805537",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -499,12 +499,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-09T21:43:42.000Z",
-          "id": "2130780450700632093",
-          "reply_to_id": "2130780315820187786",
-          "text": "@Wild_Randomness Just retesting the lows from an hour ago matey standard"
-        },
-        {
           "created_at": "2026-12-09T22:18:25.000Z",
           "id": "2130789190019473503",
           "reply_to_id": "2130789051758424471",
@@ -590,6 +584,12 @@
           "id": "2131169731331903682",
           "reply_to_id": "2131165592770212187",
           "text": "@Noodle__Bob SVB style event this weekend!"
+        },
+        {
+          "created_at": "2026-12-11T01:08:06.000Z",
+          "id": "2131194280735805537",
+          "reply_to_id": "2131194017274859843",
+          "text": "@whodoneit21 I mean I\u2019m still in equity puts for Monday just expressing my disappointment up front"
         }
       ],
       "threads": {
@@ -1018,7 +1018,6 @@
       "trading": {
         "2130632125682692388": true,
         "2130644297280061840": true,
-        "2130780450700632093": true,
         "2130786730798465407": false,
         "2130789190019473503": false,
         "2130795600648253490": false,
@@ -1050,7 +1049,8 @@
         "2131153620049793373": true,
         "2131154048669622433": false,
         "2131169731331903682": true,
-        "2131190185878569127": true
+        "2131190185878569127": true,
+        "2131194280735805537": true
       },
       "user_id": "1446541960181858315"
     },
@@ -2110,13 +2110,13 @@
           "updated_at": "2026-11-11T16:40:20.000Z"
         },
         "stocks/macro": {
-          "market": "stocks",
-          "post_id": "2131095585667359133",
-          "reason": "\"equities sliding again\" plus an NQ (US 100) chart with a drawn path from about 26,050 down to 24,907 shows a bearish view on equities.",
+          "market": "macro",
+          "post_id": "2131194252948549639",
+          "reason": "\"i'm bearish on risk assets over the next 3-6 months\" matches the recorded bearish stocks/macro view; the long-term bullish BTC line is also a restatement of the recorded btc view.",
           "scope": "stocks/macro",
           "since": "2026-10-29",
           "stance": "bearish",
-          "updated_at": "2026-12-10T18:35:56.000Z"
+          "updated_at": "2026-12-11T01:08:00.000Z"
         },
         "vvv": {
           "market": "crypto",
@@ -2275,7 +2275,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2131188464767123894",
+      "last_id": "2131194252948549639",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2524,11 +2524,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-09T21:01:22.000Z",
-          "id": "2130769798858715192",
-          "text": "gold is ripping"
-        },
-        {
           "created_at": "2026-12-09T21:02:38.000Z",
           "id": "2130770118367940792",
           "text": "if this presser happened while bitcoin was at 80k i wouldve max shorted, HOWEVER, it is -50% in a month and ppl are saying its dead because of supercomputers that dont exist yet, therefore we will buy here and pray"
@@ -2657,10 +2652,17 @@
             "https://pbs.twimg.com/amplify_video_thumb/2131186995007455232/img/XTk55BudMgp5BEKh.jpg"
           ],
           "text": "i think the era of tokens sustaining high valuations on pure speculation is coming to an end\n\nmemecoins need new mechanics to sustain attention, while protocols need real businesses and revenue to justify their valuations\n\nthis applies to L1s and L2s just as much as it does to memecoins"
+        },
+        {
+          "created_at": "2026-12-11T01:08:00.000Z",
+          "id": "2131194252948549639",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2131188523223183360/img/FfYJOsFejlKB7Mw0.jpg"
+          ],
+          "text": "the US cannot afford to lose the AI race to China\n\ni think we'll eventually see aggressive monetary easing or direct government funding to support AI development, which could be a massive tailwind for Bitcoin\n\ni'm bearish on risk assets over the next 3-6 months, but remain very bullish on $BTC long-term"
         }
       ],
       "reads": {
-        "2130769798858715192": "No call",
         "2130770118367940792": "TRADE LONG BTC",
         "2130777338669666475": "No call",
         "2130884522455552189": "No call: bearish on stocks/macro (same view as before)",
@@ -2679,7 +2681,8 @@
         "2131174991899312199": "No call: bullish on btc (same view as before)",
         "2131178901854630143": "VIEW bullish on sol",
         "2131183486375731580": "VIEW bearish on ZEC",
-        "2131188464767123894": "VIEW bearish on alts"
+        "2131188464767123894": "VIEW bearish on alts",
+        "2131194252948549639": "No call: bearish on stocks/macro (same view as before)"
       },
       "replies": [
         {
@@ -2774,10 +2777,6 @@
         }
       ],
       "threads": {
-        "2128962470668554269": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128978651492589625": {
           "alerted": [],
           "self_replies": 0
@@ -3212,10 +3211,13 @@
             "bias:alts:bearish"
           ],
           "self_replies": 0
+        },
+        "2131194252948549639": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130769798858715192": true,
         "2130770118367940792": true,
         "2130777338669666475": true,
         "2130884522455552189": true,
@@ -3249,7 +3251,8 @@
         "2131174991899312199": true,
         "2131178901854630143": true,
         "2131183486375731580": true,
-        "2131188464767123894": true
+        "2131188464767123894": true,
+        "2131194252948549639": true
       },
       "user_id": "973261472"
     },
@@ -8775,5 +8778,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-11T00:58:17+00:00"
+  "updated_at": "2026-12-11T01:08:23+00:00"
 }
