@@ -1950,12 +1950,12 @@
         },
         "alts": {
           "market": "crypto",
-          "post_id": "2112823888207921408",
-          "reason": "\"few alt charts looking very good... could see some aggro uptrends starting soon\" matches the recorded bullish alts view.",
+          "post_id": "2131188464767123894",
+          "reason": "Says the era of tokens holding high valuations on pure speculation is ending, applying to memecoins, L1s and L2s. This flips his recorded bullish alts view.",
           "scope": "alts",
-          "since": "2026-10-11",
-          "stance": "bullish",
-          "updated_at": "2026-10-21T08:30:43.000Z"
+          "since": "2026-12-11",
+          "stance": "bearish",
+          "updated_at": "2026-12-11T00:45:00.000Z"
         },
         "ansem": {
           "market": "crypto",
@@ -2276,7 +2276,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2131183486375731580",
+      "last_id": "2131188464767123894",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2525,11 +2525,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-09T21:01:14.000Z",
-          "id": "2130769766348398675",
-          "text": "the fabled long crypto short equities trade can we pull it off again lets see"
-        },
-        {
           "created_at": "2026-12-09T21:01:22.000Z",
           "id": "2130769798858715192",
           "text": "gold is ripping"
@@ -2655,10 +2650,17 @@
             "https://pbs.twimg.com/amplify_video_thumb/2131183255995154432/img/bwMUB8HowR13BQhS.jpg"
           ],
           "text": "zcash:native has been a major outperformer, but i think it's vulnerable to a broader market de-risking\n\nif $750 fails to hold on higher timeframes, i could see zcash:native revisiting the $400-$450 area\n\nwatching this as a potential short setup https://t.co/pcLaNJdUmC"
+        },
+        {
+          "created_at": "2026-12-11T00:45:00.000Z",
+          "id": "2131188464767123894",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2131186995007455232/img/XTk55BudMgp5BEKh.jpg"
+          ],
+          "text": "i think the era of tokens sustaining high valuations on pure speculation is coming to an end\n\nmemecoins need new mechanics to sustain attention, while protocols need real businesses and revenue to justify their valuations\n\nthis applies to L1s and L2s just as much as it does to memecoins"
         }
       ],
       "reads": {
-        "2130769766348398675": "VIEW bullish on crypto vs equities",
         "2130769798858715192": "No call",
         "2130770118367940792": "TRADE LONG BTC",
         "2130777338669666475": "No call",
@@ -2677,7 +2679,8 @@
         "2131164129784115474": "No call",
         "2131174991899312199": "No call: bullish on btc (same view as before)",
         "2131178901854630143": "VIEW bullish on sol",
-        "2131183486375731580": "VIEW bearish on ZEC"
+        "2131183486375731580": "VIEW bearish on ZEC",
+        "2131188464767123894": "VIEW bearish on alts"
       },
       "replies": [
         {
@@ -2772,10 +2775,6 @@
         }
       ],
       "threads": {
-        "2128940679720292427": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128962470668554269": {
           "alerted": [],
           "self_replies": 0
@@ -3208,10 +3207,15 @@
             "bias:zec:bearish"
           ],
           "self_replies": 0
+        },
+        "2131188464767123894": {
+          "alerted": [
+            "bias:alts:bearish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130769766348398675": true,
         "2130769798858715192": true,
         "2130770118367940792": true,
         "2130777338669666475": true,
@@ -3245,7 +3249,8 @@
         "2131164129784115474": false,
         "2131174991899312199": true,
         "2131178901854630143": true,
-        "2131183486375731580": true
+        "2131183486375731580": true,
+        "2131188464767123894": true
       },
       "user_id": "973261472"
     },
@@ -8771,5 +8776,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-11T00:42:28+00:00"
+  "updated_at": "2026-12-11T00:46:21+00:00"
 }
