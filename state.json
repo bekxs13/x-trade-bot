@@ -50,12 +50,12 @@
         },
         "stocks/macro": {
           "market": "stocks",
-          "post_id": "2128704064120934890",
-          "reason": "\"Go ahead and mark the Nasdaq down 20% as well\" is a bearish call on the broad stock market, matching his recorded bearish stocks/macro view.",
+          "post_id": "2131298940398289193",
+          "reason": "'Open sub 7k, gamma hedge to 6850' calls for SPX to open lower and dealer hedging to push it down to 6850 on Friday. That matches his recorded bearish stocks view.",
           "scope": "stocks/macro",
           "since": "2026-11-20",
           "stance": "bearish",
-          "updated_at": "2026-12-04T04:12:52.000Z"
+          "updated_at": "2026-12-11T08:03:59.000Z"
         },
         "strc": {
           "market": "stocks",
@@ -205,7 +205,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2131297142912487758",
+      "last_id": "2131298940398289193",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -376,11 +376,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-10T01:04:52.000Z",
-          "id": "2130831076809658739",
-          "text": "https://t.co/3ixRmXmzAf"
-        },
-        {
           "created_at": "2026-12-10T05:11:41.000Z",
           "id": "2130893189255241945",
           "text": "Might just chase SQQQ instead of gettin too cute with puts"
@@ -499,10 +494,14 @@
           "created_at": "2026-12-11T06:17:00.000Z",
           "id": "2131272015848067349",
           "text": "Yubico just keeps working long side btw"
+        },
+        {
+          "created_at": "2026-12-11T08:03:59.000Z",
+          "id": "2131298940398289193",
+          "text": "Opensub7kgammahedgeto6850#friday"
         }
       ],
       "reads": {
-        "2130831076809658739": "No call",
         "2130893189255241945": "No call: maybe short SQQQ (55%, too unsure)",
         "2131069360177627364": "No call",
         "2131079691541078031": "No call",
@@ -520,7 +519,8 @@
         "2131202402577490336": "No call",
         "2131202499893731766": "Read together with the post it replies to",
         "2131271901892972753": "TRADE SHORT GOOGL",
-        "2131272015848067349": "TRADE LONG Yubico"
+        "2131272015848067349": "TRADE LONG Yubico",
+        "2131298940398289193": "No call: bearish on stocks/macro (same view as before)"
       },
       "replies": [
         {
@@ -618,10 +618,6 @@
         }
       ],
       "threads": {
-        "2126534443469099250": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2126563121032790364": {
           "alerted": [],
           "self_replies": 0
@@ -1042,10 +1038,13 @@
             "trade:YUBICO:long"
           ],
           "self_replies": 0
+        },
+        "2131298940398289193": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130831076809658739": false,
         "2130893189255241945": true,
         "2130918064351019512": true,
         "2131069360177627364": false,
@@ -1079,7 +1078,8 @@
         "2131271901892972753": true,
         "2131272015848067349": true,
         "2131278168841712083": true,
-        "2131297142912487758": false
+        "2131297142912487758": false,
+        "2131298940398289193": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8806,5 +8806,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-11T07:58:21+00:00"
+  "updated_at": "2026-12-11T08:04:32+00:00"
 }
