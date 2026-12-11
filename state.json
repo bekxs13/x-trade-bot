@@ -6110,7 +6110,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2131469233624150349",
+      "last_id": "2131470963770585555",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6146,22 +6146,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-09T17:34:13.000Z",
-          "id": "2130717667451351367",
-          "reply_to_id": "2130713244717252856",
-          "text": "@eastdakota is getting so much hate on twitter that your stock cascades 10% in a day securities fraud? matt lavine?"
-        },
-        {
-          "created_at": "2026-12-09T18:27:57.000Z",
-          "id": "2130731190613311683",
-          "text": "fomc stream in 18 minutes"
-        },
-        {
-          "created_at": "2026-12-09T18:50:51.000Z",
-          "id": "2130736953767203326",
-          "text": "LIVE: REACTING TO FOMC https://t.co/u3i8yfPBjN"
-        },
         {
           "created_at": "2026-12-09T19:30:37.000Z",
           "id": "2130746961611669517",
@@ -6262,11 +6246,27 @@
           "id": "2131468783910850759",
           "reply_to_id": "2131468453471285255",
           "text": "@eastdakota my robot was able successfully to click \u201cnot a robot\u201d on the deloitte captcha"
+        },
+        {
+          "created_at": "2026-12-11T19:26:28.000Z",
+          "id": "2131470694265634867",
+          "quoted_text": "FED'S WALLER: AIM OF \"CRYPTO BROS\" OF BUILDING A \"TRUSTLESS\" SYSTEM OUTSIDE OF CENTRAL INSTITUTIONS IS \"LONG GONE\"",
+          "text": "? https://t.co/tQjM8OjiP2"
+        },
+        {
+          "created_at": "2026-12-11T19:27:19.000Z",
+          "id": "2131470904127586663",
+          "reply_to_id": "2131470694265634867",
+          "text": "crypto desperately needs to exist man"
+        },
+        {
+          "created_at": "2026-12-11T19:27:33.000Z",
+          "id": "2131470963770585555",
+          "reply_to_id": "2131470904127586663",
+          "text": "feds \u201cWaller\u201d"
         }
       ],
       "reads": {
-        "2130731190613311683": "No call",
-        "2130736953767203326": "No call",
         "2130746961611669517": "No call",
         "2130750065094361320": "No call",
         "2130751504789164462": "No call",
@@ -6283,15 +6283,11 @@
         "2131185140466651370": "No call",
         "2131383831080882458": "No call",
         "2131468453471285255": "No call",
-        "2131468783910850759": "No call"
+        "2131468783910850759": "No call",
+        "2131470694265634867": "No call",
+        "2131470904127586663": "Read together with the post it replies to"
       },
       "replies": [
-        {
-          "created_at": "2026-12-10T21:10:25.000Z",
-          "id": "2131134462926659792",
-          "reply_to_id": "2131103164745331031",
-          "text": "@Milsss4z @frankdegods try it brother"
-        },
         {
           "created_at": "2026-12-10T21:37:12.000Z",
           "id": "2131141206499348503",
@@ -6375,13 +6371,15 @@
           "id": "2131469233624150349",
           "reply_to_id": "2131469103768699342",
           "text": "@JehovaTrades @nic_carter lmao"
+        },
+        {
+          "created_at": "2026-12-11T19:26:22.000Z",
+          "id": "2131470668025766032",
+          "reply_to_id": "2131470624589533309",
+          "text": "@TreeNewsFeed what?"
         }
       ],
       "threads": {
-        "2127540305389863283": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2127542109779718187": {
           "alerted": [],
           "self_replies": 1
@@ -6779,12 +6777,13 @@
         "2131468453471285255": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2131470694265634867": {
+          "alerted": [],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2130717667451351367": true,
-        "2130731190613311683": true,
-        "2130736953767203326": true,
         "2130746961611669517": true,
         "2130750065094361320": false,
         "2130751504789164462": true,
@@ -6797,7 +6796,6 @@
         "2131032982593130971": true,
         "2131045586136957195": true,
         "2131103612348829788": true,
-        "2131134462926659792": false,
         "2131141206499348503": false,
         "2131161451880460418": false,
         "2131163038896054705": true,
@@ -6816,7 +6814,11 @@
         "2131465047863853363": false,
         "2131468453471285255": false,
         "2131468783910850759": false,
-        "2131469233624150349": false
+        "2131469233624150349": false,
+        "2131470668025766032": false,
+        "2131470694265634867": true,
+        "2131470904127586663": true,
+        "2131470963770585555": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8806,5 +8808,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-11",
-  "updated_at": "2026-12-11T19:22:20+00:00"
+  "updated_at": "2026-12-11T19:28:19+00:00"
 }
