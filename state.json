@@ -1200,7 +1200,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2131182790473592964",
+      "last_id": "2131183402934227041",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1393,12 +1393,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-11T00:00:24.000Z",
-          "id": "2131177242315338194",
-          "reply_to_id": "2131177022416142342",
-          "text": "@rbthreek enjoy boss!"
-        },
-        {
           "created_at": "2026-12-11T00:03:36.000Z",
           "id": "2131178049253339365",
           "reply_to_id": "2131177282572067101",
@@ -1481,6 +1475,12 @@
           "id": "2131182790473592964",
           "reply_to_id": "2131182679630712902",
           "text": "@willxbtt ???????"
+        },
+        {
+          "created_at": "2026-12-11T00:24:53.000Z",
+          "id": "2131183402934227041",
+          "reply_to_id": "2131183272793169966",
+          "text": "@user_starcraft2 WOAH"
         }
       ],
       "threads": {
@@ -1918,7 +1918,6 @@
         "2131149876100764034": true,
         "2131161229754524125": true,
         "2131176982625104338": true,
-        "2131177242315338194": false,
         "2131178049253339365": true,
         "2131178316040470938": false,
         "2131178423863390457": false,
@@ -1932,7 +1931,8 @@
         "2131181123476844715": false,
         "2131181456252961092": false,
         "2131182165773955404": false,
-        "2131182790473592964": false
+        "2131182790473592964": false,
+        "2131183402934227041": false
       },
       "user_id": "1841011241877168128"
     },
@@ -2130,12 +2130,12 @@
         },
         "zec": {
           "market": "crypto",
-          "post_id": "2129080464434753827",
-          "reason": "Says ZEC is one of the assets he's most interested in into 2027 and mentions his 'bullish outlook' above the $650-$750 weekly support, matching his recorded bullish ZEC view. HYPE is also framed bullishly via the equity perps thesis, also a restatement.",
+          "post_id": "2131183486375731580",
+          "reason": "Says ZEC is vulnerable to broad de-risking and could revisit $400-450 if $750 fails, flipping from the recorded bullish view.",
           "scope": "ZEC",
-          "since": "2026-11-16",
-          "stance": "bullish",
-          "updated_at": "2026-12-05T05:08:33.000Z"
+          "since": "2026-12-11",
+          "stance": "bearish",
+          "updated_at": "2026-12-11T00:25:13.000Z"
         }
       },
       "closed": [
@@ -2276,7 +2276,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2131178901854630143",
+      "last_id": "2131183486375731580",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2525,11 +2525,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-09T20:57:29.000Z",
-          "id": "2130768822470852656",
-          "text": "i dont think he couldve been any more hawkish than that i mean jeez"
-        },
-        {
           "created_at": "2026-12-09T21:01:14.000Z",
           "id": "2130769766348398675",
           "text": "the fabled long crypto short equities trade can we pull it off again lets see"
@@ -2652,10 +2647,17 @@
             "https://pbs.twimg.com/amplify_video_thumb/2131177429180051456/img/9nFEc67XJQcDMbJM.jpg"
           ],
           "text": "still heavily short $ANT from $118-$119 and holding puts, i expect the stock to go significantly lower\n\non Solana, i agree with @goodalexander on its post-quantum thesis. Solana has one of the strongest technical teams in crypto, but L1 value accrual remains a concern\n\ni'm still bullish on $SOL long term and will likely revisit it once i believe crypto has found a bottom"
+        },
+        {
+          "created_at": "2026-12-11T00:25:13.000Z",
+          "id": "2131183486375731580",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2131183255995154432/img/bwMUB8HowR13BQhS.jpg"
+          ],
+          "text": "zcash:native has been a major outperformer, but i think it's vulnerable to a broader market de-risking\n\nif $750 fails to hold on higher timeframes, i could see zcash:native revisiting the $400-$450 area\n\nwatching this as a potential short setup https://t.co/pcLaNJdUmC"
         }
       ],
       "reads": {
-        "2130768822470852656": "No call",
         "2130769766348398675": "VIEW bullish on crypto vs equities",
         "2130769798858715192": "No call",
         "2130770118367940792": "TRADE LONG BTC",
@@ -2674,7 +2676,8 @@
         "2131140083499593773": "No call",
         "2131164129784115474": "No call",
         "2131174991899312199": "No call: bullish on btc (same view as before)",
-        "2131178901854630143": "VIEW bullish on sol"
+        "2131178901854630143": "VIEW bullish on sol",
+        "2131183486375731580": "VIEW bearish on ZEC"
       },
       "replies": [
         {
@@ -2769,10 +2772,6 @@
         }
       ],
       "threads": {
-        "2128921335334326381": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128940679720292427": {
           "alerted": [],
           "self_replies": 0
@@ -3203,10 +3202,15 @@
             "bias:sol:bullish"
           ],
           "self_replies": 0
+        },
+        "2131183486375731580": {
+          "alerted": [
+            "bias:zec:bearish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130768822470852656": true,
         "2130769766348398675": true,
         "2130769798858715192": true,
         "2130770118367940792": true,
@@ -3240,7 +3244,8 @@
         "2131140083499593773": false,
         "2131164129784115474": false,
         "2131174991899312199": true,
-        "2131178901854630143": true
+        "2131178901854630143": true,
+        "2131183486375731580": true
       },
       "user_id": "973261472"
     },
@@ -8758,5 +8763,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-11T00:24:20+00:00"
+  "updated_at": "2026-12-11T00:26:28+00:00"
 }
