@@ -190,7 +190,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2131194280735805537",
+      "last_id": "2131202499893731766",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -344,18 +344,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-09T11:54:18.000Z",
-          "id": "2130632125682692388",
-          "reply_to_id": "2130632053360398624",
-          "text": "@ryanhera0 Been looking for ethbtc new low reversion off that candle anyway so likely biased"
-        },
-        {
-          "created_at": "2026-12-09T12:42:40.000Z",
-          "id": "2130644297280061840",
-          "reply_to_id": "2130629258603356634",
-          "text": "fumbledthatentryabittoomuchchattintgn"
-        },
-        {
           "created_at": "2026-12-09T22:08:39.000Z",
           "id": "2130786730798465407",
           "images": [
@@ -476,6 +464,17 @@
           "created_at": "2026-12-11T00:51:50.000Z",
           "id": "2131190185878569127",
           "text": "3 bearish Cramer tweets in a row and Snorlax talking bout IBKR rules for options on 20% down days we had a good run bears"
+        },
+        {
+          "created_at": "2026-12-11T01:40:23.000Z",
+          "id": "2131202402577490336",
+          "text": "The only fed policy mistake is inflation running above target for 5 years"
+        },
+        {
+          "created_at": "2026-12-11T01:40:46.000Z",
+          "id": "2131202499893731766",
+          "reply_to_id": "2131202402577490336",
+          "text": "you could argue most of Silicon Valley is a fed policy mistake"
         }
       ],
       "reads": {
@@ -495,7 +494,9 @@
         "2131124083408683228": "No call: bearish on GOOGL (60%, too unsure)",
         "2131131915776471171": "No call",
         "2131137015534268763": "No call",
-        "2131190185878569127": "No call: neutral on stocks/macro (55%, too unsure)"
+        "2131190185878569127": "No call: neutral on stocks/macro (55%, too unsure)",
+        "2131202402577490336": "No call",
+        "2131202499893731766": "Read together with the post it replies to"
       },
       "replies": [
         {
@@ -593,10 +594,6 @@
         }
       ],
       "threads": {
-        "2126525616929509596": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2126526273669435668": {
           "alerted": [],
           "self_replies": 0
@@ -1013,11 +1010,13 @@
         "2131190185878569127": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131202402577490336": {
+          "alerted": [],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2130632125682692388": true,
-        "2130644297280061840": true,
         "2130786730798465407": false,
         "2130789190019473503": false,
         "2130795600648253490": false,
@@ -1050,7 +1049,9 @@
         "2131154048669622433": false,
         "2131169731331903682": true,
         "2131190185878569127": true,
-        "2131194280735805537": true
+        "2131194280735805537": true,
+        "2131202402577490336": true,
+        "2131202499893731766": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8773,5 +8774,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-11T01:38:32+00:00"
+  "updated_at": "2026-12-11T01:42:23+00:00"
 }
