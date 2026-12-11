@@ -2301,7 +2301,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2131286915215507700",
+      "last_id": "2131295409490563343",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2550,11 +2550,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-10T09:20:01.000Z",
-          "id": "2130955685559242970",
-          "text": "it appears ive been trapped"
-        },
-        {
           "created_at": "2026-12-10T18:29:59.000Z",
           "id": "2131094091358449781",
           "quoted_text": "Bro @Pumpfun really should\u2019ve airdropped $PUMP to 30 million dead Solana wallets owned by multi-wallet farmers and ruggers\n\ninstead they give 15-30m dollars a month to people who are actually trading in the trenches\n\nunbelievably lame of them",
@@ -2683,10 +2678,17 @@
           "created_at": "2026-12-11T05:49:47.000Z",
           "id": "2131265169254690959",
           "text": "p funny when the person of the year is gonna be a machine next year"
+        },
+        {
+          "created_at": "2026-12-11T07:49:57.000Z",
+          "id": "2131295409490563343",
+          "images": [
+            "https://pbs.twimg.com/media/HZPh4SfWcAA3mLh.jpg"
+          ],
+          "text": "https://t.co/YxgG24CoL3"
         }
       ],
       "reads": {
-        "2130955685559242970": "No call",
         "2131094091358449781": "No call",
         "2131095048754204890": "No call: bearish on stocks/macro (60%, too unsure)",
         "2131095585667359133": "TRADE EXIT BTC",
@@ -2705,7 +2707,8 @@
         "2131241276658135529": "VIEW bearish on btc",
         "2131250469729415335": "No call: bearish on btc (same view as before)",
         "2131258185826882033": "No call",
-        "2131265169254690959": "No call"
+        "2131265169254690959": "No call",
+        "2131295409490563343": "No call"
       },
       "replies": [
         {
@@ -2800,10 +2803,6 @@
         }
       ],
       "threads": {
-        "2129253291158851666": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129274284157600214": {
           "alerted": [],
           "self_replies": 0
@@ -3240,10 +3239,13 @@
         "2131265169254690959": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131295409490563343": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130955685559242970": true,
         "2131094091358449781": true,
         "2131095048754204890": true,
         "2131095585667359133": true,
@@ -3277,7 +3279,8 @@
         "2131260497353744405": false,
         "2131265066037301478": false,
         "2131265169254690959": false,
-        "2131286915215507700": true
+        "2131286915215507700": true,
+        "2131295409490563343": false
       },
       "user_id": "973261472"
     },
@@ -8803,5 +8806,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-11T07:18:22+00:00"
+  "updated_at": "2026-12-11T07:50:22+00:00"
 }
