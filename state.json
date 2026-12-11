@@ -190,7 +190,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2131169731331903682",
+      "last_id": "2131190185878569127",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -344,12 +344,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-09T11:42:55.000Z",
-          "id": "2130629258603356634",
-          "reply_to_id": "2130568480823095634",
-          "text": "New goog quantum paper probly another round of fud stuff shortly esp eth maybe? Chillin again g for a sec do think some time next 60d is buy crypto time if u ever want some"
-        },
-        {
           "created_at": "2026-12-09T11:54:18.000Z",
           "id": "2130632125682692388",
           "reply_to_id": "2130632053360398624",
@@ -477,10 +471,14 @@
           "created_at": "2026-12-10T21:20:33.000Z",
           "id": "2131137015534268763",
           "text": "/6300_by_monday"
+        },
+        {
+          "created_at": "2026-12-11T00:51:50.000Z",
+          "id": "2131190185878569127",
+          "text": "3 bearish Cramer tweets in a row and Snorlax talking bout IBKR rules for options on 20% down days we had a good run bears"
         }
       ],
       "reads": {
-        "2130629258603356634": "VIEW bearish on crypto market",
         "2130786730798465407": "No call",
         "2130795600648253490": "No call",
         "2130831076809658739": "No call",
@@ -496,7 +494,8 @@
         "2131120434733293615": "No call",
         "2131124083408683228": "No call: bearish on GOOGL (60%, too unsure)",
         "2131131915776471171": "No call",
-        "2131137015534268763": "No call"
+        "2131137015534268763": "No call",
+        "2131190185878569127": "No call: neutral on stocks/macro (55%, too unsure)"
       },
       "replies": [
         {
@@ -594,10 +593,6 @@
         }
       ],
       "threads": {
-        "2126508328817975427": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2126525616929509596": {
           "alerted": [],
           "self_replies": 1
@@ -1014,10 +1009,13 @@
         "2131137015534268763": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131190185878569127": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130629258603356634": true,
         "2130632125682692388": true,
         "2130644297280061840": true,
         "2130780450700632093": true,
@@ -1051,7 +1049,8 @@
         "2131150296134963256": false,
         "2131153620049793373": true,
         "2131154048669622433": false,
-        "2131169731331903682": true
+        "2131169731331903682": true,
+        "2131190185878569127": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8776,5 +8775,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-11T00:46:21+00:00"
+  "updated_at": "2026-12-11T00:52:32+00:00"
 }
