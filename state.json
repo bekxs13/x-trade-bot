@@ -2298,7 +2298,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2131303792952181050",
+      "last_id": "2131446333949235698",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2547,11 +2547,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-10T21:21:04.000Z",
-          "id": "2131137145943265566",
-          "text": "remember to remain an optimist"
-        },
-        {
           "created_at": "2026-12-10T21:29:51.000Z",
           "id": "2131139353925890392",
           "images": [
@@ -2678,10 +2673,17 @@
           "created_at": "2026-12-11T08:18:56.000Z",
           "id": "2131302699966611753",
           "text": "what a guy fr"
+        },
+        {
+          "created_at": "2026-12-11T17:49:41.000Z",
+          "id": "2131446333949235698",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2131446014515220480/img/xEJmFjdsuImZze6S.jpg"
+          ],
+          "text": "the quantum computing threat extends far beyond Bitcoin\n\na quantum computer capable of breaking Bitcoin's cryptography would also threaten the security of many existing digital systems\n\nthe transition to post-quantum security is something the entire tech industry will have to navigate"
         }
       ],
       "reads": {
-        "2131137145943265566": "No call",
         "2131139353925890392": "No call",
         "2131140083499593773": "No call",
         "2131164129784115474": "No call",
@@ -2700,7 +2702,8 @@
         "2131295409490563343": "No call",
         "2131302165012451735": "No call",
         "2131302650209583200": "No call",
-        "2131302699966611753": "No call"
+        "2131302699966611753": "No call",
+        "2131446333949235698": "No call"
       },
       "replies": [
         {
@@ -2795,12 +2798,6 @@
         }
       ],
       "threads": {
-        "2129291255980888123": {
-          "alerted": [
-            "bias:crypto market:bullish"
-          ],
-          "self_replies": 0
-        },
         "2129294247010693367": {
           "alerted": [],
           "self_replies": 0
@@ -3235,10 +3232,13 @@
         "2131302699966611753": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131446333949235698": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131137145943265566": false,
         "2131139353925890392": true,
         "2131140083499593773": false,
         "2131164129784115474": false,
@@ -3272,7 +3272,8 @@
         "2131302165012451735": false,
         "2131302650209583200": true,
         "2131302699966611753": false,
-        "2131303792952181050": false
+        "2131303792952181050": false,
+        "2131446333949235698": true
       },
       "user_id": "973261472"
     },
@@ -8801,5 +8802,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-11",
-  "updated_at": "2026-12-11T17:38:21+00:00"
+  "updated_at": "2026-12-11T17:50:25+00:00"
 }
