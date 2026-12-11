@@ -3696,7 +3696,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2131403270417465560",
+      "last_id": "2131419823003619642",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3732,11 +3732,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-08T17:21:37.000Z",
-          "id": "2130352108146942151",
-          "text": "great news - getting a refund from charles schwab for all the losing trades in my account this year because actually it was an internal claude model that hacked into my account"
-        },
         {
           "created_at": "2026-12-08T17:22:19.000Z",
           "id": "2130352284332945871",
@@ -3867,10 +3862,18 @@
             "https://pbs.twimg.com/media/HZOYotQWAAAKXY1.jpg"
           ],
           "text": "clicked on a webpage from a large market maker's website, alarm bells went off as i read it...\n\nsad https://t.co/UFKtPbiRfN"
+        },
+        {
+          "created_at": "2026-12-11T16:04:20.000Z",
+          "id": "2131419823003619642",
+          "images": [
+            "https://pbs.twimg.com/media/HZRTA6VWAAAiQa9.png"
+          ],
+          "quoted_text": "Anthropic CEO Dario Amodei just called Jensen Huang / Mark Zuckerberg retards. https://t.co/Ubs91mkzPH",
+          "text": "https://t.co/qDXJZJ6i43 https://t.co/8BA0iSwPIQ"
         }
       ],
       "reads": {
-        "2130352108146942151": "No call",
         "2130352284332945871": "No call",
         "2130468003682902418": "No call",
         "2130482197807157443": "No call",
@@ -3887,7 +3890,8 @@
         "2131090302681120943": "No call",
         "2131094351375724851": "No call",
         "2131184734587806183": "No call",
-        "2131214955412087260": "No call"
+        "2131214955412087260": "No call",
+        "2131419823003619642": "No call"
       },
       "replies": [
         {
@@ -3985,10 +3989,6 @@
         }
       ],
       "threads": {
-        "2124911843168899296": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124960322943414764": {
           "alerted": [],
           "self_replies": 1
@@ -4388,10 +4388,13 @@
         "2131214955412087260": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131419823003619642": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130352108146942151": true,
         "2130352284332945871": true,
         "2130457325211124126": false,
         "2130468003682902418": false,
@@ -4425,7 +4428,8 @@
         "2131214955412087260": true,
         "2131241714371186998": false,
         "2131400319418482741": false,
-        "2131403270417465560": false
+        "2131403270417465560": false,
+        "2131419823003619642": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8798,5 +8802,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-11",
-  "updated_at": "2026-12-11T16:02:23+00:00"
+  "updated_at": "2026-12-11T16:06:21+00:00"
 }
