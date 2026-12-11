@@ -6110,7 +6110,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2131472427590807726",
+      "last_id": "2131473465278660920",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6146,11 +6146,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-09T19:48:40.000Z",
-          "id": "2130751504789164462",
-          "text": "Kevin \"I don't give a fuck about your stocks\" Warsh"
-        },
         {
           "created_at": "2026-12-09T20:05:38.000Z",
           "id": "2130755773336842724",
@@ -6269,10 +6264,14 @@
           ],
           "reply_to_id": "2131471155987185773",
           "text": "https://t.co/7yg09lTreO"
+        },
+        {
+          "created_at": "2026-12-11T19:36:52.000Z",
+          "id": "2131473308319428833",
+          "text": "so literally everything, in the world, is actively hacked except bitcoin am I understanding this correctly?"
         }
       ],
       "reads": {
-        "2130751504789164462": "No call",
         "2130755773336842724": "No call",
         "2130762067909222416": "No call",
         "2130840392245395553": "No call",
@@ -6288,15 +6287,10 @@
         "2131468453471285255": "No call",
         "2131468783910850759": "No call",
         "2131470694265634867": "No call",
-        "2131470904127586663": "Read together with the post it replies to"
+        "2131470904127586663": "Read together with the post it replies to",
+        "2131473308319428833": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-10T23:08:35.000Z",
-          "id": "2131164200739492233",
-          "reply_to_id": "2131164129784115474",
-          "text": "@blknoiz06 jeez \ud83d\ude2d"
-        },
         {
           "created_at": "2026-12-11T03:06:16.000Z",
           "id": "2131224015692050468",
@@ -6380,13 +6374,18 @@
           "id": "2131472427590807726",
           "reply_to_id": "2131472294723936552",
           "text": "@Evan_ss6 @TreeNewsFeed faded? feds \u201cwaller?\u201d"
+        },
+        {
+          "created_at": "2026-12-11T19:37:29.000Z",
+          "id": "2131473465278660920",
+          "images": [
+            "https://pbs.twimg.com/media/HZSD0crWYAAS4u7.jpg"
+          ],
+          "reply_to_id": "2131473429484458452",
+          "text": "@goodalexander @TreeNewsFeed https://t.co/oDVgtEQF1e"
         }
       ],
       "threads": {
-        "2127542109779718187": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2127543493631586669": {
           "alerted": [],
           "self_replies": 0
@@ -6784,10 +6783,13 @@
         "2131470694265634867": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2131473308319428833": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130751504789164462": true,
         "2130755773336842724": false,
         "2130762067909222416": true,
         "2130840392245395553": false,
@@ -6797,7 +6799,6 @@
         "2131032982593130971": true,
         "2131045586136957195": true,
         "2131103612348829788": true,
-        "2131164200739492233": false,
         "2131178274952757579": false,
         "2131185140466651370": false,
         "2131224015692050468": false,
@@ -6821,7 +6822,9 @@
         "2131471469271973955": false,
         "2131471509323424037": false,
         "2131471827755311384": false,
-        "2131472427590807726": true
+        "2131472427590807726": true,
+        "2131473308319428833": true,
+        "2131473465278660920": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8811,5 +8814,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-11",
-  "updated_at": "2026-12-11T19:36:19+00:00"
+  "updated_at": "2026-12-11T19:38:32+00:00"
 }
