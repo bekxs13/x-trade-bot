@@ -187,10 +187,25 @@
           "opened": "2026-12-03T18:00:52.000Z",
           "partial": false,
           "structure": "unknown"
+        },
+        {
+          "asset": "GOOGL",
+          "close_price": null,
+          "close_url": "https://x.com/based16z/status/2131271901892972753",
+          "closed": "2026-12-11T06:16:33.000Z",
+          "direction": "long",
+          "flipped": true,
+          "market": "stocks",
+          "move": null,
+          "open_price": null,
+          "open_url": "https://x.com/based16z/status/2127458747400491272",
+          "opened": "2026-11-30T17:44:26.000Z",
+          "partial": false,
+          "structure": "long calls"
         }
       ],
       "handle": "based16z",
-      "last_id": "2131218341217915048",
+      "last_id": "2131272015848067349",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -228,19 +243,19 @@
         "GOOGL": {
           "asset": "GOOGL",
           "chain": "",
-          "confidence": 0.78,
+          "confidence": 0.85,
           "contract_address": "",
-          "direction": "long",
+          "direction": "short",
           "entry": "",
-          "horizon": "weeklies",
-          "last_seen": "2026-11-30T17:44:26.000Z",
+          "horizon": "days",
+          "last_seen": "2026-12-11T06:16:33.000Z",
           "market": "stocks",
           "open_price": null,
-          "post_id": "2127458747400491272",
-          "reason": "\"got back in a bit\" while quoting Google beating Anthropic on OpenRouter spend. It follows his \"neon might hit the googl PA\" post, the weeklies 30x gap-fill idea, the \"dec4 300\" calls reply, and earlier \"mostly out with a 2.5x\", so this reads as re-entering GOOGL calls. The bear case reply (\"ant memes stronger\") confirms he is bullish Google.",
-          "since": "2026-11-30T17:44:26.000Z",
-          "structure": "long calls",
-          "url": "https://x.com/based16z/status/2127458747400491272"
+          "post_id": "2131271901892972753",
+          "reason": "\"In googl short but might press puts tmw\" states a GOOGL short via puts, flipping from the recorded long calls; he notes it's at support but may add.",
+          "since": "2026-12-11T06:16:33.000Z",
+          "structure": "long puts",
+          "url": "https://x.com/based16z/status/2131271901892972753"
         },
         "IBIT": {
           "asset": "IBIT",
@@ -340,27 +355,26 @@
           "since": "2026-12-04T04:12:52.000Z",
           "structure": "long puts",
           "url": "https://x.com/based16z/status/2128704064120934890"
+        },
+        "YUBICO": {
+          "asset": "Yubico",
+          "chain": "",
+          "confidence": 0.72,
+          "contract_address": "",
+          "direction": "long",
+          "entry": "",
+          "horizon": "",
+          "last_seen": "2026-12-11T06:17:00.000Z",
+          "market": "stocks",
+          "open_price": null,
+          "post_id": "2131272015848067349",
+          "reason": "\"Yubico just keeps working long side\" reads as him being long Yubico (Swedish stock). No Yubico position is on record, so this is the first time it's reported, and the extra history doesn't contradict it.",
+          "since": "2026-12-11T06:17:00.000Z",
+          "structure": "spot",
+          "url": "https://x.com/based16z/status/2131272015848067349"
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-09T22:08:39.000Z",
-          "id": "2130786730798465407",
-          "images": [
-            "https://pbs.twimg.com/media/HZITObfaYAA_W8q.jpg"
-          ],
-          "quoted_text": "MrBeast \ud83e\udd1d Whop\n\nWe're excited to announce MrBeast's business Vyro is powered by Whop.\n\nJoin a campaign today &amp; get paid to post. https://t.co/87upsmtIuT",
-          "text": "https://t.co/QKuIXzVOAc https://t.co/6mFCPzaYYk"
-        },
-        {
-          "created_at": "2026-12-09T22:43:54.000Z",
-          "id": "2130795600648253490",
-          "images": [
-            "https://pbs.twimg.com/media/HZIbTa9aUAAgHgN.jpg"
-          ],
-          "quoted_text": "There are 0 rich people in Miami",
-          "text": "https://t.co/6YqhnAueHV https://t.co/J5BFbLs4ee"
-        },
         {
           "created_at": "2026-12-10T01:04:52.000Z",
           "id": "2130831076809658739",
@@ -475,11 +489,19 @@
           "id": "2131202499893731766",
           "reply_to_id": "2131202402577490336",
           "text": "you could argue most of Silicon Valley is a fed policy mistake"
+        },
+        {
+          "created_at": "2026-12-11T06:16:33.000Z",
+          "id": "2131271901892972753",
+          "text": "In googl short but might press puts tmw search release from them woke whole mkt up to core biz terminal zero + still a lil soft neon money to wash + At support"
+        },
+        {
+          "created_at": "2026-12-11T06:17:00.000Z",
+          "id": "2131272015848067349",
+          "text": "Yubico just keeps working long side btw"
         }
       ],
       "reads": {
-        "2130786730798465407": "No call",
-        "2130795600648253490": "No call",
         "2130831076809658739": "No call",
         "2130893189255241945": "No call: maybe short SQQQ (55%, too unsure)",
         "2131069360177627364": "No call",
@@ -496,7 +518,9 @@
         "2131137015534268763": "No call",
         "2131190185878569127": "No call: neutral on stocks/macro (55%, too unsure)",
         "2131202402577490336": "No call",
-        "2131202499893731766": "Read together with the post it replies to"
+        "2131202499893731766": "Read together with the post it replies to",
+        "2131271901892972753": "TRADE SHORT GOOGL",
+        "2131272015848067349": "TRADE LONG Yubico"
       },
       "replies": [
         {
@@ -594,14 +618,6 @@
         }
       ],
       "threads": {
-        "2126526273669435668": {
-          "alerted": [],
-          "self_replies": 0
-        },
-        "2126527317350695016": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2126534443469099250": {
           "alerted": [],
           "self_replies": 0
@@ -1014,11 +1030,21 @@
         "2131202402577490336": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2131271901892972753": {
+          "alerted": [
+            "trade:GOOGL:short"
+          ],
+          "self_replies": 0
+        },
+        "2131272015848067349": {
+          "alerted": [
+            "trade:YUBICO:long"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130786730798465407": false,
-        "2130795600648253490": false,
         "2130831076809658739": false,
         "2130893189255241945": true,
         "2130894704384635086": true,
@@ -1051,7 +1077,9 @@
         "2131206274830274755": true,
         "2131207740051857735": true,
         "2131212547764474187": true,
-        "2131218341217915048": false
+        "2131218341217915048": false,
+        "2131271901892972753": true,
+        "2131272015848067349": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8775,5 +8803,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-11T05:50:27+00:00"
+  "updated_at": "2026-12-11T06:18:28+00:00"
 }
