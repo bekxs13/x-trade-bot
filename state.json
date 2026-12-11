@@ -1200,7 +1200,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2131228460186271776",
+      "last_id": "2131230626233921991",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1238,11 +1238,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-10T01:18:49.000Z",
-          "id": "2130834588973089090",
-          "text": "Tonight's video, a quick midweek update. \n\nI am not confident in this Bitcoin rally at all. \n\nA lot of people are calling for the DXY top, Gold breakout, SPX/QQQ Go Up. We are in the Longest negative gamma \"short gamma\" to date. NVDA tripled commitments.\n\nhttps://t.co/Z0XKDMmw3N"
-        },
         {
           "created_at": "2026-12-10T01:45:42.000Z",
           "id": "2130841355622494277",
@@ -1364,10 +1359,14 @@
           "created_at": "2026-12-11T03:18:14.000Z",
           "id": "2131227029609808171",
           "text": "You are all going to make\n\nFinancial advice"
+        },
+        {
+          "created_at": "2026-12-11T03:32:20.000Z",
+          "id": "2131230578469179548",
+          "text": "You are all going to make it\n\nFinancial advice"
         }
       ],
       "reads": {
-        "2130834588973089090": "No call: bearish on btc (same view as before)",
         "2130841355622494277": "No call",
         "2130946792758108220": "No call",
         "2130952103040536859": "No call",
@@ -1383,15 +1382,10 @@
         "2131149876100764034": "No call: bearish on VVV (same view as before)",
         "2131161229754524125": "No call",
         "2131176982625104338": "No call",
-        "2131227029609808171": "No call"
+        "2131227029609808171": "No call",
+        "2131230578469179548": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-11T00:56:36.000Z",
-          "id": "2131191384267001939",
-          "reply_to_id": "2131190185878569127",
-          "text": "@based16z Thought Kramer sounded bullish by saying the Fed Put was over?"
-        },
         {
           "created_at": "2026-12-11T01:09:55.000Z",
           "id": "2131194734937100586",
@@ -1475,13 +1469,15 @@
           "id": "2131228460186271776",
           "reply_to_id": "2131228181931643133",
           "text": "@smol_intern HAHHA"
+        },
+        {
+          "created_at": "2026-12-11T03:32:32.000Z",
+          "id": "2131230626233921991",
+          "reply_to_id": "2131230329700753460",
+          "text": "@0xbinx Holy shit\n\nI\u2019m sped"
         }
       ],
       "threads": {
-        "2128365712758718747": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128366105018462405": {
           "alerted": [],
           "self_replies": 0
@@ -1889,10 +1885,13 @@
         "2131227029609808171": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131230578469179548": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130834588973089090": true,
         "2130841355622494277": false,
         "2130946792758108220": false,
         "2130952103040536859": true,
@@ -1910,7 +1909,6 @@
         "2131149876100764034": true,
         "2131161229754524125": true,
         "2131176982625104338": true,
-        "2131191384267001939": true,
         "2131194734937100586": false,
         "2131200479065690280": false,
         "2131200865507881436": false,
@@ -1926,7 +1924,9 @@
         "2131227702644593015": false,
         "2131227883884741095": false,
         "2131227947969446109": false,
-        "2131228460186271776": false
+        "2131228460186271776": false,
+        "2131230578469179548": false,
+        "2131230626233921991": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8778,5 +8778,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-10",
-  "updated_at": "2026-12-11T03:24:19+00:00"
+  "updated_at": "2026-12-11T03:34:33+00:00"
 }
