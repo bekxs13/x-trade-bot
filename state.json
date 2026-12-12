@@ -1184,12 +1184,12 @@
         },
         "zec": {
           "market": "crypto",
-          "post_id": "2131542527673348553",
-          "reason": "Telling followers to short ZCASH matches the bearish ZEC view already on record.",
+          "post_id": "2131559974719594678",
+          "reason": "'Terrible look for $ZEC' and the mockery of its privacy and quantum-proof claims are bearish, matching the recorded bearish ZEC view.",
           "scope": "ZEC",
           "since": "2026-12-06",
           "stance": "bearish",
-          "updated_at": "2026-12-12T00:11:55.000Z"
+          "updated_at": "2026-12-12T01:21:15.000Z"
         }
       },
       "closed": [
@@ -1240,7 +1240,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2131559393900855525",
+      "last_id": "2131560237203398751",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1278,11 +1278,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-11T03:32:20.000Z",
-          "id": "2131230578469179548",
-          "text": "You are all going to make it\n\nFinancial advice"
-        },
         {
           "created_at": "2026-12-11T12:16:04.000Z",
           "id": "2131362379585708256",
@@ -1413,10 +1408,15 @@
           "created_at": "2026-12-12T01:03:19.000Z",
           "id": "2131555463221375259",
           "text": "@szjcapital lots of liquidations at 680"
+        },
+        {
+          "created_at": "2026-12-12T01:21:15.000Z",
+          "id": "2131559974719594678",
+          "quoted_text": "@IAMSTACKMASTER please explain this one. \ud83e\udeea On 29 August 2024, Zcash maintainer Kris Nuttycombe opened a public GitHub ticket about a missing balance and pointed to the code change he suspected had caused it. Six days later, in the same ticket, he linked a node operator\u2019s report showing that a live @Zcash node had stopped tracking how much zcash:native was in Orchard.\n\nThat was the figure the node needed to enforce the pool\u2019s withdrawal limit. Anyone reading the published code could see what happ",
+          "text": "This is a terrible look for $ZEC ZCASH.\n\nUnbelievable. First a Claude Opus exploit, now this?\n\nWe are calling this privacy, quantum proof? https://t.co/Wsy0VsR448"
         }
       ],
       "reads": {
-        "2131230578469179548": "No call",
         "2131362379585708256": "No call: bearish on btc (same view as before)",
         "2131362384077836415": "Read together with the post it replies to",
         "2131364902401151091": "No call: bearish on crypto market (same view as before)",
@@ -1432,21 +1432,10 @@
         "2131525884041679159": "No call: bearish on SPX (same view as before)",
         "2131542527673348553": "No call: bearish on ZEC (same view as before)",
         "2131550777886035991": "No call",
-        "2131555463221375259": "No call"
+        "2131555463221375259": "No call",
+        "2131559974719594678": "No call: bearish on ZEC (same view as before)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-11T23:23:20.000Z",
-          "id": "2131530301709132041",
-          "reply_to_id": "2131529770437636427",
-          "text": "@trader1sz \ud83d\ude01\ud83e\ude77"
-        },
-        {
-          "created_at": "2026-12-11T23:25:28.000Z",
-          "id": "2131530839943250304",
-          "reply_to_id": "2131530593158771027",
-          "text": "@trader1sz Huge opportunities dude! Lots of $$ to make."
-        },
         {
           "created_at": "2026-12-11T23:29:51.000Z",
           "id": "2131531942948684238",
@@ -1524,13 +1513,21 @@
           "id": "2131559393900855525",
           "reply_to_id": "2131559227500200388",
           "text": "@iwantlambo Please dont talk bout my man like that"
+        },
+        {
+          "created_at": "2026-12-12T01:21:27.000Z",
+          "id": "2131560027588796539",
+          "reply_to_id": "2131559897942958183",
+          "text": "@MoonPieJoe @szjcapital no cuz u keep spamming memecoin shit everywhere"
+        },
+        {
+          "created_at": "2026-12-12T01:22:17.000Z",
+          "id": "2131560237203398751",
+          "reply_to_id": "2131560118537838947",
+          "text": "@CuttyQ10 Terrible coin. Pump &amp; Dump scheme.\n\nXMR forever"
         }
       ],
       "threads": {
-        "2128409838439006478": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128423253014389168": {
           "alerted": [],
           "self_replies": 0
@@ -1940,10 +1937,13 @@
         "2131555463221375259": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131559974719594678": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131230578469179548": false,
         "2131362379585708256": true,
         "2131362384077836415": true,
         "2131364902401151091": true,
@@ -1960,8 +1960,6 @@
         "2131496057179979959": true,
         "2131503960964174256": true,
         "2131525884041679159": true,
-        "2131530301709132041": false,
-        "2131530839943250304": true,
         "2131531942948684238": true,
         "2131532226315825432": false,
         "2131532482487218237": true,
@@ -1977,7 +1975,10 @@
         "2131547295330247126": true,
         "2131550777886035991": false,
         "2131555463221375259": true,
-        "2131559393900855525": false
+        "2131559393900855525": false,
+        "2131559974719594678": true,
+        "2131560027588796539": false,
+        "2131560237203398751": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8847,5 +8848,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-11",
-  "updated_at": "2026-12-12T01:20:21+00:00"
+  "updated_at": "2026-12-12T01:22:34+00:00"
 }
