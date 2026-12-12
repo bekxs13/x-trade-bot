@@ -1164,12 +1164,12 @@
         },
         "spx": {
           "market": "stocks",
-          "post_id": "2131525884041679159",
-          "reason": "Says the OpenAI IPO news 'makes sense for 1 more drop in the markets', matching his recorded bearish SPX view.",
+          "post_id": "2131863920562630718",
+          "reason": "'looks bullish & safe to me!' is sarcastic: the charts show SPX below its flip line, the SPX Top signal flipped OFF, and price breaking down. This matches his recorded bearish SPX view.",
           "scope": "SPX",
           "since": "2026-12-04",
           "stance": "bearish",
-          "updated_at": "2026-12-11T23:05:47.000Z"
+          "updated_at": "2026-12-12T21:29:01.000Z"
         },
         "vvv": {
           "market": "crypto",
@@ -1238,7 +1238,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2131858347796394244",
+      "last_id": "2131863920562630718",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1276,12 +1276,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-11T19:38:56.000Z",
-          "id": "2131473831521079333",
-          "quoted_text": "FED'S WALLER: AIM OF \"CRYPTO BROS\" OF BUILDING A \"TRUSTLESS\" SYSTEM OUTSIDE OF CENTRAL INSTITUTIONS IS \"LONG GONE\"",
-          "text": "The biggest threat to Crypto wasn't Quantum. It was Crypto itself.\n\nBinance, Coinbase, WLFI, Tether, others, all collaborated in fraud, get rich quick schemes, expecting a known felon & fraud, to extract from a emerging market.\n\nMany whales left, dumped, exited for real this time around. Retail interest was the lowest its been. You let a corrupt family extract from fucking memecoins as the president of the US. \n\nWith brief rules broken, avoided, SEC suites thrown out. Just to deal with 2x worse over the next 6-8 years. \n\n+ you have a what once was a big tech bubble become financial crisis. \n\nAnd since the big5 got pissed that the US failed to come thru on their half, Trump Media got hunted. It's extremely impossible to bet against the house in crypto, specifically the big5. \n\nYou are not invincible, unfortunately to laws & regulation to come from the Blue. It seems some of the onshore players, were probably a bit ignorant to this idea. \n\nZach Segal, I'd expect you to be subpoenaed at some point."
-        },
         {
           "created_at": "2026-12-11T19:41:40.000Z",
           "id": "2131474517759586349",
@@ -1407,10 +1401,20 @@
             "https://pbs.twimg.com/media/HZXh2b7a4AAqwX5.jpg"
           ],
           "text": "What's the problem here with $BTC? https://t.co/SELyMxFp1b"
+        },
+        {
+          "created_at": "2026-12-12T21:29:01.000Z",
+          "id": "2131863920562630718",
+          "images": [
+            "https://pbs.twimg.com/media/HZXmHfZaQAAVjmZ.png",
+            "https://pbs.twimg.com/media/HZXmTX2akAAskUH.jpg",
+            "https://pbs.twimg.com/media/HZXmWARaAAAyNoA.jpg",
+            "https://pbs.twimg.com/media/HZXm4kFbcAAmfRg.jpg"
+          ],
+          "text": "Idk man, looks bullish &amp; safe to me! #SPX #SP500 https://t.co/pxoA11mKYf"
         }
       ],
       "reads": {
-        "2131473831521079333": "No call: bearish on crypto market (same view as before)",
         "2131474517759586349": "No call",
         "2131494071889981942": "TRADE EXIT SPX",
         "2131494075065143764": "Read together with the post it replies to",
@@ -1426,7 +1430,8 @@
         "2131711423369888101": "No call",
         "2131805964773065051": "No call",
         "2131858034599379261": "No call",
-        "2131858347796394244": "No call"
+        "2131858347796394244": "No call",
+        "2131863920562630718": "No call: bearish on SPX (same view as before)"
       },
       "replies": [
         {
@@ -1521,10 +1526,6 @@
         }
       ],
       "threads": {
-        "2128585796068470983": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2128601378302103600": {
           "alerted": [],
           "self_replies": 0
@@ -1932,10 +1933,13 @@
         "2131858347796394244": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131863920562630718": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131473831521079333": true,
         "2131474517759586349": true,
         "2131475119960990034": true,
         "2131482405655777655": true,
@@ -1969,7 +1973,8 @@
         "2131838840377889218": false,
         "2131840163919823156": false,
         "2131858034599379261": true,
-        "2131858347796394244": true
+        "2131858347796394244": true,
+        "2131863920562630718": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8834,5 +8839,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-12",
-  "updated_at": "2026-12-12T21:08:19+00:00"
+  "updated_at": "2026-12-12T21:30:25+00:00"
 }
