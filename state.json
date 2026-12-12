@@ -2307,7 +2307,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2131595986862760107",
+      "last_id": "2131725952207945849",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2556,11 +2556,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-10T23:08:18.000Z",
-          "id": "2131164129784115474",
-          "text": "who was a more famous person"
-        },
-        {
           "created_at": "2026-12-10T23:51:28.000Z",
           "id": "2131174991899312199",
           "images": [
@@ -2688,10 +2683,14 @@
           "id": "2131590515191918823",
           "quoted_text": "say it with me now. experts are fake, smart generalists rule the world, everything is designed by people no smarter than you, and courage is in shorter supply than genius",
           "text": "banger https://t.co/WIlSFT58o1"
+        },
+        {
+          "created_at": "2026-12-12T12:20:47.000Z",
+          "id": "2131725952207945849",
+          "text": "gm"
         }
       ],
       "reads": {
-        "2131164129784115474": "No call",
         "2131174991899312199": "No call: bullish on btc (same view as before)",
         "2131178901854630143": "VIEW bullish on sol",
         "2131183486375731580": "VIEW bearish on ZEC",
@@ -2709,7 +2708,8 @@
         "2131302650209583200": "No call",
         "2131302699966611753": "No call",
         "2131446333949235698": "No call",
-        "2131590515191918823": "No call"
+        "2131590515191918823": "No call",
+        "2131725952207945849": "No call"
       },
       "replies": [
         {
@@ -2804,10 +2804,6 @@
         }
       ],
       "threads": {
-        "2129297211137892862": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129303983185645994": {
           "alerted": [],
           "self_replies": 0
@@ -3242,10 +3238,13 @@
         "2131590515191918823": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131725952207945849": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131164129784115474": false,
         "2131174991899312199": true,
         "2131178901854630143": true,
         "2131183486375731580": true,
@@ -3279,7 +3278,8 @@
         "2131590515191918823": false,
         "2131590826899771734": false,
         "2131593394921365862": false,
-        "2131595986862760107": false
+        "2131595986862760107": false,
+        "2131725952207945849": false
       },
       "user_id": "973261472"
     },
@@ -8826,5 +8826,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-11",
-  "updated_at": "2026-12-12T12:10:25+00:00"
+  "updated_at": "2026-12-12T12:22:20+00:00"
 }
