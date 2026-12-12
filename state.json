@@ -1092,12 +1092,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2131362379585708256",
-          "reason": "'my bias is still down', possible relief rally to 50-52k as resistance then lower; no active bid. Matches recorded bearish BTC view.",
+          "post_id": "2131868067286352254",
+          "reason": "Calls the flat equal-high candle the 'most cursed' pattern where trend flips down, with arrows marking past tops; expects the current high may stay untested. Matches the recorded bearish BTC view.",
           "scope": "btc",
           "since": "2026-12-03",
           "stance": "bearish",
-          "updated_at": "2026-12-11T12:16:04.000Z"
+          "updated_at": "2026-12-12T21:45:30.000Z"
         },
         "btc forks": {
           "market": "crypto",
@@ -1238,7 +1238,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2131866989769748508",
+      "last_id": "2131868199566377039",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1276,12 +1276,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-11T20:13:01.000Z",
-          "id": "2131482405655777655",
-          "reply_to_id": "2131482230614835458",
-          "text": "@agtrader Whoops sorry, ment OpenAI. Forgot to include. \n\nI assume Ant is trying to boost their Stock value."
-        },
         {
           "created_at": "2026-12-11T20:59:22.000Z",
           "id": "2131494071889981942",
@@ -1418,6 +1412,15 @@
           ],
           "reply_to_id": "2131863920562630718",
           "text": "LOOKS SAFE TO ME MAN https://t.co/yuIa0HOVN0"
+        },
+        {
+          "created_at": "2026-12-12T21:45:30.000Z",
+          "id": "2131868067286352254",
+          "images": [
+            "https://pbs.twimg.com/media/HZXqROUaoAAesbv.png",
+            "https://pbs.twimg.com/media/HZXqgc4aEAA96c1.png"
+          ],
+          "text": "The most cursed candle pattern in BTC history \n\nif you're bored go thru any timeframe and find when the candle is just completely flat=equal and trend flips to down \n\nIf we leave the current high untested I wouldn't even be surprised but it's unusual on a daily.. https://t.co/NC6rVrJmK4"
         }
       ],
       "reads": {
@@ -1437,15 +1440,10 @@
         "2131858034599379261": "No call",
         "2131858347796394244": "No call",
         "2131863920562630718": "No call: bearish on SPX (same view as before)",
-        "2131864489545044376": "No call"
+        "2131864489545044376": "No call",
+        "2131868067286352254": "No call: bearish on btc (same view as before)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-12T18:11:33.000Z",
-          "id": "2131814226750779737",
-          "reply_to_id": "2131813757940539429",
-          "text": "@SoulessGinger8 @binance Amazing."
-        },
         {
           "created_at": "2026-12-12T18:16:11.000Z",
           "id": "2131815393241272476",
@@ -1529,13 +1527,15 @@
           "id": "2131866989769748508",
           "reply_to_id": "2131866869028340177",
           "text": "@Stoiiic Its about time I get back in that bitch"
+        },
+        {
+          "created_at": "2026-12-12T21:46:01.000Z",
+          "id": "2131868199566377039",
+          "reply_to_id": "2131868045052154258",
+          "text": "@Thetatothot @EleanorTerrett @murraystateuniv I promise you with everything I love, the memecoin kids are broke from losing in the trenches, eating shit ina bearmarket, and are trying to grift/get people to buy their bags"
         }
       ],
       "threads": {
-        "2128601378302103600": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128614106743845000": {
           "alerted": [],
           "self_replies": 0
@@ -1943,10 +1943,13 @@
         "2131863920562630718": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2131868067286352254": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131482405655777655": true,
         "2131494071889981942": true,
         "2131494075065143764": true,
         "2131496057179979959": true,
@@ -1961,7 +1964,6 @@
         "2131698114793025805": true,
         "2131711423369888101": true,
         "2131805964773065051": false,
-        "2131814226750779737": false,
         "2131815393241272476": false,
         "2131823091030597657": false,
         "2131835208991461472": false,
@@ -1980,7 +1982,9 @@
         "2131866348569715039": false,
         "2131866734038806621": false,
         "2131866798706524588": true,
-        "2131866989769748508": false
+        "2131866989769748508": false,
+        "2131868067286352254": true,
+        "2131868199566377039": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8841,5 +8845,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-12",
-  "updated_at": "2026-12-12T21:42:27+00:00"
+  "updated_at": "2026-12-12T21:46:23+00:00"
 }
