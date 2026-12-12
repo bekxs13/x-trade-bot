@@ -6158,7 +6158,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2131897043585052814",
+      "last_id": "2131898637060079961",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6194,12 +6194,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-11T19:42:30.000Z",
-          "id": "2131474728733041043",
-          "reply_to_id": "2131474503180095653",
-          "text": "@ezcontra can matthew prince stay sober for two consecutive weekend nights with 0 tweets? let\u2019s play"
-        },
         {
           "created_at": "2026-12-11T21:11:03.000Z",
           "id": "2131497011761304011",
@@ -6312,6 +6306,11 @@
           "id": "2131892667726606560",
           "reply_to_id": "2131889882482332153",
           "text": "long btc but don't love the expression which i could short the bank index thing but HL doesn't have what do i do i feel like a literal schizophrenic"
+        },
+        {
+          "created_at": "2026-12-12T23:46:58.000Z",
+          "id": "2131898637060079961",
+          "text": "nothing like a  little bank run doom posting"
         }
       ],
       "reads": {
@@ -6329,7 +6328,8 @@
         "2131889199431270620": "No call",
         "2131889882482332153": "No call",
         "2131891244280537548": "No call",
-        "2131891393836507313": "Read together with the post it replies to"
+        "2131891393836507313": "Read together with the post it replies to",
+        "2131898637060079961": "No call"
       },
       "replies": [
         {
@@ -6424,10 +6424,6 @@
         }
       ],
       "threads": {
-        "2128146107830333547": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128155051625415124": {
           "alerted": [],
           "self_replies": 0
@@ -6825,10 +6821,13 @@
         "2131891244280537548": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2131898637060079961": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131474728733041043": false,
         "2131497011761304011": false,
         "2131497562754707941": true,
         "2131805169268740518": true,
@@ -6862,7 +6861,8 @@
         "2131894346173522252": false,
         "2131894545843662930": true,
         "2131894789998019069": false,
-        "2131897043585052814": true
+        "2131897043585052814": true,
+        "2131898637060079961": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8850,5 +8850,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-12",
-  "updated_at": "2026-12-12T23:44:20+00:00"
+  "updated_at": "2026-12-12T23:48:21+00:00"
 }
