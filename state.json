@@ -1240,7 +1240,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2131561148495655230",
+      "last_id": "2131562846844813380",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1278,17 +1278,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-11T12:16:04.000Z",
-          "id": "2131362379585708256",
-          "images": [
-            "https://pbs.twimg.com/media/HZQc3_AbMAAB_2h.jpg",
-            "https://pbs.twimg.com/media/HZQdMWrbwAAGUOQ.jpg",
-            "https://pbs.twimg.com/media/HZQdZrtbsAA6p4O.jpg",
-            "https://pbs.twimg.com/media/HZQdiREa4AAY60H.jpg"
-          ],
-          "text": "Little interested in a mid month rally to VIX-EXP. $BTC $SPY (Thread) 1/2\n\nHard to say exactly what goes on here. We could just keep grinding down. I am open to setting a lower high mid month. \n\nWhile I don't think BTC goes as high as 55k, there are some unfilled weekly TPO prints that are quite thin. 50-52k remains my target as resistance, open to a sweep of it. It's very hard to say since we are so late cycle what the exact pathing is. Regardless, my bias is still down. \n\nVWAP.. I mean, really just a backtest of the breakout area. It's bad we gave it up, but it isn't unheard of to see BTC try to re-attempt highs before finding exhaustion in a trend. \n\nThe main issue I have , is there is just no active bid. No positive Delta driving BTC. There isn't even a shit ton of Asks above really.. All below, but some are moving out & moving lower actually. So who is gonna be the driver..?"
-        },
         {
           "created_at": "2026-12-11T12:16:05.000Z",
           "id": "2131362384077836415",
@@ -1414,10 +1403,14 @@
           "id": "2131559974719594678",
           "quoted_text": "@IAMSTACKMASTER please explain this one. \ud83e\udeea On 29 August 2024, Zcash maintainer Kris Nuttycombe opened a public GitHub ticket about a missing balance and pointed to the code change he suspected had caused it. Six days later, in the same ticket, he linked a node operator\u2019s report showing that a live @Zcash node had stopped tracking how much zcash:native was in Orchard.\n\nThat was the figure the node needed to enforce the pool\u2019s withdrawal limit. Anyone reading the published code could see what happ",
           "text": "This is a terrible look for $ZEC ZCASH.\n\nUnbelievable. First a Claude Opus exploit, now this?\n\nWe are calling this privacy, quantum proof? https://t.co/Wsy0VsR448"
+        },
+        {
+          "created_at": "2026-12-12T01:32:39.000Z",
+          "id": "2131562846844813380",
+          "text": "Hope everyone has a killer weekend!"
         }
       ],
       "reads": {
-        "2131362379585708256": "No call: bearish on btc (same view as before)",
         "2131362384077836415": "Read together with the post it replies to",
         "2131364902401151091": "No call: bearish on crypto market (same view as before)",
         "2131383729302253695": "No call: bearish on SPX (same view as before)",
@@ -1433,7 +1426,8 @@
         "2131542527673348553": "No call: bearish on ZEC (same view as before)",
         "2131550777886035991": "No call",
         "2131555463221375259": "No call",
-        "2131559974719594678": "No call: bearish on ZEC (same view as before)"
+        "2131559974719594678": "No call: bearish on ZEC (same view as before)",
+        "2131562846844813380": "No call"
       },
       "replies": [
         {
@@ -1528,10 +1522,6 @@
         }
       ],
       "threads": {
-        "2128423253014389168": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128426613071286549": {
           "alerted": [
             "bias:crypto market:bearish"
@@ -1941,10 +1931,13 @@
         "2131559974719594678": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131562846844813380": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131362379585708256": true,
         "2131362384077836415": true,
         "2131364902401151091": true,
         "2131383729302253695": true,
@@ -1978,7 +1971,8 @@
         "2131560326315557333": false,
         "2131560339313750356": false,
         "2131560490702942599": false,
-        "2131561148495655230": true
+        "2131561148495655230": true,
+        "2131562846844813380": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8848,5 +8842,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-11",
-  "updated_at": "2026-12-12T01:26:19+00:00"
+  "updated_at": "2026-12-12T01:34:30+00:00"
 }
