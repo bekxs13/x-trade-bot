@@ -2316,7 +2316,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2131581997084729593",
+      "last_id": "2131582597318709750",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2565,15 +2565,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-10T21:29:51.000Z",
-          "id": "2131139353925890392",
-          "images": [
-            "https://pbs.twimg.com/media/HZNT8rZXQAAG4Lc.jpg",
-            "https://pbs.twimg.com/media/HZNT8rPWEAA8pPL.jpg"
-          ],
-          "text": "trading the beginning of 2026 vs. trading the end of 2026 https://t.co/Y520Qp9KMe"
-        },
-        {
           "created_at": "2026-12-10T21:32:45.000Z",
           "id": "2131140083499593773",
           "text": "IT'S OVER...AGAIN w/ @banks - Presented by @Polymarket https://t.co/MSzmHqShKn"
@@ -2699,10 +2690,15 @@
             "https://pbs.twimg.com/amplify_video_thumb/2131446014515220480/img/xEJmFjdsuImZze6S.jpg"
           ],
           "text": "the quantum computing threat extends far beyond Bitcoin\n\na quantum computer capable of breaking Bitcoin's cryptography would also threaten the security of many existing digital systems\n\nthe transition to post-quantum security is something the entire tech industry will have to navigate"
+        },
+        {
+          "created_at": "2026-12-12T02:51:08.000Z",
+          "id": "2131582597318709750",
+          "reply_to_id": "2131581997084729593",
+          "text": "my current read is theres going to be a dislocation in price <-> ai advancements that wont necessarily show up in the company's revenues & you buy when the sentiment is guttered but the models are still getting exponentially better\n\nbut maybe im wrong for trying to time it and ppl just never sell betting on that future outcome happening at some point regardless of present day numbers\n\nthink there is a argument to be made that the open source models can do a lot of the busywork at lower cost but the top tier frontier ones are the ones that do all of the important stuff like the cryptography developments / bio / medicine etc etc"
         }
       ],
       "reads": {
-        "2131139353925890392": "No call",
         "2131140083499593773": "No call",
         "2131164129784115474": "No call",
         "2131174991899312199": "No call: bullish on btc (same view as before)",
@@ -3257,7 +3253,6 @@
         }
       },
       "trading": {
-        "2131139353925890392": true,
         "2131140083499593773": false,
         "2131164129784115474": false,
         "2131174991899312199": true,
@@ -3291,7 +3286,8 @@
         "2131526135846445376": false,
         "2131544568197943428": false,
         "2131565108929155391": false,
-        "2131581997084729593": true
+        "2131581997084729593": true,
+        "2131582597318709750": true
       },
       "user_id": "973261472"
     },
@@ -8841,5 +8837,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-11",
-  "updated_at": "2026-12-12T02:50:20+00:00"
+  "updated_at": "2026-12-12T02:52:30+00:00"
 }
