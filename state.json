@@ -1238,7 +1238,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2131696270452609347",
+      "last_id": "2131698114793025805",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1276,11 +1276,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-11T12:26:06.000Z",
-          "id": "2131364902401151091",
-          "text": "To be super clear, my bias across everything is still down into Q1. \n\nI am just navigating markets.. as they like to send choppy trends, lower highs etc.. Just scalping what I can in this kinda lame duck environment. We have been pretty bang on in our day trades/scalps in the TG"
-        },
         {
           "created_at": "2026-12-11T13:40:54.000Z",
           "id": "2131383729302253695",
@@ -1399,10 +1394,15 @@
           "created_at": "2026-12-12T10:22:50.000Z",
           "id": "2131696270452609347",
           "text": "What\u2019s everyone\u2019s take on OpenAi IPO &amp; the whole financial part of the company?\n\nTis one of the weirdest I\u2019ve seen\n\nThink they\u2019ve been delaying trying to time the market bottom so performance is better on the way up?"
+        },
+        {
+          "created_at": "2026-12-12T10:30:10.000Z",
+          "id": "2131698114793025805",
+          "reply_to_id": "2131696270452609347",
+          "text": "I don\u2019t like how much cash they burn and revenue they lack. That\u2019s my take"
         }
       ],
       "reads": {
-        "2131364902401151091": "No call: bearish on crypto market (same view as before)",
         "2131383729302253695": "No call: bearish on SPX (same view as before)",
         "2131406394951963074": "No call",
         "2131461646044610584": "No call",
@@ -1418,7 +1418,8 @@
         "2131555463221375259": "No call",
         "2131559974719594678": "No call: bearish on ZEC (same view as before)",
         "2131562846844813380": "No call",
-        "2131696270452609347": "No call"
+        "2131696270452609347": "No call",
+        "2131698114793025805": "No call: bearish on OpenAI IPO (60%, too unsure)"
       },
       "replies": [
         {
@@ -1923,11 +1924,10 @@
         },
         "2131696270452609347": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2131364902401151091": true,
         "2131383729302253695": true,
         "2131406394951963074": true,
         "2131461646044610584": true,
@@ -1961,7 +1961,8 @@
         "2131560490702942599": false,
         "2131561148495655230": true,
         "2131562846844813380": false,
-        "2131696270452609347": true
+        "2131696270452609347": true,
+        "2131698114793025805": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8824,5 +8825,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-11",
-  "updated_at": "2026-12-12T10:24:25+00:00"
+  "updated_at": "2026-12-12T10:30:30+00:00"
 }
