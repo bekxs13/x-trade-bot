@@ -1184,12 +1184,12 @@
         },
         "zec": {
           "market": "crypto",
-          "post_id": "2129720098999210278",
-          "reason": "Lists ZCash red flags (exploit, backdoor talk) in reply to DMs asking if it's a good buy, and says it 'usually declines into the Halving before bottoming \ud83e\udd2d'.",
+          "post_id": "2131542527673348553",
+          "reason": "Telling followers to short ZCASH matches the bearish ZEC view already on record.",
           "scope": "ZEC",
           "since": "2026-12-06",
           "stance": "bearish",
-          "updated_at": "2026-12-06T23:30:14.000Z"
+          "updated_at": "2026-12-12T00:11:55.000Z"
         }
       },
       "closed": [
@@ -1240,7 +1240,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2131541315498451204",
+      "last_id": "2131542527673348553",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1278,11 +1278,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-10T23:59:22.000Z",
-          "id": "2131176982625104338",
-          "text": "I always notice my Crypto posts get way more interaction than SPX..\n\nBut I have also noticed, Crypto people are very lazy to learn & don't like to study markets, options data, positions.. and it would really help when looking for trades in BTC (macro/economics.) \n\nI have gotten up at 2-5am multiple times for random people I've never met, just to help navigate, reinforce, go over stuff etc. \n\nPeople always DM me \"why are these positions so important. Why does this matter x/y. \" \n\nIt's time to learn, read up on things in the bear. You should be preparing to position, have the knowledge to execute & perform better in the upcoming bullmarket once the lows come in. \n\nDid you notice once I called the SPX top, how violent BTC moved down after? (This isn't the only factor , but it ties together.) \n\nThere is a lot of money to be made if you do it right. I think the generation of Trout's will be the best performers for the next cycle, and potentially the most profitable."
-        },
         {
           "created_at": "2026-12-11T01:34:39.000Z",
           "id": "2131200960794112309",
@@ -1414,10 +1409,14 @@
           "id": "2131525884041679159",
           "quoted_text": "OPENAI EYES EARLY 2027 IPO: INSIDER\n\n$OPENAI",
           "text": "This makes sense for 1 more drop in the markets. https://t.co/PJdeSKQJlj"
+        },
+        {
+          "created_at": "2026-12-12T00:11:55.000Z",
+          "id": "2131542527673348553",
+          "text": "If you are a real Trout, you would short ZCASH\n\nNFA"
         }
       ],
       "reads": {
-        "2131176982625104338": "No call",
         "2131227029609808171": "No call",
         "2131230578469179548": "No call",
         "2131362379585708256": "No call: bearish on btc (same view as before)",
@@ -1432,15 +1431,10 @@
         "2131494071889981942": "TRADE EXIT SPX",
         "2131494075065143764": "Read together with the post it replies to",
         "2131503960964174256": "No call",
-        "2131525884041679159": "No call: bearish on SPX (same view as before)"
+        "2131525884041679159": "No call: bearish on SPX (same view as before)",
+        "2131542527673348553": "No call: bearish on ZEC (same view as before)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-11T22:19:18.000Z",
-          "id": "2131514186228453480",
-          "reply_to_id": "2131513350894825581",
-          "text": "@danimaixxx Depends.. if I\u2019m playing options it usually has to do with expected move, IV, liquidity \n\nBtc it\u2019s more a less %s"
-        },
         {
           "created_at": "2026-12-11T23:05:53.000Z",
           "id": "2131525912026128655",
@@ -1524,13 +1518,15 @@
           "id": "2131541315498451204",
           "reply_to_id": "2131540500272541833",
           "text": "@bearlyprofit Yup!"
+        },
+        {
+          "created_at": "2026-12-12T00:11:11.000Z",
+          "id": "2131542343673364797",
+          "reply_to_id": "2131541795180056676",
+          "text": "@trader1sz &gt; : )"
         }
       ],
       "threads": {
-        "2128387830384865355": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128399598448435238": {
           "alerted": [],
           "self_replies": 0
@@ -1940,10 +1936,13 @@
         "2131525884041679159": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131542527673348553": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131176982625104338": true,
         "2131200960794112309": false,
         "2131227029609808171": true,
         "2131230578469179548": false,
@@ -1962,7 +1961,6 @@
         "2131494075065143764": true,
         "2131496057179979959": true,
         "2131503960964174256": true,
-        "2131514186228453480": true,
         "2131525884041679159": true,
         "2131525912026128655": false,
         "2131527174251544704": false,
@@ -1977,7 +1975,9 @@
         "2131534235504926979": false,
         "2131537812285710602": false,
         "2131541240160428253": true,
-        "2131541315498451204": false
+        "2131541315498451204": false,
+        "2131542343673364797": false,
+        "2131542527673348553": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8850,5 +8850,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-11",
-  "updated_at": "2026-12-12T00:08:18+00:00"
+  "updated_at": "2026-12-12T00:12:25+00:00"
 }
