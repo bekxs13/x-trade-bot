@@ -6143,7 +6143,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2131840144474804665",
+      "last_id": "2131865421049716778",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6179,15 +6179,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-11T00:31:47.000Z",
-          "id": "2131185140466651370",
-          "images": [
-            "https://pbs.twimg.com/media/HZN9luIXgAAUbH8.jpg"
-          ],
-          "quoted_text": "Alex Karp calls Dario Amodei an absolute titan, someone who nobody wanted to talk to, to becoming the dominant player: \"He's wickedly intelligent.\"\n\n\"First of all, Dario is an absolute titan, and I've been in this industry for twenty years. I've never seen anyone go from someone basically people didn't want to talk to, to being the dominant player. And Anthropic is the dominant player in closed weight models.\"\n\n\"And it's also because he's wickedly intelligent and his cofounders are. If you look ",
-          "text": "holy fuck what happened https://t.co/WNSrcc10TG https://t.co/G9ttdo4VLH"
-        },
         {
           "created_at": "2026-12-11T13:41:19.000Z",
           "id": "2131383831080882458",
@@ -6304,10 +6295,14 @@
           "id": "2131834197409214788",
           "reply_to_id": "2131826469240230151",
           "text": "@DarioAmodei you know what @NYCMayor you were onto something with this whole tax the rich rally. run that shit back for me"
+        },
+        {
+          "created_at": "2026-12-12T21:34:59.000Z",
+          "id": "2131865421049716778",
+          "text": "so every private fintech startup had their back accounts drained and nobody can say who or when? sounds great \ud83d\udc4d"
         }
       ],
       "reads": {
-        "2131185140466651370": "No call",
         "2131383831080882458": "No call",
         "2131468453471285255": "No call",
         "2131468783910850759": "No call",
@@ -6321,15 +6316,10 @@
         "2131811474796347870": "No call",
         "2131826066645737741": "No call",
         "2131826469240230151": "Read together with the post it replies to",
-        "2131828346103181574": "No call"
+        "2131828346103181574": "No call",
+        "2131865421049716778": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-12T18:59:43.000Z",
-          "id": "2131826347370823971",
-          "reply_to_id": "2131826291120750812",
-          "text": "@andy8052 she is loving it"
-        },
         {
           "created_at": "2026-12-12T19:01:13.000Z",
           "id": "2131826724518101383",
@@ -6413,13 +6403,15 @@
           "id": "2131840144474804665",
           "reply_to_id": "2131839886974185917",
           "text": "@Akkukap @kelxyz_ \ud83e\udd23\ud83e\udd23\ud83e\udd23\ud83e\udd23"
+        },
+        {
+          "created_at": "2026-12-12T21:34:22.000Z",
+          "id": "2131865267743457708",
+          "reply_to_id": "2131858609160196150",
+          "text": "@HadickM @defi_monk why aren\u2019t names being publicly\ndisclosed? hop on the alt account and let it rip"
         }
       ],
       "threads": {
-        "2127840839733010576": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2127851954579841315": {
           "alerted": [
             "trade:ZEC:exit"
@@ -6819,10 +6811,13 @@
         "2131828346103181574": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131865421049716778": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131185140466651370": false,
         "2131383831080882458": true,
         "2131468453471285255": false,
         "2131468783910850759": false,
@@ -6839,7 +6834,6 @@
         "2131805169268740518": true,
         "2131811474796347870": false,
         "2131826066645737741": false,
-        "2131826347370823971": false,
         "2131826469240230151": false,
         "2131826724518101383": false,
         "2131827544441709043": true,
@@ -6856,7 +6850,9 @@
         "2131831652460761483": false,
         "2131834107541835863": false,
         "2131834197409214788": false,
-        "2131840144474804665": false
+        "2131840144474804665": false,
+        "2131865267743457708": false,
+        "2131865421049716778": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8845,5 +8841,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-12",
-  "updated_at": "2026-12-12T21:32:20+00:00"
+  "updated_at": "2026-12-12T21:36:21+00:00"
 }
