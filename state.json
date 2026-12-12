@@ -6124,7 +6124,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2131827743859802331",
+      "last_id": "2131828425983664468",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6160,14 +6160,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-10T19:07:49.000Z",
-          "id": "2131103612348829788",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2131097950831165440/img/6ZAtVSfocG5FWkAB.jpg"
-          ],
-          "text": "My full interview with @goodalexander discussing AI Authoritarianism, the future of open source, and the problem with Bitcoin\n\n0:10 the year he stopped talking\n4:11 cryptography is the AI flag event\n8:43 why Matthew Prince is untouchable\n14:12 Anthropic propaganda machine\n18:37 how Jensen f*cked up\n24:04 origins of Anthropic and transhumanism\n30:51 you will follow the Claude constitution\n34:39 Bitcoin is the slowest horse\n42:35 why AI labs pivoted to hacking\n47:30 Anthropic will kill DeepSeek"
-        },
         {
           "created_at": "2026-12-11T00:04:30.000Z",
           "id": "2131178274952757579",
@@ -6286,10 +6278,15 @@
           "id": "2131826469240230151",
           "reply_to_id": "2131826066645737741",
           "text": "@DarioAmodei bad news the pr tour isn\u2019t working"
+        },
+        {
+          "created_at": "2026-12-12T19:07:39.000Z",
+          "id": "2131828346103181574",
+          "quoted_text": "Heard this past week of two traditional well funded and known Series b+ fintechs this past week that had, essentially, company ending hacks that allowed attackers to drain their bank accounts in the last few months. These hacks have not been made public but the companies will quietly wind down in the coming months. \n\nI believe the breadth of security failures is far broader than has been made public. People building on blockchain ledgers have their failures broadcast because of the nature of the",
+          "text": "so when i said \u201ceverything in the world is getting hacked except bitcoin\u201d i severely underindexed for how broad \u201ceverything\u201d is gg https://t.co/QqO9Le0qpT"
         }
       ],
       "reads": {
-        "2131103612348829788": "No call",
         "2131178274952757579": "No call",
         "2131185140466651370": "No call",
         "2131383831080882458": "No call",
@@ -6304,21 +6301,10 @@
         "2131805169268740518": "No call",
         "2131811474796347870": "No call",
         "2131826066645737741": "No call",
-        "2131826469240230151": "Read together with the post it replies to"
+        "2131826469240230151": "Read together with the post it replies to",
+        "2131828346103181574": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-12T00:35:33.000Z",
-          "id": "2131548477276487901",
-          "reply_to_id": "2131548309953384859",
-          "text": "@usr_bin_roygbiv HOW MUCH"
-        },
-        {
-          "created_at": "2026-12-12T00:37:14.000Z",
-          "id": "2131548898959265931",
-          "reply_to_id": "2131548797138579951",
-          "text": "@usr_bin_roygbiv what % nw are you long right now"
-        },
         {
           "created_at": "2026-12-12T01:09:21.000Z",
           "id": "2131556980238012681",
@@ -6396,13 +6382,21 @@
           "id": "2131827743859802331",
           "reply_to_id": "2131827709819109581",
           "text": "@blknoiz06 lmfao"
+        },
+        {
+          "created_at": "2026-12-12T19:07:49.000Z",
+          "id": "2131828385588646376",
+          "reply_to_id": "2131828250456584583",
+          "text": "@Geiger_Capital lmao"
+        },
+        {
+          "created_at": "2026-12-12T19:07:58.000Z",
+          "id": "2131828425983664468",
+          "reply_to_id": "2131828382321283171",
+          "text": "@KrutzkyTrades long night man"
         }
       ],
       "threads": {
-        "2127823549117153779": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2127840839733010576": {
           "alerted": [],
           "self_replies": 1
@@ -6802,10 +6796,13 @@
         "2131826066645737741": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2131828346103181574": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131103612348829788": true,
         "2131178274952757579": false,
         "2131185140466651370": false,
         "2131383831080882458": true,
@@ -6821,8 +6818,6 @@
         "2131474728733041043": false,
         "2131497011761304011": false,
         "2131497562754707941": true,
-        "2131548477276487901": false,
-        "2131548898959265931": true,
         "2131556980238012681": false,
         "2131557875671584919": false,
         "2131581897910182113": false,
@@ -6839,7 +6834,10 @@
         "2131827544441709043": true,
         "2131827584010736065": false,
         "2131827619226169464": false,
-        "2131827743859802331": false
+        "2131827743859802331": false,
+        "2131828346103181574": true,
+        "2131828385588646376": false,
+        "2131828425983664468": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8828,5 +8826,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-12",
-  "updated_at": "2026-12-12T19:06:28+00:00"
+  "updated_at": "2026-12-12T19:08:20+00:00"
 }
