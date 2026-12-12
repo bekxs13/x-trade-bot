@@ -8071,7 +8071,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2131544393110978849",
+      "last_id": "2131570818878443728",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -8141,12 +8141,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-07T15:08:00.000Z",
-          "id": "2129956095229571259",
-          "quoted_text": "Yesterday\u2019s Sunday Spaces by @ThinkingUSD and @SoskaKyle https://t.co/RYN4nrOBEn",
-          "text": "One of our listeners was kind enough to record the entire space.\n\nIf you missed it, this was one of our best spaces ever with a full deep dive on Bitcoin Security risk, 2018 lessons and how we're thinking about navigating these next few months. https://t.co/xOZcNeY15X"
-        },
         {
           "created_at": "2026-12-07T15:16:55.000Z",
           "id": "2129958337454412176",
@@ -8246,10 +8240,14 @@
           "created_at": "2026-12-12T00:19:20.000Z",
           "id": "2131544393110978849",
           "text": "God punishes you by nerfing your RNG if you act unethically"
+        },
+        {
+          "created_at": "2026-12-12T02:04:20.000Z",
+          "id": "2131570818878443728",
+          "text": "Defend yourself at all times"
         }
       ],
       "reads": {
-        "2129956095229571259": "No call",
         "2129958337454412176": "TRADE EXIT NET, PANW",
         "2130012843697418618": "No call",
         "2130076626881073608": "No call",
@@ -8268,7 +8266,8 @@
         "2131072187289481475": "No call",
         "2131141078522949690": "No call",
         "2131176834243154313": "No call",
-        "2131544393110978849": "No call"
+        "2131544393110978849": "No call",
+        "2131570818878443728": "No call"
       },
       "replies": [
         {
@@ -8369,10 +8368,6 @@
         }
       ],
       "threads": {
-        "2123506218811433141": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2123527295746834808": {
           "alerted": [],
           "self_replies": 0
@@ -8782,6 +8777,10 @@
         "2131544393110978849": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131570818878443728": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8797,7 +8796,6 @@
         "2129100794658263430": false,
         "2129278262673035340": true,
         "2129334093313708427": false,
-        "2129956095229571259": true,
         "2129958337454412176": true,
         "2130012843697418618": true,
         "2130076626881073608": true,
@@ -8819,7 +8817,8 @@
         "2131114638905590040": false,
         "2131141078522949690": false,
         "2131176834243154313": false,
-        "2131544393110978849": false
+        "2131544393110978849": false,
+        "2131570818878443728": false
       },
       "user_id": "809191427645181952"
     }
@@ -8842,5 +8841,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-11",
-  "updated_at": "2026-12-12T01:52:17+00:00"
+  "updated_at": "2026-12-12T02:06:27+00:00"
 }
