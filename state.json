@@ -1240,7 +1240,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2131547295330247126",
+      "last_id": "2131550777886035991",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1278,12 +1278,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-11T01:34:39.000Z",
-          "id": "2131200960794112309",
-          "reply_to_id": "2131200865507881436",
-          "text": "@swingsonly Shell &gt; shell &gt; shell"
-        },
         {
           "created_at": "2026-12-11T03:18:14.000Z",
           "id": "2131227029609808171",
@@ -1414,6 +1408,11 @@
           "created_at": "2026-12-12T00:11:55.000Z",
           "id": "2131542527673348553",
           "text": "If you are a real Trout, you would short ZCASH\n\nNFA"
+        },
+        {
+          "created_at": "2026-12-12T00:44:42.000Z",
+          "id": "2131550777886035991",
+          "text": "@MetaMask @tayvano_ @MetaMaskSupport please update MetaMask to support Trezor 10.. lots of issues/bugs connecting to DAPP.\n\nCant nuke a coin when I cant sign.."
         }
       ],
       "reads": {
@@ -1432,7 +1431,8 @@
         "2131494075065143764": "Read together with the post it replies to",
         "2131503960964174256": "No call",
         "2131525884041679159": "No call: bearish on SPX (same view as before)",
-        "2131542527673348553": "No call: bearish on ZEC (same view as before)"
+        "2131542527673348553": "No call: bearish on ZEC (same view as before)",
+        "2131550777886035991": "No call"
       },
       "replies": [
         {
@@ -1527,10 +1527,6 @@
         }
       ],
       "threads": {
-        "2128399598448435238": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128404698139185334": {
           "alerted": [],
           "self_replies": 0
@@ -1940,10 +1936,13 @@
         "2131542527673348553": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131550777886035991": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131200960794112309": false,
         "2131227029609808171": true,
         "2131230578469179548": false,
         "2131362379585708256": true,
@@ -1977,7 +1976,8 @@
         "2131541315498451204": false,
         "2131542343673364797": false,
         "2131542527673348553": true,
-        "2131547295330247126": true
+        "2131547295330247126": true,
+        "2131550777886035991": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8847,5 +8847,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-11",
-  "updated_at": "2026-12-12T00:38:31+00:00"
+  "updated_at": "2026-12-12T00:46:22+00:00"
 }
