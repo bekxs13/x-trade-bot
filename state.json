@@ -6157,7 +6157,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2131889805407465551",
+      "last_id": "2131889882482332153",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6193,12 +6193,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-11T19:28:19.000Z",
-          "id": "2131471155987185773",
-          "reply_to_id": "2131470963770585555",
-          "text": "the guy that couldn\u2019t get appointed over kevin \u201cwhat the fuck do i do\u201d warsh?"
-        },
         {
           "created_at": "2026-12-11T19:29:43.000Z",
           "id": "2131471509323424037",
@@ -6313,6 +6307,13 @@
           "id": "2131889199431270620",
           "quoted_text": "Heard this past week of two traditional well funded and known Series b+ fintechs this past week that had, essentially, company ending hacks that allowed attackers to drain their bank accounts in the last few months. These hacks have not been made public but the companies will quietly wind down in the coming months. \n\nI believe the breadth of security failures is far broader than has been made public. People building on blockchain ledgers have their failures broadcast because of the nature of the",
           "text": "how does this not have 5m views https://t.co/YuhUAZKn2n"
+        },
+        {
+          "created_at": "2026-12-12T23:12:11.000Z",
+          "id": "2131889882482332153",
+          "quoted_text": "@notwashed this feels like the biggest story, in all of finance, by like 100 orders of magnitude unless i am going full schizo right now? baffling",
+          "reply_to_id": "2131889199431270620",
+          "text": "https://t.co/o9Dw0Iqspk"
         }
       ],
       "reads": {
@@ -6329,7 +6330,8 @@
         "2131869175467348356": "No call",
         "2131885463694897254": "No call",
         "2131885710755971444": "Read together with the post it replies to",
-        "2131889199431270620": "No call"
+        "2131889199431270620": "No call",
+        "2131889882482332153": "No call"
       },
       "replies": [
         {
@@ -6824,11 +6826,10 @@
         },
         "2131889199431270620": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2131471155987185773": false,
         "2131471509323424037": false,
         "2131473308319428833": true,
         "2131474019362701636": true,
@@ -6862,7 +6863,8 @@
         "2131887556568469731": false,
         "2131888368699019295": false,
         "2131889199431270620": false,
-        "2131889805407465551": true
+        "2131889805407465551": true,
+        "2131889882482332153": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8850,5 +8852,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-12",
-  "updated_at": "2026-12-12T23:12:17+00:00"
+  "updated_at": "2026-12-12T23:14:20+00:00"
 }
