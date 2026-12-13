@@ -2038,6 +2038,15 @@
           "stance": "bearish",
           "updated_at": "2026-12-09T17:03:01.000Z"
         },
+        "banks": {
+          "market": "stocks",
+          "post_id": "2131907365071196648",
+          "reason": "'in disbelief im not short banks atm' signals he thinks banks are falling and regrets missing the short.",
+          "scope": "banks",
+          "since": "2026-12-13",
+          "stance": "bearish",
+          "updated_at": "2026-12-13T00:21:39.000Z"
+        },
         "btc": {
           "market": "crypto",
           "post_id": "2131250469729415335",
@@ -2339,7 +2348,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2131846483041280290",
+      "last_id": "2131907393407668460",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2588,22 +2597,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-11T00:25:13.000Z",
-          "id": "2131183486375731580",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2131183255995154432/img/bwMUB8HowR13BQhS.jpg"
-          ],
-          "text": "zcash:native has been a major outperformer, but i think it's vulnerable to a broader market de-risking\n\nif $750 fails to hold on higher timeframes, i could see zcash:native revisiting the $400-$450 area\n\nwatching this as a potential short setup https://t.co/pcLaNJdUmC"
-        },
-        {
-          "created_at": "2026-12-11T00:45:00.000Z",
-          "id": "2131188464767123894",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2131186995007455232/img/XTk55BudMgp5BEKh.jpg"
-          ],
-          "text": "i think the era of tokens sustaining high valuations on pure speculation is coming to an end\n\nmemecoins need new mechanics to sustain attention, while protocols need real businesses and revenue to justify their valuations\n\nthis applies to L1s and L2s just as much as it does to memecoins"
-        },
-        {
           "created_at": "2026-12-11T01:08:00.000Z",
           "id": "2131194252948549639",
           "images": [
@@ -2720,11 +2713,19 @@
             "https://pbs.twimg.com/amplify_video_thumb/2131451091904798720/img/YinKn_ueIhuTyYl6.jpg"
           ],
           "text": "the SoftBank situation reflects growing uncertainty around the AI trade\n\ninvestors are questioning whether OpenAI and Anthropic can generate enough revenue to justify their massive spending commitments\n\nif Leopold's projection of $1T in combined ARR by 2027 plays out, we could see a significant repricing across the AI sector"
+        },
+        {
+          "created_at": "2026-12-13T00:21:39.000Z",
+          "id": "2131907365071196648",
+          "text": "im ngl im honestly in disbelief im not short banks atm"
+        },
+        {
+          "created_at": "2026-12-13T00:21:46.000Z",
+          "id": "2131907393407668460",
+          "text": "how tf did we miss that"
         }
       ],
       "reads": {
-        "2131183486375731580": "VIEW bearish on ZEC",
-        "2131188464767123894": "VIEW bearish on alts",
         "2131194252948549639": "No call: bearish on stocks/macro (same view as before)",
         "2131204513470242920": "No call",
         "2131207023089926557": "No call",
@@ -2741,7 +2742,9 @@
         "2131590515191918823": "No call",
         "2131725952207945849": "No call",
         "2131742868066709566": "No call",
-        "2131818365488656786": "No call"
+        "2131818365488656786": "No call",
+        "2131907365071196648": "VIEW bearish on banks",
+        "2131907393407668460": "No call"
       },
       "replies": [
         {
@@ -2839,14 +2842,6 @@
         }
       ],
       "threads": {
-        "2129368975733625122": {
-          "alerted": [],
-          "self_replies": 0
-        },
-        "2129376558544744729": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129379880626491789": {
           "alerted": [],
           "self_replies": 0
@@ -3277,11 +3272,19 @@
         "2131818365488656786": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131907365071196648": {
+          "alerted": [
+            "bias:banks:bearish"
+          ],
+          "self_replies": 0
+        },
+        "2131907393407668460": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131183486375731580": true,
-        "2131188464767123894": true,
         "2131194252948549639": true,
         "2131204513470242920": true,
         "2131207023089926557": true,
@@ -3314,7 +3317,9 @@
         "2131839130116198456": true,
         "2131840428135628997": false,
         "2131841206858486005": false,
-        "2131846483041280290": false
+        "2131846483041280290": false,
+        "2131907365071196648": true,
+        "2131907393407668460": true
       },
       "user_id": "973261472"
     },
@@ -8850,5 +8855,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-12",
-  "updated_at": "2026-12-13T00:00:29+00:00"
+  "updated_at": "2026-12-13T00:22:27+00:00"
 }
