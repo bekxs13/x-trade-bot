@@ -1238,7 +1238,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2132187695355240527",
+      "last_id": "2132188071546568871",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1276,12 +1276,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-12T01:21:15.000Z",
-          "id": "2131559974719594678",
-          "quoted_text": "@IAMSTACKMASTER please explain this one. \ud83e\udeea On 29 August 2024, Zcash maintainer Kris Nuttycombe opened a public GitHub ticket about a missing balance and pointed to the code change he suspected had caused it. Six days later, in the same ticket, he linked a node operator\u2019s report showing that a live @Zcash node had stopped tracking how much zcash:native was in Orchard.\n\nThat was the figure the node needed to enforce the pool\u2019s withdrawal limit. Anyone reading the published code could see what happ",
-          "text": "This is a terrible look for $ZEC ZCASH.\n\nUnbelievable. First a Claude Opus exploit, now this?\n\nWe are calling this privacy, quantum proof? https://t.co/Wsy0VsR448"
-        },
         {
           "created_at": "2026-12-12T01:32:39.000Z",
           "id": "2131562846844813380",
@@ -1430,10 +1424,14 @@
           "created_at": "2026-12-13T09:09:26.000Z",
           "id": "2132040186318172410",
           "text": "What is something you\u2019ve learned?\n\nWhat is something you want to be taught ?"
+        },
+        {
+          "created_at": "2026-12-13T18:57:05.000Z",
+          "id": "2132188071546568871",
+          "text": "Only reason I can see Oil down \n\nLast few times it spiked then dipped, the dipped was followed by renewed heavy strikes which lead to a spike again.. Saudi dumping to suppress price? \n\nUnsure what happens, DXY + 2 year elevated probably does not help a lot of things"
         }
       ],
       "reads": {
-        "2131559974719594678": "No call: bearish on ZEC (same view as before)",
         "2131562846844813380": "No call",
         "2131696270452609347": "No call",
         "2131698114793025805": "No call: bearish on OpenAI IPO (60%, too unsure)",
@@ -1451,7 +1449,8 @@
         "2131890698819682742": "No call",
         "2131920965252862083": "No call",
         "2131980490420920395": "No call",
-        "2132040186318172410": "No call"
+        "2132040186318172410": "No call",
+        "2132188071546568871": "No call"
       },
       "replies": [
         {
@@ -1546,10 +1545,6 @@
         }
       ],
       "threads": {
-        "2128717140119453960": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2128760866493641145": {
           "alerted": [],
           "self_replies": 0
@@ -1953,10 +1948,13 @@
         "2132040186318172410": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132188071546568871": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131559974719594678": true,
         "2131562846844813380": false,
         "2131696270452609347": true,
         "2131698114793025805": true,
@@ -1990,7 +1988,8 @@
         "2132172417384779926": false,
         "2132172747052822665": false,
         "2132174930993463450": false,
-        "2132187695355240527": true
+        "2132187695355240527": true,
+        "2132188071546568871": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8841,5 +8840,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-13",
-  "updated_at": "2026-12-13T18:56:22+00:00"
+  "updated_at": "2026-12-13T18:58:21+00:00"
 }
