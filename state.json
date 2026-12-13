@@ -1238,7 +1238,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2132224370974302241",
+      "last_id": "2132229711522836935",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1276,16 +1276,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-12T01:32:39.000Z",
-          "id": "2131562846844813380",
-          "text": "Hope everyone has a killer weekend!"
-        },
-        {
-          "created_at": "2026-12-12T10:22:50.000Z",
-          "id": "2131696270452609347",
-          "text": "What\u2019s everyone\u2019s take on OpenAi IPO &amp; the whole financial part of the company?\n\nTis one of the weirdest I\u2019ve seen\n\nThink they\u2019ve been delaying trying to time the market bottom so performance is better on the way up?"
-        },
         {
           "created_at": "2026-12-12T10:30:10.000Z",
           "id": "2131698114793025805",
@@ -1429,11 +1419,32 @@
           "created_at": "2026-12-13T18:57:05.000Z",
           "id": "2132188071546568871",
           "text": "Only reason I can see Oil down \n\nLast few times it spiked then dipped, the dipped was followed by renewed heavy strikes which lead to a spike again.. Saudi dumping to suppress price? \n\nUnsure what happens, DXY + 2 year elevated probably does not help a lot of things"
+        },
+        {
+          "created_at": "2026-12-13T21:42:32.000Z",
+          "id": "2132229709190832284",
+          "images": [
+            "https://pbs.twimg.com/media/HZcyq6MbwAAVjvk.jpg",
+            "https://pbs.twimg.com/media/HZcyxtOakAAjR35.jpg",
+            "https://pbs.twimg.com/media/HZcy3DibYAAYl2j.jpg",
+            "https://pbs.twimg.com/media/HZcy-v6aQAA0o4R.jpg"
+          ],
+          "text": "Hmm. It's back. \n\nWeird spot to be going into US Open &gt; VIXEXP - OPEX Week. https://t.co/QpBDwVw9Sk"
+        },
+        {
+          "created_at": "2026-12-13T21:42:32.000Z",
+          "id": "2132229711522836935",
+          "images": [
+            "https://pbs.twimg.com/media/HZczPQuboAAwmni.jpg",
+            "https://pbs.twimg.com/media/HZczQp4a4AAglUs.jpg",
+            "https://pbs.twimg.com/media/HZczSx2boAAGGq4.png",
+            "https://pbs.twimg.com/media/HZczcqZaMAAW1oV.png"
+          ],
+          "reply_to_id": "2132229709190832284",
+          "text": "If Japan yields continue to decline (not pictured) I am very curious what happens here with BOJ rate hike on the table, if they're going to do more. \n\nSoftbank is beaten to shit, and I am unsure how this helps them. \n\nYen Carry Trade is a watch. https://t.co/tqTvVbwBPX"
         }
       ],
       "reads": {
-        "2131562846844813380": "No call",
-        "2131696270452609347": "No call",
         "2131698114793025805": "No call: bearish on OpenAI IPO (60%, too unsure)",
         "2131711423369888101": "No call",
         "2131805964773065051": "No call",
@@ -1450,7 +1461,9 @@
         "2131920965252862083": "No call",
         "2131980490420920395": "No call",
         "2132040186318172410": "No call",
-        "2132188071546568871": "No call"
+        "2132188071546568871": "No call",
+        "2132229709190832284": "No call",
+        "2132229711522836935": "Read together with the post it replies to"
       },
       "replies": [
         {
@@ -1545,10 +1558,6 @@
         }
       ],
       "threads": {
-        "2128760866493641145": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128899269507834342": {
           "alerted": [],
           "self_replies": 0
@@ -1952,11 +1961,13 @@
         "2132188071546568871": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132229709190832284": {
+          "alerted": [],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2131562846844813380": false,
-        "2131696270452609347": true,
         "2131698114793025805": true,
         "2131711423369888101": true,
         "2131805964773065051": false,
@@ -1989,7 +2000,9 @@
         "2132188071546568871": true,
         "2132188511155728552": false,
         "2132224189985964252": false,
-        "2132224370974302241": true
+        "2132224370974302241": true,
+        "2132229709190832284": true,
+        "2132229711522836935": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8842,5 +8855,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-13",
-  "updated_at": "2026-12-13T21:22:34+00:00"
+  "updated_at": "2026-12-13T21:44:23+00:00"
 }
