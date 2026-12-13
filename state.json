@@ -6173,7 +6173,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2132259432364978478",
+      "last_id": "2132263018352525550",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6209,12 +6209,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-12T19:07:39.000Z",
-          "id": "2131828346103181574",
-          "quoted_text": "Heard this past week of two traditional well funded and known Series b+ fintechs this past week that had, essentially, company ending hacks that allowed attackers to drain their bank accounts in the last few months. These hacks have not been made public but the companies will quietly wind down in the coming months. \n\nI believe the breadth of security failures is far broader than has been made public. People building on blockchain ledgers have their failures broadcast because of the nature of the",
-          "text": "so when i said \u201ceverything in the world is getting hacked except bitcoin\u201d i severely underindexed for how broad \u201ceverything\u201d is gg https://t.co/QqO9Le0qpT"
-        },
         {
           "created_at": "2026-12-12T19:30:54.000Z",
           "id": "2131834197409214788",
@@ -6319,10 +6313,15 @@
           "created_at": "2026-12-13T21:21:54.000Z",
           "id": "2132224517879878060",
           "text": "yo does anyone have a SINGLE idea what xqc is building"
+        },
+        {
+          "created_at": "2026-12-13T23:54:53.000Z",
+          "id": "2132263018352525550",
+          "reply_to_id": "2131889882482332153",
+          "text": "nvm bc it was completely a nothing burger sorry \ud83d\udd25"
         }
       ],
       "reads": {
-        "2131828346103181574": "No call",
         "2131865421049716778": "No call",
         "2131869175467348356": "No call",
         "2131885463694897254": "No call",
@@ -6836,7 +6835,6 @@
         }
       },
       "trading": {
-        "2131828346103181574": true,
         "2131834197409214788": false,
         "2131865421049716778": false,
         "2131869175467348356": false,
@@ -6870,7 +6868,8 @@
         "2132208448062251147": false,
         "2132224517879878060": false,
         "2132239474059002241": false,
-        "2132259432364978478": false
+        "2132259432364978478": false,
+        "2132263018352525550": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8858,5 +8857,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-13",
-  "updated_at": "2026-12-13T23:42:19+00:00"
+  "updated_at": "2026-12-13T23:56:16+00:00"
 }
