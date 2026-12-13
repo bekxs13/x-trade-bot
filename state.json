@@ -6161,7 +6161,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2132153469939122600",
+      "last_id": "2132163919376753101",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6197,18 +6197,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-12T17:35:34.000Z",
-          "id": "2131805169268740518",
-          "quoted_text": "ct may not know how to pump things anymore, but we still got the dump part on lock https://t.co/VwrV98Q68i",
-          "text": "historical ct arc https://t.co/f7DQWsr6I1"
-        },
-        {
-          "created_at": "2026-12-12T18:00:37.000Z",
-          "id": "2131811474796347870",
-          "reply_to_id": "2131805169268740518",
-          "text": "god bless you Matthew Prince for you have given me a new outlook on live. fixed my tilt. restored my optimism in crypto twitter as a concept. confirmed this is the last subculture on the internet that inhabits sentient discourse. god looks down on you with a subtle smile Matthew Prince"
-        },
         {
           "created_at": "2026-12-12T18:58:36.000Z",
           "id": "2131826066645737741",
@@ -6309,11 +6297,20 @@
           "created_at": "2026-12-13T16:39:35.000Z",
           "id": "2132153469939122600",
           "text": "vague posters are the new celebrities. whoever can vague doom harder wins"
+        },
+        {
+          "created_at": "2026-12-13T17:21:01.000Z",
+          "id": "2132163895515127811",
+          "text": "war time vitalik is kinda hot"
+        },
+        {
+          "created_at": "2026-12-13T17:21:06.000Z",
+          "id": "2132163919376753101",
+          "reply_to_id": "2132163895515127811",
+          "text": "crypto is so cool"
         }
       ],
       "reads": {
-        "2131805169268740518": "No call",
-        "2131811474796347870": "No call",
         "2131826066645737741": "No call",
         "2131826469240230151": "Read together with the post it replies to",
         "2131828346103181574": "No call",
@@ -6327,7 +6324,9 @@
         "2131891393836507313": "Read together with the post it replies to",
         "2131898637060079961": "No call",
         "2132152283945140241": "No call",
-        "2132153469939122600": "No call"
+        "2132153469939122600": "No call",
+        "2132163895515127811": "No call",
+        "2132163919376753101": "Read together with the post it replies to"
       },
       "replies": [
         {
@@ -6422,10 +6421,6 @@
         }
       ],
       "threads": {
-        "2128380890070065538": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128384519803912240": {
           "alerted": [],
           "self_replies": 0
@@ -6823,11 +6818,13 @@
         "2132153469939122600": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132163895515127811": {
+          "alerted": [],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2131805169268740518": true,
-        "2131811474796347870": false,
         "2131826066645737741": false,
         "2131826469240230151": false,
         "2131828346103181574": true,
@@ -6860,7 +6857,9 @@
         "2132152023042936951": false,
         "2132152283945140241": false,
         "2132153314389495888": false,
-        "2132153469939122600": false
+        "2132153469939122600": false,
+        "2132163895515127811": false,
+        "2132163919376753101": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8848,5 +8847,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-13",
-  "updated_at": "2026-12-13T17:18:18+00:00"
+  "updated_at": "2026-12-13T17:22:26+00:00"
 }
