@@ -6161,7 +6161,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2132152023042936951",
+      "last_id": "2132152283945140241",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6197,15 +6197,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-11T21:11:03.000Z",
-          "id": "2131497011761304011",
-          "images": [
-            "https://pbs.twimg.com/media/HZSZO6UXcAEmYAR.jpg",
-            "https://pbs.twimg.com/media/HZSZO8-XcAALVY5.jpg"
-          ],
-          "text": "thank you for your contributions to the cryptocurrency industry, Matthew Prince. https://t.co/G82AiPJGXn"
-        },
         {
           "created_at": "2026-12-11T21:13:14.000Z",
           "id": "2131497562754707941",
@@ -6314,10 +6305,14 @@
           "created_at": "2026-12-12T23:46:58.000Z",
           "id": "2131898637060079961",
           "text": "nothing like a  little bank run doom posting"
+        },
+        {
+          "created_at": "2026-12-13T16:34:52.000Z",
+          "id": "2132152283945140241",
+          "text": "why did X stop displaying views when i scroll someones profile this is genuinely horrific"
         }
       ],
       "reads": {
-        "2131497011761304011": "TRADE EXIT NET",
         "2131497562754707941": "No call",
         "2131805169268740518": "No call",
         "2131811474796347870": "No call",
@@ -6332,7 +6327,8 @@
         "2131889882482332153": "No call",
         "2131891244280537548": "No call",
         "2131891393836507313": "Read together with the post it replies to",
-        "2131898637060079961": "No call"
+        "2131898637060079961": "No call",
+        "2132152283945140241": "No call"
       },
       "replies": [
         {
@@ -6427,10 +6423,6 @@
         }
       ],
       "threads": {
-        "2128155051625415124": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128267719942250498": {
           "alerted": [],
           "self_replies": 1
@@ -6828,10 +6820,13 @@
         "2131898637060079961": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132152283945140241": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131497011761304011": false,
         "2131497562754707941": true,
         "2131805169268740518": true,
         "2131811474796347870": false,
@@ -6865,7 +6860,8 @@
         "2131901523198132518": false,
         "2131981946230300764": false,
         "2131994435772993591": false,
-        "2132152023042936951": false
+        "2132152023042936951": false,
+        "2132152283945140241": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8853,5 +8849,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-13",
-  "updated_at": "2026-12-13T16:34:22+00:00"
+  "updated_at": "2026-12-13T16:36:20+00:00"
 }
