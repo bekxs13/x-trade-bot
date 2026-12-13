@@ -2040,12 +2040,12 @@
         },
         "banks": {
           "market": "stocks",
-          "post_id": "2131907365071196648",
-          "reason": "'in disbelief im not short banks atm' signals he thinks banks are falling and regrets missing the short.",
+          "post_id": "2131908763841888606",
+          "reason": "Asking for KRE to be listed minutes after 'in disbelief im not short banks' shows he still wants to short banks, which matches his recorded bearish view.",
           "scope": "banks",
           "since": "2026-12-13",
           "stance": "bearish",
-          "updated_at": "2026-12-13T00:21:39.000Z"
+          "updated_at": "2026-12-13T00:27:12.000Z"
         },
         "btc": {
           "market": "crypto",
@@ -2348,7 +2348,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2131908445536497814",
+      "last_id": "2131908763841888606",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2597,14 +2597,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-11T01:08:00.000Z",
-          "id": "2131194252948549639",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2131188523223183360/img/FfYJOsFejlKB7Mw0.jpg"
-          ],
-          "text": "the US cannot afford to lose the AI race to China\n\ni think we'll eventually see aggressive monetary easing or direct government funding to support AI development, which could be a massive tailwind for Bitcoin\n\ni'm bearish on risk assets over the next 3-6 months, but remain very bullish on $BTC long-term"
-        },
-        {
           "created_at": "2026-12-11T01:48:46.000Z",
           "id": "2131204513470242920",
           "images": [
@@ -2723,10 +2715,14 @@
           "created_at": "2026-12-13T00:21:46.000Z",
           "id": "2131907393407668460",
           "text": "how tf did we miss that"
+        },
+        {
+          "created_at": "2026-12-13T00:27:12.000Z",
+          "id": "2131908763841888606",
+          "text": "can we get $KRE on @tradexyz @sershokunin \ud83d\ude4f\ud83c\udffe"
         }
       ],
       "reads": {
-        "2131194252948549639": "No call: bearish on stocks/macro (same view as before)",
         "2131204513470242920": "No call",
         "2131207023089926557": "No call",
         "2131232539972944235": "No call",
@@ -2744,15 +2740,10 @@
         "2131742868066709566": "No call",
         "2131818365488656786": "No call",
         "2131907365071196648": "VIEW bearish on banks",
-        "2131907393407668460": "No call"
+        "2131907393407668460": "No call",
+        "2131908763841888606": "No call: bearish on banks (same view as before)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-12T16:02:00.000Z",
-          "id": "2131781624442630257",
-          "reply_to_id": "2131780192746266710",
-          "text": "@psyfrogger @18decimals mine isnt ai!"
-        },
         {
           "created_at": "2026-12-12T16:32:52.000Z",
           "id": "2131789392222269464",
@@ -2839,13 +2830,15 @@
           "id": "2131908445536497814",
           "reply_to_id": "2131908139222265903",
           "text": "@usr_bin_roygbiv i want to own a lot of bitcoin spot for first time in very long time"
+        },
+        {
+          "created_at": "2026-12-13T00:26:34.000Z",
+          "id": "2131908603413954567",
+          "reply_to_id": "2131882748944191735",
+          "text": "@ThinkingUSD yea"
         }
       ],
       "threads": {
-        "2129379880626491789": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129440053294162108": {
           "alerted": [],
           "self_replies": 0
@@ -3282,10 +3275,13 @@
         "2131907393407668460": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2131908763841888606": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131194252948549639": true,
         "2131204513470242920": true,
         "2131207023089926557": true,
         "2131232539972944235": true,
@@ -3302,7 +3298,6 @@
         "2131590515191918823": false,
         "2131725952207945849": false,
         "2131742868066709566": true,
-        "2131781624442630257": false,
         "2131789392222269464": false,
         "2131792869556211913": false,
         "2131810099903545666": false,
@@ -3319,7 +3314,9 @@
         "2131907907310805293": false,
         "2131908261125275691": false,
         "2131908299612414185": false,
-        "2131908445536497814": true
+        "2131908445536497814": true,
+        "2131908603413954567": false,
+        "2131908763841888606": true
       },
       "user_id": "973261472"
     },
@@ -8855,5 +8852,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-12",
-  "updated_at": "2026-12-13T00:26:16+00:00"
+  "updated_at": "2026-12-13T00:28:20+00:00"
 }
