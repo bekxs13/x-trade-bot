@@ -2346,7 +2346,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2132038062121136478",
+      "last_id": "2132135455671951734",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2595,14 +2595,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-11T04:14:51.000Z",
-          "id": "2131241276658135529",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2131241016166588416/img/QO-lLxpCHJ9etSay.jpg"
-          ],
-          "text": "$BTC looks bearish on the monthly unless we reclaim $57k-$58k\n\ni think $30k is more likely than $65k rn given the downside momentum, with $25k-$30k being my worst-case scenario\n\nif December closes below key support, i'd expect several months of consolidation before a new uptrend begins"
-        },
-        {
           "created_at": "2026-12-11T04:51:23.000Z",
           "id": "2131250469729415335",
           "images": [
@@ -2715,10 +2707,17 @@
           "created_at": "2026-12-13T01:18:04.000Z",
           "id": "2131921563750703255",
           "text": "blandiloquent"
+        },
+        {
+          "created_at": "2026-12-13T15:28:00.000Z",
+          "id": "2132135455671951734",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2132063423357980672/img/k4yFu4C_JRLtKWXd.jpg"
+          ],
+          "text": "i think quantum security concerns were a major catalyst behind Bitcoin's 31% sell-off in three days\n\nthe risk is that a sufficiently advanced quantum computer could derive private keys from exposed public keys and steal $BTC\n\nthis is a much broader technological issue, but Bitcoin's transition to post-quantum cryptography is becoming increasingly important"
         }
       ],
       "reads": {
-        "2131241276658135529": "VIEW bearish on btc",
         "2131250469729415335": "No call: bearish on btc (same view as before)",
         "2131258185826882033": "No call",
         "2131265169254690959": "No call",
@@ -2736,7 +2735,8 @@
         "2131908763841888606": "No call: bearish on banks (same view as before)",
         "2131918399672336593": "No call",
         "2131921542129008943": "No call",
-        "2131921563750703255": "No call"
+        "2131921563750703255": "No call",
+        "2132135455671951734": "No call"
       },
       "replies": [
         {
@@ -2837,10 +2837,6 @@
         }
       ],
       "threads": {
-        "2129637995817119893": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129638742327517456": {
           "alerted": [],
           "self_replies": 0
@@ -3277,10 +3273,13 @@
         "2131921563750703255": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132135455671951734": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131241276658135529": true,
         "2131250469729415335": true,
         "2131258185826882033": false,
         "2131265169254690959": false,
@@ -3314,7 +3313,8 @@
         "2131921563750703255": false,
         "2131929649819041913": false,
         "2132024007515857190": false,
-        "2132038062121136478": false
+        "2132038062121136478": false,
+        "2132135455671951734": true
       },
       "user_id": "973261472"
     },
@@ -8853,5 +8853,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-13",
-  "updated_at": "2026-12-13T15:02:13+00:00"
+  "updated_at": "2026-12-13T15:28:26+00:00"
 }
