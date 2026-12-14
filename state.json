@@ -1255,7 +1255,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2132531025981169926",
+      "last_id": "2132552599316705445",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1293,11 +1293,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-13T09:09:26.000Z",
-          "id": "2132040186318172410",
-          "text": "What is something you\u2019ve learned?\n\nWhat is something you want to be taught ?"
-        },
         {
           "created_at": "2026-12-13T18:57:05.000Z",
           "id": "2132188071546568871",
@@ -1446,10 +1441,15 @@
           ],
           "reply_to_id": "2132528704710738238",
           "text": "Capitulation? Year end drop? https://t.co/zEiRyUZJlS"
+        },
+        {
+          "created_at": "2026-12-14T19:05:35.000Z",
+          "id": "2132552599316705445",
+          "quoted_text": "LIVE: Everything Is Getting Hacked | Special Guest Coming on Today | My Thoughts on the Market | Best Takes on CT https://t.co/Napb2l6qvy",
+          "text": "Thanks for having me! @rasmr_eth https://t.co/MEm6FzumZ6"
         }
       ],
       "reads": {
-        "2132040186318172410": "No call",
         "2132188071546568871": "No call",
         "2132229709190832284": "No call",
         "2132229711522836935": "Read together with the post it replies to",
@@ -1466,7 +1466,8 @@
         "2132513164495642647": "VIEW bearish on ORCL",
         "2132522547434717554": "VIEW bearish on AAPL",
         "2132528704710738238": "VIEW bullish on btc",
-        "2132528707000770740": "Read together with the post it replies to"
+        "2132528707000770740": "Read together with the post it replies to",
+        "2132552599316705445": "No call"
       },
       "replies": [
         {
@@ -1567,10 +1568,6 @@
         }
       ],
       "threads": {
-        "2128999667669311636": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129013221902450779": {
           "alerted": [],
           "self_replies": 0
@@ -1978,10 +1975,13 @@
             "bias:btc:bullish"
           ],
           "self_replies": 1
+        },
+        "2132552599316705445": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132040186318172410": false,
         "2132188071546568871": true,
         "2132229709190832284": true,
         "2132229711522836935": true,
@@ -2015,7 +2015,8 @@
         "2132522547434717554": true,
         "2132528704710738238": true,
         "2132528707000770740": true,
-        "2132531025981169926": true
+        "2132531025981169926": true,
+        "2132552599316705445": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8878,5 +8879,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-14T18:26:21+00:00"
+  "updated_at": "2026-12-14T19:06:19+00:00"
 }
