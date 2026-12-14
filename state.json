@@ -1180,12 +1180,12 @@
         },
         "orcl": {
           "market": "stocks",
-          "post_id": "2132592038998884766",
-          "reason": "\"Oracle negative within 48hrs or I am a small fry\" is a bearish call on ORCL, matching the bearish view already recorded.",
+          "post_id": "2132607066204512695",
+          "reason": "Sarcastic 'Everything is fine.' quoting news of Oracle borrowing $15.7B from a supplier reads as bearish on ORCL, which matches his recorded bearish view.",
           "scope": "ORCL",
           "since": "2026-12-14",
           "stance": "bearish",
-          "updated_at": "2026-12-14T21:42:18.000Z"
+          "updated_at": "2026-12-14T22:42:01.000Z"
         },
         "spx": {
           "market": "stocks",
@@ -1263,7 +1263,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2132603439054237757",
+      "last_id": "2132607066204512695",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1301,11 +1301,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-14T04:15:54.000Z",
-          "id": "2132328702193418721",
-          "text": "You should be having fun trading, you should be having a good time\n\nbeing too serious &amp; taking things to heart is very unhealthy lol\n\na mixture of happy &amp; locked in , is very important for the brain!"
-        },
         {
           "created_at": "2026-12-14T04:34:40.000Z",
           "id": "2132333428158980208",
@@ -1459,10 +1454,18 @@
           "created_at": "2026-12-14T21:42:18.000Z",
           "id": "2132592038998884766",
           "text": "Oracle negative within 48hrs or I am a small fry"
+        },
+        {
+          "created_at": "2026-12-14T22:42:01.000Z",
+          "id": "2132607066204512695",
+          "images": [
+            "https://pbs.twimg.com/media/HZiK0xTagAAIlPV.jpg"
+          ],
+          "quoted_text": "$ORCL HAS LINED UP A LOAN OF UP TO $15.7 BILLION FROM ONE OF ITS OWN SUPPLIERS TO PAY FOR DATA CENTER EQUIPMENT\n\nIT HAS A FIXED 5.5% INTEREST RATE &amp; IS SECURED BY THE EQUIPMENT ITSELF\n\nORACLE WILL DISCLOSE THE DEAL IN A FILING TOMORROW",
+          "text": "Everything is fine. https://t.co/Hbr4vTpfzv https://t.co/C9d3WKNsxi"
         }
       ],
       "reads": {
-        "2132328702193418721": "No call",
         "2132333428158980208": "No call",
         "2132343280331530377": "No call",
         "2132494166945063020": "No call: bearish on btc (same view as before)",
@@ -1479,7 +1482,8 @@
         "2132581379322081459": "Read together with the post it replies to",
         "2132582795503714630": "No call: bearish on ANT (65%, too unsure)",
         "2132583107983474805": "VIEW bearish on ANT",
-        "2132592038998884766": "No call: bearish on ORCL (same view as before)"
+        "2132592038998884766": "No call: bearish on ORCL (same view as before)",
+        "2132607066204512695": "No call: bearish on ORCL (same view as before)"
       },
       "replies": [
         {
@@ -1574,10 +1578,6 @@
         }
       ],
       "threads": {
-        "2129248531202666828": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129259694997045272": {
           "alerted": [],
           "self_replies": 0
@@ -1987,10 +1987,13 @@
         "2132592038998884766": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132607066204512695": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132328702193418721": true,
         "2132333428158980208": false,
         "2132343280331530377": false,
         "2132349028113559655": false,
@@ -2024,7 +2027,8 @@
         "2132592038998884766": true,
         "2132595286895956458": false,
         "2132596734304153643": false,
-        "2132603439054237757": true
+        "2132603439054237757": true,
+        "2132607066204512695": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8889,5 +8893,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-14T22:40:26+00:00"
+  "updated_at": "2026-12-14T22:42:23+00:00"
 }
