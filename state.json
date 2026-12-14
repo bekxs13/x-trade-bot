@@ -205,7 +205,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2132596818324471957",
+      "last_id": "2132600272828649648",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -376,11 +376,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-10T20:14:40.000Z",
-          "id": "2131120434733293615",
-          "text": "Kevin Warsh, people\u2019s champ"
-        },
-        {
           "created_at": "2026-12-10T20:29:10.000Z",
           "id": "2131124083408683228",
           "images": [
@@ -494,10 +489,15 @@
           "id": "2132561801212784998",
           "reply_to_id": "2132559903294398695",
           "text": "Short aapl?"
+        },
+        {
+          "created_at": "2026-12-14T22:15:01.000Z",
+          "id": "2132600272828649648",
+          "reply_to_id": "2132600206583800244",
+          "text": "@taobanker *otm sorry itm probably preferable here"
         }
       ],
       "reads": {
-        "2131120434733293615": "No call",
         "2131124083408683228": "No call: bearish on GOOGL (60%, too unsure)",
         "2131131915776471171": "No call",
         "2131137015534268763": "No call",
@@ -519,12 +519,6 @@
         "2132561801212784998": "No call: bearish on AAPL (55%, too unsure)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-11T01:55:46.000Z",
-          "id": "2131206274830274755",
-          "reply_to_id": "2131201303934287999",
-          "text": "@Evan_ss6 why do u stop shorting so soon on the picture"
-        },
         {
           "created_at": "2026-12-11T02:01:35.000Z",
           "id": "2131207740051857735",
@@ -608,6 +602,12 @@
           "id": "2132596818324471957",
           "reply_to_id": "2132514128933855490",
           "text": "@illscience Yes so can assume mkt doesn\u2019t believe the earnings"
+        },
+        {
+          "created_at": "2026-12-14T22:14:45.000Z",
+          "id": "2132600206583800244",
+          "reply_to_id": "2132588924296101950",
+          "text": "@taobanker vol probably comes off into a rally so hard to position naked itm calls although further out curve is more chill u can p easily fall 50-60s to 30-40s call iv before that narrative takes. I did try tiny posn on but not simple spot to play"
         }
       ],
       "threads": {
@@ -1038,14 +1038,12 @@
         }
       },
       "trading": {
-        "2131120434733293615": false,
         "2131124083408683228": false,
         "2131131915776471171": false,
         "2131137015534268763": true,
         "2131190185878569127": true,
         "2131202402577490336": true,
         "2131202499893731766": false,
-        "2131206274830274755": true,
         "2131207740051857735": true,
         "2131212547764474187": true,
         "2131218341217915048": false,
@@ -1072,7 +1070,9 @@
         "2132559903294398695": true,
         "2132561801212784998": true,
         "2132563952546766993": true,
-        "2132596818324471957": true
+        "2132596818324471957": true,
+        "2132600206583800244": true,
+        "2132600272828649648": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8880,5 +8880,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-14T22:12:22+00:00"
+  "updated_at": "2026-12-14T22:16:17+00:00"
 }
