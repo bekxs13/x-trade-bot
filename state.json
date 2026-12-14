@@ -1161,6 +1161,15 @@
           "stance": "bearish",
           "updated_at": "2026-12-04T19:45:20.000Z"
         },
+        "orcl": {
+          "market": "stocks",
+          "post_id": "2132513164495642647",
+          "reason": "'expect it to selloff within 30Ds even if it pops' with 100-90 downside targets after earnings.",
+          "scope": "ORCL",
+          "since": "2026-12-14",
+          "stance": "bearish",
+          "updated_at": "2026-12-14T16:28:53.000Z"
+        },
         "spx": {
           "market": "stocks",
           "post_id": "2132511267764179440",
@@ -1237,7 +1246,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2132511267764179440",
+      "last_id": "2132513164495642647",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1275,11 +1284,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-12T23:02:36.000Z",
-          "id": "2131887471772520657",
-          "text": "For anyone who can't tell; I am still quite bearish for the time being as no risks are gone both mechanically & macro wise. \n\nThe simplest metrics I am watching for if I was a retailnoobie: When does the DXY stop staying elevated. What does Japan do. When will the Fed & Trumps \"plan\" activate when the selloff gets too extreme. (Study the hint I put in my banner over the summer.) \n\nI don't want to be \"too bearish\". But I just don't see any low structure being in across the board. I don't see how metals are bottomed yet either. \n\n1 candle is not a trend change. Lesson in there!"
-        },
         {
           "created_at": "2026-12-12T23:15:25.000Z",
           "id": "2131890698819682742",
@@ -1414,10 +1418,18 @@
           "id": "2132511267764179440",
           "reply_to_id": "2132510415179702549",
           "text": "this is sarcasm btw this looks like ass / boring pa"
+        },
+        {
+          "created_at": "2026-12-14T16:28:53.000Z",
+          "id": "2132513164495642647",
+          "images": [
+            "https://pbs.twimg.com/media/HZg0NIDbYAQvc9q.png",
+            "https://pbs.twimg.com/media/HZg0tdvbYAQzodT.png"
+          ],
+          "text": "$ORCL Positions into earnings today \n\n120-125 upside resistance\n\n100-90 downside targets, 90 biggest support\n\n-175m delta lol. ATM IV is 154.6%, against 109% for the next expiry and 79% at 30d.\n\nRegardless, expect it to selloff within 30Ds even if it pops. \n\ncc @backquant https://t.co/y8uk5Uqf7a"
         }
       ],
       "reads": {
-        "2131887471772520657": "No call: bearish on crypto market (same view as before)",
         "2131890698819682742": "No call",
         "2131920965252862083": "No call",
         "2131980490420920395": "No call",
@@ -1434,7 +1446,8 @@
         "2132343280331530377": "No call",
         "2132494166945063020": "No call: bearish on btc (same view as before)",
         "2132510415179702549": "No call: bearish on SPX (same view as before)",
-        "2132511267764179440": "No call: bearish on SPX (same view as before)"
+        "2132511267764179440": "No call: bearish on SPX (same view as before)",
+        "2132513164495642647": "VIEW bearish on ORCL"
       },
       "replies": [
         {
@@ -1535,10 +1548,6 @@
         }
       ],
       "threads": {
-        "2128964414149910831": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128991997721752013": {
           "alerted": [],
           "self_replies": 1
@@ -1940,10 +1949,15 @@
         "2132510415179702549": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2132513164495642647": {
+          "alerted": [
+            "bias:orcl:bearish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131887471772520657": true,
         "2131890698819682742": true,
         "2131920965252862083": false,
         "2131980490420920395": false,
@@ -1977,7 +1991,8 @@
         "2132507881895600522": false,
         "2132509539434152037": false,
         "2132510415179702549": true,
-        "2132511267764179440": true
+        "2132511267764179440": true,
+        "2132513164495642647": true
       },
       "user_id": "1841011241877168128"
     },
@@ -6147,7 +6162,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2132493900250264029",
+      "last_id": "2132513191510921344",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6318,12 +6333,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-12T23:58:26.000Z",
-          "id": "2131901523198132518",
-          "reply_to_id": "2131896566630003035",
-          "text": "@xendxendxend @HodlMagoo the ai lab guys are probably right i just despise how they did it"
-        },
-        {
           "created_at": "2026-12-13T05:18:00.000Z",
           "id": "2131981946230300764",
           "reply_to_id": "2131980889718681893",
@@ -6406,6 +6415,12 @@
           "id": "2132465678581969208",
           "reply_to_id": "2132465582838812815",
           "text": "@BittexXBT they should buy eth"
+        },
+        {
+          "created_at": "2026-12-14T16:28:59.000Z",
+          "id": "2132513191510921344",
+          "reply_to_id": "2132480405085245835",
+          "text": "@_jhunsaker it\u2019s over man"
         }
       ],
       "threads": {
@@ -6821,7 +6836,6 @@
         "2131891393836507313": false,
         "2131892667726606560": true,
         "2131898637060079961": true,
-        "2131901523198132518": false,
         "2131981946230300764": false,
         "2131994435772993591": false,
         "2132152023042936951": false,
@@ -6849,7 +6863,8 @@
         "2132465678581969208": true,
         "2132470508549558651": true,
         "2132488186630717700": true,
-        "2132493900250264029": false
+        "2132493900250264029": false,
+        "2132513191510921344": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8837,5 +8852,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-14T16:22:23+00:00"
+  "updated_at": "2026-12-14T16:30:31+00:00"
 }
