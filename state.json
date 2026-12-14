@@ -1163,12 +1163,12 @@
         },
         "spx": {
           "market": "stocks",
-          "post_id": "2131863920562630718",
-          "reason": "'looks bullish & safe to me!' is sarcastic: the charts show SPX below its flip line, the SPX Top signal flipped OFF, and price breaking down. This matches his recorded bearish SPX view.",
+          "post_id": "2132510415179702549",
+          "reason": "Sarcastic 'really cool below 7150 SPX, super safe / strong' reads as bearish/risky below the 7150 level he flagged earlier, matching his recorded bearish SPX view.",
           "scope": "SPX",
           "since": "2026-12-04",
           "stance": "bearish",
-          "updated_at": "2026-12-12T21:29:01.000Z"
+          "updated_at": "2026-12-14T16:17:57.000Z"
         },
         "vvv": {
           "market": "crypto",
@@ -1237,7 +1237,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2132509539434152037",
+      "last_id": "2132510415179702549",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1275,16 +1275,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-12T22:53:59.000Z",
-          "id": "2131885304676270187",
-          "images": [
-            "https://pbs.twimg.com/media/HZX6PDVbYAACtQF.jpg",
-            "https://pbs.twimg.com/media/HZX6RMsbgAA9BpK.jpg"
-          ],
-          "quoted_text": "@benjamincowen  had a great comparison to BTC this year with the break down at 80k. \n\nThe problem I have with Silver is I compared it to ETH, Digital Silver. \n\nBTC = Gold. \n\nIf ETH has been ranging here for 4-6 years and hasn't shown a sign of bottoming with BTC fully yet, DXY higher, BTC low's not in.. I fail to believe this continues to hold thru and thru. My estimate is a drop below 1k, how low it goes, I am not sure. \n\nI just know that the borrowing liquidations would absolutely wipeout some",
-          "text": "Industry plant BigTrout's view on ETH + Metals\n\nGib me these accumulation range back tests\n\n(50 is orange, 200 is light blue. Check time frame.) https://t.co/sgFUOlF89G https://t.co/Y7SWkNYgpb"
-        },
         {
           "created_at": "2026-12-12T22:55:46.000Z",
           "id": "2131885753965896172",
@@ -1416,10 +1406,20 @@
           "created_at": "2026-12-14T15:13:23.000Z",
           "id": "2132494166945063020",
           "text": "7150 in the SPX is the level to watch today \n\nDXY still going nuts \n\nGold declining is worrying\n\nBTC idk that order flagged yesterday on the book was concerning. Bearish under 50k personally, bearish under 45 double. EOM should decline\n\nVIX20-22 on VIXEXP is my watch"
+        },
+        {
+          "created_at": "2026-12-14T16:17:57.000Z",
+          "id": "2132510415179702549",
+          "images": [
+            "https://pbs.twimg.com/media/HZgyU5GaYAA2BbD.png",
+            "https://pbs.twimg.com/media/HZgyoWxbMAAc-Xd.jpg",
+            "https://pbs.twimg.com/media/HZgy5dsa4AA-3yn.png",
+            "https://pbs.twimg.com/media/HZgy6y6bYAA6elL.jpg"
+          ],
+          "text": "Yeah man really cool below 7150 SPX, super safe / strong into Oracle $ORCL  earnings\n\n(looks like FOMC where we rallied early, sold mid day, rallied EOD.) \n\ncc @backquant https://t.co/rpoJIWLvNA"
         }
       ],
       "reads": {
-        "2131885304676270187": "No call: bearish on metals (same view as before)",
         "2131885753965896172": "No call",
         "2131887471772520657": "No call: bearish on crypto market (same view as before)",
         "2131890698819682742": "No call",
@@ -1436,7 +1436,8 @@
         "2132328702193418721": "No call",
         "2132333428158980208": "No call",
         "2132343280331530377": "No call",
-        "2132494166945063020": "No call: bearish on btc (same view as before)"
+        "2132494166945063020": "No call: bearish on btc (same view as before)",
+        "2132510415179702549": "No call: bearish on SPX (same view as before)"
       },
       "replies": [
         {
@@ -1537,10 +1538,6 @@
         }
       ],
       "threads": {
-        "2128951895947665759": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128964414149910831": {
           "alerted": [],
           "self_replies": 0
@@ -1942,10 +1939,13 @@
         "2132494166945063020": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132510415179702549": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131885304676270187": true,
         "2131885753965896172": true,
         "2131887471772520657": true,
         "2131890698819682742": true,
@@ -1979,7 +1979,8 @@
         "2132494888256381273": true,
         "2132507840665575523": true,
         "2132507881895600522": false,
-        "2132509539434152037": false
+        "2132509539434152037": false,
+        "2132510415179702549": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8839,5 +8840,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-14T16:16:17+00:00"
+  "updated_at": "2026-12-14T16:18:26+00:00"
 }
