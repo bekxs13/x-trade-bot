@@ -1080,6 +1080,15 @@
     "bigtrout300": {
       "backfilled": true,
       "biases": {
+        "aapl": {
+          "market": "stocks",
+          "post_id": "2132522547434717554",
+          "reason": "The post says that if 330 doesn't hold, 320-300 are the next targets, and it quotes 'AAPL rolling over may be the canary'. That leans bearish, though it is framed as conditional.",
+          "scope": "AAPL",
+          "since": "2026-12-14",
+          "stance": "bearish",
+          "updated_at": "2026-12-14T17:06:10.000Z"
+        },
         "alts": {
           "market": "crypto",
           "post_id": "2125849884272284108",
@@ -1246,7 +1255,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2132521832893026463",
+      "last_id": "2132522547434717554",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1284,16 +1293,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-12T23:15:25.000Z",
-          "id": "2131890698819682742",
-          "images": [
-            "https://pbs.twimg.com/media/HZX_MmlbQAA2a5s.jpg",
-            "https://pbs.twimg.com/media/HZX_N_5b0AAxfCo.jpg"
-          ],
-          "reply_to_id": "2131858347796394244",
-          "text": "The hint is in the Delta, OI.. \n\nnow see how a real week plays into OPEX. https://t.co/2oKQH6FuqM"
-        },
         {
           "created_at": "2026-12-13T01:15:41.000Z",
           "id": "2131920965252862083",
@@ -1427,10 +1426,19 @@
             "https://pbs.twimg.com/media/HZg0tdvbYAQzodT.png"
           ],
           "text": "$ORCL Positions into earnings today \n\n120-125 upside resistance\n\n100-90 downside targets, 90 biggest support\n\n-175m delta lol. ATM IV is 154.6%, against 109% for the next expiry and 79% at 30d.\n\nRegardless, expect it to selloff within 30Ds even if it pops. \n\ncc @backquant https://t.co/y8uk5Uqf7a"
+        },
+        {
+          "created_at": "2026-12-14T17:06:10.000Z",
+          "id": "2132522547434717554",
+          "images": [
+            "https://pbs.twimg.com/media/HZg9zEtbMAEj6Yu.png",
+            "https://pbs.twimg.com/media/HZg96-sbQAAvHte.png"
+          ],
+          "quoted_text": "$AAPL rolling over may be the canary in the coal mine\nCc @BigTrout300\u2019s latest YT clip\u2026",
+          "text": "If 330 don't hold, 320-300 are the next targets. $AAPL \n\nDec-Jan expiries https://t.co/4sdolev71Z https://t.co/LTJ09FIyz9"
         }
       ],
       "reads": {
-        "2131890698819682742": "No call",
         "2131920965252862083": "No call",
         "2131980490420920395": "No call",
         "2132040186318172410": "No call",
@@ -1447,7 +1455,8 @@
         "2132494166945063020": "No call: bearish on btc (same view as before)",
         "2132510415179702549": "No call: bearish on SPX (same view as before)",
         "2132511267764179440": "No call: bearish on SPX (same view as before)",
-        "2132513164495642647": "VIEW bearish on ORCL"
+        "2132513164495642647": "VIEW bearish on ORCL",
+        "2132522547434717554": "VIEW bearish on AAPL"
       },
       "replies": [
         {
@@ -1548,10 +1557,6 @@
         }
       ],
       "threads": {
-        "2128991997721752013": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2128992692977951016": {
           "alerted": [],
           "self_replies": 0
@@ -1955,10 +1960,15 @@
             "bias:orcl:bearish"
           ],
           "self_replies": 0
+        },
+        "2132522547434717554": {
+          "alerted": [
+            "bias:aapl:bearish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131890698819682742": true,
         "2131920965252862083": false,
         "2131980490420920395": false,
         "2132040186318172410": false,
@@ -1992,7 +2002,8 @@
         "2132515401427018010": false,
         "2132518386492112928": true,
         "2132519200673656929": false,
-        "2132521832893026463": true
+        "2132521832893026463": true,
+        "2132522547434717554": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8856,5 +8867,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-14T17:04:21+00:00"
+  "updated_at": "2026-12-14T17:08:23+00:00"
 }
