@@ -1263,7 +1263,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2132583787443921332",
+      "last_id": "2132585470106431554",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1483,12 +1483,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-14T19:24:21.000Z",
-          "id": "2132557324598522272",
-          "reply_to_id": "2132557158080520683",
-          "text": "@Fritobags my take too.\n\nI like to let IPOs go thru their run off and sell 40-70% before bidding/finding new PA.\n\nI do not like trading fresh stocks, as I firmly believe the algo is quite random."
-        },
-        {
           "created_at": "2026-12-14T19:32:51.000Z",
           "id": "2132559461214826612",
           "reply_to_id": "2132558882258186687",
@@ -1571,6 +1565,12 @@
           "id": "2132583787443921332",
           "reply_to_id": "2132583332110352640",
           "text": "@deriveinsights Great read, thanks! Lots of EOY put buyers"
+        },
+        {
+          "created_at": "2026-12-14T21:16:12.000Z",
+          "id": "2132585470106431554",
+          "reply_to_id": "2132584511296942187",
+          "text": "@derivativemonky @deriveinsights the g"
         }
       ],
       "threads": {
@@ -2006,7 +2006,6 @@
         "2132552599316705445": false,
         "2132554650683638141": true,
         "2132556505346126200": true,
-        "2132557324598522272": true,
         "2132559461214826612": false,
         "2132559540411654462": false,
         "2132561439294685310": true,
@@ -2024,7 +2023,8 @@
         "2132581846244614598": false,
         "2132582795503714630": true,
         "2132583107983474805": true,
-        "2132583787443921332": true
+        "2132583787443921332": true,
+        "2132585470106431554": false
       },
       "user_id": "1841011241877168128"
     },
@@ -6192,7 +6192,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2132567142155591902",
+      "last_id": "2132585424610848830",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6228,11 +6228,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-12T23:17:35.000Z",
-          "id": "2131891244280537548",
-          "text": "who worried about \"quantum computing\" in three years when 401ks been offline for ten days"
-        },
         {
           "created_at": "2026-12-12T23:18:11.000Z",
           "id": "2131891393836507313",
@@ -6336,10 +6331,18 @@
           "created_at": "2026-12-14T20:03:22.000Z",
           "id": "2132567142155591902",
           "text": "as seen on the threadguy stream"
+        },
+        {
+          "created_at": "2026-12-14T21:16:01.000Z",
+          "id": "2132585424610848830",
+          "images": [
+            "https://pbs.twimg.com/media/HZh3I2bWEAAV2O6.jpg"
+          ],
+          "quoted_text": "*CLOUDFLARE SIGNS $8.6 BILLION COMPUTING DEAL WITH MAJOR AI LAB\n\n$NET",
+          "text": "who could have seen this coming? https://t.co/pCLbLoaNYd https://t.co/cezFp5yebB"
         }
       ],
       "reads": {
-        "2131891244280537548": "No call",
         "2131891393836507313": "Read together with the post it replies to",
         "2131898637060079961": "No call",
         "2132152283945140241": "No call",
@@ -6356,7 +6359,8 @@
         "2132488186630717700": "No call",
         "2132493900250264029": "No call",
         "2132514589904638047": "No call",
-        "2132567142155591902": "No call"
+        "2132567142155591902": "No call",
+        "2132585424610848830": "No call"
       },
       "replies": [
         {
@@ -6451,10 +6455,6 @@
         }
       ],
       "threads": {
-        "2128490099965108576": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128497747988791366": {
           "alerted": [],
           "self_replies": 1
@@ -6854,10 +6854,13 @@
         "2132567142155591902": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132585424610848830": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131891244280537548": true,
         "2131891393836507313": false,
         "2131892667726606560": true,
         "2131898637060079961": true,
@@ -6891,7 +6894,8 @@
         "2132521225994088602": false,
         "2132540181832241405": false,
         "2132542527936802825": false,
-        "2132567142155591902": false
+        "2132567142155591902": false,
+        "2132585424610848830": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8876,5 +8880,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-14T21:10:30+00:00"
+  "updated_at": "2026-12-14T21:16:28+00:00"
 }
