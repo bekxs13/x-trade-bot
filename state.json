@@ -1238,7 +1238,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2132310350511169682",
+      "last_id": "2132313990919512536",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1276,11 +1276,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-12T17:38:43.000Z",
-          "id": "2131805964773065051",
-          "text": "Don\u2019t hate the player, \n\nHate the game.\n\nBigTrout Mode"
-        },
         {
           "created_at": "2026-12-12T21:05:38.000Z",
           "id": "2131858034599379261",
@@ -1443,10 +1438,14 @@
           "created_at": "2026-12-13T23:05:15.000Z",
           "id": "2132250524724637761",
           "text": "Oracle, Micron earnings\n\nPPI, BOJ Rate Decision\n\nBitcoin under 50k weekly close\n\n7200-7250 SPX Put Buyer still in the market into Month end expiry\n\nLots of.. \"unsure\" future clarity lingering still. Big week as the girls call it!"
+        },
+        {
+          "created_at": "2026-12-14T03:16:10.000Z",
+          "id": "2132313672810963358",
+          "text": "The market continues to reject at lower highs, just like your ex rejected you after trying to get back together.\n\nWe keep grinding down as she grinds on someone else.\n\nWhat I see, what I am looking for, and some rambles! \n\nTonight's video: \n\nhttps://t.co/KEhXcCV0gE"
         }
       ],
       "reads": {
-        "2131805964773065051": "No call",
         "2131858034599379261": "No call",
         "2131858347796394244": "No call",
         "2131863920562630718": "No call: bearish on SPX (same view as before)",
@@ -1464,24 +1463,10 @@
         "2132229709190832284": "No call",
         "2132229711522836935": "Read together with the post it replies to",
         "2132230818504597868": "No call",
-        "2132250524724637761": "No call"
+        "2132250524724637761": "No call",
+        "2132313672810963358": "No call: bearish on crypto market (60%, too unsure)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-13T22:16:15.000Z",
-          "id": "2132238193437413712",
-          "reply_to_id": "2132212431913111880",
-          "text": "@c2mtrading Great point here."
-        },
-        {
-          "created_at": "2026-12-13T22:24:22.000Z",
-          "id": "2132240235983765813",
-          "images": [
-            "https://pbs.twimg.com/tweet_video_thumb/HZc9MQKasAA1_VZ.jpg"
-          ],
-          "reply_to_id": "2132239290080080056",
-          "text": "@AJ151O https://t.co/GUtb5XWypJ"
-        },
         {
           "created_at": "2026-12-13T23:08:59.000Z",
           "id": "2132251465419022605",
@@ -1559,13 +1544,21 @@
           "id": "2132310350511169682",
           "reply_to_id": "2132309888919540142",
           "text": "@IceIceScabies @BluntedBeats He's my homie"
+        },
+        {
+          "created_at": "2026-12-14T03:17:19.000Z",
+          "id": "2132313960510890154",
+          "reply_to_id": "2132313582339858630",
+          "text": "@enwitcrypto BING"
+        },
+        {
+          "created_at": "2026-12-14T03:17:26.000Z",
+          "id": "2132313990919512536",
+          "reply_to_id": "2132313857750401288",
+          "text": "@lake_168 AHA"
         }
       ],
       "threads": {
-        "2128918091379986474": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128928076633706627": {
           "alerted": [],
           "self_replies": 0
@@ -1969,10 +1962,13 @@
         "2132250524724637761": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132313672810963358": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131805964773065051": false,
         "2131858034599379261": true,
         "2131858347796394244": true,
         "2131863920562630718": true,
@@ -1991,8 +1987,6 @@
         "2132229709190832284": true,
         "2132229711522836935": true,
         "2132230818504597868": true,
-        "2132238193437413712": false,
-        "2132240235983765813": false,
         "2132250524724637761": true,
         "2132251465419022605": false,
         "2132251628514521540": false,
@@ -2006,7 +2000,10 @@
         "2132308572310827482": true,
         "2132308616556445902": false,
         "2132310034000605607": true,
-        "2132310350511169682": false
+        "2132310350511169682": false,
+        "2132313672810963358": true,
+        "2132313960510890154": false,
+        "2132313990919512536": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8866,5 +8863,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-13",
-  "updated_at": "2026-12-14T03:08:22+00:00"
+  "updated_at": "2026-12-14T03:18:23+00:00"
 }
