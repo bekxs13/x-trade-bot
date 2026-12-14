@@ -205,7 +205,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2132558714943258856",
+      "last_id": "2132559903294398695",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -376,14 +376,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-10T19:55:52.000Z",
-          "id": "2131115702065193395",
-          "images": [
-            "https://pbs.twimg.com/media/HZM-ahUbcAA1udt.jpg"
-          ],
-          "text": "https://t.co/4gYXGXk9Ae"
-        },
-        {
           "created_at": "2026-12-10T19:59:50.000Z",
           "id": "2131116700070486347",
           "text": "Complex options structure where I buy short dated put options and then buy even more, even further out of the money, short dated put options"
@@ -495,10 +487,15 @@
             "https://pbs.twimg.com/media/HZhe2OGbwAEmHK4.jpg"
           ],
           "text": "TA was slightly off but not that much, still hate em tho https://t.co/KK14Gt4k7i"
+        },
+        {
+          "created_at": "2026-12-14T19:34:36.000Z",
+          "id": "2132559903294398695",
+          "quoted_text": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere.",
+          "text": "What\u2019s the trade on this https://t.co/cePeBydIV2"
         }
       ],
       "reads": {
-        "2131115702065193395": "No call: bearish on stocks/macro (65%, too unsure)",
         "2131116700070486347": "No call",
         "2131120434733293615": "No call",
         "2131124083408683228": "No call: bearish on GOOGL (60%, too unsure)",
@@ -517,7 +514,8 @@
         "2132346222157635962": "No call",
         "2132347468885246198": "No call",
         "2132387138901839962": "No call",
-        "2132558714943258856": "No call: bearish on ANT (60%, too unsure)"
+        "2132558714943258856": "No call: bearish on ANT (60%, too unsure)",
+        "2132559903294398695": "No call"
       },
       "replies": [
         {
@@ -612,10 +610,6 @@
         }
       ],
       "threads": {
-        "2127229547838120240": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2127233840485978245": {
           "alerted": [],
           "self_replies": 0
@@ -1036,10 +1030,13 @@
         "2132558714943258856": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132559903294398695": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131115702065193395": false,
         "2131116700070486347": true,
         "2131120434733293615": false,
         "2131124083408683228": false,
@@ -1073,7 +1070,8 @@
         "2132349106827976898": false,
         "2132387138901839962": false,
         "2132516399834947754": true,
-        "2132558714943258856": true
+        "2132558714943258856": true,
+        "2132559903294398695": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8877,5 +8875,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-14T19:34:20+00:00"
+  "updated_at": "2026-12-14T19:36:21+00:00"
 }
