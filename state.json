@@ -205,7 +205,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2132600272828649648",
+      "last_id": "2132607286522851738",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -376,14 +376,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-10T20:29:10.000Z",
-          "id": "2131124083408683228",
-          "images": [
-            "https://pbs.twimg.com/media/HZNGDe4bIAANcJm.jpg"
-          ],
-          "text": "Yeah we\u2019re just gonna cook this side of the biz and run up the ai stuff. Don\u2019t worry about it. https://t.co/VeTHZFrSoK"
-        },
-        {
           "created_at": "2026-12-10T21:00:17.000Z",
           "id": "2131131915776471171",
           "images": [
@@ -495,10 +487,14 @@
           "id": "2132600272828649648",
           "reply_to_id": "2132600206583800244",
           "text": "@taobanker *otm sorry itm probably preferable here"
+        },
+        {
+          "created_at": "2026-12-14T22:42:53.000Z",
+          "id": "2132607286522851738",
+          "text": "Strive seems to be in like a super terrible position?"
         }
       ],
       "reads": {
-        "2131124083408683228": "No call: bearish on GOOGL (60%, too unsure)",
         "2131131915776471171": "No call",
         "2131137015534268763": "No call",
         "2131190185878569127": "No call: neutral on stocks/macro (55%, too unsure)",
@@ -516,7 +512,8 @@
         "2132387138901839962": "No call",
         "2132558714943258856": "No call: bearish on ANT (60%, too unsure)",
         "2132559903294398695": "No call",
-        "2132561801212784998": "No call: bearish on AAPL (55%, too unsure)"
+        "2132561801212784998": "No call: bearish on AAPL (55%, too unsure)",
+        "2132607286522851738": "No call: bearish on ASST (55%, too unsure)"
       },
       "replies": [
         {
@@ -611,10 +608,6 @@
         }
       ],
       "threads": {
-        "2127233840485978245": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2127413727825977783": {
           "alerted": [],
           "self_replies": 1
@@ -1035,10 +1028,13 @@
         "2132559903294398695": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2132607286522851738": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131124083408683228": false,
         "2131131915776471171": false,
         "2131137015534268763": true,
         "2131190185878569127": true,
@@ -1072,7 +1068,8 @@
         "2132563952546766993": true,
         "2132596818324471957": true,
         "2132600206583800244": true,
-        "2132600272828649648": true
+        "2132600272828649648": true,
+        "2132607286522851738": true
       },
       "user_id": "1446541960181858315"
     },
@@ -1263,7 +1260,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2132607066204512695",
+      "last_id": "2132607188606861734",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1487,12 +1484,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-14T19:49:02.000Z",
-          "id": "2132563536224346528",
-          "reply_to_id": "2132563323652808827",
-          "text": "@i_am_jackis @Stoiiic Strategic bitcoin reserves!"
-        },
-        {
           "created_at": "2026-12-14T19:52:49.000Z",
           "id": "2132564487999996373",
           "reply_to_id": "2132564315953676566",
@@ -1575,6 +1566,12 @@
           "id": "2132603439054237757",
           "reply_to_id": "2132603017660698671",
           "text": "@miacarterxbt not a name im playing"
+        },
+        {
+          "created_at": "2026-12-14T22:42:30.000Z",
+          "id": "2132607188606861734",
+          "reply_to_id": "2132607020599804137",
+          "text": "@AlonsSanchez1 Good way to con retail investors if they don\u2019t know what to look for"
         }
       ],
       "threads": {
@@ -2008,7 +2005,6 @@
         "2132552599316705445": false,
         "2132554650683638141": true,
         "2132556505346126200": true,
-        "2132563536224346528": true,
         "2132564487999996373": true,
         "2132567395109892513": false,
         "2132567606473507206": false,
@@ -2028,7 +2024,8 @@
         "2132595286895956458": false,
         "2132596734304153643": false,
         "2132603439054237757": true,
-        "2132607066204512695": true
+        "2132607066204512695": true,
+        "2132607188606861734": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8893,5 +8890,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-14T22:42:23+00:00"
+  "updated_at": "2026-12-14T22:44:26+00:00"
 }
