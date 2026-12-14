@@ -205,7 +205,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2132314723735781620",
+      "last_id": "2132334511115702646",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -376,12 +376,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-10T19:04:06.000Z",
-          "id": "2131102675240730835",
-          "reply_to_id": "2130893189255241945",
-          "text": "Ended up jamming SQQQ and then lighter spx 6950p woke up a bit late after open f"
-        },
-        {
           "created_at": "2026-12-10T19:10:36.000Z",
           "id": "2131104313183523074",
           "images": [
@@ -497,10 +491,14 @@
           "id": "2131590620439589062",
           "quoted_text": "We\u2019re releasing Inkling 2 Mini Base to enable open research into how model character and alignment are shaped by training. Available on Tinker and @huggingface.\nhttps://t.co/feEgW3xvXl",
           "text": "Goes hard https://t.co/5SQnlQiPbt"
+        },
+        {
+          "created_at": "2026-12-14T04:38:58.000Z",
+          "id": "2132334511115702646",
+          "text": "Arresting @reaIityobserver  on charges of sentimentality and nostalgia"
         }
       ],
       "reads": {
-        "2131102675240730835": "TRADE LONG SQQQ",
         "2131104313183523074": "No call",
         "2131110250065625284": "No call",
         "2131114534371024983": "No call",
@@ -518,7 +516,8 @@
         "2131298940398289193": "No call: bearish on stocks/macro (same view as before)",
         "2131325401784111493": "No call",
         "2131510611662225772": "No call",
-        "2131590620439589062": "No call"
+        "2131590620439589062": "No call",
+        "2132334511115702646": "No call"
       },
       "replies": [
         {
@@ -613,10 +612,6 @@
         }
       ],
       "threads": {
-        "2126611532322869690": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2126612471159124335": {
           "alerted": [],
           "self_replies": 0
@@ -1037,10 +1032,13 @@
         "2131590620439589062": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132334511115702646": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131102675240730835": true,
         "2131104313183523074": false,
         "2131105918222000399": true,
         "2131110250065625284": false,
@@ -1074,7 +1072,8 @@
         "2131510611662225772": false,
         "2131590620439589062": false,
         "2132314376187281838": false,
-        "2132314723735781620": false
+        "2132314723735781620": false,
+        "2132334511115702646": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8847,5 +8846,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-13",
-  "updated_at": "2026-12-14T04:36:24+00:00"
+  "updated_at": "2026-12-14T04:40:35+00:00"
 }
