@@ -2368,7 +2368,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2132525023189700827",
+      "last_id": "2132533148495790132",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2617,11 +2617,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-11T08:18:56.000Z",
-          "id": "2131302699966611753",
-          "text": "what a guy fr"
-        },
-        {
           "created_at": "2026-12-11T17:49:41.000Z",
           "id": "2131446333949235698",
           "images": [
@@ -2742,10 +2737,17 @@
             "https://pbs.twimg.com/media/HZg39ChWQAAa51T.png"
           ],
           "text": "guy who shorts the only asset going up https://t.co/4X4yEUovCZ"
+        },
+        {
+          "created_at": "2026-12-14T17:48:17.000Z",
+          "id": "2132533148495790132",
+          "images": [
+            "https://pbs.twimg.com/media/HZhHjtPXIAAH0qA.jpg"
+          ],
+          "text": "you're not wrong the market is wrong https://t.co/HZ51bBUxlA"
         }
       ],
       "reads": {
-        "2131302699966611753": "No call",
         "2131446333949235698": "No call",
         "2131590515191918823": "No call",
         "2131725952207945849": "No call",
@@ -2762,7 +2764,8 @@
         "2132333332075851911": "No call",
         "2132345549408137595": "No call",
         "2132440361360605447": "No call",
-        "2132515993411084550": "No call"
+        "2132515993411084550": "No call",
+        "2132533148495790132": "No call"
       },
       "replies": [
         {
@@ -2860,10 +2863,6 @@
         }
       ],
       "threads": {
-        "2129688725537866040": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129694207141204297": {
           "alerted": [],
           "self_replies": 0
@@ -3298,10 +3297,13 @@
         "2132515993411084550": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132533148495790132": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131302699966611753": false,
         "2131446333949235698": true,
         "2131582597318709750": true,
         "2131590515191918823": false,
@@ -3335,7 +3337,8 @@
         "2132515993411084550": true,
         "2132516861422260431": false,
         "2132524923092406518": false,
-        "2132525023189700827": false
+        "2132525023189700827": false,
+        "2132533148495790132": true
       },
       "user_id": "973261472"
     },
@@ -8875,5 +8878,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-14T17:40:26+00:00"
+  "updated_at": "2026-12-14T17:50:27+00:00"
 }
