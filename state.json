@@ -6119,6 +6119,15 @@
     "notthreadguy": {
       "backfilled": true,
       "biases": {
+        "btc": {
+          "market": "crypto",
+          "post_id": "2132604601400492118",
+          "reason": "He endorses the 'bitcoin is safer than banks' narrative, saying there is 'zero reasonable explanation why this narrative isn't dominating markets', which implies BTC should be bid.",
+          "scope": "btc",
+          "since": "2026-12-14",
+          "stance": "bullish",
+          "updated_at": "2026-12-14T22:32:13.000Z"
+        },
         "crypto market": {
           "market": "crypto",
           "post_id": "2119559301391938001",
@@ -6189,7 +6198,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2132588478995013778",
+      "last_id": "2132604601400492118",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6225,12 +6234,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-12T23:23:15.000Z",
-          "id": "2131892667726606560",
-          "reply_to_id": "2131889882482332153",
-          "text": "long btc but don't love the expression which i could short the bank index thing but HL doesn't have what do i do i feel like a literal schizophrenic"
-        },
         {
           "created_at": "2026-12-12T23:46:58.000Z",
           "id": "2131898637060079961",
@@ -6337,6 +6340,12 @@
           "id": "2132585899150201062",
           "reply_to_id": "2132585424610848830",
           "text": "gg mr prince"
+        },
+        {
+          "created_at": "2026-12-14T22:32:13.000Z",
+          "id": "2132604601400492118",
+          "quoted_text": "I feel like there's at least a 50% chance that we're on the verge of \"bitcoin is safer than the banking system\" narrative and it's pretty clear to translate that into buying calls? But idk tho.",
+          "text": "there\u2019s zero reasonable explanation why this narrative isn\u2019t dominating markets other than the social leaders of bitcoin are beyond incapable of shilling anything https://t.co/WR9oQwxO3q"
         }
       ],
       "reads": {
@@ -6357,7 +6366,8 @@
         "2132514589904638047": "No call",
         "2132567142155591902": "No call",
         "2132585424610848830": "No call",
-        "2132585899150201062": "No call"
+        "2132585899150201062": "No call",
+        "2132604601400492118": "VIEW bullish on btc"
       },
       "replies": [
         {
@@ -6452,10 +6462,6 @@
         }
       ],
       "threads": {
-        "2128497747988791366": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2128504836400238897": {
           "alerted": [],
           "self_replies": 0
@@ -6855,10 +6861,15 @@
         "2132585424610848830": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2132604601400492118": {
+          "alerted": [
+            "bias:btc:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131892667726606560": true,
         "2131898637060079961": true,
         "2132152283945140241": false,
         "2132153469939122600": false,
@@ -6892,7 +6903,8 @@
         "2132586195569758550": false,
         "2132587436140298468": false,
         "2132588440193569096": false,
-        "2132588478995013778": false
+        "2132588478995013778": false,
+        "2132604601400492118": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8877,5 +8889,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-14T22:28:21+00:00"
+  "updated_at": "2026-12-14T22:34:22+00:00"
 }
