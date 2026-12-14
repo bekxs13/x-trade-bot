@@ -205,7 +205,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2132516399834947754",
+      "last_id": "2132558714943258856",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -376,14 +376,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-10T19:51:13.000Z",
-          "id": "2131114534371024983",
-          "images": [
-            "https://pbs.twimg.com/media/HZM9W-YbgAAMyNj.jpg"
-          ],
-          "text": "https://t.co/LWREQs2jAX"
-        },
-        {
           "created_at": "2026-12-10T19:55:52.000Z",
           "id": "2131115702065193395",
           "images": [
@@ -495,10 +487,17 @@
             "https://pbs.twimg.com/media/HZfCxuNbQAASOiF.jpg"
           ],
           "text": "We\u2019ve achieved goyception internally https://t.co/qhwP5bWh8C"
+        },
+        {
+          "created_at": "2026-12-14T19:29:53.000Z",
+          "id": "2132558714943258856",
+          "images": [
+            "https://pbs.twimg.com/media/HZhe2OGbwAEmHK4.jpg"
+          ],
+          "text": "TA was slightly off but not that much, still hate em tho https://t.co/KK14Gt4k7i"
         }
       ],
       "reads": {
-        "2131114534371024983": "No call",
         "2131115702065193395": "No call: bearish on stocks/macro (65%, too unsure)",
         "2131116700070486347": "No call",
         "2131120434733293615": "No call",
@@ -517,7 +516,8 @@
         "2132334511115702646": "No call",
         "2132346222157635962": "No call",
         "2132347468885246198": "No call",
-        "2132387138901839962": "No call"
+        "2132387138901839962": "No call",
+        "2132558714943258856": "No call: bearish on ANT (60%, too unsure)"
       },
       "replies": [
         {
@@ -612,10 +612,6 @@
         }
       ],
       "threads": {
-        "2127173453870682200": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2127229547838120240": {
           "alerted": [],
           "self_replies": 0
@@ -1036,10 +1032,13 @@
         "2132387138901839962": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132558714943258856": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131114534371024983": false,
         "2131115702065193395": false,
         "2131116700070486347": true,
         "2131120434733293615": false,
@@ -1073,7 +1072,8 @@
         "2132347468885246198": false,
         "2132349106827976898": false,
         "2132387138901839962": false,
-        "2132516399834947754": true
+        "2132516399834947754": true,
+        "2132558714943258856": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8883,5 +8883,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-14T19:26:24+00:00"
+  "updated_at": "2026-12-14T19:30:47+00:00"
 }
