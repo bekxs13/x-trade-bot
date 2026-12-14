@@ -205,7 +205,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2132349106827976898",
+      "last_id": "2132387138901839962",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -376,11 +376,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-10T19:34:12.000Z",
-          "id": "2131110250065625284",
-          "text": "Juan Pablo Morgan Chase"
-        },
-        {
           "created_at": "2026-12-10T19:51:13.000Z",
           "id": "2131114534371024983",
           "images": [
@@ -492,10 +487,17 @@
           "created_at": "2026-12-14T05:30:28.000Z",
           "id": "2132347468885246198",
           "text": "I work at Event Hospitality Solutions"
+        },
+        {
+          "created_at": "2026-12-14T08:08:06.000Z",
+          "id": "2132387138901839962",
+          "images": [
+            "https://pbs.twimg.com/media/HZfCxuNbQAASOiF.jpg"
+          ],
+          "text": "We\u2019ve achieved goyception internally https://t.co/qhwP5bWh8C"
         }
       ],
       "reads": {
-        "2131110250065625284": "No call",
         "2131114534371024983": "No call",
         "2131115702065193395": "No call: bearish on stocks/macro (65%, too unsure)",
         "2131116700070486347": "No call",
@@ -514,7 +516,8 @@
         "2131590620439589062": "No call",
         "2132334511115702646": "No call",
         "2132346222157635962": "No call",
-        "2132347468885246198": "No call"
+        "2132347468885246198": "No call",
+        "2132387138901839962": "No call"
       },
       "replies": [
         {
@@ -609,10 +612,6 @@
         }
       ],
       "threads": {
-        "2127169922342257022": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2127173453870682200": {
           "alerted": [],
           "self_replies": 0
@@ -1033,10 +1032,13 @@
         "2132347468885246198": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132387138901839962": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131110250065625284": false,
         "2131114534371024983": false,
         "2131115702065193395": false,
         "2131116700070486347": true,
@@ -1070,7 +1072,8 @@
         "2132334511115702646": false,
         "2132346222157635962": false,
         "2132347468885246198": false,
-        "2132349106827976898": false
+        "2132349106827976898": false,
+        "2132387138901839962": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8837,5 +8840,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-13",
-  "updated_at": "2026-12-14T08:08:17+00:00"
+  "updated_at": "2026-12-14T08:10:25+00:00"
 }
