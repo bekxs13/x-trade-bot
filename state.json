@@ -6122,6 +6122,15 @@
           "stance": "bullish",
           "updated_at": "2026-11-08T22:34:51.000Z"
         },
+        "eth": {
+          "market": "crypto",
+          "post_id": "2132304073441640820",
+          "reason": "Rhetorical 'did you know vitalik... has a coin?' is a bullish ETH pitch, consistent with recent posts praising Vitalik and mocking people short coins.",
+          "scope": "eth",
+          "since": "2026-12-14",
+          "stance": "bullish",
+          "updated_at": "2026-12-14T02:38:02.000Z"
+        },
         "hype": {
           "market": "crypto",
           "post_id": "2115824151042883677",
@@ -6174,7 +6183,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2132303169984049213",
+      "last_id": "2132304073441640820",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6210,12 +6219,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-12T19:30:54.000Z",
-          "id": "2131834197409214788",
-          "reply_to_id": "2131826469240230151",
-          "text": "@DarioAmodei you know what @NYCMayor you were onto something with this whole tax the rich rally. run that shit back for me"
-        },
         {
           "created_at": "2026-12-12T21:34:59.000Z",
           "id": "2131865421049716778",
@@ -6320,6 +6323,11 @@
           "id": "2132263018352525550",
           "reply_to_id": "2131889882482332153",
           "text": "nvm bc it was completely a nothing burger sorry \ud83d\udd25"
+        },
+        {
+          "created_at": "2026-12-14T02:38:02.000Z",
+          "id": "2132304073441640820",
+          "text": "did you know vitalik, the most important cryptographer in the world, when the field is the most important its ever been to society ever, has a coin?"
         }
       ],
       "reads": {
@@ -6337,7 +6345,8 @@
         "2132163895515127811": "No call",
         "2132163919376753101": "Read together with the post it replies to",
         "2132179599115354535": "No call: bullish on crypto market (65%, too unsure)",
-        "2132224517879878060": "No call"
+        "2132224517879878060": "No call",
+        "2132304073441640820": "VIEW bullish on eth"
       },
       "replies": [
         {
@@ -6432,10 +6441,6 @@
         }
       ],
       "threads": {
-        "2128465763208167589": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128468524360409267": {
           "alerted": [],
           "self_replies": 0
@@ -6833,10 +6838,15 @@
         "2132224517879878060": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132304073441640820": {
+          "alerted": [
+            "bias:eth:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131834197409214788": false,
         "2131865421049716778": false,
         "2131869175467348356": false,
         "2131885463694897254": true,
@@ -6870,7 +6880,8 @@
         "2132263018352525550": false,
         "2132298737733308616": false,
         "2132298876858298515": false,
-        "2132303169984049213": false
+        "2132303169984049213": false,
+        "2132304073441640820": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8858,5 +8869,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-13",
-  "updated_at": "2026-12-14T02:36:21+00:00"
+  "updated_at": "2026-12-14T02:38:23+00:00"
 }
