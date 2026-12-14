@@ -1163,12 +1163,12 @@
         },
         "spx": {
           "market": "stocks",
-          "post_id": "2132510415179702549",
-          "reason": "Sarcastic 'really cool below 7150 SPX, super safe / strong' reads as bearish/risky below the 7150 level he flagged earlier, matching his recorded bearish SPX view.",
+          "post_id": "2132511267764179440",
+          "reason": "Reply says the 'super safe / strong' line was sarcasm and the SPX price action 'looks like ass' below 7150, matching the recorded bearish SPX view.",
           "scope": "SPX",
           "since": "2026-12-04",
           "stance": "bearish",
-          "updated_at": "2026-12-14T16:17:57.000Z"
+          "updated_at": "2026-12-14T16:21:21.000Z"
         },
         "vvv": {
           "market": "crypto",
@@ -1237,7 +1237,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2132510415179702549",
+      "last_id": "2132511267764179440",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1275,15 +1275,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-12T22:55:46.000Z",
-          "id": "2131885753965896172",
-          "images": [
-            "https://pbs.twimg.com/media/HZX6xsXaEAA8yfr.jpg"
-          ],
-          "reply_to_id": "2131885304676270187",
-          "text": "Gold on weekly might make more sense lol https://t.co/w4ODxY6Znu"
-        },
         {
           "created_at": "2026-12-12T23:02:36.000Z",
           "id": "2131887471772520657",
@@ -1417,10 +1408,15 @@
             "https://pbs.twimg.com/media/HZgy6y6bYAA6elL.jpg"
           ],
           "text": "Yeah man really cool below 7150 SPX, super safe / strong into Oracle $ORCL  earnings\n\n(looks like FOMC where we rallied early, sold mid day, rallied EOD.) \n\ncc @backquant https://t.co/rpoJIWLvNA"
+        },
+        {
+          "created_at": "2026-12-14T16:21:21.000Z",
+          "id": "2132511267764179440",
+          "reply_to_id": "2132510415179702549",
+          "text": "this is sarcasm btw this looks like ass / boring pa"
         }
       ],
       "reads": {
-        "2131885753965896172": "No call",
         "2131887471772520657": "No call: bearish on crypto market (same view as before)",
         "2131890698819682742": "No call",
         "2131920965252862083": "No call",
@@ -1437,7 +1433,8 @@
         "2132333428158980208": "No call",
         "2132343280331530377": "No call",
         "2132494166945063020": "No call: bearish on btc (same view as before)",
-        "2132510415179702549": "No call: bearish on SPX (same view as before)"
+        "2132510415179702549": "No call: bearish on SPX (same view as before)",
+        "2132511267764179440": "No call: bearish on SPX (same view as before)"
       },
       "replies": [
         {
@@ -1942,11 +1939,10 @@
         },
         "2132510415179702549": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2131885753965896172": true,
         "2131887471772520657": true,
         "2131890698819682742": true,
         "2131920965252862083": false,
@@ -1980,7 +1976,8 @@
         "2132507840665575523": true,
         "2132507881895600522": false,
         "2132509539434152037": false,
-        "2132510415179702549": true
+        "2132510415179702549": true,
+        "2132511267764179440": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8840,5 +8837,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-14T16:18:26+00:00"
+  "updated_at": "2026-12-14T16:22:23+00:00"
 }
