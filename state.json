@@ -2359,7 +2359,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2132298044695523482",
+      "last_id": "2132311462391451895",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2752,12 +2752,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-13T01:16:39.000Z",
-          "id": "2131921205137445252",
-          "reply_to_id": "2131906454710018131",
-          "text": "@SpoiledBySpoily \ud83d\ude2d\ud83d\ude2d\ud83d\ude2d\ud83d\ude2d\ud83d\ude2d"
-        },
-        {
           "created_at": "2026-12-13T01:50:12.000Z",
           "id": "2131929649819041913",
           "reply_to_id": "2131925707647566069",
@@ -2843,6 +2837,12 @@
           "id": "2132298044695523482",
           "reply_to_id": "2132297292577161299",
           "text": "@Iam_Polycarp @Fiskantes i dont know whether his motives are genuine or not, im just explaining why his actions may be that way, donating to politicians also is in alignment with the same thesis, you need everybody on your side if this is what you believe"
+        },
+        {
+          "created_at": "2026-12-14T03:07:23.000Z",
+          "id": "2132311462391451895",
+          "reply_to_id": "2132301487799706026",
+          "text": "next wave wont look like last wave, onchain experimentation has been lacking, hopefully as the models become cheaper & more people start prompting there will be more experimentation onchain, the reason ceilings have been so low is because there hasnt been any new viral mini game for people to play"
         }
       ],
       "threads": {
@@ -3304,7 +3304,6 @@
         "2131907393407668460": true,
         "2131908763841888606": true,
         "2131918399672336593": false,
-        "2131921205137445252": false,
         "2131921542129008943": false,
         "2131921563750703255": false,
         "2131929649819041913": false,
@@ -3323,7 +3322,8 @@
         "2132242615051645292": false,
         "2132242678868033677": false,
         "2132243047597658555": true,
-        "2132298044695523482": false
+        "2132298044695523482": false,
+        "2132311462391451895": true
       },
       "user_id": "973261472"
     },
@@ -3747,7 +3747,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2132302280443470255",
+      "last_id": "2132311403981881799",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3783,14 +3783,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-09T18:49:19.000Z",
-          "id": "2130736568314802328",
-          "images": [
-            "https://pbs.twimg.com/media/HZHlnM3WEAAg0v-.jpg"
-          ],
-          "text": "cool website https://t.co/CNQIiyCDoY"
-        },
         {
           "created_at": "2026-12-09T20:39:28.000Z",
           "id": "2130764288239317408",
@@ -3923,10 +3915,14 @@
           ],
           "quoted_text": "Public listing + fwd guidance demand has entered the chat https://t.co/HtwZ4M1TJi",
           "text": "no dangerous models? bearish honestly https://t.co/z0u3Pj9Igq https://t.co/5WfhBpOv6s"
+        },
+        {
+          "created_at": "2026-12-14T03:07:09.000Z",
+          "id": "2132311403981881799",
+          "text": "lamar jackson has only won 3 playoff games in his entire career"
         }
       ],
       "reads": {
-        "2130736568314802328": "No call",
         "2130764288239317408": "No call",
         "2130813744263635246": "No call",
         "2130814297466909157": "No call",
@@ -3943,7 +3939,8 @@
         "2131508296104513729": "No call",
         "2131811911599849911": "No call",
         "2131828608377246187": "No call: bullish on ai stocks (55%, too unsure)",
-        "2132302280443470255": "No call"
+        "2132302280443470255": "No call",
+        "2132311403981881799": "No call"
       },
       "replies": [
         {
@@ -4041,10 +4038,6 @@
         }
       ],
       "threads": {
-        "2125298990791209043": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125304763990643107": {
           "alerted": [],
           "self_replies": 1
@@ -4444,10 +4437,13 @@
         "2132302280443470255": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132311403981881799": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2130736568314802328": false,
         "2130764288239317408": false,
         "2130813744263635246": false,
         "2130814297466909157": false,
@@ -4481,7 +4477,8 @@
         "2131832174219268450": false,
         "2131832341244919976": false,
         "2131952000464265567": false,
-        "2132302280443470255": true
+        "2132302280443470255": true,
+        "2132311403981881799": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8869,5 +8866,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-13",
-  "updated_at": "2026-12-14T03:04:20+00:00"
+  "updated_at": "2026-12-14T03:08:22+00:00"
 }
