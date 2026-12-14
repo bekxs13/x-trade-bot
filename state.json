@@ -1097,6 +1097,15 @@
           "stance": "bearish",
           "updated_at": "2026-11-26T07:11:23.000Z"
         },
+        "ant": {
+          "market": "stocks",
+          "post_id": "2132583107983474805",
+          "reason": "Calls the 131 wick a \"perfect rejection before shareunlocks\" and says to turn short if the call IV squeeze dies; the chart is Anthropic on NASDAQ, so this is the stock, not the Solana token.",
+          "scope": "ANT",
+          "since": "2026-12-14",
+          "stance": "bearish",
+          "updated_at": "2026-12-14T21:06:49.000Z"
+        },
         "btc": {
           "market": "crypto",
           "post_id": "2132528704710738238",
@@ -1254,7 +1263,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2132582795503714630",
+      "last_id": "2132583107983474805",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1292,11 +1301,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-14T03:16:10.000Z",
-          "id": "2132313672810963358",
-          "text": "The market continues to reject at lower highs, just like your ex rejected you after trying to get back together.\n\nWe keep grinding down as she grinds on someone else.\n\nWhat I see, what I am looking for, and some rambles! \n\nTonight's video: \n\nhttps://t.co/KEhXcCV0gE"
-        },
         {
           "created_at": "2026-12-14T03:36:59.000Z",
           "id": "2132318910309597524",
@@ -1446,10 +1450,18 @@
           "id": "2132582795503714630",
           "quoted_text": "A lot of people talking about $ANT\n\nThis a new stock/IPO. Gamblers cope. \n\nNever really touch IPOs, but my TG was warned that 130-140 was a very high possibility. Acceptance under 120 failed into OPEX.\n\nHere is Dec 18-31, Jan OPEX positions. https://t.co/lrkIpBPggf",
           "text": "Perfect rejection before shareunlocks, OPEX Friday.\n\nSee what happens. If Call IV dies off, and the squeeze upwards dies, there is your invalidation Long. (Turn short)\n\nNFA. https://t.co/td5DmxXxf6"
+        },
+        {
+          "created_at": "2026-12-14T21:06:49.000Z",
+          "id": "2132583107983474805",
+          "images": [
+            "https://pbs.twimg.com/media/HZh1CKHbMAAYAUH.jpg"
+          ],
+          "quoted_text": "A lot of people talking about $ANT\n\nThis a new stock/IPO. Gamblers cope. \n\nNever really touch IPOs, but my TG was warned that 130-140 was a very high possibility. Acceptance under 120 failed into OPEX.\n\nHere is Dec 18-31, Jan OPEX positions. https://t.co/lrkIpBPggf",
+          "text": "Perfect rejection before shareunlocks, OPEX Friday.\n\nSee what happens. If Call IV dies off, and the squeeze upwards dies, there is your invalidation Long. (Turn short)\n\nNFA. https://t.co/IEnDoW1QSA https://t.co/td5DmxXxf6"
         }
       ],
       "reads": {
-        "2132313672810963358": "No call: bearish on crypto market (60%, too unsure)",
         "2132318910309597524": "No call",
         "2132328702193418721": "No call",
         "2132333428158980208": "No call",
@@ -1466,7 +1478,8 @@
         "2132556505346126200": "No call",
         "2132581377510154529": "No call: bearish on ZEC (same view as before)",
         "2132581379322081459": "Read together with the post it replies to",
-        "2132582795503714630": "No call: bearish on ANT (65%, too unsure)"
+        "2132582795503714630": "No call: bearish on ANT (65%, too unsure)",
+        "2132583107983474805": "VIEW bearish on ANT"
       },
       "replies": [
         {
@@ -1561,10 +1574,6 @@
         }
       ],
       "threads": {
-        "2129048639628874152": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129050151083986946": {
           "alerted": [],
           "self_replies": 0
@@ -1972,10 +1981,15 @@
         "2132582795503714630": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132583107983474805": {
+          "alerted": [
+            "bias:ant:bearish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132313672810963358": true,
         "2132318910309597524": false,
         "2132328702193418721": true,
         "2132333428158980208": false,
@@ -2009,7 +2023,8 @@
         "2132581377510154529": true,
         "2132581379322081459": true,
         "2132581846244614598": false,
-        "2132582795503714630": true
+        "2132582795503714630": true,
+        "2132583107983474805": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8861,5 +8876,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-14T21:06:34+00:00"
+  "updated_at": "2026-12-14T21:08:34+00:00"
 }
