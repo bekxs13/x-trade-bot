@@ -6198,7 +6198,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2132605968886431795",
+      "last_id": "2132606161321116133",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6234,11 +6234,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-12T23:46:58.000Z",
-          "id": "2131898637060079961",
-          "text": "nothing like a  little bank run doom posting"
-        },
         {
           "created_at": "2026-12-13T16:34:52.000Z",
           "id": "2132152283945140241",
@@ -6346,10 +6341,14 @@
           "id": "2132604601400492118",
           "quoted_text": "I feel like there's at least a 50% chance that we're on the verge of \"bitcoin is safer than the banking system\" narrative and it's pretty clear to translate that into buying calls? But idk tho.",
           "text": "there\u2019s zero reasonable explanation why this narrative isn\u2019t dominating markets other than the social leaders of bitcoin are beyond incapable of shilling anything https://t.co/WR9oQwxO3q"
+        },
+        {
+          "created_at": "2026-12-14T22:38:25.000Z",
+          "id": "2132606161321116133",
+          "text": "uhhh roy i don't feel so good"
         }
       ],
       "reads": {
-        "2131898637060079961": "No call",
         "2132152283945140241": "No call",
         "2132153469939122600": "No call",
         "2132163895515127811": "No call",
@@ -6367,7 +6366,8 @@
         "2132567142155591902": "No call",
         "2132585424610848830": "No call",
         "2132585899150201062": "No call",
-        "2132604601400492118": "VIEW bullish on btc"
+        "2132604601400492118": "VIEW bullish on btc",
+        "2132606161321116133": "No call"
       },
       "replies": [
         {
@@ -6462,10 +6462,6 @@
         }
       ],
       "threads": {
-        "2128504836400238897": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128513816610967611": {
           "alerted": [],
           "self_replies": 0
@@ -6867,10 +6863,13 @@
             "bias:btc:bullish"
           ],
           "self_replies": 0
+        },
+        "2132606161321116133": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131898637060079961": true,
         "2132152283945140241": false,
         "2132153469939122600": false,
         "2132163895515127811": false,
@@ -6904,7 +6903,8 @@
         "2132588440193569096": false,
         "2132588478995013778": false,
         "2132604601400492118": true,
-        "2132605968886431795": false
+        "2132605968886431795": false,
+        "2132606161321116133": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8889,5 +8889,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-14T22:38:26+00:00"
+  "updated_at": "2026-12-14T22:40:26+00:00"
 }
