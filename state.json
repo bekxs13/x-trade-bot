@@ -6198,7 +6198,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2132610336628838421",
+      "last_id": "2132613602641150367",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6234,11 +6234,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-13T16:34:52.000Z",
-          "id": "2132152283945140241",
-          "text": "why did X stop displaying views when i scroll someones profile this is genuinely horrific"
-        },
         {
           "created_at": "2026-12-13T16:39:35.000Z",
           "id": "2132153469939122600",
@@ -6346,10 +6341,14 @@
           "created_at": "2026-12-14T22:38:25.000Z",
           "id": "2132606161321116133",
           "text": "uhhh roy i don't feel so good"
+        },
+        {
+          "created_at": "2026-12-14T23:07:59.000Z",
+          "id": "2132613602641150367",
+          "text": "unfortunately it's not over, if it was life would be much simpler. instead we must suffer and wait for the world to catch up"
         }
       ],
       "reads": {
-        "2132152283945140241": "No call",
         "2132153469939122600": "No call",
         "2132163895515127811": "No call",
         "2132163919376753101": "Read together with the post it replies to",
@@ -6367,7 +6366,8 @@
         "2132585424610848830": "No call",
         "2132585899150201062": "No call",
         "2132604601400492118": "VIEW bullish on btc",
-        "2132606161321116133": "No call"
+        "2132606161321116133": "No call",
+        "2132613602641150367": "No call"
       },
       "replies": [
         {
@@ -6462,10 +6462,6 @@
         }
       ],
       "threads": {
-        "2128513816610967611": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128521612387631477": {
           "alerted": [],
           "self_replies": 0
@@ -6867,10 +6863,13 @@
         "2132606161321116133": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132613602641150367": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132152283945140241": false,
         "2132153469939122600": false,
         "2132163895515127811": false,
         "2132163919376753101": false,
@@ -6904,7 +6903,8 @@
         "2132604601400492118": true,
         "2132605968886431795": false,
         "2132606161321116133": false,
-        "2132610336628838421": false
+        "2132610336628838421": false,
+        "2132613602641150367": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8889,5 +8889,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-14T23:02:19+00:00"
+  "updated_at": "2026-12-14T23:08:34+00:00"
 }
