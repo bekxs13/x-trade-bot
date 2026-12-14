@@ -1100,12 +1100,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2132494166945063020",
-          "reason": "\"Bearish under 50k personally, bearish under 45 double. EOM should decline\" with BTC at ~46.8k matches the recorded bearish BTC view.",
+          "post_id": "2132528704710738238",
+          "reason": "Says Bitfinex's take 'aligns with mine, higher in 2027', a bullish view on BTC by end of 2027. His recorded view was bearish, and his reply still flags near-term capitulation, so this is a longer-horizon flip.",
           "scope": "btc",
-          "since": "2026-12-03",
-          "stance": "bearish",
-          "updated_at": "2026-12-14T15:13:23.000Z"
+          "since": "2026-12-14",
+          "stance": "bullish",
+          "updated_at": "2026-12-14T17:30:38.000Z"
         },
         "btc forks": {
           "market": "crypto",
@@ -1255,7 +1255,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2132522547434717554",
+      "last_id": "2132528707000770740",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1293,19 +1293,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-13T01:15:41.000Z",
-          "id": "2131920965252862083",
-          "images": [
-            "https://pbs.twimg.com/media/HZYa0SJacAAFI8a.jpg"
-          ],
-          "text": "https://t.co/kGCHUru8of"
-        },
-        {
-          "created_at": "2026-12-13T05:12:13.000Z",
-          "id": "2131980490420920395",
-          "text": "Man this new \"The Weeknd\" is not the guy I grew up listening to or watched bro\n\nFeel fruity now"
-        },
         {
           "created_at": "2026-12-13T09:09:26.000Z",
           "id": "2132040186318172410",
@@ -1436,11 +1423,32 @@
           ],
           "quoted_text": "$AAPL rolling over may be the canary in the coal mine\nCc @BigTrout300\u2019s latest YT clip\u2026",
           "text": "If 330 don't hold, 320-300 are the next targets. $AAPL \n\nDec-Jan expiries https://t.co/4sdolev71Z https://t.co/LTJ09FIyz9"
+        },
+        {
+          "created_at": "2026-12-14T17:30:38.000Z",
+          "id": "2132528704710738238",
+          "images": [
+            "https://pbs.twimg.com/media/HZhCZeCaEAAaIRg.png",
+            "https://pbs.twimg.com/media/HZhClFoasAAEP1V.png",
+            "https://pbs.twimg.com/media/HZhCvdha0AAfxNk.png",
+            "https://pbs.twimg.com/media/HZhC38rbcAA7dXB.png"
+          ],
+          "text": "2027 $BTC take from @bitfinex aligns with mine, higher in 2027. \n\nNice take on Balanced Price as well. I would like to stay above it personally. https://t.co/CDlv9pyzBq"
+        },
+        {
+          "created_at": "2026-12-14T17:30:38.000Z",
+          "id": "2132528707000770740",
+          "images": [
+            "https://pbs.twimg.com/media/HZhDBiraEAAeHJB.png",
+            "https://pbs.twimg.com/media/HZhDG0MbIAE9y6j.png",
+            "https://pbs.twimg.com/media/HZhDLhVbAAAluEH.png",
+            "https://pbs.twimg.com/media/HZhDYmkbkAAV828.png"
+          ],
+          "reply_to_id": "2132528704710738238",
+          "text": "Capitulation? Year end drop? https://t.co/zEiRyUZJlS"
         }
       ],
       "reads": {
-        "2131920965252862083": "No call",
-        "2131980490420920395": "No call",
         "2132040186318172410": "No call",
         "2132188071546568871": "No call",
         "2132229709190832284": "No call",
@@ -1456,7 +1464,9 @@
         "2132510415179702549": "No call: bearish on SPX (same view as before)",
         "2132511267764179440": "No call: bearish on SPX (same view as before)",
         "2132513164495642647": "VIEW bearish on ORCL",
-        "2132522547434717554": "VIEW bearish on AAPL"
+        "2132522547434717554": "VIEW bearish on AAPL",
+        "2132528704710738238": "VIEW bullish on btc",
+        "2132528707000770740": "Read together with the post it replies to"
       },
       "replies": [
         {
@@ -1557,10 +1567,6 @@
         }
       ],
       "threads": {
-        "2128992692977951016": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128999667669311636": {
           "alerted": [],
           "self_replies": 0
@@ -1966,11 +1972,15 @@
             "bias:aapl:bearish"
           ],
           "self_replies": 0
+        },
+        "2132528704710738238": {
+          "alerted": [
+            "bias:btc:bullish"
+          ],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2131920965252862083": false,
-        "2131980490420920395": false,
         "2132040186318172410": false,
         "2132188071546568871": true,
         "2132229709190832284": true,
@@ -2003,7 +2013,9 @@
         "2132518386492112928": true,
         "2132519200673656929": false,
         "2132521832893026463": true,
-        "2132522547434717554": true
+        "2132522547434717554": true,
+        "2132528704710738238": true,
+        "2132528707000770740": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8863,5 +8875,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-14T17:24:25+00:00"
+  "updated_at": "2026-12-14T17:32:23+00:00"
 }
