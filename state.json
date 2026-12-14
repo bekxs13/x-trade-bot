@@ -205,7 +205,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2132559903294398695",
+      "last_id": "2132561801212784998",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -376,11 +376,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-10T19:59:50.000Z",
-          "id": "2131116700070486347",
-          "text": "Complex options structure where I buy short dated put options and then buy even more, even further out of the money, short dated put options"
-        },
-        {
           "created_at": "2026-12-10T20:14:40.000Z",
           "id": "2131120434733293615",
           "text": "Kevin Warsh, people\u2019s champ"
@@ -493,10 +488,15 @@
           "id": "2132559903294398695",
           "quoted_text": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere.",
           "text": "What\u2019s the trade on this https://t.co/cePeBydIV2"
+        },
+        {
+          "created_at": "2026-12-14T19:42:09.000Z",
+          "id": "2132561801212784998",
+          "reply_to_id": "2132559903294398695",
+          "text": "Short aapl?"
         }
       ],
       "reads": {
-        "2131116700070486347": "No call",
         "2131120434733293615": "No call",
         "2131124083408683228": "No call: bearish on GOOGL (60%, too unsure)",
         "2131131915776471171": "No call",
@@ -515,7 +515,8 @@
         "2132347468885246198": "No call",
         "2132387138901839962": "No call",
         "2132558714943258856": "No call: bearish on ANT (60%, too unsure)",
-        "2132559903294398695": "No call"
+        "2132559903294398695": "No call",
+        "2132561801212784998": "No call: bearish on AAPL (55%, too unsure)"
       },
       "replies": [
         {
@@ -1033,11 +1034,10 @@
         },
         "2132559903294398695": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2131116700070486347": true,
         "2131120434733293615": false,
         "2131124083408683228": false,
         "2131131915776471171": false,
@@ -1071,7 +1071,8 @@
         "2132387138901839962": false,
         "2132516399834947754": true,
         "2132558714943258856": true,
-        "2132559903294398695": true
+        "2132559903294398695": true,
+        "2132561801212784998": true
       },
       "user_id": "1446541960181858315"
     },
@@ -1253,7 +1254,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2132559540411654462",
+      "last_id": "2132561439294685310",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1473,12 +1474,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-14T16:07:53.000Z",
-          "id": "2132507881895600522",
-          "reply_to_id": "2132505013142388744",
-          "text": "@miacarterxbt \ud83d\ude05"
-        },
-        {
           "created_at": "2026-12-14T16:14:28.000Z",
           "id": "2132509539434152037",
           "reply_to_id": "2132509135484977177",
@@ -1561,6 +1556,12 @@
           "id": "2132559540411654462",
           "reply_to_id": "2132558725860962572",
           "text": "@Fritobags kinda why I am sitting out haha"
+        },
+        {
+          "created_at": "2026-12-14T19:40:42.000Z",
+          "id": "2132561439294685310",
+          "reply_to_id": "2132560798551822373",
+          "text": "@btc__gabriel Not sure ! If QQQ rolls over might be plz"
         }
       ],
       "threads": {
@@ -1989,7 +1990,6 @@
         "2132349028113559655": false,
         "2132403642615677161": true,
         "2132494166945063020": true,
-        "2132507881895600522": false,
         "2132509539434152037": false,
         "2132510415179702549": true,
         "2132511267764179440": true,
@@ -2012,7 +2012,8 @@
         "2132557072885764424": false,
         "2132557324598522272": true,
         "2132559461214826612": false,
-        "2132559540411654462": false
+        "2132559540411654462": false,
+        "2132561439294685310": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8875,5 +8876,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-14T19:36:21+00:00"
+  "updated_at": "2026-12-14T19:42:28+00:00"
 }
