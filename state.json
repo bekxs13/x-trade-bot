@@ -1190,6 +1190,15 @@
           "stance": "bearish",
           "updated_at": "2026-12-14T16:21:21.000Z"
         },
+        "strc": {
+          "market": "stocks",
+          "post_id": "2132857585309261856",
+          "reason": "Says the 'crypto credit' stocks like $STRC (Strategy's preferred) are nuking after the over-issuance news. This is a bearish view on the Strategy preferred, a stock, not the Base token.",
+          "scope": "STRC",
+          "since": "2026-12-15",
+          "stance": "bearish",
+          "updated_at": "2026-12-15T15:17:29.000Z"
+        },
         "vvv": {
           "market": "crypto",
           "post_id": "2131149876100764034",
@@ -1257,7 +1266,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2132855934817018244",
+      "last_id": "2132857585309261856",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1295,17 +1304,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-14T16:17:57.000Z",
-          "id": "2132510415179702549",
-          "images": [
-            "https://pbs.twimg.com/media/HZgyU5GaYAA2BbD.png",
-            "https://pbs.twimg.com/media/HZgyoWxbMAAc-Xd.jpg",
-            "https://pbs.twimg.com/media/HZgy5dsa4AA-3yn.png",
-            "https://pbs.twimg.com/media/HZgy6y6bYAA6elL.jpg"
-          ],
-          "text": "Yeah man really cool below 7150 SPX, super safe / strong into Oracle $ORCL  earnings\n\n(looks like FOMC where we rallied early, sold mid day, rallied EOD.) \n\ncc @backquant https://t.co/rpoJIWLvNA"
-        },
         {
           "created_at": "2026-12-14T16:21:21.000Z",
           "id": "2132511267764179440",
@@ -1450,10 +1448,18 @@
           "id": "2132847013935173668",
           "quoted_text": "We are LIVE with our 4th external manager on Pear's Vault infrastructure.\n\nThe Trout Capital Vault (managed by legendary trader @BigTrout300) is a 'Long Strategy Vault' with a primary goal of maximizing long positions on 'up and to the right' growth assets.\n\nThe main focus of the strategy centres on maximizing long trend before reducing positions, taking profit and hedging once exhaustion sets in.\n\nDeposit now at: https://t.co/qMlv00EC62",
           "text": "Happy to team up with @pear_protocol and launch T.C. Public Vault going into the new cycle! \ud83d\udc1f\u2728\ud83c\udf50\n\nWill do a big write up in a bit about this. \n\nBeyond happy, thankful. Excited to perform for people who engage. \n\nBigTrout Mode https://t.co/zBGgFGGdL2"
+        },
+        {
+          "created_at": "2026-12-15T15:17:29.000Z",
+          "id": "2132857585309261856",
+          "images": [
+            "https://pbs.twimg.com/media/HZluq9ya8AAyVU-.jpg"
+          ],
+          "quoted_text": "[ ZOOMER ] \n\nMICHAEL SAYLOR'S STRATEGY ADMITS THEY \"OVER-ISSUED $STRC\", SAYS THEY PERHAPS SHOULD HAVE REDUCED THE DIVIDEND RATE OR NOT USED ALL THE MONEY TO BUY $BTC: COINDESK",
+          "text": "Remember how I said short $STRC / sell premiums in it?\n\nEvery day.. 80-120k was sitting just making sure it never got to peg. \n\nNever tell WS you are never giving the penny or tapping the ATM.. sure enough, these \u201ccrypto credit\u201d (idk what to call it \ud83e\udd21) stocks are nuking. https://t.co/GiFpdXF1Tq https://t.co/3n9JlPyVw5"
         }
       ],
       "reads": {
-        "2132510415179702549": "No call: bearish on SPX (same view as before)",
         "2132511267764179440": "No call: bearish on SPX (same view as before)",
         "2132513164495642647": "VIEW bearish on ORCL",
         "2132522547434717554": "VIEW bearish on AAPL",
@@ -1472,7 +1478,8 @@
         "2132641969667289130": "No call",
         "2132656645188800795": "No call",
         "2132722781037150403": "No call",
-        "2132847013935173668": "No call"
+        "2132847013935173668": "No call",
+        "2132857585309261856": "VIEW bearish on STRC"
       },
       "replies": [
         {
@@ -1567,10 +1574,6 @@
         }
       ],
       "threads": {
-        "2129685545244913876": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129720098999210278": {
           "alerted": [
             "bias:zec:bearish"
@@ -1980,10 +1983,15 @@
         "2132847013935173668": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132857585309261856": {
+          "alerted": [
+            "bias:strc:bearish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132510415179702549": true,
         "2132511267764179440": true,
         "2132513164495642647": true,
         "2132522547434717554": true,
@@ -2017,7 +2025,8 @@
         "2132853707419394147": false,
         "2132853728856486193": false,
         "2132854414868447700": true,
-        "2132855934817018244": false
+        "2132855934817018244": false,
+        "2132857585309261856": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8892,5 +8901,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-15T15:12:20+00:00"
+  "updated_at": "2026-12-15T15:18:27+00:00"
 }
