@@ -214,7 +214,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2132954486671048935",
+      "last_id": "2132958343379792274",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -385,11 +385,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-14T05:25:31.000Z",
-          "id": "2132346222157635962",
-          "text": "Looksmaxing is  cope that God didn\u2019t choose you More"
-        },
-        {
           "created_at": "2026-12-14T05:30:28.000Z",
           "id": "2132347468885246198",
           "text": "I work at Event Hospitality Solutions"
@@ -502,10 +497,14 @@
           "created_at": "2026-12-15T21:11:32.000Z",
           "id": "2132946683613020564",
           "text": "S&amp;P negative year 1 of 10 loading\u2026"
+        },
+        {
+          "created_at": "2026-12-15T21:57:52.000Z",
+          "id": "2132958343379792274",
+          "text": "Looks like there\u2019s a subexponential classical algorithm for elliptic-curve discrete log in F_{2^N} so I\u2019ll be taking profit on my chillhouse tokens here"
         }
       ],
       "reads": {
-        "2132346222157635962": "No call",
         "2132347468885246198": "No call",
         "2132387138901839962": "No call",
         "2132558714943258856": "No call: bearish on ANT (60%, too unsure)",
@@ -520,7 +519,8 @@
         "2132877442125869531": "No call",
         "2132909829933195604": "No call",
         "2132919349908517055": "VIEW bullish on RVI",
-        "2132946683613020564": "No call: bearish on stocks/macro (same view as before)"
+        "2132946683613020564": "No call: bearish on stocks/macro (same view as before)",
+        "2132958343379792274": "No call"
       },
       "replies": [
         {
@@ -615,10 +615,6 @@
         }
       ],
       "threads": {
-        "2127971244918308869": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128202287025963405": {
           "alerted": [],
           "self_replies": 0
@@ -1039,10 +1035,13 @@
         "2132946683613020564": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132958343379792274": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132346222157635962": false,
         "2132347468885246198": false,
         "2132387138901839962": false,
         "2132558714943258856": true,
@@ -1076,7 +1075,8 @@
         "2132935664144728510": false,
         "2132946683613020564": true,
         "2132948677132271714": false,
-        "2132954486671048935": false
+        "2132954486671048935": false,
+        "2132958343379792274": true
       },
       "user_id": "1446541960181858315"
     },
@@ -1276,7 +1276,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2132957400844169485",
+      "last_id": "2132958225368756658",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1478,12 +1478,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-15T20:58:14.000Z",
-          "id": "2132943335916744732",
-          "reply_to_id": "2132942970542498103",
-          "text": "@GontiRebirthed The market probably chops more"
-        },
-        {
           "created_at": "2026-12-15T20:58:23.000Z",
           "id": "2132943377192869896",
           "reply_to_id": "2132942903953813589",
@@ -1569,6 +1563,12 @@
           ],
           "reply_to_id": "2132956921598734773",
           "text": "@dinosaurteef https://t.co/k2DRQyCNFV"
+        },
+        {
+          "created_at": "2026-12-15T21:57:24.000Z",
+          "id": "2132958225368756658",
+          "reply_to_id": "2132958176647799237",
+          "text": "@logtradez @BluntedBeats BTM"
         }
       ],
       "threads": {
@@ -2004,7 +2004,6 @@
         "2132931382674600336": true,
         "2132941082585637267": true,
         "2132943067707834602": true,
-        "2132943335916744732": true,
         "2132943377192869896": true,
         "2132944069907419312": true,
         "2132944907686084806": true,
@@ -2020,7 +2019,8 @@
         "2132952699939570136": false,
         "2132953096074747939": false,
         "2132953381690036442": false,
-        "2132957400844169485": false
+        "2132957400844169485": false,
+        "2132958225368756658": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8894,5 +8894,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-15T21:54:25+00:00"
+  "updated_at": "2026-12-15T21:58:20+00:00"
 }
