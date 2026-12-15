@@ -2373,7 +2373,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2132712154633535935",
+      "last_id": "2132712443323511064",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2622,19 +2622,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-12T18:28:00.000Z",
-          "id": "2131818365488656786",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2131451091904798720/img/YinKn_ueIhuTyYl6.jpg"
-          ],
-          "text": "the SoftBank situation reflects growing uncertainty around the AI trade\n\ninvestors are questioning whether OpenAI and Anthropic can generate enough revenue to justify their massive spending commitments\n\nif Leopold's projection of $1T in combined ARR by 2027 plays out, we could see a significant repricing across the AI sector"
-        },
-        {
-          "created_at": "2026-12-13T00:21:39.000Z",
-          "id": "2131907365071196648",
-          "text": "im ngl im honestly in disbelief im not short banks atm"
-        },
-        {
           "created_at": "2026-12-13T00:21:46.000Z",
           "id": "2131907393407668460",
           "text": "how tf did we miss that"
@@ -2744,11 +2731,20 @@
           "created_at": "2026-12-15T05:39:36.000Z",
           "id": "2132712154633535935",
           "text": "ok so my worst two trades since october have been attempting a bitcoin long and shorting anthropic"
+        },
+        {
+          "created_at": "2026-12-15T05:40:14.000Z",
+          "id": "2132712314654900617",
+          "quoted_text": "ok so my worst two trades since october have been attempting a bitcoin long and shorting anthropic",
+          "text": "we will not be doing either of these things for the foreseeable future until things change https://t.co/RuhymIDJqc"
+        },
+        {
+          "created_at": "2026-12-15T05:40:45.000Z",
+          "id": "2132712443323511064",
+          "text": "crypto shorts have been getting free rides nonstop its nuts man"
         }
       ],
       "reads": {
-        "2131818365488656786": "No call",
-        "2131907365071196648": "VIEW bearish on banks",
         "2131907393407668460": "No call",
         "2131908763841888606": "No call: bearish on banks (same view as before)",
         "2131918399672336593": "No call",
@@ -2765,7 +2761,9 @@
         "2132693487397319125": "No call",
         "2132693591671615999": "No call: bearish on AAPL (50%, too unsure)",
         "2132694064407384410": "No call",
-        "2132712154633535935": "No call"
+        "2132712154633535935": "No call",
+        "2132712314654900617": "No call: maybe exit ANT (65%, too unsure)",
+        "2132712443323511064": "No call"
       },
       "replies": [
         {
@@ -2863,16 +2861,6 @@
         }
       ],
       "threads": {
-        "2129807961631695056": {
-          "alerted": [],
-          "self_replies": 0
-        },
-        "2129809061650522432": {
-          "alerted": [
-            "bias:btc:bullish"
-          ],
-          "self_replies": 0
-        },
         "2129820164371968484": {
           "alerted": [],
           "self_replies": 0
@@ -3298,11 +3286,17 @@
         "2132712154633535935": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132712314654900617": {
+          "alerted": [],
+          "self_replies": 0
+        },
+        "2132712443323511064": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131818365488656786": true,
-        "2131907365071196648": true,
         "2131907393407668460": true,
         "2131908763841888606": true,
         "2131918399672336593": false,
@@ -3335,7 +3329,9 @@
         "2132693775382380572": false,
         "2132694064407384410": false,
         "2132699327541694769": false,
-        "2132712154633535935": true
+        "2132712154633535935": true,
+        "2132712314654900617": true,
+        "2132712443323511064": true
       },
       "user_id": "973261472"
     },
@@ -8892,5 +8888,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-15T05:40:27+00:00"
+  "updated_at": "2026-12-15T05:42:41+00:00"
 }
