@@ -2117,12 +2117,12 @@
         },
         "hype": {
           "market": "crypto",
-          "post_id": "2130936873123975468",
-          "reason": "\"hype/btc pair weekly is pretty wild\" with a chart of HYPE breaking out against BTC repeats the bullish HYPE view already on record.",
+          "post_id": "2132905422772154685",
+          "reason": "\"hype showing signs of life\" is a bullish read on HYPE, matching his recorded bullish view.",
           "scope": "HYPE",
           "since": "2026-12-04",
           "stance": "bullish",
-          "updated_at": "2026-12-10T08:05:16.000Z"
+          "updated_at": "2026-12-15T18:27:34.000Z"
         },
         "memecoins": {
           "market": "crypto",
@@ -2371,7 +2371,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2132898052298129450",
+      "last_id": "2132905422772154685",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2620,11 +2620,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-13T00:27:12.000Z",
-          "id": "2131908763841888606",
-          "text": "can we get $KRE on @tradexyz @sershokunin \ud83d\ude4f\ud83c\udffe"
-        },
-        {
           "created_at": "2026-12-13T01:05:30.000Z",
           "id": "2131918399672336593",
           "quoted_text": "When states legalize sports betting, suddenly losses by local NFL teams increase the odds that men will beat their wives.\n\nUnfortunately, there is no compensating effect for winning. That is, a win does not reduce rates of domestic violence.",
@@ -2743,10 +2738,14 @@
             "https://pbs.twimg.com/amplify_video_thumb/2132799088358010880/img/dAnnKW3ufuYHtMS5.jpg"
           ],
           "text": "my biggest concern with Bitcoin right now is the uncertainty around whether we're facing a quantum or classical attack on its cryptography\n\nif a classical attack is possible, the timeline for upgrading Bitcoin becomes significantly more urgent\n\none of BTC's strongest attributes has always been the ability to hold it indefinitely without doing anything. a mandatory migration to new cryptography could fundamentally challenge that, especially for dormant wallets like Satoshi's"
+        },
+        {
+          "created_at": "2026-12-15T18:27:34.000Z",
+          "id": "2132905422772154685",
+          "text": "hype showing signs of life bros"
         }
       ],
       "reads": {
-        "2131908763841888606": "No call: bearish on banks (same view as before)",
         "2131918399672336593": "No call",
         "2131921542129008943": "No call",
         "2131921563750703255": "No call",
@@ -2764,7 +2763,8 @@
         "2132712154633535935": "No call",
         "2132712314654900617": "No call: maybe exit ANT (65%, too unsure)",
         "2132712443323511064": "No call",
-        "2132799306847625311": "No call: bearish on btc (65%, too unsure)"
+        "2132799306847625311": "No call: bearish on btc (65%, too unsure)",
+        "2132905422772154685": "No call: bullish on HYPE (same view as before)"
       },
       "replies": [
         {
@@ -2863,12 +2863,6 @@
         }
       ],
       "threads": {
-        "2129971236193407155": {
-          "alerted": [
-            "bias:btc:bearish"
-          ],
-          "self_replies": 0
-        },
         "2129973425649172618": {
           "alerted": [],
           "self_replies": 0
@@ -3296,10 +3290,13 @@
         "2132799306847625311": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132905422772154685": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131908763841888606": true,
         "2131918399672336593": false,
         "2131921542129008943": false,
         "2131921563750703255": false,
@@ -3333,7 +3330,8 @@
         "2132752726924865808": false,
         "2132799306847625311": true,
         "2132882403798794360": false,
-        "2132898052298129450": false
+        "2132898052298129450": false,
+        "2132905422772154685": true
       },
       "user_id": "973261472"
     },
@@ -8888,5 +8886,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-15T18:22:21+00:00"
+  "updated_at": "2026-12-15T18:28:23+00:00"
 }
