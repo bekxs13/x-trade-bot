@@ -205,7 +205,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2132903991784997127",
+      "last_id": "2132909829933195604",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -376,14 +376,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-11T22:05:06.000Z",
-          "id": "2131510611662225772",
-          "images": [
-            "https://pbs.twimg.com/media/HZSlmClb0AAqkfM.jpg"
-          ],
-          "text": "Word https://t.co/aLSuWWtscJ"
-        },
-        {
           "created_at": "2026-12-12T03:23:01.000Z",
           "id": "2131590620439589062",
           "quoted_text": "We\u2019re releasing Inkling 2 Mini Base to enable open research into how model character and alignment are shaped by training. Available on Tinker and @huggingface.\nhttps://t.co/feEgW3xvXl",
@@ -494,10 +486,14 @@
           "id": "2132903991784997127",
           "reply_to_id": "2132882507855249504",
           "text": "@24_gutta Tail risk they come thru jalape\u00f1o announcement on it ig"
+        },
+        {
+          "created_at": "2026-12-15T18:45:05.000Z",
+          "id": "2132909829933195604",
+          "text": "Yes thank you TradingView I was hoping for the Kucoin chart"
         }
       ],
       "reads": {
-        "2131510611662225772": "No call",
         "2131590620439589062": "No call",
         "2132334511115702646": "No call",
         "2132346222157635962": "No call",
@@ -512,7 +508,8 @@
         "2132649620614590712": "No call",
         "2132707958085877964": "No call",
         "2132727870174953932": "No call",
-        "2132877442125869531": "No call"
+        "2132877442125869531": "No call",
+        "2132909829933195604": "No call"
       },
       "replies": [
         {
@@ -607,10 +604,6 @@
         }
       ],
       "threads": {
-        "2127691937507610734": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2127912476780183566": {
           "alerted": [],
           "self_replies": 0
@@ -1029,10 +1022,13 @@
         "2132877442125869531": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132909829933195604": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131510611662225772": false,
         "2131590620439589062": false,
         "2132334511115702646": false,
         "2132346222157635962": false,
@@ -1066,7 +1062,8 @@
         "2132877556726874387": false,
         "2132882507855249504": true,
         "2132889942162592223": false,
-        "2132903991784997127": true
+        "2132903991784997127": true,
+        "2132909829933195604": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8887,5 +8884,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-15T18:38:22+00:00"
+  "updated_at": "2026-12-15T18:46:22+00:00"
 }
