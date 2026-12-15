@@ -6191,7 +6191,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2132815452535722122",
+      "last_id": "2132815992963182601",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6227,11 +6227,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-14T12:43:01.000Z",
-          "id": "2132456326152233039",
-          "text": "the first time my friends dad took me to chipotle it was a magical, core experience. wtf happened"
-        },
         {
           "created_at": "2026-12-14T13:10:08.000Z",
           "id": "2132463149488193812",
@@ -6341,10 +6336,15 @@
           "created_at": "2026-12-15T12:27:05.000Z",
           "id": "2132814700467687911",
           "text": "\"can't apple just build that\" every day for the last three years"
+        },
+        {
+          "created_at": "2026-12-15T12:32:13.000Z",
+          "id": "2132815992963182601",
+          "quoted_text": "unironically i think the pivot is actually getting a job\n\nnot for the money\n\njust so you can have some kind of routine and appreciate \u201cnormal life\u201d instead of watching the markets chop for months\n\nmany of you will be a lot happier this way.",
+          "text": "underrated aspect of showing up to stream every day. dialed routine https://t.co/WBvswQN0Kb"
         }
       ],
       "reads": {
-        "2132456326152233039": "No call",
         "2132463149488193812": "No call",
         "2132465022819332534": "No call",
         "2132470508549558651": "No call",
@@ -6362,7 +6362,8 @@
         "2132647876408783010": "No call",
         "2132661875464622418": "No call",
         "2132664045547438156": "No call",
-        "2132814700467687911": "No call"
+        "2132814700467687911": "No call",
+        "2132815992963182601": "No call"
       },
       "replies": [
         {
@@ -6460,10 +6461,6 @@
         }
       ],
       "threads": {
-        "2128833710179188741": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2128847495048360355": {
           "alerted": [],
           "self_replies": 0
@@ -6865,10 +6862,13 @@
         "2132814700467687911": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132815992963182601": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132456326152233039": false,
         "2132463149488193812": true,
         "2132465022819332534": false,
         "2132470508549558651": true,
@@ -6902,7 +6902,8 @@
         "2132665130295210122": false,
         "2132665447887806466": false,
         "2132814700467687911": false,
-        "2132815452535722122": false
+        "2132815452535722122": false,
+        "2132815992963182601": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8891,5 +8892,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-15T12:30:26+00:00"
+  "updated_at": "2026-12-15T12:34:20+00:00"
 }
