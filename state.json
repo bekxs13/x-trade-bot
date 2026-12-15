@@ -6196,7 +6196,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2132658742726394052",
+      "last_id": "2132661875464622418",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6232,11 +6232,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-13T18:23:25.000Z",
-          "id": "2132179599115354535",
-          "text": "wait, you\u2019re short coins while vitalik is hero posting about saving his networth?"
-        },
         {
           "created_at": "2026-12-13T21:21:54.000Z",
           "id": "2132224517879878060",
@@ -6345,10 +6340,15 @@
           "created_at": "2026-12-15T01:24:11.000Z",
           "id": "2132647876408783010",
           "text": "@nikitabier please man we need post views back do whatever you can"
+        },
+        {
+          "created_at": "2026-12-15T02:19:48.000Z",
+          "id": "2132661875464622418",
+          "reply_to_id": "2132304073441640820",
+          "text": "fuck"
         }
       ],
       "reads": {
-        "2132179599115354535": "No call: bullish on crypto market (65%, too unsure)",
         "2132224517879878060": "No call",
         "2132304073441640820": "VIEW bullish on eth",
         "2132456326152233039": "No call",
@@ -6366,7 +6366,8 @@
         "2132613602641150367": "No call",
         "2132645425744396589": "No call",
         "2132646738485748161": "No call",
-        "2132647876408783010": "No call"
+        "2132647876408783010": "No call",
+        "2132661875464622418": "No call"
       },
       "replies": [
         {
@@ -6807,7 +6808,7 @@
           "alerted": [
             "bias:eth:bullish"
           ],
-          "self_replies": 0
+          "self_replies": 1
         },
         "2132456326152233039": {
           "alerted": [],
@@ -6869,7 +6870,6 @@
         }
       },
       "trading": {
-        "2132179599115354535": true,
         "2132224517879878060": false,
         "2132263018352525550": false,
         "2132304073441640820": true,
@@ -6903,7 +6903,8 @@
         "2132651434936295862": false,
         "2132656237821006047": false,
         "2132656267348910129": false,
-        "2132658742726394052": false
+        "2132658742726394052": false,
+        "2132661875464622418": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8892,5 +8893,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-15T02:08:23+00:00"
+  "updated_at": "2026-12-15T02:20:24+00:00"
 }
