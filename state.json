@@ -6191,7 +6191,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2132925961339543817",
+      "last_id": "2132926272473080000",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6227,20 +6227,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-14T20:03:22.000Z",
-          "id": "2132567142155591902",
-          "text": "as seen on the threadguy stream"
-        },
-        {
-          "created_at": "2026-12-14T21:16:01.000Z",
-          "id": "2132585424610848830",
-          "images": [
-            "https://pbs.twimg.com/media/HZh3I2bWEAAV2O6.jpg"
-          ],
-          "quoted_text": "*CLOUDFLARE SIGNS $8.6 BILLION COMPUTING DEAL WITH MAJOR AI LAB\n\n$NET",
-          "text": "who could have seen this coming? https://t.co/pCLbLoaNYd https://t.co/cezFp5yebB"
-        },
         {
           "created_at": "2026-12-14T21:17:54.000Z",
           "id": "2132585899150201062",
@@ -6339,11 +6325,21 @@
           "id": "2132924828340396123",
           "quoted_text": "*US FTC SUES KLARNA FOR ALLEGED CONSUMER DECEPTION OVER REFUNDS\n\n$KLAR",
           "text": "spiritually demonic company that should be destroyed https://t.co/rZAZuAZJKw"
+        },
+        {
+          "created_at": "2026-12-15T19:50:15.000Z",
+          "id": "2132926229653147655",
+          "reply_to_id": "2132924828340396123",
+          "text": "would anyone be upset if trump woke up and said klarna is anti american and just shut that shit down? take fanduel too"
+        },
+        {
+          "created_at": "2026-12-15T19:50:25.000Z",
+          "id": "2132926272473080000",
+          "reply_to_id": "2132926229653147655",
+          "text": "i haven\u2019t seen a single \u201cklarna\u201d holder on this app"
         }
       ],
       "reads": {
-        "2132567142155591902": "No call",
-        "2132585424610848830": "No call",
         "2132585899150201062": "No call",
         "2132604601400492118": "VIEW bullish on btc",
         "2132606161321116133": "No call",
@@ -6359,7 +6355,8 @@
         "2132827113644232781": "No call",
         "2132832469913092167": "No call",
         "2132849125763039742": "No call",
-        "2132924828340396123": "No call"
+        "2132924828340396123": "No call",
+        "2132926229653147655": "No call"
       },
       "replies": [
         {
@@ -6858,12 +6855,10 @@
         },
         "2132924828340396123": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2132567142155591902": false,
-        "2132585424610848830": true,
         "2132585899150201062": false,
         "2132604601400492118": true,
         "2132606161321116133": false,
@@ -6896,7 +6891,9 @@
         "2132924828340396123": true,
         "2132924896212627813": false,
         "2132925065750868036": false,
-        "2132925961339543817": false
+        "2132925961339543817": false,
+        "2132926229653147655": false,
+        "2132926272473080000": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8892,5 +8889,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-15T19:50:25+00:00"
+  "updated_at": "2026-12-15T19:52:24+00:00"
 }
