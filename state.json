@@ -2373,7 +2373,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2132958822733893944",
+      "last_id": "2132959585883574330",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2622,11 +2622,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-13T01:18:04.000Z",
-          "id": "2131921563750703255",
-          "text": "blandiloquent"
-        },
-        {
           "created_at": "2026-12-13T15:28:00.000Z",
           "id": "2132135455671951734",
           "images": [
@@ -2747,10 +2742,14 @@
           "created_at": "2026-12-15T21:59:46.000Z",
           "id": "2132958822733893944",
           "text": "think i need a new pc &amp; stream setup bros"
+        },
+        {
+          "created_at": "2026-12-15T22:02:29.000Z",
+          "id": "2132959505533034769",
+          "text": "papertrade has 1000x leverage now on the s&amp;p500, still believe this'll be one of the most popular hyperliquid frontends going forward, very good for intraday trading low timeframes"
         }
       ],
       "reads": {
-        "2131921563750703255": "No call",
         "2132135455671951734": "No call",
         "2132195852638634161": "No call: bullish on ANT (60%, too unsure)",
         "2132333332075851911": "No call",
@@ -2768,15 +2767,10 @@
         "2132799306847625311": "No call: bearish on btc (65%, too unsure)",
         "2132905422772154685": "No call: bullish on HYPE (same view as before)",
         "2132920258964971637": "No call",
-        "2132958822733893944": "No call"
+        "2132958822733893944": "No call",
+        "2132959505533034769": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-14T02:14:04.000Z",
-          "id": "2132298044695523482",
-          "reply_to_id": "2132297292577161299",
-          "text": "@Iam_Polycarp @Fiskantes i dont know whether his motives are genuine or not, im just explaining why his actions may be that way, donating to politicians also is in alignment with the same thesis, you need everybody on your side if this is what you believe"
-        },
         {
           "created_at": "2026-12-14T03:07:23.000Z",
           "id": "2132311462391451895",
@@ -2864,13 +2858,15 @@
           "id": "2132954829580578999",
           "reply_to_id": "2132954670041637299",
           "text": "@DegenSensei lmao"
+        },
+        {
+          "created_at": "2026-12-15T22:02:48.000Z",
+          "id": "2132959585883574330",
+          "reply_to_id": "2132959385450422305",
+          "text": "@youngstar898 its been like 6 years"
         }
       ],
       "threads": {
-        "2130004942412734602": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130036660780105873": {
           "alerted": [],
           "self_replies": 0
@@ -3298,14 +3294,16 @@
         "2132958822733893944": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132959505533034769": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131921563750703255": false,
         "2132135455671951734": true,
         "2132195852638634161": true,
         "2132242678868033677": false,
-        "2132298044695523482": false,
         "2132311462391451895": true,
         "2132333332075851911": false,
         "2132343400137470269": false,
@@ -3335,7 +3333,9 @@
         "2132919120123547750": true,
         "2132920258964971637": false,
         "2132954829580578999": false,
-        "2132958822733893944": false
+        "2132958822733893944": false,
+        "2132959505533034769": true,
+        "2132959585883574330": false
       },
       "user_id": "973261472"
     },
@@ -8894,5 +8894,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-15T22:00:28+00:00"
+  "updated_at": "2026-12-15T22:04:27+00:00"
 }
