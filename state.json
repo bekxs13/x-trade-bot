@@ -205,7 +205,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2132882507855249504",
+      "last_id": "2132889942162592223",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -516,12 +516,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-14T05:36:58.000Z",
-          "id": "2132349106827976898",
-          "reply_to_id": "2132349028113559655",
-          "text": "@BigTrout300 Liked"
-        },
-        {
           "created_at": "2026-12-14T16:41:44.000Z",
           "id": "2132516399834947754",
           "reply_to_id": "2132514589904638047",
@@ -604,6 +598,12 @@
           "id": "2132882507855249504",
           "reply_to_id": "2132881452559909160",
           "text": "@24_gutta My LLM thinks 40% chance skydive fast runs on cerebras directly given pricing and a few other factors (vs no official announce for the no case). + live apps is bringing speed in focus overall here. + OAI proxy. Works in every way to me on this"
+        },
+        {
+          "created_at": "2026-12-15T17:26:04.000Z",
+          "id": "2132889942162592223",
+          "reply_to_id": "2132889269526282641",
+          "text": "@P_Remarks bold to claim there\u2019s such a thing as playing out besides narrative"
         }
       ],
       "threads": {
@@ -1038,7 +1038,6 @@
         "2132334511115702646": false,
         "2132346222157635962": false,
         "2132347468885246198": false,
-        "2132349106827976898": false,
         "2132387138901839962": false,
         "2132516399834947754": true,
         "2132558714943258856": true,
@@ -1066,7 +1065,8 @@
         "2132873289693618677": false,
         "2132877442125869531": false,
         "2132877556726874387": false,
-        "2132882507855249504": true
+        "2132882507855249504": true,
+        "2132889942162592223": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8892,5 +8892,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-15T17:22:20+00:00"
+  "updated_at": "2026-12-15T17:26:18+00:00"
 }
