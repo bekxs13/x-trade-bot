@@ -1193,12 +1193,12 @@
         },
         "spx": {
           "market": "stocks",
-          "post_id": "2132511267764179440",
-          "reason": "Reply says the 'super safe / strong' line was sarcasm and the SPX price action 'looks like ass' below 7150, matching the recorded bearish SPX view.",
+          "post_id": "2132941082585637267",
+          "reason": "\"I expect lower across the board for everything\" and \"we should be rolling over harder by Dec 21\" restate the recorded bearish SPX view.",
           "scope": "SPX",
           "since": "2026-12-04",
           "stance": "bearish",
-          "updated_at": "2026-12-14T16:21:21.000Z"
+          "updated_at": "2026-12-15T20:49:16.000Z"
         },
         "strc": {
           "market": "stocks",
@@ -1276,7 +1276,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2132940491528561029",
+      "last_id": "2132941082585637267",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1314,18 +1314,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-14T17:30:38.000Z",
-          "id": "2132528707000770740",
-          "images": [
-            "https://pbs.twimg.com/media/HZhDBiraEAAeHJB.png",
-            "https://pbs.twimg.com/media/HZhDG0MbIAE9y6j.png",
-            "https://pbs.twimg.com/media/HZhDLhVbAAAluEH.png",
-            "https://pbs.twimg.com/media/HZhDYmkbkAAV828.png"
-          ],
-          "reply_to_id": "2132528704710738238",
-          "text": "Capitulation? Year end drop? https://t.co/zEiRyUZJlS"
-        },
         {
           "created_at": "2026-12-14T19:05:35.000Z",
           "id": "2132552599316705445",
@@ -1458,10 +1446,18 @@
             "https://pbs.twimg.com/media/HZmxCHGaMAAl7wm.jpg"
           ],
           "text": "Here's a weird one. \n\nThe Kospi in 2021, topped about 6 months-ish before the SPX topped before the 2022 crash.\n\nThis year, it was almost 3.5-4 months before. \n\nWe are now approaching the 5-6 month mark in December. Coincidence ? https://t.co/WYy1I8Ngov"
+        },
+        {
+          "created_at": "2026-12-15T20:49:16.000Z",
+          "id": "2132941082585637267",
+          "images": [
+            "https://pbs.twimg.com/media/HZm6I4yaUAAs2J4.png",
+            "https://pbs.twimg.com/media/HZm6PxNakAAe_i3.jpg"
+          ],
+          "text": "Any guesses for how the VIX reacts over the next 30 days? \n\nIt's VIX EXP tomorrow! And I expect lower across the board for everything, personally.\n\nLike I said, Dec 21 is my like .. \"hey we should be rolling over harder by now! \n\nhttps://t.co/Cm3OhYsiws https://t.co/rtOQFMzFpD"
         }
       ],
       "reads": {
-        "2132528707000770740": "Read together with the post it replies to",
         "2132552599316705445": "No call",
         "2132554650683638141": "No call",
         "2132556505346126200": "No call",
@@ -1480,7 +1476,8 @@
         "2132867272079536135": "No call: bearish on SPX (65%, too unsure)",
         "2132870915298034104": "No call: bearish on SPX (55%, too unsure)",
         "2132911289047630027": "No call: bearish on SPX (60%, too unsure)",
-        "2132931382674600336": "No call: bearish on SPX (65%, too unsure)"
+        "2132931382674600336": "No call: bearish on SPX (65%, too unsure)",
+        "2132941082585637267": "No call: bearish on SPX (same view as before)"
       },
       "replies": [
         {
@@ -1575,10 +1572,6 @@
         }
       ],
       "threads": {
-        "2129888261233688592": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130032936804380765": {
           "alerted": [],
           "self_replies": 0
@@ -1986,10 +1979,13 @@
         "2132931382674600336": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132941082585637267": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132528707000770740": true,
         "2132552599316705445": false,
         "2132554650683638141": true,
         "2132556505346126200": true,
@@ -2023,7 +2019,8 @@
         "2132931382674600336": true,
         "2132932455858610201": false,
         "2132937715696218126": false,
-        "2132940491528561029": false
+        "2132940491528561029": false,
+        "2132941082585637267": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8890,5 +8887,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-15T20:48:15+00:00"
+  "updated_at": "2026-12-15T20:50:28+00:00"
 }
