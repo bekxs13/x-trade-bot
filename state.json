@@ -1266,7 +1266,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2132864601910067419",
+      "last_id": "2132867306837758300",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1304,12 +1304,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-14T16:21:21.000Z",
-          "id": "2132511267764179440",
-          "reply_to_id": "2132510415179702549",
-          "text": "this is sarcasm btw this looks like ass / boring pa"
-        },
         {
           "created_at": "2026-12-14T16:28:53.000Z",
           "id": "2132513164495642647",
@@ -1457,10 +1451,14 @@
           ],
           "quoted_text": "[ ZOOMER ] \n\nMICHAEL SAYLOR'S STRATEGY ADMITS THEY \"OVER-ISSUED $STRC\", SAYS THEY PERHAPS SHOULD HAVE REDUCED THE DIVIDEND RATE OR NOT USED ALL THE MONEY TO BUY $BTC: COINDESK",
           "text": "Remember how I said short $STRC / sell premiums in it?\n\nEvery day.. 80-120k was sitting just making sure it never got to peg. \n\nNever tell WS you are never giving the penny or tapping the ATM.. sure enough, these \u201ccrypto credit\u201d (idk what to call it \ud83e\udd21) stocks are nuking. https://t.co/GiFpdXF1Tq https://t.co/3n9JlPyVw5"
+        },
+        {
+          "created_at": "2026-12-15T15:55:59.000Z",
+          "id": "2132867272079536135",
+          "text": "Amex is being hacked &amp; we are still above 6800 SPX\n\nSomeone drop the grenade man"
         }
       ],
       "reads": {
-        "2132511267764179440": "No call: bearish on SPX (same view as before)",
         "2132513164495642647": "VIEW bearish on ORCL",
         "2132522547434717554": "VIEW bearish on AAPL",
         "2132528704710738238": "VIEW bullish on btc",
@@ -1479,21 +1477,10 @@
         "2132656645188800795": "No call",
         "2132722781037150403": "No call",
         "2132847013935173668": "No call",
-        "2132857585309261856": "VIEW bearish on STRC"
+        "2132857585309261856": "VIEW bearish on STRC",
+        "2132867272079536135": "No call: bearish on SPX (65%, too unsure)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-15T14:54:01.000Z",
-          "id": "2132851678340899257",
-          "reply_to_id": "2132850695095067075",
-          "text": "@NewEra_HL \ud83d\ude01\ud83c\udf7b"
-        },
-        {
-          "created_at": "2026-12-15T14:54:12.000Z",
-          "id": "2132851724767604835",
-          "reply_to_id": "2132850792965226618",
-          "text": "@gurrbb lol"
-        },
         {
           "created_at": "2026-12-15T15:01:57.000Z",
           "id": "2132853674745684200",
@@ -1571,15 +1558,21 @@
           "id": "2132864601910067419",
           "reply_to_id": "2132864483206803549",
           "text": "@orditrader @rasmr_eth appreciate  you! BTM"
+        },
+        {
+          "created_at": "2026-12-15T15:54:16.000Z",
+          "id": "2132866841584562518",
+          "reply_to_id": "2132866552441794793",
+          "text": "@sqalef Good tweet"
+        },
+        {
+          "created_at": "2026-12-15T15:56:07.000Z",
+          "id": "2132867306837758300",
+          "reply_to_id": "2132867144098398665",
+          "text": "@sqalef BTM"
         }
       ],
       "threads": {
-        "2129720098999210278": {
-          "alerted": [
-            "bias:zec:bearish"
-          ],
-          "self_replies": 1
-        },
         "2129732864640225449": {
           "alerted": [
             "bias:btc forks:bearish"
@@ -1989,10 +1982,13 @@
             "bias:strc:bearish"
           ],
           "self_replies": 0
+        },
+        "2132867272079536135": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132511267764179440": true,
         "2132513164495642647": true,
         "2132522547434717554": true,
         "2132528704710738238": true,
@@ -2011,8 +2007,6 @@
         "2132656645188800795": false,
         "2132722781037150403": false,
         "2132847013935173668": true,
-        "2132851678340899257": false,
-        "2132851724767604835": false,
         "2132853674745684200": true,
         "2132853707419394147": false,
         "2132853728856486193": false,
@@ -2026,7 +2020,10 @@
         "2132860976865464510": false,
         "2132862873080930508": false,
         "2132864543588258254": false,
-        "2132864601910067419": false
+        "2132864601910067419": false,
+        "2132866841584562518": false,
+        "2132867272079536135": true,
+        "2132867306837758300": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8901,5 +8898,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-15T15:54:21+00:00"
+  "updated_at": "2026-12-15T15:56:28+00:00"
 }
