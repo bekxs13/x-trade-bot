@@ -3746,7 +3746,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2132980660642161070",
+      "last_id": "2132981891791995213",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3782,14 +3782,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-14T20:18:56.000Z",
-          "id": "2132571058096005346",
-          "images": [
-            "https://pbs.twimg.com/media/HZhqEyIWQAEQQrf.jpg"
-          ],
-          "text": "https://t.co/xZ0U1j409N"
-        },
         {
           "created_at": "2026-12-14T20:23:17.000Z",
           "id": "2132572153027436849",
@@ -3909,10 +3901,15 @@
           "created_at": "2026-12-15T22:12:17.000Z",
           "id": "2132961974614999495",
           "text": "hey man want this box with bright neon letters stating \"i dare you need to try to hack me i triple dog dare you\" painted all over it? well if you want it you're going to have to pay me fourty five thousand us dollars \n\ninside is a prime number or something"
+        },
+        {
+          "created_at": "2026-12-15T23:31:26.000Z",
+          "id": "2132981891791995213",
+          "quoted_text": "@DeepDishEnjoyer @mackless_ This makes it more likely the lab result is subexponential with a lower constant, seems more likely to be further improveable on that an n^(1/3)",
+          "text": "wait is this actually bad for crypto in a non meme way https://t.co/O2QIgCQVwU"
         }
       ],
       "reads": {
-        "2132571058096005346": "No call",
         "2132581215081472259": "No call",
         "2132602252489867295": "No call",
         "2132618995291312410": "No call",
@@ -3928,15 +3925,10 @@
         "2132943699575455753": "No call",
         "2132946347506675883": "No call",
         "2132953314442527156": "No call: bearish on crypto market (60%, too unsure)",
-        "2132961974614999495": "No call"
+        "2132961974614999495": "No call",
+        "2132981891791995213": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-15T03:49:12.000Z",
-          "id": "2132684374839804345",
-          "reply_to_id": "2132683787301429453",
-          "text": "@jschaeff5 yes this is not a statement about future rolls nor is this a statement about ewy going ex div"
-        },
         {
           "created_at": "2026-12-15T04:02:19.000Z",
           "id": "2132687673756430792",
@@ -4020,13 +4012,15 @@
           "id": "2132980660642161070",
           "reply_to_id": "2132979969618022455",
           "text": "@DemocraticLuntz @mackless_ elaborate"
+        },
+        {
+          "created_at": "2026-12-15T23:31:00.000Z",
+          "id": "2132981783121514618",
+          "reply_to_id": "2132981306262786125",
+          "text": "@mackless_ @DemocraticLuntz jacob is a professional security specialist/cryptographer so i feel like maybe you're just missing something?"
         }
       ],
       "threads": {
-        "2127576251636527122": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2127623058974265392": {
           "alerted": [],
           "self_replies": 0
@@ -4426,17 +4420,19 @@
         "2132961974614999495": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132981891791995213": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132571058096005346": false,
         "2132572153027436849": false,
         "2132573376313221562": false,
         "2132581215081472259": true,
         "2132602252489867295": true,
         "2132618995291312410": true,
         "2132680370524963327": true,
-        "2132684374839804345": true,
         "2132687673756430792": false,
         "2132700106625552461": false,
         "2132712273307459886": false,
@@ -4463,7 +4459,9 @@
         "2132953314442527156": true,
         "2132954746973815043": false,
         "2132961974614999495": false,
-        "2132980660642161070": false
+        "2132980660642161070": false,
+        "2132981783121514618": false,
+        "2132981891791995213": true
       },
       "user_id": "1598545553327067137"
     },
@@ -8877,5 +8875,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-15T23:28:18+00:00"
+  "updated_at": "2026-12-15T23:32:23+00:00"
 }
