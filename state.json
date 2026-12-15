@@ -205,7 +205,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2132664805702156623",
+      "last_id": "2132707958085877964",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -376,11 +376,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-11T01:40:23.000Z",
-          "id": "2131202402577490336",
-          "text": "The only fed policy mistake is inflation running above target for 5 years"
-        },
-        {
           "created_at": "2026-12-11T01:40:46.000Z",
           "id": "2131202499893731766",
           "reply_to_id": "2131202402577490336",
@@ -492,10 +487,14 @@
           "id": "2132649620614590712",
           "reply_to_id": "2132647479644754267",
           "text": "- sent from talking to skydive rather than writing the tweet"
+        },
+        {
+          "created_at": "2026-12-15T05:22:55.000Z",
+          "id": "2132707958085877964",
+          "text": "https://t.co/RUKLMR63Gs"
         }
       ],
       "reads": {
-        "2131202402577490336": "No call",
         "2131202499893731766": "Read together with the post it replies to",
         "2131271901892972753": "TRADE SHORT GOOGL",
         "2131272015848067349": "TRADE LONG Yubico",
@@ -513,7 +512,8 @@
         "2132607286522851738": "No call: bearish on ASST (55%, too unsure)",
         "2132610010811433313": "No call: bearish on btc (60%, too unsure)",
         "2132647479644754267": "No call",
-        "2132649620614590712": "No call"
+        "2132649620614590712": "No call",
+        "2132707958085877964": "No call"
       },
       "replies": [
         {
@@ -608,12 +608,6 @@
         }
       ],
       "threads": {
-        "2127458747400491272": {
-          "alerted": [
-            "trade:GOOGL:long"
-          ],
-          "self_replies": 1
-        },
         "2127622563979206697": {
           "alerted": [],
           "self_replies": 0
@@ -1032,10 +1026,13 @@
         "2132647479644754267": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2132707958085877964": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131202402577490336": true,
         "2131202499893731766": false,
         "2131271901892972753": true,
         "2131272015848067349": true,
@@ -1069,7 +1066,8 @@
         "2132610745867391149": false,
         "2132647479644754267": false,
         "2132649620614590712": false,
-        "2132664805702156623": false
+        "2132664805702156623": false,
+        "2132707958085877964": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8900,5 +8898,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-15T05:22:18+00:00"
+  "updated_at": "2026-12-15T05:24:23+00:00"
 }
