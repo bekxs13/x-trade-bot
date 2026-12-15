@@ -205,7 +205,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2132877556726874387",
+      "last_id": "2132882507855249504",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -516,12 +516,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-14T03:20:21.000Z",
-          "id": "2132314723735781620",
-          "reply_to_id": "2132314577006113089",
-          "text": "@reaIityobserver Start importing"
-        },
-        {
           "created_at": "2026-12-14T05:36:58.000Z",
           "id": "2132349106827976898",
           "reply_to_id": "2132349028113559655",
@@ -604,6 +598,12 @@
           "id": "2132877556726874387",
           "reply_to_id": "2132877061438009686",
           "text": "@ridingtheliger Really I find it kinda nuts"
+        },
+        {
+          "created_at": "2026-12-15T16:56:31.000Z",
+          "id": "2132882507855249504",
+          "reply_to_id": "2132881452559909160",
+          "text": "@24_gutta My LLM thinks 40% chance skydive fast runs on cerebras directly given pricing and a few other factors (vs no official announce for the no case). + live apps is bringing speed in focus overall here. + OAI proxy. Works in every way to me on this"
         }
       ],
       "threads": {
@@ -1035,7 +1035,6 @@
         "2131325401784111493": false,
         "2131510611662225772": false,
         "2131590620439589062": false,
-        "2132314723735781620": false,
         "2132334511115702646": false,
         "2132346222157635962": false,
         "2132347468885246198": false,
@@ -1066,7 +1065,8 @@
         "2132866351039717879": false,
         "2132873289693618677": false,
         "2132877442125869531": false,
-        "2132877556726874387": false
+        "2132877556726874387": false,
+        "2132882507855249504": true
       },
       "user_id": "1446541960181858315"
     },
@@ -2374,7 +2374,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2132799306847625311",
+      "last_id": "2132882403798794360",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2771,12 +2771,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-13T22:19:22.000Z",
-          "id": "2132238980284346808",
-          "reply_to_id": "2132082398275711458",
-          "text": "seems like dario is genuinely fearful of what ai will be capable of over the next few years in a way that most people are not, whether he's right or not on that is another discussion, but if he actually does believe there's a chance ai could be the end humanity then it kinda makes sense why he would push so hard against just having the tech out in the open without guardrails"
-        },
-        {
           "created_at": "2026-12-13T22:28:00.000Z",
           "id": "2132241153705574662",
           "reply_to_id": "2132240267428475247",
@@ -2863,6 +2857,12 @@
           "id": "2132752726924865808",
           "reply_to_id": "2132752084735000909",
           "text": "@astekz same on the first part lol"
+        },
+        {
+          "created_at": "2026-12-15T16:56:06.000Z",
+          "id": "2132882403798794360",
+          "reply_to_id": "2132849125763039742",
+          "text": "@notthreadguy brutal"
         }
       ],
       "threads": {
@@ -3308,7 +3308,6 @@
         "2131921563750703255": false,
         "2132135455671951734": true,
         "2132195852638634161": true,
-        "2132238980284346808": false,
         "2132241153705574662": false,
         "2132242615051645292": false,
         "2132242678868033677": false,
@@ -3336,7 +3335,8 @@
         "2132712443323511064": true,
         "2132746967365337487": true,
         "2132752726924865808": false,
-        "2132799306847625311": true
+        "2132799306847625311": true,
+        "2132882403798794360": false
       },
       "user_id": "973261472"
     },
@@ -6190,7 +6190,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2132882156490006740",
+      "last_id": "2132882865201336710",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6361,12 +6361,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-15T01:26:22.000Z",
-          "id": "2132648429637820514",
-          "reply_to_id": "2132647932507922902",
-          "text": "@TylerNewall4 oh"
-        },
-        {
           "created_at": "2026-12-15T01:31:38.000Z",
           "id": "2132649751250157718",
           "reply_to_id": "2132649355685540230",
@@ -6452,6 +6446,12 @@
           "id": "2132881317410840911",
           "reply_to_id": "2132878573946180032",
           "text": "@tolstoybb makes sense. what is rationale for 2027, optimistic of 2026 was so bad it can\u2019t be worse"
+        },
+        {
+          "created_at": "2026-12-15T16:57:56.000Z",
+          "id": "2132882865201336710",
+          "reply_to_id": "2132882403798794360",
+          "text": "@blknoiz06 no more ant shorts no more btc longs"
         }
       ],
       "threads": {
@@ -6873,7 +6873,6 @@
         "2132645425744396589": false,
         "2132646738485748161": false,
         "2132647876408783010": false,
-        "2132648429637820514": false,
         "2132649751250157718": true,
         "2132651434936295862": false,
         "2132656237821006047": false,
@@ -6897,7 +6896,8 @@
         "2132849125763039742": true,
         "2132877618831908908": false,
         "2132881317410840911": true,
-        "2132882156490006740": false
+        "2132882156490006740": false,
+        "2132882865201336710": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8892,5 +8892,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-15T16:56:15+00:00"
+  "updated_at": "2026-12-15T16:58:33+00:00"
 }
