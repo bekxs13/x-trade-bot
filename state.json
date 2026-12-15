@@ -1276,7 +1276,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2132952699939570136",
+      "last_id": "2132953381690036442",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1478,18 +1478,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-15T20:46:55.000Z",
-          "id": "2132940491528561029",
-          "reply_to_id": "2132940383860797842",
-          "text": "@vixologist no it is not lmao"
-        },
-        {
-          "created_at": "2026-12-15T20:51:44.000Z",
-          "id": "2132941702986178855",
-          "reply_to_id": "2132941314563965350",
-          "text": "@WBigbucks I expect it to start going down into EOM"
-        },
-        {
           "created_at": "2026-12-15T20:54:28.000Z",
           "id": "2132942388771647586",
           "reply_to_id": "2132942217560182911",
@@ -1566,6 +1554,18 @@
           "id": "2132952699939570136",
           "reply_to_id": "2132952559325249956",
           "text": "@BluntedBeats baha\n\nboth"
+        },
+        {
+          "created_at": "2026-12-15T21:37:01.000Z",
+          "id": "2132953096074747939",
+          "reply_to_id": "2132953001451200941",
+          "text": "@golfwangsnorlax @smol_intern Like do you know how sad I was \n\nI thought I had fish friends"
+        },
+        {
+          "created_at": "2026-12-15T21:38:09.000Z",
+          "id": "2132953381690036442",
+          "reply_to_id": "2132953280888328508",
+          "text": "@golfwangsnorlax @smol_intern My.. snorlax"
         }
       ],
       "threads": {
@@ -1999,9 +1999,7 @@
         "2132870915298034104": true,
         "2132911289047630027": true,
         "2132931382674600336": true,
-        "2132940491528561029": false,
         "2132941082585637267": true,
-        "2132941702986178855": true,
         "2132942388771647586": true,
         "2132943067707834602": true,
         "2132943335916744732": true,
@@ -2017,7 +2015,9 @@
         "2132951574276374586": false,
         "2132952072001867834": false,
         "2132952662455050671": false,
-        "2132952699939570136": false
+        "2132952699939570136": false,
+        "2132953096074747939": false,
+        "2132953381690036442": false
       },
       "user_id": "1841011241877168128"
     },
@@ -3756,7 +3756,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2132946347506675883",
+      "last_id": "2132953314442527156",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3792,11 +3792,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-14T17:17:42.000Z",
-          "id": "2132525450463236165",
-          "text": "i get it anon you're thinking about the singularity and the permanent age of abundance but, unfortunately, Jim Cramer tweeted out \"Anthropic !! roaring\""
-        },
         {
           "created_at": "2026-12-14T17:22:27.000Z",
           "id": "2132526646489923788",
@@ -3917,10 +3912,17 @@
           "created_at": "2026-12-15T21:10:12.000Z",
           "id": "2132946347506675883",
           "text": "maybe if zoomers and millennials all collectively lose their jobs and remain unemployed forever they can credibly say that they feel a thousandth of the pain that boomers are feeling seeing their 401ks down 10 bps at the end of the year this year"
+        },
+        {
+          "created_at": "2026-12-15T21:37:53.000Z",
+          "id": "2132953314442527156",
+          "images": [
+            "https://pbs.twimg.com/media/HZnE-hQWcAEz3pQ.jpg"
+          ],
+          "text": "discrete log is subexponential for elliptic curves over any prime field\n\ni am sure crypto will react level-headedly to this https://t.co/VXUVCThJn8"
         }
       ],
       "reads": {
-        "2132525450463236165": "No call",
         "2132526646489923788": "No call",
         "2132571058096005346": "No call",
         "2132581215081472259": "No call",
@@ -3936,7 +3938,8 @@
         "2132919395697426787": "No call",
         "2132925636209488279": "No call",
         "2132943699575455753": "No call",
-        "2132946347506675883": "No call"
+        "2132946347506675883": "No call",
+        "2132953314442527156": "No call: bearish on crypto market (60%, too unsure)"
       },
       "replies": [
         {
@@ -4034,10 +4037,6 @@
         }
       ],
       "threads": {
-        "2127218410958274972": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2127231906328510764": {
           "alerted": [],
           "self_replies": 0
@@ -4437,10 +4436,13 @@
         "2132946347506675883": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132953314442527156": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132525450463236165": true,
         "2132526646489923788": false,
         "2132571058096005346": false,
         "2132572153027436849": false,
@@ -4474,7 +4476,8 @@
         "2132925636209488279": false,
         "2132931422562476287": false,
         "2132943699575455753": false,
-        "2132946347506675883": false
+        "2132946347506675883": false,
+        "2132953314442527156": true
       },
       "user_id": "1598545553327067137"
     },
@@ -8888,5 +8891,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-15T21:36:28+00:00"
+  "updated_at": "2026-12-15T21:38:28+00:00"
 }
