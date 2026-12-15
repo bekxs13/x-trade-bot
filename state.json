@@ -205,7 +205,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2132647479644754267",
+      "last_id": "2132649620614590712",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -376,11 +376,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-11T00:51:50.000Z",
-          "id": "2131190185878569127",
-          "text": "3 bearish Cramer tweets in a row and Snorlax talking bout IBKR rules for options on 20% down days we had a good run bears"
-        },
-        {
           "created_at": "2026-12-11T01:40:23.000Z",
           "id": "2131202402577490336",
           "text": "The only fed policy mistake is inflation running above target for 5 years"
@@ -491,10 +486,15 @@
           "created_at": "2026-12-15T01:22:36.000Z",
           "id": "2132647479644754267",
           "text": "During my first internship in 2019, they tried to give me some bullshit tasks like sending a daily email or migrating CRM data so I spent like two weeks automating all the mouse clicks and typing with this janky software called authohotkey so. basically I helped build skydive"
+        },
+        {
+          "created_at": "2026-12-15T01:31:06.000Z",
+          "id": "2132649620614590712",
+          "reply_to_id": "2132647479644754267",
+          "text": "- sent from talking to skydive rather than writing the tweet"
         }
       ],
       "reads": {
-        "2131190185878569127": "No call: neutral on stocks/macro (55%, too unsure)",
         "2131202402577490336": "No call",
         "2131202499893731766": "Read together with the post it replies to",
         "2131271901892972753": "TRADE SHORT GOOGL",
@@ -512,7 +512,8 @@
         "2132561801212784998": "No call: bearish on AAPL (55%, too unsure)",
         "2132607286522851738": "No call: bearish on ASST (55%, too unsure)",
         "2132610010811433313": "No call: bearish on btc (60%, too unsure)",
-        "2132647479644754267": "No call"
+        "2132647479644754267": "No call",
+        "2132649620614590712": "No call"
       },
       "replies": [
         {
@@ -1030,11 +1031,10 @@
         },
         "2132647479644754267": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2131190185878569127": true,
         "2131202402577490336": true,
         "2131202499893731766": false,
         "2131218341217915048": false,
@@ -1068,7 +1068,8 @@
         "2132608121386545161": true,
         "2132610010811433313": true,
         "2132610745867391149": false,
-        "2132647479644754267": false
+        "2132647479644754267": false,
+        "2132649620614590712": false
       },
       "user_id": "1446541960181858315"
     },
@@ -6197,7 +6198,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2132648429637820514",
+      "last_id": "2132649751250157718",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6371,12 +6372,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-14T16:43:42.000Z",
-          "id": "2132516892850209119",
-          "reply_to_id": "2132516399834947754",
-          "text": "@based16z i think so i also think it doesn\u2019t help he completely ditched roblox and is just building regular unreal engine / unity slop \n\nu also red ig"
-        },
-        {
           "created_at": "2026-12-14T16:50:48.000Z",
           "id": "2132518679980224901",
           "reply_to_id": "2132516193718460456",
@@ -6459,6 +6454,12 @@
           "id": "2132648429637820514",
           "reply_to_id": "2132647932507922902",
           "text": "@TylerNewall4 oh"
+        },
+        {
+          "created_at": "2026-12-15T01:31:38.000Z",
+          "id": "2132649751250157718",
+          "reply_to_id": "2132649355685540230",
+          "text": "@Mealsandeals 160bn btw"
         }
       ],
       "threads": {
@@ -6881,7 +6882,6 @@
         "2132488186630717700": true,
         "2132493900250264029": false,
         "2132514589904638047": false,
-        "2132516892850209119": false,
         "2132518679980224901": false,
         "2132521225994088602": false,
         "2132540181832241405": false,
@@ -6904,7 +6904,8 @@
         "2132646738485748161": false,
         "2132647583596351599": false,
         "2132647876408783010": false,
-        "2132648429637820514": false
+        "2132648429637820514": false,
+        "2132649751250157718": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8893,5 +8894,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-15T01:28:16+00:00"
+  "updated_at": "2026-12-15T01:32:27+00:00"
 }
