@@ -205,7 +205,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2132889942162592223",
+      "last_id": "2132903991784997127",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -376,11 +376,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-11T09:49:08.000Z",
-          "id": "2131325401784111493",
-          "text": "Core belief of FTX anthropic Coinbase and alike is some dollars can bribe the federal government. They\u2019ve underestimated the electorate, bimodal distro of political leaning , and state\u2019s rights. Good gambits tho"
-        },
-        {
           "created_at": "2026-12-11T22:05:06.000Z",
           "id": "2131510611662225772",
           "images": [
@@ -493,10 +488,15 @@
           "created_at": "2026-12-15T16:36:23.000Z",
           "id": "2132877442125869531",
           "text": "IReallyLikeToUseCash"
+        },
+        {
+          "created_at": "2026-12-15T18:21:53.000Z",
+          "id": "2132903991784997127",
+          "reply_to_id": "2132882507855249504",
+          "text": "@24_gutta Tail risk they come thru jalape\u00f1o announcement on it ig"
         }
       ],
       "reads": {
-        "2131325401784111493": "No call",
         "2131510611662225772": "No call",
         "2131590620439589062": "No call",
         "2132334511115702646": "No call",
@@ -1032,7 +1032,6 @@
         }
       },
       "trading": {
-        "2131325401784111493": false,
         "2131510611662225772": false,
         "2131590620439589062": false,
         "2132334511115702646": false,
@@ -1066,7 +1065,8 @@
         "2132877442125869531": false,
         "2132877556726874387": false,
         "2132882507855249504": true,
-        "2132889942162592223": false
+        "2132889942162592223": false,
+        "2132903991784997127": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8888,5 +8888,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-15T18:20:26+00:00"
+  "updated_at": "2026-12-15T18:22:21+00:00"
 }
