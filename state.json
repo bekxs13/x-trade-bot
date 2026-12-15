@@ -1257,7 +1257,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2132844348232618386",
+      "last_id": "2132847090942509368",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1295,11 +1295,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-14T15:13:23.000Z",
-          "id": "2132494166945063020",
-          "text": "7150 in the SPX is the level to watch today \n\nDXY still going nuts \n\nGold declining is worrying\n\nBTC idk that order flagged yesterday on the book was concerning. Bearish under 50k personally, bearish under 45 double. EOM should decline\n\nVIX20-22 on VIXEXP is my watch"
-        },
         {
           "created_at": "2026-12-14T16:17:57.000Z",
           "id": "2132510415179702549",
@@ -1449,10 +1444,15 @@
           "created_at": "2026-12-15T06:21:49.000Z",
           "id": "2132722781037150403",
           "text": "@itsminutess https://t.co/hsJHkVjYpq"
+        },
+        {
+          "created_at": "2026-12-15T14:35:29.000Z",
+          "id": "2132847013935173668",
+          "quoted_text": "We are LIVE with our 4th external manager on Pear's Vault infrastructure.\n\nThe Trout Capital Vault (managed by legendary trader @BigTrout300) is a 'Long Strategy Vault' with a primary goal of maximizing long positions on 'up and to the right' growth assets.\n\nThe main focus of the strategy centres on maximizing long trend before reducing positions, taking profit and hedging once exhaustion sets in.\n\nDeposit now at: https://t.co/qMlv00EC62",
+          "text": "Happy to team up with @pear_protocol and launch T.C. Public Vault going into the new cycle! \ud83d\udc1f\u2728\ud83c\udf50\n\nWill do a big write up in a bit about this. \n\nBeyond happy, thankful. Excited to perform for people who engage. \n\nBigTrout Mode https://t.co/zBGgFGGdL2"
         }
       ],
       "reads": {
-        "2132494166945063020": "No call: bearish on btc (same view as before)",
         "2132510415179702549": "No call: bearish on SPX (same view as before)",
         "2132511267764179440": "No call: bearish on SPX (same view as before)",
         "2132513164495642647": "VIEW bearish on ORCL",
@@ -1471,21 +1471,10 @@
         "2132608997681410175": "No call",
         "2132641969667289130": "No call",
         "2132656645188800795": "No call",
-        "2132722781037150403": "No call"
+        "2132722781037150403": "No call",
+        "2132847013935173668": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-15T05:57:26.000Z",
-          "id": "2132716644602699945",
-          "reply_to_id": "2132716214011228300",
-          "text": "@golfwangsnorlax Hey"
-        },
-        {
-          "created_at": "2026-12-15T06:02:08.000Z",
-          "id": "2132717824875667525",
-          "reply_to_id": "2132717554812760406",
-          "text": "@golfwangsnorlax ;)"
-        },
         {
           "created_at": "2026-12-15T06:27:40.000Z",
           "id": "2132724253703516453",
@@ -1563,13 +1552,21 @@
           "id": "2132844348232618386",
           "reply_to_id": "2132844145303535743",
           "text": "@jeffreywiill @bitfinex GTrout"
+        },
+        {
+          "created_at": "2026-12-15T14:35:41.000Z",
+          "id": "2132847065801875838",
+          "reply_to_id": "2132846488892096942",
+          "text": "@ClBlockchain GPEAR"
+        },
+        {
+          "created_at": "2026-12-15T14:35:47.000Z",
+          "id": "2132847090942509368",
+          "reply_to_id": "2132845914138071324",
+          "text": "@pear_protocol GPEAR X BIGTROUT MODE"
         }
       ],
       "threads": {
-        "2129365720786252004": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129685545244913876": {
           "alerted": [],
           "self_replies": 0
@@ -1979,10 +1976,13 @@
         "2132722781037150403": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132847013935173668": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132494166945063020": true,
         "2132510415179702549": true,
         "2132511267764179440": true,
         "2132513164495642647": true,
@@ -2001,8 +2001,6 @@
         "2132608997681410175": true,
         "2132641969667289130": true,
         "2132656645188800795": false,
-        "2132716644602699945": false,
-        "2132717824875667525": false,
         "2132722781037150403": false,
         "2132724253703516453": false,
         "2132724630070984834": true,
@@ -2016,7 +2014,10 @@
         "2132836858619195495": false,
         "2132840538772767050": false,
         "2132844120737812567": false,
-        "2132844348232618386": false
+        "2132844348232618386": false,
+        "2132847013935173668": true,
+        "2132847065801875838": false,
+        "2132847090942509368": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8894,5 +8895,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-15T14:26:18+00:00"
+  "updated_at": "2026-12-15T14:36:20+00:00"
 }
