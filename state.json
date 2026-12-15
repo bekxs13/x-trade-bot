@@ -3756,7 +3756,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2132712273307459886",
+      "last_id": "2132850644373442867",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3941,12 +3941,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-12T19:23:32.000Z",
-          "id": "2131832341244919976",
-          "reply_to_id": "2131829372243865996",
-          "text": "@notthreadguy i think you know the answer already"
-        },
-        {
           "created_at": "2026-12-13T03:19:01.000Z",
           "id": "2131952000464265567",
           "images": [
@@ -4035,6 +4029,12 @@
           "id": "2132712273307459886",
           "reply_to_id": "2132679733179781257",
           "text": "@devahaz yes the key is to just use very low heat"
+        },
+        {
+          "created_at": "2026-12-15T14:49:54.000Z",
+          "id": "2132850644373442867",
+          "reply_to_id": "2132849125763039742",
+          "text": "@notthreadguy your worst trade was puking ant"
         }
       ],
       "threads": {
@@ -4446,7 +4446,6 @@
       "trading": {
         "2131811911599849911": false,
         "2131828608377246187": false,
-        "2131832341244919976": false,
         "2131952000464265567": false,
         "2132302280443470255": true,
         "2132311403981881799": false,
@@ -4478,7 +4477,8 @@
         "2132684374839804345": true,
         "2132687673756430792": false,
         "2132700106625552461": false,
-        "2132712273307459886": false
+        "2132712273307459886": false,
+        "2132850644373442867": true
       },
       "user_id": "1598545553327067137"
     },
@@ -8892,5 +8892,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-15T14:48:20+00:00"
+  "updated_at": "2026-12-15T14:50:21+00:00"
 }
