@@ -2375,7 +2375,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2132693591671615999",
+      "last_id": "2132694064407384410",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2624,11 +2624,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-12T12:20:47.000Z",
-          "id": "2131725952207945849",
-          "text": "gm"
-        },
-        {
           "created_at": "2026-12-12T13:28:00.000Z",
           "id": "2131742868066709566",
           "images": [
@@ -2748,10 +2743,15 @@
           "created_at": "2026-12-15T04:25:50.000Z",
           "id": "2132693591671615999",
           "text": "is there a trade in long the frontier labs / short aapl?"
+        },
+        {
+          "created_at": "2026-12-15T04:27:43.000Z",
+          "id": "2132694064407384410",
+          "quoted_text": "Being \"good with computers\u201d is going to sound antiquated soon. Our kids will grow up talking to computers and ordering them around like it's second nature. The things we spent years learning how to build they'll literally just speak into existence. https://t.co/5NIPThW4vP",
+          "text": "ability to eloquently describe what you want to build in detail + having good ideas will be the moat\n\nfortunately for most this will be rare because nobody reads anymore https://t.co/nDIIvxJig2"
         }
       ],
       "reads": {
-        "2131725952207945849": "No call",
         "2131742868066709566": "No call",
         "2131818365488656786": "No call",
         "2131907365071196648": "VIEW bearish on banks",
@@ -2769,15 +2769,10 @@
         "2132533148495790132": "No call",
         "2132574165127270498": "No call",
         "2132693487397319125": "No call",
-        "2132693591671615999": "No call: bearish on AAPL (50%, too unsure)"
+        "2132693591671615999": "No call: bearish on AAPL (50%, too unsure)",
+        "2132694064407384410": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-13T18:28:31.000Z",
-          "id": "2132180882517532713",
-          "reply_to_id": "2132133702029226354",
-          "text": "@iwantlambo we havent started bullposting yet tho"
-        },
         {
           "created_at": "2026-12-13T19:20:04.000Z",
           "id": "2132193857265607028",
@@ -2864,13 +2859,15 @@
           "id": "2132525023189700827",
           "reply_to_id": "2132516361079578683",
           "text": "@Louddd_1 im taking shots at myself dawg"
+        },
+        {
+          "created_at": "2026-12-15T04:26:34.000Z",
+          "id": "2132693775382380572",
+          "reply_to_id": "2132692195694063772",
+          "text": "@ThinkingUSD how are you defining going all in"
         }
       ],
       "threads": {
-        "2129714411199705461": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129794925474803879": {
           "alerted": [
             "trade:ANSEM:long",
@@ -3305,10 +3302,13 @@
         "2132693591671615999": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132694064407384410": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131725952207945849": false,
         "2131742868066709566": true,
         "2131818365488656786": true,
         "2131907365071196648": true,
@@ -3318,7 +3318,6 @@
         "2131921542129008943": false,
         "2131921563750703255": false,
         "2132135455671951734": true,
-        "2132180882517532713": true,
         "2132193857265607028": false,
         "2132195852638634161": true,
         "2132196172249153703": true,
@@ -3342,7 +3341,9 @@
         "2132533148495790132": true,
         "2132574165127270498": true,
         "2132693487397319125": false,
-        "2132693591671615999": true
+        "2132693591671615999": true,
+        "2132693775382380572": false,
+        "2132694064407384410": false
       },
       "user_id": "973261472"
     },
@@ -8899,5 +8900,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-15T04:26:26+00:00"
+  "updated_at": "2026-12-15T04:28:22+00:00"
 }
