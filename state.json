@@ -2375,7 +2375,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2132574165127270498",
+      "last_id": "2132693591671615999",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2624,18 +2624,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-12T02:51:08.000Z",
-          "id": "2131582597318709750",
-          "reply_to_id": "2131581997084729593",
-          "text": "my current read is theres going to be a dislocation in price <-> ai advancements that wont necessarily show up in the company's revenues & you buy when the sentiment is guttered but the models are still getting exponentially better\n\nbut maybe im wrong for trying to time it and ppl just never sell betting on that future outcome happening at some point regardless of present day numbers\n\nthink there is a argument to be made that the open source models can do a lot of the busywork at lower cost but the top tier frontier ones are the ones that do all of the important stuff like the cryptography developments / bio / medicine etc etc"
-        },
-        {
-          "created_at": "2026-12-12T03:22:36.000Z",
-          "id": "2131590515191918823",
-          "quoted_text": "say it with me now. experts are fake, smart generalists rule the world, everything is designed by people no smarter than you, and courage is in shorter supply than genius",
-          "text": "banger https://t.co/WIlSFT58o1"
-        },
-        {
           "created_at": "2026-12-12T12:20:47.000Z",
           "id": "2131725952207945849",
           "text": "gm"
@@ -2749,10 +2737,20 @@
           "created_at": "2026-12-14T20:31:16.000Z",
           "id": "2132574165127270498",
           "text": "damn they are killing zcash"
+        },
+        {
+          "created_at": "2026-12-15T04:25:25.000Z",
+          "id": "2132693487397319125",
+          "quoted_text": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere.",
+          "text": "this is what ive always expected siri to do naturally https://t.co/BKS5z19q1L"
+        },
+        {
+          "created_at": "2026-12-15T04:25:50.000Z",
+          "id": "2132693591671615999",
+          "text": "is there a trade in long the frontier labs / short aapl?"
         }
       ],
       "reads": {
-        "2131590515191918823": "No call",
         "2131725952207945849": "No call",
         "2131742868066709566": "No call",
         "2131818365488656786": "No call",
@@ -2769,7 +2767,9 @@
         "2132440361360605447": "No call",
         "2132515993411084550": "No call",
         "2132533148495790132": "No call",
-        "2132574165127270498": "No call"
+        "2132574165127270498": "No call",
+        "2132693487397319125": "No call",
+        "2132693591671615999": "No call: bearish on AAPL (50%, too unsure)"
       },
       "replies": [
         {
@@ -2867,14 +2867,6 @@
         }
       ],
       "threads": {
-        "2129698619204792412": {
-          "alerted": [],
-          "self_replies": 0
-        },
-        "2129700289804685540": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129714411199705461": {
           "alerted": [],
           "self_replies": 0
@@ -3305,11 +3297,17 @@
         "2132574165127270498": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132693487397319125": {
+          "alerted": [],
+          "self_replies": 0
+        },
+        "2132693591671615999": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131582597318709750": true,
-        "2131590515191918823": false,
         "2131725952207945849": false,
         "2131742868066709566": true,
         "2131818365488656786": true,
@@ -3342,7 +3340,9 @@
         "2132524923092406518": false,
         "2132525023189700827": false,
         "2132533148495790132": true,
-        "2132574165127270498": true
+        "2132574165127270498": true,
+        "2132693487397319125": false,
+        "2132693591671615999": true
       },
       "user_id": "973261472"
     },
@@ -8899,5 +8899,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-15T04:22:23+00:00"
+  "updated_at": "2026-12-15T04:26:26+00:00"
 }
