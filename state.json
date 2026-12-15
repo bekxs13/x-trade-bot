@@ -2373,7 +2373,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2132699327541694769",
+      "last_id": "2132712154633535935",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2622,14 +2622,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-12T13:28:00.000Z",
-          "id": "2131742868066709566",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2131450289505067008/img/SUS5LCaS6Z5eL6QQ.jpg"
-          ],
-          "text": "for people learning how to trade, i think it makes sense to separate your capital into two buckets\n\n- passive: DCA into assets you have long-term conviction in\n- active: develop your trading skills by identifying catalysts and reacting to market opportunities\n\neveryone starts somewhere, i wasn't a trader when i first got into crypto either"
-        },
-        {
           "created_at": "2026-12-12T18:28:00.000Z",
           "id": "2131818365488656786",
           "images": [
@@ -2747,10 +2739,14 @@
           "id": "2132694064407384410",
           "quoted_text": "Being \"good with computers\u201d is going to sound antiquated soon. Our kids will grow up talking to computers and ordering them around like it's second nature. The things we spent years learning how to build they'll literally just speak into existence. https://t.co/5NIPThW4vP",
           "text": "ability to eloquently describe what you want to build in detail + having good ideas will be the moat\n\nfortunately for most this will be rare because nobody reads anymore https://t.co/nDIIvxJig2"
+        },
+        {
+          "created_at": "2026-12-15T05:39:36.000Z",
+          "id": "2132712154633535935",
+          "text": "ok so my worst two trades since october have been attempting a bitcoin long and shorting anthropic"
         }
       ],
       "reads": {
-        "2131742868066709566": "No call",
         "2131818365488656786": "No call",
         "2131907365071196648": "VIEW bearish on banks",
         "2131907393407668460": "No call",
@@ -2768,7 +2764,8 @@
         "2132574165127270498": "No call",
         "2132693487397319125": "No call",
         "2132693591671615999": "No call: bearish on AAPL (50%, too unsure)",
-        "2132694064407384410": "No call"
+        "2132694064407384410": "No call",
+        "2132712154633535935": "No call"
       },
       "replies": [
         {
@@ -2866,13 +2863,6 @@
         }
       ],
       "threads": {
-        "2129794925474803879": {
-          "alerted": [
-            "trade:ANSEM:long",
-            "bias:creator coins:bullish"
-          ],
-          "self_replies": 0
-        },
         "2129807961631695056": {
           "alerted": [],
           "self_replies": 0
@@ -3304,10 +3294,13 @@
         "2132694064407384410": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132712154633535935": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2131742868066709566": true,
         "2131818365488656786": true,
         "2131907365071196648": true,
         "2131907393407668460": true,
@@ -3341,7 +3334,8 @@
         "2132693591671615999": true,
         "2132693775382380572": false,
         "2132694064407384410": false,
-        "2132699327541694769": false
+        "2132699327541694769": false,
+        "2132712154633535935": true
       },
       "user_id": "973261472"
     },
@@ -3765,7 +3759,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2132700106625552461",
+      "last_id": "2132712273307459886",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3950,12 +3944,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-12T19:22:52.000Z",
-          "id": "2131832174219268450",
-          "reply_to_id": "2131828774375485546",
-          "text": "@hopes_revenge please      Sir  please don't put me   on the  naughty List"
-        },
-        {
           "created_at": "2026-12-12T19:23:32.000Z",
           "id": "2131832341244919976",
           "reply_to_id": "2131829372243865996",
@@ -4044,6 +4032,12 @@
           "id": "2132687673756430792",
           "reply_to_id": "2132684596504363236",
           "text": "@lexmutatio idk"
+        },
+        {
+          "created_at": "2026-12-15T05:40:04.000Z",
+          "id": "2132712273307459886",
+          "reply_to_id": "2132679733179781257",
+          "text": "@devahaz yes the key is to just use very low heat"
         }
       ],
       "threads": {
@@ -4455,7 +4449,6 @@
       "trading": {
         "2131811911599849911": false,
         "2131828608377246187": false,
-        "2131832174219268450": false,
         "2131832341244919976": false,
         "2131952000464265567": false,
         "2132302280443470255": true,
@@ -4487,7 +4480,8 @@
         "2132680370524963327": true,
         "2132684374839804345": true,
         "2132687673756430792": false,
-        "2132700106625552461": false
+        "2132700106625552461": false,
+        "2132712273307459886": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8898,5 +8892,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-15T05:24:23+00:00"
+  "updated_at": "2026-12-15T05:40:27+00:00"
 }
