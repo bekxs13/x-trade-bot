@@ -205,7 +205,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2132786619732373821",
+      "last_id": "2132865780354293948",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -376,11 +376,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-11T06:16:33.000Z",
-          "id": "2131271901892972753",
-          "text": "In googl short but might press puts tmw search release from them woke whole mkt up to core biz terminal zero + still a lil soft neon money to wash + At support"
-        },
-        {
           "created_at": "2026-12-11T06:17:00.000Z",
           "id": "2131272015848067349",
           "text": "Yubico just keeps working long side btw"
@@ -491,10 +486,15 @@
           "created_at": "2026-12-15T06:42:03.000Z",
           "id": "2132727870174953932",
           "text": "Didn't hit the reshort now reading sto tweets isn't as fun"
+        },
+        {
+          "created_at": "2026-12-15T15:50:03.000Z",
+          "id": "2132865780354293948",
+          "reply_to_id": "2132561801212784998",
+          "text": "And long cbrs innit"
         }
       ],
       "reads": {
-        "2131271901892972753": "TRADE SHORT GOOGL",
         "2131272015848067349": "TRADE LONG Yubico",
         "2131298940398289193": "No call: bearish on stocks/macro (same view as before)",
         "2131325401784111493": "No call",
@@ -1032,7 +1032,6 @@
         }
       },
       "trading": {
-        "2131271901892972753": true,
         "2131272015848067349": true,
         "2131298940398289193": true,
         "2131325401784111493": false,
@@ -1066,7 +1065,8 @@
         "2132780997842456847": true,
         "2132782202907931033": true,
         "2132786406166757394": false,
-        "2132786619732373821": false
+        "2132786619732373821": false,
+        "2132865780354293948": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8901,5 +8901,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-15T15:46:26+00:00"
+  "updated_at": "2026-12-15T15:50:20+00:00"
 }
