@@ -6189,7 +6189,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2132934244439560341",
+      "last_id": "2132944790773797282",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6225,11 +6225,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-14T22:38:25.000Z",
-          "id": "2132606161321116133",
-          "text": "uhhh roy i don't feel so good"
-        },
         {
           "created_at": "2026-12-14T23:07:59.000Z",
           "id": "2132613602641150367",
@@ -6334,10 +6329,18 @@
           "id": "2132934244439560341",
           "reply_to_id": "2132924720798392412",
           "text": "@sethharpesq dm"
+        },
+        {
+          "created_at": "2026-12-15T21:04:00.000Z",
+          "id": "2132944790773797282",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2132944719441227776/img/qFKEJg94CtklWGVt.jpg"
+          ],
+          "quoted_text": "I asked GPT-6.3 Astra to reconstruct Meghan Markle\u2019s handwriting from a video recorded in 2019\n\nturns out this works on archival footage too https://t.co/6UM9XB8qU6 https://t.co/OBZPsCdu5c",
+          "text": "this does not work. surely everyone isn't lying to generate hype about a new model release https://t.co/FfoHaQR0Ch https://t.co/FVnwkpQYNl"
         }
       ],
       "reads": {
-        "2132606161321116133": "No call",
         "2132613602641150367": "No call",
         "2132645425744396589": "No call",
         "2132646738485748161": "No call",
@@ -6352,7 +6355,8 @@
         "2132849125763039742": "No call",
         "2132924828340396123": "No call",
         "2132926229653147655": "No call",
-        "2132926792243519600": "No call"
+        "2132926792243519600": "No call",
+        "2132944790773797282": "No call"
       },
       "replies": [
         {
@@ -6447,10 +6451,6 @@
         }
       ],
       "threads": {
-        "2128971309459935647": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128986061812695270": {
           "alerted": [],
           "self_replies": 0
@@ -6852,10 +6852,13 @@
         "2132926792243519600": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132944790773797282": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132606161321116133": false,
         "2132613602641150367": false,
         "2132645425744396589": false,
         "2132646738485748161": false,
@@ -6889,7 +6892,8 @@
         "2132926272473080000": true,
         "2132926792243519600": false,
         "2132929737563783675": false,
-        "2132934244439560341": false
+        "2132934244439560341": false,
+        "2132944790773797282": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8888,5 +8892,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-15T21:02:18+00:00"
+  "updated_at": "2026-12-15T21:04:23+00:00"
 }
