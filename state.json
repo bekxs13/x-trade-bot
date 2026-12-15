@@ -1260,7 +1260,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2132663043872219251",
+      "last_id": "2132664431519908345",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1478,18 +1478,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-14T23:23:29.000Z",
-          "id": "2132617502106751223",
-          "reply_to_id": "2132617044772471243",
-          "text": "@_OH_71 Watching"
-        },
-        {
-          "created_at": "2026-12-14T23:26:20.000Z",
-          "id": "2132618219928318015",
-          "reply_to_id": "2132618070963408896",
-          "text": "@JamesChristoph 2028 will be interesting for some of these companies."
-        },
-        {
           "created_at": "2026-12-14T23:34:42.000Z",
           "id": "2132620326907613613",
           "reply_to_id": "2132619915018330291",
@@ -1566,6 +1554,18 @@
           "id": "2132663043872219251",
           "reply_to_id": "2132662863265517726",
           "text": "@enwitcrypto @VolSignals I like options to capture volatile moves, perps are nice to just sit in. but way more money to be made via options \n\ndepends what youre trading tbh\n\nI trade a lot less perps now"
+        },
+        {
+          "created_at": "2026-12-15T02:29:06.000Z",
+          "id": "2132664213839495447",
+          "reply_to_id": "2132663493702848920",
+          "text": "For crypto I do both. \n\nBut, Options on a big break on BTC or ETH (up or down) will pay way fuckin more than a perp would for the type of leverage / precision entry you need on a perp.\n\nPerp to be profitable you need big size or bigger leverage.\n\nEx: at 80-87k BTC, 70k DEC put was 800-1300 . Had you held to 55k, or held to 40k, the profit was $20-50k per contract. Mind you, the initial size was roughly $1k. \n\nFor a Perp, idk what leverage people would be using but the same 1k on 2-5x leverage would be barely worth 200% lol. \n\nSo, I think Perps are a great low leverage long term strategy or scalping 40-70% gains. But, Options when you catch a big volatile period or hell even a decent scalp, it pays more. It's all in the contract Greeks."
+        },
+        {
+          "created_at": "2026-12-15T02:29:58.000Z",
+          "id": "2132664431519908345",
+          "reply_to_id": "2132663552075071497",
+          "text": "@enwitcrypto Even the 45k-50k call spread was like 3-7x off the low I think ( I don't have cons up don't yell if I am wrong bout this stat) and you coulda bought Dec expiry"
         }
       ],
       "threads": {
@@ -2003,8 +2003,6 @@
         "2132592038998884766": true,
         "2132607066204512695": true,
         "2132608997681410175": true,
-        "2132617502106751223": false,
-        "2132618219928318015": true,
         "2132620326907613613": true,
         "2132623529824997436": false,
         "2132627122258858208": false,
@@ -2019,7 +2017,9 @@
         "2132641828365296090": false,
         "2132641969667289130": true,
         "2132656645188800795": false,
-        "2132663043872219251": true
+        "2132663043872219251": true,
+        "2132664213839495447": true,
+        "2132664431519908345": true
       },
       "user_id": "1841011241877168128"
     },
@@ -6196,7 +6196,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2132661875464622418",
+      "last_id": "2132664260916359524",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6232,17 +6232,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-13T21:21:54.000Z",
-          "id": "2132224517879878060",
-          "text": "yo does anyone have a SINGLE idea what xqc is building"
-        },
-        {
-          "created_at": "2026-12-13T23:54:53.000Z",
-          "id": "2132263018352525550",
-          "reply_to_id": "2131889882482332153",
-          "text": "nvm bc it was completely a nothing burger sorry \ud83d\udd25"
-        },
         {
           "created_at": "2026-12-14T02:38:02.000Z",
           "id": "2132304073441640820",
@@ -6346,10 +6335,20 @@
           "id": "2132661875464622418",
           "reply_to_id": "2132304073441640820",
           "text": "fuck"
+        },
+        {
+          "created_at": "2026-12-15T02:28:26.000Z",
+          "id": "2132664045547438156",
+          "text": "the ai people seem to think xqc, one of the most successful streamers of all time (9 fig nw), is some retarded pet hilariously discovering llms for the first time. your salary is getting cut to fund his partnership"
+        },
+        {
+          "created_at": "2026-12-15T02:29:17.000Z",
+          "id": "2132664260916359524",
+          "reply_to_id": "2132646738485748161",
+          "text": "alot of they will absolutely fuck it up by generation 3. at least we\u2019re going to get that far"
         }
       ],
       "reads": {
-        "2132224517879878060": "No call",
         "2132304073441640820": "VIEW bullish on eth",
         "2132456326152233039": "No call",
         "2132463149488193812": "No call",
@@ -6367,7 +6366,8 @@
         "2132645425744396589": "No call",
         "2132646738485748161": "No call",
         "2132647876408783010": "No call",
-        "2132661875464622418": "No call"
+        "2132661875464622418": "No call",
+        "2132664045547438156": "No call"
       },
       "replies": [
         {
@@ -6462,10 +6462,6 @@
         }
       ],
       "threads": {
-        "2128566646067613909": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128599132181082547": {
           "alerted": [],
           "self_replies": 0
@@ -6867,11 +6863,13 @@
         "2132647876408783010": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2132664045547438156": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132224517879878060": false,
-        "2132263018352525550": false,
         "2132304073441640820": true,
         "2132456326152233039": false,
         "2132463149488193812": true,
@@ -6904,7 +6902,9 @@
         "2132656237821006047": false,
         "2132656267348910129": false,
         "2132658742726394052": false,
-        "2132661875464622418": false
+        "2132661875464622418": false,
+        "2132664045547438156": false,
+        "2132664260916359524": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8893,5 +8893,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-14",
-  "updated_at": "2026-12-15T02:26:18+00:00"
+  "updated_at": "2026-12-15T02:30:29+00:00"
 }
