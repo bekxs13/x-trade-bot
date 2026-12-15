@@ -1193,12 +1193,12 @@
         },
         "spx": {
           "market": "stocks",
-          "post_id": "2132941082585637267",
-          "reason": "\"I expect lower across the board for everything\" and \"we should be rolling over harder by Dec 21\" restate the recorded bearish SPX view.",
+          "post_id": "2132944069907419312",
+          "reason": "Calls for SPX below 6900 into VIX expiry and OPEX and 6500 within 30 days, and mocks people looking for a V-shaped bounce. This matches the recorded bearish SPX view.",
           "scope": "SPX",
           "since": "2026-12-04",
           "stance": "bearish",
-          "updated_at": "2026-12-15T20:49:16.000Z"
+          "updated_at": "2026-12-15T21:01:09.000Z"
         },
         "strc": {
           "market": "stocks",
@@ -1276,7 +1276,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2132943377192869896",
+      "last_id": "2132944069907419312",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1314,17 +1314,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-14T19:13:44.000Z",
-          "id": "2132554650683638141",
-          "images": [
-            "https://pbs.twimg.com/media/HZha3r6bEAArYkK.png",
-            "https://pbs.twimg.com/media/HZha-JIacAEkRxY.jpg",
-            "https://pbs.twimg.com/media/HZhbGHIbgAAhBZE.png"
-          ],
-          "reply_to_id": "2132494166945063020",
-          "text": "Worked great today. No buyers, same Friday high rejection to a rotation lower.\n\ncongrats to everyone who tailed, especially in TG! Checkout these platforms in my bio as well! https://t.co/yEL6jVdizw"
-        },
         {
           "created_at": "2026-12-14T19:21:06.000Z",
           "id": "2132556505346126200",
@@ -1459,10 +1448,14 @@
           ],
           "reply_to_id": "2132941082585637267",
           "text": "The bull is.. clearly not in the room rn &amp; I keep seeing people try to justify a bounce. \n\nif this green/red band starts ticking upwards with VOL (white) , I'd probably start shitting a brick \n\nOnce again I ask.. where are the buyers? https://t.co/SjCFjHSzzf"
+        },
+        {
+          "created_at": "2026-12-15T21:01:09.000Z",
+          "id": "2132944069907419312",
+          "text": "Below 6900 into VIX EXP &amp; OPEX \n\nEl Em Ay Oh\n\n6500 comin up within 30D. \n\nStill stunned, that people are trying to justify a reason for a bounce, get long, V Shape.\n\nWhere are the buyers, why are systematics selling?\n\nShortest Gamma, Longest Duration.. on record!?"
         }
       ],
       "reads": {
-        "2132554650683638141": "No call",
         "2132556505346126200": "No call",
         "2132581377510154529": "No call: bearish on ZEC (same view as before)",
         "2132581379322081459": "Read together with the post it replies to",
@@ -1481,7 +1474,8 @@
         "2132911289047630027": "No call: bearish on SPX (60%, too unsure)",
         "2132931382674600336": "No call: bearish on SPX (65%, too unsure)",
         "2132941082585637267": "No call: bearish on SPX (same view as before)",
-        "2132943067707834602": "No call"
+        "2132943067707834602": "No call",
+        "2132944069907419312": "No call: bearish on SPX (same view as before)"
       },
       "replies": [
         {
@@ -1576,10 +1570,6 @@
         }
       ],
       "threads": {
-        "2130032936804380765": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130036701670392228": {
           "alerted": [],
           "self_replies": 0
@@ -1987,10 +1977,13 @@
         "2132941082585637267": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2132944069907419312": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132554650683638141": true,
         "2132556505346126200": true,
         "2132581377510154529": true,
         "2132581379322081459": true,
@@ -2024,7 +2017,8 @@
         "2132942388771647586": true,
         "2132943067707834602": true,
         "2132943335916744732": true,
-        "2132943377192869896": true
+        "2132943377192869896": true,
+        "2132944069907419312": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8894,5 +8888,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-15T21:00:41+00:00"
+  "updated_at": "2026-12-15T21:02:18+00:00"
 }
