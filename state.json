@@ -1278,7 +1278,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133241568777879643",
+      "last_id": "2133242869750370699",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1316,17 +1316,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-15T20:10:44.000Z",
-          "id": "2132931382674600336",
-          "images": [
-            "https://pbs.twimg.com/media/HZmwsrjagAA2zxL.jpg",
-            "https://pbs.twimg.com/media/HZmw13fbwAAn7QG.jpg",
-            "https://pbs.twimg.com/media/HZmw-iraUAAyAwW.jpg",
-            "https://pbs.twimg.com/media/HZmxCHGaMAAl7wm.jpg"
-          ],
-          "text": "Here's a weird one. \n\nThe Kospi in 2021, topped about 6 months-ish before the SPX topped before the 2022 crash.\n\nThis year, it was almost 3.5-4 months before. \n\nWe are now approaching the 5-6 month mark in December. Coincidence ? https://t.co/WYy1I8Ngov"
-        },
         {
           "created_at": "2026-12-15T20:49:16.000Z",
           "id": "2132941082585637267",
@@ -1467,10 +1456,16 @@
           "created_at": "2026-12-16T16:30:16.000Z",
           "id": "2133238287926182110",
           "text": "I have got to get a new mic man, I do not sound like me lmao"
+        },
+        {
+          "created_at": "2026-12-16T16:48:28.000Z",
+          "id": "2133242869750370699",
+          "quoted_text": "*OPENAI EXECUTIVES DISCUSSED FEBRUARY IPO: INFORMATION",
+          "reply_to_id": "2133181706702409880",
+          "text": "https://t.co/RGpmjngb7c"
         }
       ],
       "reads": {
-        "2132931382674600336": "No call: bearish on SPX (65%, too unsure)",
         "2132941082585637267": "No call: bearish on SPX (same view as before)",
         "2132943067707834602": "No call",
         "2132944069907419312": "No call: bearish on SPX (same view as before)",
@@ -1487,7 +1482,8 @@
         "2133218223638380669": "No call: bearish on SPX (same view as before)",
         "2133219190798782915": "No call",
         "2133224150781366751": "No call",
-        "2133238287926182110": "No call"
+        "2133238287926182110": "No call",
+        "2133242869750370699": "No call"
       },
       "replies": [
         {
@@ -1980,7 +1976,7 @@
           "alerted": [
             "bias:stocks/macro:bearish"
           ],
-          "self_replies": 0
+          "self_replies": 1
         },
         "2133212638314426750": {
           "alerted": [],
@@ -2000,7 +1996,6 @@
         }
       },
       "trading": {
-        "2132931382674600336": true,
         "2132941082585637267": true,
         "2132943067707834602": true,
         "2132944069907419312": true,
@@ -2034,7 +2029,8 @@
         "2133236186248528215": false,
         "2133238287926182110": false,
         "2133238838483108189": false,
-        "2133241568777879643": false
+        "2133241568777879643": false,
+        "2133242869750370699": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8912,5 +8908,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-16T16:44:14+00:00"
+  "updated_at": "2026-12-16T16:50:25+00:00"
 }
