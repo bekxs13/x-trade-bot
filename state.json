@@ -214,7 +214,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2133290026222207267",
+      "last_id": "2133292746333155450",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -385,11 +385,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-15T01:22:36.000Z",
-          "id": "2132647479644754267",
-          "text": "During my first internship in 2019, they tried to give me some bullshit tasks like sending a daily email or migrating CRM data so I spent like two weeks automating all the mouse clicks and typing with this janky software called authohotkey so. basically I helped build skydive"
-        },
-        {
           "created_at": "2026-12-15T01:31:06.000Z",
           "id": "2132649620614590712",
           "reply_to_id": "2132647479644754267",
@@ -505,10 +500,15 @@
           ],
           "quoted_text": "BREAKING: The AI bubble has officially burst. https://t.co/gV3QNVDmiQ",
           "text": "https://t.co/mJ1LpefOCl https://t.co/D7jz1QUGqc"
+        },
+        {
+          "created_at": "2026-12-16T20:06:40.000Z",
+          "id": "2133292746333155450",
+          "reply_to_id": "2133290026222207267",
+          "text": "semis led rally into EOY would go psycho lol"
         }
       ],
       "reads": {
-        "2132647479644754267": "No call",
         "2132649620614590712": "No call",
         "2132707958085877964": "No call",
         "2132727870174953932": "No call",
@@ -520,7 +520,8 @@
         "2132961149218120149": "No call",
         "2133260961171882174": "No call: bearish on btc (60%, too unsure)",
         "2133277073297092822": "No call",
-        "2133290026222207267": "No call"
+        "2133290026222207267": "No call",
+        "2133292746333155450": "No call"
       },
       "replies": [
         {
@@ -1038,11 +1039,10 @@
         },
         "2133290026222207267": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2132647479644754267": false,
         "2132649620614590712": false,
         "2132707958085877964": false,
         "2132727870174953932": true,
@@ -1076,7 +1076,8 @@
         "2133277073297092822": false,
         "2133277567268634810": true,
         "2133278777669275892": true,
-        "2133290026222207267": true
+        "2133290026222207267": true,
+        "2133292746333155450": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8913,5 +8914,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-16T20:02:31+00:00"
+  "updated_at": "2026-12-16T20:08:22+00:00"
 }
