@@ -214,7 +214,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2133278777669275892",
+      "last_id": "2133290026222207267",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -385,14 +385,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-14T22:53:43.000Z",
-          "id": "2132610010811433313",
-          "images": [
-            "https://pbs.twimg.com/media/HZiNgIDaEAAs_O8.jpg"
-          ],
-          "text": "1d trending for 2 months almost https://t.co/OzgVCdoKth"
-        },
-        {
           "created_at": "2026-12-15T01:22:36.000Z",
           "id": "2132647479644754267",
           "text": "During my first internship in 2019, they tried to give me some bullshit tasks like sending a daily email or migrating CRM data so I spent like two weeks automating all the mouse clicks and typing with this janky software called authohotkey so. basically I helped build skydive"
@@ -504,10 +496,18 @@
             "https://pbs.twimg.com/media/HZrsL63bgAA1xfy.png"
           ],
           "text": "Word https://t.co/oX0nUKe2st"
+        },
+        {
+          "created_at": "2026-12-16T19:55:51.000Z",
+          "id": "2133290026222207267",
+          "images": [
+            "https://pbs.twimg.com/media/HZr398xawAAVuHY.jpg"
+          ],
+          "quoted_text": "BREAKING: The AI bubble has officially burst. https://t.co/gV3QNVDmiQ",
+          "text": "https://t.co/mJ1LpefOCl https://t.co/D7jz1QUGqc"
         }
       ],
       "reads": {
-        "2132610010811433313": "No call: bearish on btc (60%, too unsure)",
         "2132647479644754267": "No call",
         "2132649620614590712": "No call",
         "2132707958085877964": "No call",
@@ -519,7 +519,8 @@
         "2132958343379792274": "No call",
         "2132961149218120149": "No call",
         "2133260961171882174": "No call: bearish on btc (60%, too unsure)",
-        "2133277073297092822": "No call"
+        "2133277073297092822": "No call",
+        "2133290026222207267": "No call"
       },
       "replies": [
         {
@@ -614,10 +615,6 @@
         }
       ],
       "threads": {
-        "2128288749243289968": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128311941609467940": {
           "alerted": [],
           "self_replies": 0
@@ -1038,10 +1035,13 @@
         "2133277073297092822": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133290026222207267": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132610010811433313": true,
         "2132647479644754267": false,
         "2132649620614590712": false,
         "2132707958085877964": false,
@@ -1075,7 +1075,8 @@
         "2133260961171882174": true,
         "2133277073297092822": false,
         "2133277567268634810": true,
-        "2133278777669275892": true
+        "2133278777669275892": true,
+        "2133290026222207267": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8149,7 +8150,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2133238051518509264",
+      "last_id": "2133289649510777148",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -8219,11 +8220,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-10T14:59:08.000Z",
-          "id": "2131041027850928197",
-          "text": "I don\u2019t know anything other than brutal honesty"
-        },
         {
           "created_at": "2026-12-10T15:09:41.000Z",
           "id": "2131043682308555093",
@@ -8326,10 +8322,14 @@
           "created_at": "2026-12-16T16:28:27.000Z",
           "id": "2133237833771139288",
           "text": "What's your most non consensus trade idea right now?"
+        },
+        {
+          "created_at": "2026-12-16T19:54:21.000Z",
+          "id": "2133289649510777148",
+          "text": "https://t.co/EDzHbVx26J"
         }
       ],
       "reads": {
-        "2131041027850928197": "No call",
         "2131043682308555093": "No call",
         "2131061760383676496": "No call",
         "2131072187289481475": "No call",
@@ -8348,7 +8348,8 @@
         "2133034950949581310": "TRADE LONG BTC",
         "2133226412958257556": "No call",
         "2133235223378665668": "No call",
-        "2133237833771139288": "No call"
+        "2133237833771139288": "No call",
+        "2133289649510777148": "No call"
       },
       "replies": [
         {
@@ -8446,12 +8447,6 @@
         }
       ],
       "threads": {
-        "2123874079102886338": {
-          "alerted": [
-            "bias:ndx:bearish"
-          ],
-          "self_replies": 0
-        },
         "2123875464200818903": {
           "alerted": [],
           "self_replies": 0
@@ -8859,6 +8854,10 @@
         "2133237833771139288": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133289649510777148": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8870,7 +8869,6 @@
         "2129334093313708427": false,
         "2130808581012521040": true,
         "2130810346755744132": false,
-        "2131041027850928197": false,
         "2131043682308555093": false,
         "2131061760383676496": true,
         "2131072187289481475": true,
@@ -8896,7 +8894,8 @@
         "2133226412958257556": false,
         "2133235223378665668": false,
         "2133237833771139288": true,
-        "2133238051518509264": true
+        "2133238051518509264": true,
+        "2133289649510777148": false
       },
       "user_id": "809191427645181952"
     }
@@ -8919,5 +8918,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-16T19:54:17+00:00"
+  "updated_at": "2026-12-16T19:56:39+00:00"
 }
