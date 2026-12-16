@@ -3808,7 +3808,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2133339016736932151",
+      "last_id": "2133342536395550931",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3844,11 +3844,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-15T03:33:18.000Z",
-          "id": "2132680370524963327",
-          "text": "weird overnight (korea/memory and crypto weak, but overall futs strong)"
-        },
         {
           "created_at": "2026-12-15T04:51:43.000Z",
           "id": "2132700106625552461",
@@ -3974,10 +3969,17 @@
           "id": "2133320995813663209",
           "quoted_text": "JUST IN: Jim Cramer says the market is \"really oversold.\" https://t.co/hVsOYAmOCk",
           "text": "it's over! https://t.co/Bu0Gqqfz6e"
+        },
+        {
+          "created_at": "2026-12-16T23:24:30.000Z",
+          "id": "2133342536395550931",
+          "images": [
+            "https://pbs.twimg.com/media/HZsnuozXoAA3fJI.jpg"
+          ],
+          "text": "was 60 and muggy yesterday https://t.co/CqKBziKWji"
         }
       ],
       "reads": {
-        "2132680370524963327": "No call",
         "2132700106625552461": "No call",
         "2132852247428264391": "No call",
         "2132894134071689550": "No call",
@@ -3995,7 +3997,8 @@
         "2133003787442991435": "No call",
         "2133028828846919922": "No call",
         "2133309437431488763": "No call",
-        "2133320995813663209": "No call"
+        "2133320995813663209": "No call",
+        "2133342536395550931": "No call"
       },
       "replies": [
         {
@@ -4093,10 +4096,6 @@
         }
       ],
       "threads": {
-        "2127907169911844901": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2127919157542863066": {
           "alerted": [],
           "self_replies": 0
@@ -4496,10 +4495,13 @@
         "2133320995813663209": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133342536395550931": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132680370524963327": true,
         "2132700106625552461": false,
         "2132852247428264391": true,
         "2132894134071689550": false,
@@ -4533,7 +4535,8 @@
         "2133315793693655218": false,
         "2133320995813663209": true,
         "2133322421793169575": true,
-        "2133339016736932151": false
+        "2133339016736932151": false,
+        "2133342536395550931": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8962,5 +8965,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-16T23:16:17+00:00"
+  "updated_at": "2026-12-16T23:26:28+00:00"
 }
