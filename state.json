@@ -1194,6 +1194,15 @@
           "stance": "bearish",
           "updated_at": "2026-12-15T21:01:09.000Z"
         },
+        "stocks/macro": {
+          "market": "macro",
+          "post_id": "2133181706702409880",
+          "reason": "He lists only risks (private credit refinancing, a possible rate hike, NVDA 'spooky', Iran, BTC 3 years post ETF) as January's direction-setters. That fits his recent run of bearish posts ('6500 comin up', 'where are the buyers').",
+          "scope": "stocks/macro",
+          "since": "2026-12-16",
+          "stance": "bearish",
+          "updated_at": "2026-12-16T12:45:26.000Z"
+        },
         "strc": {
           "market": "stocks",
           "post_id": "2132857585309261856",
@@ -1270,7 +1279,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133180323056038254",
+      "last_id": "2133181706702409880",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1308,11 +1317,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-15T01:00:42.000Z",
-          "id": "2132641969667289130",
-          "text": "Will The Fish Be The Future\n\n\ud83c\udf50 \n\nBig announcements soon for Mr Trout"
-        },
         {
           "created_at": "2026-12-15T01:59:01.000Z",
           "id": "2132656645188800795",
@@ -1447,10 +1451,14 @@
             "https://pbs.twimg.com/media/HZqN_BkbUAAY1qg.jpg"
           ],
           "text": "The Spot wall that has been walkin down $BTC just seems to be there for a reason. Tons of absorption below. \n\nBut Perp wise, I am quite unsatisfied.\n\nOverall, seller market &gt; bearish delta across the board. https://t.co/16dZJA14lR"
+        },
+        {
+          "created_at": "2026-12-16T12:45:26.000Z",
+          "id": "2133181706702409880",
+          "text": "Why I like January as a point for markets to figure out a direction:\n\n$500b refinancing challenge for Private Credit with higher interest rates , debt, credit market issues\n\nNVDA still spooky as a whole\n\nPotential 1 more rate hike \n\nIran\n\nBTC 3 years post US ETF Launch"
         }
       ],
       "reads": {
-        "2132641969667289130": "No call",
         "2132656645188800795": "No call",
         "2132722781037150403": "No call",
         "2132847013935173668": "No call",
@@ -1468,7 +1476,8 @@
         "2133048819936092179": "No call",
         "2133138951083020777": "No call",
         "2133157263988957404": "No call: bullish on DXY (same view as before)",
-        "2133173775730724954": "No call: bearish on btc (same view as before)"
+        "2133173775730724954": "No call: bearish on btc (same view as before)",
+        "2133181706702409880": "VIEW bearish on stocks/macro"
       },
       "replies": [
         {
@@ -1567,10 +1576,6 @@
         }
       ],
       "threads": {
-        "2130386042096423301": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130406310336450852": {
           "alerted": [],
           "self_replies": 0
@@ -1980,10 +1985,15 @@
         "2133173775730724954": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133181706702409880": {
+          "alerted": [
+            "bias:stocks/macro:bearish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132641969667289130": true,
         "2132656645188800795": false,
         "2132722781037150403": false,
         "2132847013935173668": true,
@@ -2017,7 +2027,8 @@
         "2133175258375176428": true,
         "2133175374431547751": false,
         "2133175462335742416": false,
-        "2133180323056038254": false
+        "2133180323056038254": false,
+        "2133181706702409880": true
       },
       "user_id": "1841011241877168128"
     },
@@ -6183,7 +6194,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2133180680628797589",
+      "last_id": "2133181756186534302",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6356,12 +6367,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-15T23:53:16.000Z",
-          "id": "2132987388217741592",
-          "reply_to_id": "2132987219543769164",
-          "text": "@factorydoge69 @leopoldasch woah"
-        },
-        {
           "created_at": "2026-12-15T23:58:13.000Z",
           "id": "2132988631501439387",
           "reply_to_id": "2132985321432424782",
@@ -6444,6 +6449,12 @@
           "id": "2133180680628797589",
           "reply_to_id": "2133061671413493793",
           "text": "@MrketInsider wow!"
+        },
+        {
+          "created_at": "2026-12-16T12:45:37.000Z",
+          "id": "2133181756186534302",
+          "reply_to_id": "2133181607448072617",
+          "text": "@LH_exe ty g"
         }
       ],
       "threads": {
@@ -6873,7 +6884,6 @@
         "2132984326333874214": false,
         "2132986865812901973": true,
         "2132986897693630729": false,
-        "2132987388217741592": false,
         "2132987550566424884": false,
         "2132988631501439387": false,
         "2132991351545381093": false,
@@ -6889,7 +6899,8 @@
         "2133179934994743446": false,
         "2133179984286245353": false,
         "2133180517516227012": true,
-        "2133180680628797589": false
+        "2133180680628797589": false,
+        "2133181756186534302": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8894,5 +8905,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-16T12:42:32+00:00"
+  "updated_at": "2026-12-16T12:46:27+00:00"
 }
