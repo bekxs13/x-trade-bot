@@ -2367,7 +2367,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2132988427263951189",
+      "last_id": "2132989320675946802",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2763,12 +2763,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-15T21:43:54.000Z",
-          "id": "2132954829580578999",
-          "reply_to_id": "2132954670041637299",
-          "text": "@DegenSensei lmao"
-        },
-        {
           "created_at": "2026-12-15T22:02:48.000Z",
           "id": "2132959585883574330",
           "reply_to_id": "2132959385450422305",
@@ -2851,6 +2845,12 @@
           "id": "2132988427263951189",
           "reply_to_id": "2132988040842772578",
           "text": "@realtraderjoe1 @izebel_eth"
+        },
+        {
+          "created_at": "2026-12-16T00:00:57.000Z",
+          "id": "2132989320675946802",
+          "reply_to_id": "2132987842481787374",
+          "text": "it isn't actually, isolated position margin makes it completely up to the individual how best to use the platform, & indices frequently move less than 1% per day, especially when you can do this with no impact to an order book, it is easily best setup for intraday trading low tfs, you can use whatever leverage you want up to 1000x, this is also common in forex where currency pairs do not move a lot"
         }
       ],
       "threads": {
@@ -3305,7 +3305,6 @@
         "2132799306847625311": true,
         "2132905422772154685": true,
         "2132920258964971637": false,
-        "2132954829580578999": false,
         "2132958822733893944": false,
         "2132959505533034769": true,
         "2132959585883574330": false,
@@ -3322,7 +3321,8 @@
         "2132976062682574881": false,
         "2132977302740877568": false,
         "2132977744296411346": false,
-        "2132988427263951189": false
+        "2132988427263951189": false,
+        "2132989320675946802": true
       },
       "user_id": "973261472"
     },
@@ -8882,5 +8882,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-16T00:00:23+00:00"
+  "updated_at": "2026-12-16T00:02:20+00:00"
 }
