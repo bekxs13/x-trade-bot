@@ -1302,7 +1302,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133312545532358753",
+      "last_id": "2133313095456190777",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1502,15 +1502,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-16T19:33:37.000Z",
-          "id": "2133284432996106745",
-          "images": [
-            "https://pbs.twimg.com/media/HZry4vracAEWdZ-.jpg"
-          ],
-          "reply_to_id": "2133280041282756925",
-          "text": "@ferrumdeauratum 6950\nSPX was the flip line in the framework \n\nWe flipped it ! \n\nI took the spy 690 put in the am for 150%, left the desk and came back to see this\n\n7000 is the bear line now for a fade https://t.co/5AQlyDWbgx"
-        },
-        {
           "created_at": "2026-12-16T19:48:27.000Z",
           "id": "2133288163212951853",
           "images": [
@@ -1599,6 +1590,12 @@
           "id": "2133312545532358753",
           "reply_to_id": "2133312087573053915",
           "text": "@justlikedis4 yssierr!"
+        },
+        {
+          "created_at": "2026-12-16T21:27:31.000Z",
+          "id": "2133313095456190777",
+          "reply_to_id": "2133313025578819927",
+          "text": "@doc_greenback @JustaDolphin42 CHILL"
         }
       ],
       "threads": {
@@ -2036,7 +2033,6 @@
         "2133224150781366751": true,
         "2133238287926182110": false,
         "2133242869750370699": true,
-        "2133284432996106745": true,
         "2133288163212951853": true,
         "2133288309095075955": true,
         "2133289443490779264": true,
@@ -2054,13 +2050,23 @@
         "2133309845743063438": true,
         "2133310285004058847": false,
         "2133311249408790569": false,
-        "2133312545532358753": false
+        "2133312545532358753": false,
+        "2133313095456190777": false
       },
       "user_id": "1841011241877168128"
     },
     "blknoiz06": {
       "backfilled": true,
       "biases": {
+        "ai coins": {
+          "market": "crypto",
+          "post_id": "2133313215337578808",
+          "reason": "Calls decentralized AI 'one of the most compelling theses for crypto going forward' and names Venice as interesting.",
+          "scope": "ai coins",
+          "since": "2026-12-16",
+          "stance": "bullish",
+          "updated_at": "2026-12-16T21:28:00.000Z"
+        },
         "ai stocks": {
           "market": "stocks",
           "post_id": "2123817121893450113",
@@ -2407,7 +2413,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2133311960087138689",
+      "last_id": "2133313215337578808",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2656,12 +2662,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-14T05:22:50.000Z",
-          "id": "2132345549408137595",
-          "quoted_text": "Whenever anyone asks you what retardmaxing is, send them this video  https://t.co/X8VMJQ9Ijp",
-          "text": "incredible https://t.co/6MFuSOnpQ9"
-        },
-        {
           "created_at": "2026-12-14T11:39:35.000Z",
           "id": "2132440361360605447",
           "images": [
@@ -2780,10 +2780,17 @@
           "id": "2133265384597856342",
           "reply_to_id": "2133264660933509349",
           "text": "ex. you have $100k account, you only want to risk $1k per position, so thats your margin for each individual entry, you set your leverage from 2-1000x depending on the setup and confidence in your entry, lose the same amount every time, high lev forces you to get much better at picking entries"
+        },
+        {
+          "created_at": "2026-12-16T21:28:00.000Z",
+          "id": "2133313215337578808",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2133265487828312064/img/hBsHCOHUUE7_HMYJ.jpg"
+          ],
+          "text": "one of the most compelling theses for crypto going forward is decentralized AI\n\nif frontier AI becomes increasingly controlled by governments and a handful of corporations, there will be a growing need for open-source, permissionless alternatives\n\nthat's why projects like Venice are particularly interesting to me"
         }
       ],
       "reads": {
-        "2132345549408137595": "No call",
         "2132440361360605447": "No call",
         "2132515993411084550": "No call",
         "2132533148495790132": "No call",
@@ -2801,7 +2808,8 @@
         "2132959505533034769": "No call",
         "2132961991685783638": "No call",
         "2133056925055262857": "No call: bearish on crypto vs equities (65%, too unsure)",
-        "2133193185883201839": "No call"
+        "2133193185883201839": "No call",
+        "2133313215337578808": "VIEW bullish on ai coins"
       },
       "replies": [
         {
@@ -2899,10 +2907,6 @@
         }
       ],
       "threads": {
-        "2130057310718583154": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130091840044958041": {
           "alerted": [],
           "self_replies": 0
@@ -3328,10 +3332,15 @@
         "2133193185883201839": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133313215337578808": {
+          "alerted": [
+            "bias:ai coins:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132345549408137595": false,
         "2132440361360605447": true,
         "2132515993411084550": true,
         "2132533148495790132": true,
@@ -3365,7 +3374,8 @@
         "2133285494884905350": true,
         "2133297775446004167": true,
         "2133304005786833019": false,
-        "2133311960087138689": true
+        "2133311960087138689": true,
+        "2133313215337578808": true
       },
       "user_id": "973261472"
     },
@@ -8942,5 +8952,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-16T21:26:27+00:00"
+  "updated_at": "2026-12-16T21:28:24+00:00"
 }
