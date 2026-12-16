@@ -1106,12 +1106,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2133043459691053469",
-          "reason": "\"Very cute place to be as we try to pump overnight (check what's happened every day we have done it)\" mocks the overnight pump as one that keeps failing. The BTC charts show price under the weekly and 7d VWAPs with falling CVD, which fits his broader risk-off posts and replying \"DOWN\".",
+          "post_id": "2133173775730724954",
+          "reason": "Says 'seller market > bearish delta across the board' and is unsatisfied with perps, despite noting spot absorption below. This matches the recorded bearish BTC view.",
           "scope": "btc",
           "since": "2026-12-16",
           "stance": "bearish",
-          "updated_at": "2026-12-16T03:36:05.000Z"
+          "updated_at": "2026-12-16T12:13:55.000Z"
         },
         "btc forks": {
           "market": "crypto",
@@ -1270,7 +1270,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133168771082940516",
+      "last_id": "2133173775730724954",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1308,11 +1308,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-14T22:49:41.000Z",
-          "id": "2132608997681410175",
-          "text": "Never found order flow trading on Bitcoin BTC super useful or beneficial.\nKinda just like, something to look at / add confluence\n\nAsset don\u2019t work like that and \u201cthe boys\u201d who move it, sure as hell dgaf what you wanna see. \n\nMarket internals, halving theory , macro = powerful"
-        },
         {
           "created_at": "2026-12-15T01:00:42.000Z",
           "id": "2132641969667289130",
@@ -1442,10 +1437,19 @@
           "created_at": "2026-12-16T11:08:18.000Z",
           "id": "2133157263988957404",
           "text": "Bitfinex whale BigTrout would like CT to stop telling their followers the DXY has topped \n\nThank you for your attention to this matter!"
+        },
+        {
+          "created_at": "2026-12-16T12:13:55.000Z",
+          "id": "2133173775730724954",
+          "images": [
+            "https://pbs.twimg.com/media/HZqNuIHbgAAEWZf.jpg",
+            "https://pbs.twimg.com/media/HZqNwPfboAAU4M7.jpg",
+            "https://pbs.twimg.com/media/HZqN_BkbUAAY1qg.jpg"
+          ],
+          "text": "The Spot wall that has been walkin down $BTC just seems to be there for a reason. Tons of absorption below. \n\nBut Perp wise, I am quite unsatisfied.\n\nOverall, seller market &gt; bearish delta across the board. https://t.co/16dZJA14lR"
         }
       ],
       "reads": {
-        "2132608997681410175": "No call",
         "2132641969667289130": "No call",
         "2132656645188800795": "No call",
         "2132722781037150403": "No call",
@@ -1463,7 +1467,8 @@
         "2133043459691053469": "VIEW bearish on btc",
         "2133048819936092179": "No call",
         "2133138951083020777": "No call",
-        "2133157263988957404": "No call: bullish on DXY (same view as before)"
+        "2133157263988957404": "No call: bullish on DXY (same view as before)",
+        "2133173775730724954": "No call: bearish on btc (same view as before)"
       },
       "replies": [
         {
@@ -1558,10 +1563,6 @@
         }
       ],
       "threads": {
-        "2130370698803843535": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130386042096423301": {
           "alerted": [],
           "self_replies": 0
@@ -1971,10 +1972,13 @@
         "2133157263988957404": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133173775730724954": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132608997681410175": true,
         "2132641969667289130": true,
         "2132656645188800795": false,
         "2132722781037150403": false,
@@ -2008,7 +2012,8 @@
         "2133168559803289841": false,
         "2133168718243074337": true,
         "2133168745116041704": false,
-        "2133168771082940516": false
+        "2133168771082940516": false,
+        "2133173775730724954": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8885,5 +8890,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-16T11:54:21+00:00"
+  "updated_at": "2026-12-16T12:14:23+00:00"
 }
