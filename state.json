@@ -1270,7 +1270,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133027179529404881",
+      "last_id": "2133035391804678508",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1467,12 +1467,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-16T02:01:27.000Z",
-          "id": "2133019643300483308",
-          "reply_to_id": "2133019051840442768",
-          "text": "@salmaogs The US Government !"
-        },
-        {
           "created_at": "2026-12-16T02:01:34.000Z",
           "id": "2133019672085967221",
           "reply_to_id": "2133019582310801631",
@@ -1555,6 +1549,12 @@
           "id": "2133027179529404881",
           "reply_to_id": "2133027112177332342",
           "text": "@notseahola DOWN"
+        },
+        {
+          "created_at": "2026-12-16T03:04:01.000Z",
+          "id": "2133035391804678508",
+          "reply_to_id": "2133031825018962270",
+          "text": "@latent0x JASON"
         }
       ],
       "threads": {
@@ -1992,7 +1992,6 @@
         "2132945014502424690": true,
         "2133016968391520336": false,
         "2133017648946667663": false,
-        "2133019643300483308": false,
         "2133019672085967221": false,
         "2133020741486670098": true,
         "2133020780292345929": false,
@@ -2006,7 +2005,8 @@
         "2133025835858932155": false,
         "2133026713131229374": false,
         "2133026999400853598": false,
-        "2133027179529404881": true
+        "2133027179529404881": true,
+        "2133035391804678508": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8106,24 +8106,24 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2132929036263506141",
+      "last_id": "2133034950949581310",
       "positions": {
         "BTC": {
           "asset": "BTC",
           "chain": "",
-          "confidence": 0.95,
+          "confidence": 0.85,
           "contract_address": "",
           "direction": "long",
-          "entry": "below 50k (~49.5k)",
-          "horizon": "",
-          "last_seen": "2026-12-04T18:36:54.000Z",
+          "entry": "",
+          "horizon": "long term",
+          "last_seen": "2026-12-16T03:02:16.000Z",
           "market": "crypto",
           "open_price": 76365.52,
-          "post_id": "2128921504825888837",
-          "reason": "\"Buying more Bitcoin spot here\" with BTC at ~$49.5k, rebuying after selling most spot in the 80ks. This is an add to the recorded BTC long.",
+          "post_id": "2133034950949581310",
+          "reason": "\"DCA'ing BTC here but alas I must continue\" means he is still buying BTC at around $44.7k, adding to his recorded long.",
           "since": "2026-11-05T16:11:16.000Z",
           "structure": "spot",
-          "url": "https://x.com/thinkingusd/status/2128921504825888837"
+          "url": "https://x.com/thinkingusd/status/2133034950949581310"
         },
         "HYPE": {
           "asset": "HYPE",
@@ -8176,11 +8176,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-10T01:51:42.000Z",
-          "id": "2130842863273758768",
-          "text": "Amazing that Trump wanted to slam interest rates lower and has been crying about them for years, and the next Fed chairman he appoints immediately begins a hiking cycle.\n\nSort of sums up the last few months of the Admin."
-        },
         {
           "created_at": "2026-12-10T03:13:25.000Z",
           "id": "2130863429405872428",
@@ -8283,10 +8278,14 @@
             "https://pbs.twimg.com/media/HZmvoOhW4AE9Tko.jpg"
           ],
           "text": "There was only one trade that mattered this year https://t.co/FNZ7BzQbjU"
+        },
+        {
+          "created_at": "2026-12-16T03:02:16.000Z",
+          "id": "2133034950949581310",
+          "text": "Almost nothing feels scarier than DCA'ing BTC here but alas I must continue my journey"
         }
       ],
       "reads": {
-        "2130842863273758768": "No call",
         "2130863429405872428": "No call",
         "2130874941121638711": "No call",
         "2130897916579709010": "No call",
@@ -8305,7 +8304,8 @@
         "2132518003245732193": "No call",
         "2132692195694063772": "No call",
         "2132895880756035900": "No call",
-        "2132929036263506141": "No call: bullish on HYPE (same view as before)"
+        "2132929036263506141": "No call: bullish on HYPE (same view as before)",
+        "2133034950949581310": "TRADE LONG BTC"
       },
       "replies": [
         {
@@ -8403,10 +8403,6 @@
         }
       ],
       "threads": {
-        "2123813418671145376": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123834226890113467": {
           "alerted": [
             "bias:hype:bullish"
@@ -8816,6 +8812,12 @@
         "2132929036263506141": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133034950949581310": {
+          "alerted": [
+            "trade:BTC:long"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8828,7 +8830,6 @@
         "2129334093313708427": false,
         "2130808581012521040": true,
         "2130810346755744132": false,
-        "2130842863273758768": true,
         "2130863429405872428": false,
         "2130874941121638711": false,
         "2130897916579709010": false,
@@ -8853,7 +8854,8 @@
         "2132697056275829001": true,
         "2132880307447542226": false,
         "2132895880756035900": true,
-        "2132929036263506141": true
+        "2132929036263506141": true,
+        "2133034950949581310": true
       },
       "user_id": "809191427645181952"
     }
@@ -8876,5 +8878,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-16T02:42:19+00:00"
+  "updated_at": "2026-12-16T03:04:24+00:00"
 }
