@@ -1270,7 +1270,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133009044462059886",
+      "last_id": "2133017051908485189",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1308,15 +1308,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-14T20:59:56.000Z",
-          "id": "2132581377510154529",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2132581074182225920/img/LN7NjV1noHmedPvs.jpg"
-          ],
-          "quoted_text": "If you are a real Trout, you would short ZCASH\n\nNFA",
-          "text": "T.C. strikes again. \ud83e\udd1d @trader1sz \n\nGodzilla Mode. https://t.co/Cqz9VhiKRy https://t.co/xpajssoaCm"
-        },
         {
           "created_at": "2026-12-14T20:59:56.000Z",
           "id": "2132581379322081459",
@@ -1447,10 +1438,14 @@
           ],
           "reply_to_id": "2132941082585637267",
           "text": "in less than a full 3 months, we are almost negative on the year. https://t.co/pPJOyIEbaq"
+        },
+        {
+          "created_at": "2026-12-16T01:50:49.000Z",
+          "id": "2133016968391520336",
+          "text": "So Jensen's fucking everybody but nobody is fuckin me,\n\nOk."
         }
       ],
       "reads": {
-        "2132581377510154529": "No call: bearish on ZEC (same view as before)",
         "2132581379322081459": "Read together with the post it replies to",
         "2132582795503714630": "No call: bearish on ANT (65%, too unsure)",
         "2132583107983474805": "VIEW bearish on ANT",
@@ -1468,15 +1463,10 @@
         "2132931382674600336": "No call: bearish on SPX (65%, too unsure)",
         "2132941082585637267": "No call: bearish on SPX (same view as before)",
         "2132943067707834602": "No call",
-        "2132944069907419312": "No call: bearish on SPX (same view as before)"
+        "2132944069907419312": "No call: bearish on SPX (same view as before)",
+        "2133016968391520336": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-15T21:35:26.000Z",
-          "id": "2132952699939570136",
-          "reply_to_id": "2132952559325249956",
-          "text": "@BluntedBeats baha\n\nboth"
-        },
         {
           "created_at": "2026-12-15T21:37:01.000Z",
           "id": "2132953096074747939",
@@ -1563,13 +1553,15 @@
           "id": "2133009044462059886",
           "reply_to_id": "2133007942828060944",
           "text": "@au_xbt \ud83e\udd42"
+        },
+        {
+          "created_at": "2026-12-16T01:51:09.000Z",
+          "id": "2133017051908485189",
+          "reply_to_id": "2133016926049980649",
+          "text": "@Fred_qf1 yes!"
         }
       ],
       "threads": {
-        "2130036701670392228": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130048227164762522": {
           "alerted": [],
           "self_replies": 0
@@ -1977,10 +1969,13 @@
         "2132944069907419312": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133016968391520336": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132581377510154529": true,
         "2132581379322081459": true,
         "2132582795503714630": true,
         "2132583107983474805": true,
@@ -2000,7 +1995,6 @@
         "2132943067707834602": true,
         "2132944069907419312": true,
         "2132945014502424690": true,
-        "2132952699939570136": false,
         "2132953096074747939": false,
         "2132953381690036442": false,
         "2132957400844169485": false,
@@ -2014,7 +2008,9 @@
         "2132995878696992907": true,
         "2133006132084187148": false,
         "2133007571510534302": false,
-        "2133009044462059886": false
+        "2133009044462059886": false,
+        "2133016968391520336": false,
+        "2133017051908485189": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8881,5 +8877,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-16T01:42:26+00:00"
+  "updated_at": "2026-12-16T01:52:20+00:00"
 }
