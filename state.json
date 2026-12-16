@@ -1279,7 +1279,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133184602768540097",
+      "last_id": "2133187424910237709",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1481,12 +1481,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-16T11:53:11.000Z",
-          "id": "2133168559803289841",
-          "reply_to_id": "2133167014877487160",
-          "text": "@GontiRebirthed Sweet"
-        },
-        {
           "created_at": "2026-12-16T11:53:49.000Z",
           "id": "2133168718243074337",
           "reply_to_id": "2133167700226498933",
@@ -1573,6 +1567,12 @@
           "id": "2133184602768540097",
           "reply_to_id": "2133184373034020873",
           "text": "@0xhypebae @pear_protocol \ud83e\udd23\ud83e\udd23\ud83e\udd1d\ud83e\udd1d\ud83c\udf50"
+        },
+        {
+          "created_at": "2026-12-16T13:08:09.000Z",
+          "id": "2133187424910237709",
+          "reply_to_id": "2133187230407573685",
+          "text": "@r0xdy @0xhypebae @pear_protocol WHAT LMAO"
         }
       ],
       "threads": {
@@ -2012,7 +2012,6 @@
         "2133048819936092179": true,
         "2133138951083020777": false,
         "2133157263988957404": true,
-        "2133168559803289841": false,
         "2133168718243074337": true,
         "2133168745116041704": false,
         "2133168771082940516": false,
@@ -2028,7 +2027,8 @@
         "2133180323056038254": false,
         "2133181706702409880": true,
         "2133182687838150753": false,
-        "2133184602768540097": false
+        "2133184602768540097": false,
+        "2133187424910237709": false
       },
       "user_id": "1841011241877168128"
     },
@@ -6194,7 +6194,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2133181756186534302",
+      "last_id": "2133187125080432856",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6230,11 +6230,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-15T02:28:26.000Z",
-          "id": "2132664045547438156",
-          "text": "the ai people seem to think xqc, one of the most successful streamers of all time (9 fig nw), is some retarded pet hilariously discovering llms for the first time. your salary is getting cut to fund his partnership"
-        },
         {
           "created_at": "2026-12-15T02:29:17.000Z",
           "id": "2132664260916359524",
@@ -6346,10 +6341,14 @@
           "id": "2132998312219541624",
           "reply_to_id": "2132984326333874214",
           "text": "this is AVERAGE CONCURRENT BTW \n\nnot that total views number never goes down stat people like to throw out"
+        },
+        {
+          "created_at": "2026-12-16T13:06:57.000Z",
+          "id": "2133187125080432856",
+          "text": "ant is trading like the worlds only fear is not holding enough when the takeoff happens my god"
         }
       ],
       "reads": {
-        "2132664045547438156": "No call",
         "2132814700467687911": "No call",
         "2132815992963182601": "No call",
         "2132823398678196324": "No call",
@@ -6363,7 +6362,8 @@
         "2132984326333874214": "No call",
         "2132986865812901973": "No call",
         "2132986897693630729": "Read together with the post it replies to",
-        "2132987550566424884": "No call"
+        "2132987550566424884": "No call",
+        "2133187125080432856": "No call"
       },
       "replies": [
         {
@@ -6458,10 +6458,6 @@
         }
       ],
       "threads": {
-        "2128990083038462386": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128991806100480450": {
           "alerted": [],
           "self_replies": 0
@@ -6863,10 +6859,13 @@
         "2132986865812901973": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2133187125080432856": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132664045547438156": false,
         "2132664260916359524": false,
         "2132814700467687911": false,
         "2132815992963182601": false,
@@ -6900,7 +6899,8 @@
         "2133179984286245353": false,
         "2133180517516227012": true,
         "2133180680628797589": false,
-        "2133181756186534302": false
+        "2133181756186534302": false,
+        "2133187125080432856": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8905,5 +8905,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-16T13:00:23+00:00"
+  "updated_at": "2026-12-16T13:08:43+00:00"
 }
