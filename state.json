@@ -3770,7 +3770,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2133029716332601713",
+      "last_id": "2133226647549550848",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3961,12 +3961,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-15T19:16:55.000Z",
-          "id": "2132917842248872235",
-          "reply_to_id": "2132917374122955138",
-          "text": "@notthreadguy @umar_xbt im okay with agi killing us all tbh"
-        },
-        {
           "created_at": "2026-12-15T19:43:55.000Z",
           "id": "2132924635172028580",
           "reply_to_id": "2132924295093346779",
@@ -4049,6 +4043,12 @@
           "id": "2133029716332601713",
           "reply_to_id": "2133029627316838766",
           "text": "@resonatingloop or else"
+        },
+        {
+          "created_at": "2026-12-16T15:44:00.000Z",
+          "id": "2133226647549550848",
+          "reply_to_id": "2133213596897390939",
+          "text": "@Merridew__ welcome to the club"
         }
       ],
       "threads": {
@@ -4468,7 +4468,6 @@
         "2132903118879010888": true,
         "2132906476133924967": false,
         "2132907932253667341": true,
-        "2132917842248872235": false,
         "2132919395697426787": false,
         "2132924635172028580": false,
         "2132925636209488279": false,
@@ -4492,7 +4491,8 @@
         "2133018368751849723": true,
         "2133028828846919922": false,
         "2133029411930644882": false,
-        "2133029716332601713": false
+        "2133029716332601713": false,
+        "2133226647549550848": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8143,7 +8143,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2133034950949581310",
+      "last_id": "2133226412958257556",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -8213,11 +8213,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-10T03:13:25.000Z",
-          "id": "2130863429405872428",
-          "text": "If you tell a normie you made money off crypto they will immediately becoming enraged and attempt to kill you"
-        },
         {
           "created_at": "2026-12-10T03:59:10.000Z",
           "id": "2130874941121638711",
@@ -8320,10 +8315,14 @@
           "created_at": "2026-12-16T03:02:16.000Z",
           "id": "2133034950949581310",
           "text": "Almost nothing feels scarier than DCA'ing BTC here but alas I must continue my journey"
+        },
+        {
+          "created_at": "2026-12-16T15:43:04.000Z",
+          "id": "2133226412958257556",
+          "text": "Another day in this prison of my own design"
         }
       ],
       "reads": {
-        "2130863429405872428": "No call",
         "2130874941121638711": "No call",
         "2130897916579709010": "No call",
         "2131041027850928197": "No call",
@@ -8342,7 +8341,8 @@
         "2132692195694063772": "No call",
         "2132895880756035900": "No call",
         "2132929036263506141": "No call: bullish on HYPE (same view as before)",
-        "2133034950949581310": "TRADE LONG BTC"
+        "2133034950949581310": "TRADE LONG BTC",
+        "2133226412958257556": "No call"
       },
       "replies": [
         {
@@ -8440,12 +8440,6 @@
         }
       ],
       "threads": {
-        "2123834226890113467": {
-          "alerted": [
-            "bias:hype:bullish"
-          ],
-          "self_replies": 0
-        },
         "2123854668921233473": {
           "alerted": [],
           "self_replies": 0
@@ -8855,6 +8849,10 @@
             "trade:BTC:long"
           ],
           "self_replies": 0
+        },
+        "2133226412958257556": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8867,7 +8865,6 @@
         "2129334093313708427": false,
         "2130808581012521040": true,
         "2130810346755744132": false,
-        "2130863429405872428": false,
         "2130874941121638711": false,
         "2130897916579709010": false,
         "2131041027850928197": false,
@@ -8892,7 +8889,8 @@
         "2132880307447542226": false,
         "2132895880756035900": true,
         "2132929036263506141": true,
-        "2133034950949581310": true
+        "2133034950949581310": true,
+        "2133226412958257556": false
       },
       "user_id": "809191427645181952"
     }
@@ -8915,5 +8913,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-16T15:40:26+00:00"
+  "updated_at": "2026-12-16T15:44:21+00:00"
 }
