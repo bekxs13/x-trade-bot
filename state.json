@@ -1133,12 +1133,12 @@
         },
         "dxy": {
           "market": "macro",
-          "post_id": "2131113465918247399",
-          "reason": "\"I was right.. the DXY was not topped\" reaffirms the recorded bullish DXY view.",
+          "post_id": "2133157263988957404",
+          "reason": "Asks CT to stop saying 'the DXY has topped', implying he thinks the dollar keeps going up, which matches his recorded bullish DXY view.",
           "scope": "DXY",
           "since": "2026-11-27",
           "stance": "bullish",
-          "updated_at": "2026-12-10T19:46:59.000Z"
+          "updated_at": "2026-12-16T11:08:18.000Z"
         },
         "eth": {
           "market": "crypto",
@@ -1270,7 +1270,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133154700434591958",
+      "last_id": "2133157263988957404",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1308,15 +1308,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-14T22:42:01.000Z",
-          "id": "2132607066204512695",
-          "images": [
-            "https://pbs.twimg.com/media/HZiK0xTagAAIlPV.jpg"
-          ],
-          "quoted_text": "$ORCL HAS LINED UP A LOAN OF UP TO $15.7 BILLION FROM ONE OF ITS OWN SUPPLIERS TO PAY FOR DATA CENTER EQUIPMENT\n\nIT HAS A FIXED 5.5% INTEREST RATE &amp; IS SECURED BY THE EQUIPMENT ITSELF\n\nORACLE WILL DISCLOSE THE DEAL IN A FILING TOMORROW",
-          "text": "Everything is fine. https://t.co/Hbr4vTpfzv https://t.co/C9d3WKNsxi"
-        },
         {
           "created_at": "2026-12-14T22:49:41.000Z",
           "id": "2132608997681410175",
@@ -1446,10 +1437,14 @@
             "https://pbs.twimg.com/amplify_video_thumb/2133138924294094849/img/zy7Yt0K5A4iCTjuY.jpg"
           ],
           "text": "GPear, GTrout! \ud83d\udc1f\u2728\ud83c\udf50 https://t.co/t3Jpnz57Ye"
+        },
+        {
+          "created_at": "2026-12-16T11:08:18.000Z",
+          "id": "2133157263988957404",
+          "text": "Bitfinex whale BigTrout would like CT to stop telling their followers the DXY has topped \n\nThank you for your attention to this matter!"
         }
       ],
       "reads": {
-        "2132607066204512695": "No call: bearish on ORCL (same view as before)",
         "2132608997681410175": "No call",
         "2132641969667289130": "No call",
         "2132656645188800795": "No call",
@@ -1467,7 +1462,8 @@
         "2133017648946667663": "No call",
         "2133043459691053469": "VIEW bearish on btc",
         "2133048819936092179": "No call",
-        "2133138951083020777": "No call"
+        "2133138951083020777": "No call",
+        "2133157263988957404": "No call: bullish on DXY (same view as before)"
       },
       "replies": [
         {
@@ -1562,10 +1558,6 @@
         }
       ],
       "threads": {
-        "2130237019884597625": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130370698803843535": {
           "alerted": [],
           "self_replies": 0
@@ -1975,10 +1967,13 @@
         "2133138951083020777": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133157263988957404": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132607066204512695": true,
         "2132608997681410175": true,
         "2132641969667289130": true,
         "2132656645188800795": false,
@@ -2012,7 +2007,8 @@
         "2133146035438678330": true,
         "2133146093877944638": false,
         "2133150573893763123": false,
-        "2133154700434591958": false
+        "2133154700434591958": false,
+        "2133157263988957404": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8889,5 +8885,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-16T10:58:20+00:00"
+  "updated_at": "2026-12-16T11:10:29+00:00"
 }
