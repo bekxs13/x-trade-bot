@@ -214,7 +214,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2133260961171882174",
+      "last_id": "2133277073297092822",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -385,11 +385,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-14T22:42:53.000Z",
-          "id": "2132607286522851738",
-          "text": "Strive seems to be in like a super terrible position?"
-        },
-        {
           "created_at": "2026-12-14T22:53:43.000Z",
           "id": "2132610010811433313",
           "images": [
@@ -501,10 +496,17 @@
             "https://pbs.twimg.com/media/HZrdgn5aQAAeML4.jpg"
           ],
           "text": "Ok licks 34-35 this time \ud83d\ude80 https://t.co/XGCxlmWCVC"
+        },
+        {
+          "created_at": "2026-12-16T19:04:23.000Z",
+          "id": "2133277073297092822",
+          "images": [
+            "https://pbs.twimg.com/media/HZrsL63bgAA1xfy.png"
+          ],
+          "text": "Word https://t.co/oX0nUKe2st"
         }
       ],
       "reads": {
-        "2132607286522851738": "No call: bearish on ASST (55%, too unsure)",
         "2132610010811433313": "No call: bearish on btc (60%, too unsure)",
         "2132647479644754267": "No call",
         "2132649620614590712": "No call",
@@ -516,7 +518,8 @@
         "2132946683613020564": "No call: bearish on stocks/macro (same view as before)",
         "2132958343379792274": "No call",
         "2132961149218120149": "No call",
-        "2133260961171882174": "No call: bearish on btc (60%, too unsure)"
+        "2133260961171882174": "No call: bearish on btc (60%, too unsure)",
+        "2133277073297092822": "No call"
       },
       "replies": [
         {
@@ -611,10 +614,6 @@
         }
       ],
       "threads": {
-        "2128261572552528117": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128288749243289968": {
           "alerted": [],
           "self_replies": 0
@@ -1035,10 +1034,13 @@
         "2133260961171882174": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133277073297092822": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132607286522851738": true,
         "2132610010811433313": true,
         "2132647479644754267": false,
         "2132649620614590712": false,
@@ -1072,7 +1074,8 @@
         "2132969268342063386": true,
         "2132975056502521897": false,
         "2133225405087924446": false,
-        "2133260961171882174": true
+        "2133260961171882174": true,
+        "2133277073297092822": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8914,5 +8917,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-16T19:02:24+00:00"
+  "updated_at": "2026-12-16T19:06:23+00:00"
 }
