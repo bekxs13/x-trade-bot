@@ -1187,12 +1187,12 @@
         },
         "spx": {
           "market": "stocks",
-          "post_id": "2132944069907419312",
-          "reason": "Calls for SPX below 6900 into VIX expiry and OPEX and 6500 within 30 days, and mocks people looking for a V-shaped bounce. This matches the recorded bearish SPX view.",
+          "post_id": "2133218223638380669",
+          "reason": "Says below 7000 is bad and charm implies more passive selling later in the day, 'navigate carefully', which matches the recorded bearish SPX view.",
           "scope": "SPX",
           "since": "2026-12-04",
           "stance": "bearish",
-          "updated_at": "2026-12-15T21:01:09.000Z"
+          "updated_at": "2026-12-16T15:10:32.000Z"
         },
         "stocks/macro": {
           "market": "macro",
@@ -1279,7 +1279,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133214781549244919",
+      "last_id": "2133218223638380669",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1317,15 +1317,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-15T15:17:29.000Z",
-          "id": "2132857585309261856",
-          "images": [
-            "https://pbs.twimg.com/media/HZluq9ya8AAyVU-.jpg"
-          ],
-          "quoted_text": "[ ZOOMER ] \n\nMICHAEL SAYLOR'S STRATEGY ADMITS THEY \"OVER-ISSUED $STRC\", SAYS THEY PERHAPS SHOULD HAVE REDUCED THE DIVIDEND RATE OR NOT USED ALL THE MONEY TO BUY $BTC: COINDESK",
-          "text": "Remember how I said short $STRC / sell premiums in it?\n\nEvery day.. 80-120k was sitting just making sure it never got to peg. \n\nNever tell WS you are never giving the penny or tapping the ATM.. sure enough, these \u201ccrypto credit\u201d (idk what to call it \ud83e\udd21) stocks are nuking. https://t.co/GiFpdXF1Tq https://t.co/3n9JlPyVw5"
-        },
         {
           "created_at": "2026-12-15T15:55:59.000Z",
           "id": "2132867272079536135",
@@ -1468,10 +1459,14 @@
           ],
           "reply_to_id": "2133212640717701426",
           "text": "$ANT Jan EXP https://t.co/tTJ95M21Vc"
+        },
+        {
+          "created_at": "2026-12-16T15:10:32.000Z",
+          "id": "2133218223638380669",
+          "text": "If you're trading SPX today, 6950 is your line, below 7000 bad\n\nCharm in later half of the day implies more passive selling imho, navigate carefully."
         }
       ],
       "reads": {
-        "2132857585309261856": "VIEW bearish on STRC",
         "2132867272079536135": "No call: bearish on SPX (65%, too unsure)",
         "2132870915298034104": "No call: bearish on SPX (55%, too unsure)",
         "2132911289047630027": "No call: bearish on SPX (60%, too unsure)",
@@ -1488,7 +1483,8 @@
         "2133173775730724954": "No call: bearish on btc (same view as before)",
         "2133181706702409880": "VIEW bearish on stocks/macro",
         "2133212638314426750": "No call",
-        "2133212640717701426": "Read together with the post it replies to"
+        "2133212640717701426": "Read together with the post it replies to",
+        "2133218223638380669": "No call: bearish on SPX (same view as before)"
       },
       "replies": [
         {
@@ -1589,10 +1585,6 @@
         }
       ],
       "threads": {
-        "2130414444547387543": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130447318000529519": {
           "alerted": [],
           "self_replies": 0
@@ -2004,10 +1996,13 @@
         "2133212638314426750": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2133218223638380669": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132857585309261856": true,
         "2132867272079536135": true,
         "2132870915298034104": true,
         "2132911289047630027": true,
@@ -2041,7 +2036,8 @@
         "2133212640717701426": true,
         "2133212643091730554": true,
         "2133213261785137262": true,
-        "2133214781549244919": true
+        "2133214781549244919": true,
+        "2133218223638380669": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8922,5 +8918,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-16T14:58:19+00:00"
+  "updated_at": "2026-12-16T15:12:24+00:00"
 }
