@@ -223,7 +223,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2133303542555574490",
+      "last_id": "2133305422929158436",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -394,11 +394,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-15T06:42:03.000Z",
-          "id": "2132727870174953932",
-          "text": "Didn't hit the reshort now reading sto tweets isn't as fun"
-        },
-        {
           "created_at": "2026-12-15T15:50:03.000Z",
           "id": "2132865780354293948",
           "reply_to_id": "2132561801212784998",
@@ -521,10 +516,14 @@
             "https://pbs.twimg.com/media/HZsDP-EboAAMJW7.png"
           ],
           "text": "(gambling is secular the prices just went down and speculative bullshit will rip insane as always) https://t.co/gTDjuCmjKA"
+        },
+        {
+          "created_at": "2026-12-16T20:56:31.000Z",
+          "id": "2133305294021349724",
+          "text": "Skydive kinda repositions the \"see it with your eyes\" TAM to \"everything on the computer\""
         }
       ],
       "reads": {
-        "2132727870174953932": "No call",
         "2132877442125869531": "No call",
         "2132909829933195604": "No call",
         "2132919349908517055": "VIEW bullish on RVI",
@@ -535,15 +534,10 @@
         "2133277073297092822": "No call",
         "2133290026222207267": "No call",
         "2133292746333155450": "No call",
-        "2133302426665201754": "VIEW bullish on speculative assets"
+        "2133302426665201754": "VIEW bullish on speculative assets",
+        "2133305294021349724": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-15T16:36:51.000Z",
-          "id": "2132877556726874387",
-          "reply_to_id": "2132877061438009686",
-          "text": "@ridingtheliger Really I find it kinda nuts"
-        },
         {
           "created_at": "2026-12-15T16:56:31.000Z",
           "id": "2132882507855249504",
@@ -627,13 +621,15 @@
           "id": "2133303542555574490",
           "reply_to_id": "2133303217501110461",
           "text": "@rektmando I actually skipped in favor of semis but covered my short"
+        },
+        {
+          "created_at": "2026-12-16T20:57:02.000Z",
+          "id": "2133305422929158436",
+          "reply_to_id": "2133305369036538189",
+          "text": "@BasedShillBH Movie!"
         }
       ],
       "threads": {
-        "2128316549941596306": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128355684299493536": {
           "alerted": [],
           "self_replies": 0
@@ -1056,14 +1052,16 @@
             "bias:speculative assets:bullish"
           ],
           "self_replies": 0
+        },
+        "2133305294021349724": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132727870174953932": true,
         "2132865780354293948": true,
         "2132866351039717879": false,
         "2132877442125869531": false,
-        "2132877556726874387": false,
         "2132882507855249504": true,
         "2132889942162592223": false,
         "2132903991784997127": true,
@@ -1093,7 +1091,9 @@
         "2133295670547386781": true,
         "2133295692911428067": false,
         "2133302426665201754": true,
-        "2133303542555574490": true
+        "2133303542555574490": true,
+        "2133305294021349724": false,
+        "2133305422929158436": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8933,5 +8933,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-16T20:52:44+00:00"
+  "updated_at": "2026-12-16T20:58:19+00:00"
 }
