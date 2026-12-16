@@ -1270,7 +1270,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133047097360527626",
+      "last_id": "2133048819936092179",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1308,15 +1308,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-14T21:06:49.000Z",
-          "id": "2132583107983474805",
-          "images": [
-            "https://pbs.twimg.com/media/HZh1CKHbMAAYAUH.jpg"
-          ],
-          "quoted_text": "A lot of people talking about $ANT\n\nThis a new stock/IPO. Gamblers cope. \n\nNever really touch IPOs, but my TG was warned that 130-140 was a very high possibility. Acceptance under 120 failed into OPEX.\n\nHere is Dec 18-31, Jan OPEX positions. https://t.co/lrkIpBPggf",
-          "text": "Perfect rejection before shareunlocks, OPEX Friday.\n\nSee what happens. If Call IV dies off, and the squeeze upwards dies, there is your invalidation Long. (Turn short)\n\nNFA. https://t.co/IEnDoW1QSA https://t.co/td5DmxXxf6"
-        },
         {
           "created_at": "2026-12-14T21:42:18.000Z",
           "id": "2132592038998884766",
@@ -1447,10 +1438,14 @@
             "https://pbs.twimg.com/media/HZoXhV7bQAAPdhy.jpg"
           ],
           "text": "Very cute place to be as we try to pump overnight\n\n(Check what's happened every day we have done it) https://t.co/VwIgGJp7g0"
+        },
+        {
+          "created_at": "2026-12-16T03:57:23.000Z",
+          "id": "2133048819936092179",
+          "text": "Friendly reminder \n\nMarket makers do not hunt your position. They hedge to stay delta neutral \n\n(Unless it\u2019s crypto) \ud83d\ude01\u2728\ud83d\udc1f"
         }
       ],
       "reads": {
-        "2132583107983474805": "VIEW bearish on ANT",
         "2132592038998884766": "No call: bearish on ORCL (same view as before)",
         "2132607066204512695": "No call: bearish on ORCL (same view as before)",
         "2132608997681410175": "No call",
@@ -1468,15 +1463,10 @@
         "2132944069907419312": "No call: bearish on SPX (same view as before)",
         "2133016968391520336": "No call",
         "2133017648946667663": "No call",
-        "2133043459691053469": "VIEW bearish on btc"
+        "2133043459691053469": "VIEW bearish on btc",
+        "2133048819936092179": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-16T02:13:46.000Z",
-          "id": "2133022743981617408",
-          "reply_to_id": "2133022509444243950",
-          "text": "@Oxxyy13 WHO"
-        },
         {
           "created_at": "2026-12-16T02:18:16.000Z",
           "id": "2133023875239969210",
@@ -1560,13 +1550,15 @@
           "id": "2133047097360527626",
           "reply_to_id": "2133046921392472514",
           "text": "@itsminutess Slime em out"
+        },
+        {
+          "created_at": "2026-12-16T03:56:38.000Z",
+          "id": "2133048633113325893",
+          "reply_to_id": "2133048130006401032",
+          "text": "@CJWAT5ON I barely trade alts and haven\u2019t looked at the PA ngl"
         }
       ],
       "threads": {
-        "2130155924266590704": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2130185658199310588": {
           "alerted": [],
           "self_replies": 0
@@ -1976,10 +1968,13 @@
             "bias:btc:bearish"
           ],
           "self_replies": 0
+        },
+        "2133048819936092179": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132583107983474805": true,
         "2132592038998884766": true,
         "2132607066204512695": true,
         "2132608997681410175": true,
@@ -1998,7 +1993,6 @@
         "2132945014502424690": true,
         "2133016968391520336": false,
         "2133017648946667663": false,
-        "2133022743981617408": false,
         "2133023875239969210": false,
         "2133024137966985442": false,
         "2133024188634173676": false,
@@ -2013,7 +2007,9 @@
         "2133045383316250783": true,
         "2133045516749684802": true,
         "2133046036423999926": false,
-        "2133047097360527626": false
+        "2133047097360527626": false,
+        "2133048633113325893": true,
+        "2133048819936092179": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8885,5 +8881,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-16T03:52:29+00:00"
+  "updated_at": "2026-12-16T03:58:19+00:00"
 }
