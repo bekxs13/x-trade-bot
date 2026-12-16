@@ -214,7 +214,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2132975056502521897",
+      "last_id": "2133225405087924446",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -385,12 +385,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-14T19:42:09.000Z",
-          "id": "2132561801212784998",
-          "reply_to_id": "2132559903294398695",
-          "text": "Short aapl?"
-        },
-        {
           "created_at": "2026-12-14T22:15:01.000Z",
           "id": "2132600272828649648",
           "reply_to_id": "2132600206583800244",
@@ -499,10 +493,15 @@
           "id": "2132969268342063386",
           "reply_to_id": "2132967848209527053",
           "text": "@lukasgruber__ Whole thing really reminds me of NFTs tbh / ask only, hard to trade, status based markets"
+        },
+        {
+          "created_at": "2026-12-16T15:39:04.000Z",
+          "id": "2133225405087924446",
+          "reply_to_id": "2132865780354293948",
+          "text": "Yeah!"
         }
       ],
       "reads": {
-        "2132561801212784998": "No call: bearish on AAPL (55%, too unsure)",
         "2132607286522851738": "No call: bearish on ASST (55%, too unsure)",
         "2132610010811433313": "No call: bearish on btc (60%, too unsure)",
         "2132647479644754267": "No call",
@@ -1036,7 +1035,6 @@
         }
       },
       "trading": {
-        "2132561801212784998": true,
         "2132600272828649648": true,
         "2132607286522851738": true,
         "2132610010811433313": true,
@@ -1070,7 +1068,8 @@
         "2132967848209527053": true,
         "2132968303576690722": true,
         "2132969268342063386": true,
-        "2132975056502521897": false
+        "2132975056502521897": false,
+        "2133225405087924446": false
       },
       "user_id": "1446541960181858315"
     },
@@ -1279,7 +1278,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133225125428523066",
+      "last_id": "2133225454635205062",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1492,18 +1491,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-16T14:38:11.000Z",
-          "id": "2133210080837542249",
-          "reply_to_id": "2133209906358702170",
-          "text": "@moritzpike @killstoryyy Jan expiry is where puts are not really Dec\n\nhard to short Dec till post OPEX/EOM imo"
-        },
-        {
-          "created_at": "2026-12-16T14:45:21.000Z",
-          "id": "2133211885587800510",
-          "reply_to_id": "2133199358128480762",
-          "text": "@BaggerWalmart @iwantlambo is he engaged with you?"
-        },
-        {
           "created_at": "2026-12-16T14:50:49.000Z",
           "id": "2133213261785137262",
           "reply_to_id": "2133213095938126247",
@@ -1580,6 +1567,18 @@
           "id": "2133225125428523066",
           "reply_to_id": "2133225059536036321",
           "text": "@iratepengu @hufhaus9 @pear_protocol Bro knows"
+        },
+        {
+          "created_at": "2026-12-16T15:38:22.000Z",
+          "id": "2133225229795438674",
+          "reply_to_id": "2133225179610489238",
+          "text": "@VelvetMilkman &lt;3 \n\nCan't wait Jim! : )"
+        },
+        {
+          "created_at": "2026-12-16T15:39:16.000Z",
+          "id": "2133225454635205062",
+          "reply_to_id": "2133225403376623985",
+          "text": "@harveyspec09 @hufhaus9 @pear_protocol gHarvey!"
         }
       ],
       "threads": {
@@ -2015,8 +2014,6 @@
         "2133157263988957404": true,
         "2133173775730724954": true,
         "2133181706702409880": true,
-        "2133210080837542249": true,
-        "2133211885587800510": false,
         "2133212638314426750": true,
         "2133212640717701426": true,
         "2133212643091730554": true,
@@ -2035,7 +2032,9 @@
         "2133224344046485536": false,
         "2133225073612116288": false,
         "2133225090561220875": false,
-        "2133225125428523066": false
+        "2133225125428523066": false,
+        "2133225229795438674": false,
+        "2133225454635205062": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8916,5 +8915,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-16T15:38:20+00:00"
+  "updated_at": "2026-12-16T15:40:26+00:00"
 }
