@@ -2386,7 +2386,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2133264660933509349",
+      "last_id": "2133265384597856342",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2635,12 +2635,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-14T04:34:17.000Z",
-          "id": "2132333332075851911",
-          "quoted_text": "xQc filmed himself doing a dodge roll on webcam and told Codex to put it in his game\n\nMinutes later his knight was rolling and he lost it \ud83d\ude2d https://t.co/bYCzKa9rHR https://t.co/GXXGCxmXKc",
-          "text": "ngl this is tough https://t.co/vguhhINaU4"
-        },
-        {
           "created_at": "2026-12-14T05:22:50.000Z",
           "id": "2132345549408137595",
           "quoted_text": "Whenever anyone asks you what retardmaxing is, send them this video  https://t.co/X8VMJQ9Ijp",
@@ -2759,10 +2753,15 @@
             "https://pbs.twimg.com/amplify_video_thumb/2133193105881088000/img/-edNUHB6gS8U_Oo9.jpg"
           ],
           "text": "understanding how capital and attention move in cycles is fundamental to trading https://t.co/qxXu9TznH5"
+        },
+        {
+          "created_at": "2026-12-16T18:17:56.000Z",
+          "id": "2133265384597856342",
+          "reply_to_id": "2133264660933509349",
+          "text": "ex. you have $100k account, you only want to risk $1k per position, so thats your margin for each individual entry, you set your leverage from 2-1000x depending on the setup and confidence in your entry, lose the same amount every time, high lev forces you to get much better at picking entries"
         }
       ],
       "reads": {
-        "2132333332075851911": "No call",
         "2132345549408137595": "No call",
         "2132440361360605447": "No call",
         "2132515993411084550": "No call",
@@ -3311,7 +3310,6 @@
         }
       },
       "trading": {
-        "2132333332075851911": false,
         "2132345549408137595": false,
         "2132440361360605447": true,
         "2132515993411084550": true,
@@ -3345,7 +3343,8 @@
         "2133193185883201839": true,
         "2133252927934369913": true,
         "2133252997735948622": false,
-        "2133264660933509349": true
+        "2133264660933509349": true,
+        "2133265384597856342": true
       },
       "user_id": "973261472"
     },
@@ -8911,5 +8910,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-16T18:16:22+00:00"
+  "updated_at": "2026-12-16T18:18:14+00:00"
 }
