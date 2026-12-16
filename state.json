@@ -1210,12 +1210,12 @@
         },
         "spx": {
           "market": "stocks",
-          "post_id": "2133218223638380669",
-          "reason": "Says below 7000 is bad and charm implies more passive selling later in the day, 'navigate carefully', which matches the recorded bearish SPX view.",
+          "post_id": "2133307962143776871",
+          "reason": "Calls 7000 the bearish line in the sand and cheers the 'rug into the close' to 6970, which matches the recorded bearish SPX view.",
           "scope": "SPX",
           "since": "2026-12-04",
           "stance": "bearish",
-          "updated_at": "2026-12-16T15:10:32.000Z"
+          "updated_at": "2026-12-16T21:07:07.000Z"
         },
         "stocks/macro": {
           "market": "macro",
@@ -1302,7 +1302,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133307179155492874",
+      "last_id": "2133307962143776871",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1340,15 +1340,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-15T21:04:54.000Z",
-          "id": "2132945014502424690",
-          "images": [
-            "https://pbs.twimg.com/media/HZm-HUBaoAATKMo.png"
-          ],
-          "reply_to_id": "2132941082585637267",
-          "text": "in less than a full 3 months, we are almost negative on the year. https://t.co/pPJOyIEbaq"
-        },
         {
           "created_at": "2026-12-16T01:50:49.000Z",
           "id": "2133016968391520336",
@@ -1483,6 +1474,11 @@
             "https://pbs.twimg.com/media/HZr_oY8asAAcaq2.jpg"
           ],
           "text": "Now who the hell is Long solana:9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump  .. on @HyperliquidX .. https://t.co/842RNtqNM6"
+        },
+        {
+          "created_at": "2026-12-16T21:07:07.000Z",
+          "id": "2133307962143776871",
+          "text": "What a fucking rug into the close lmaoooo\n\n7000 was the bearish LIS !  Crazy what the framework does.. right to 6970 balance area."
         }
       ],
       "reads": {
@@ -1501,7 +1497,8 @@
         "2133224150781366751": "No call",
         "2133238287926182110": "No call",
         "2133242869750370699": "No call",
-        "2133298500238721346": "No call"
+        "2133298500238721346": "No call",
+        "2133307962143776871": "No call: bearish on SPX (same view as before)"
       },
       "replies": [
         {
@@ -1602,10 +1599,6 @@
         }
       ],
       "threads": {
-        "2130527487709106412": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130650617156943903": {
           "alerted": [],
           "self_replies": 0
@@ -2017,10 +2010,13 @@
         "2133298500238721346": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133307962143776871": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132945014502424690": true,
         "2133016968391520336": false,
         "2133017648946667663": false,
         "2133043459691053469": true,
@@ -2054,7 +2050,8 @@
         "2133299833989640305": false,
         "2133300153675379008": true,
         "2133307151250788586": false,
-        "2133307179155492874": false
+        "2133307179155492874": false,
+        "2133307962143776871": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8035,6 +8032,15 @@
           "stance": "bullish",
           "updated_at": "2026-12-05T06:20:42.000Z"
         },
+        "coin": {
+          "market": "stocks",
+          "post_id": "2133308207242080328",
+          "reason": "Says \"Coinbase is a 0 tbh. Completely late and out of ideas\", mocking its Pok\u00e9mon card launch; a bearish take on COIN stock.",
+          "scope": "COIN",
+          "since": "2026-12-16",
+          "stance": "bearish",
+          "updated_at": "2026-12-16T21:08:06.000Z"
+        },
         "crypto market": {
           "market": "crypto",
           "post_id": "2128929147405951121",
@@ -8165,7 +8171,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2133289649510777148",
+      "last_id": "2133308207242080328",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -8235,14 +8241,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-10T15:09:41.000Z",
-          "id": "2131043682308555093",
-          "images": [
-            "https://pbs.twimg.com/media/HZL86_kXAAA0UCg.jpg"
-          ],
-          "text": "Some light morning reading https://t.co/vpDRnaZ9LF"
-        },
         {
           "created_at": "2026-12-10T16:21:31.000Z",
           "id": "2131061760383676496",
@@ -8342,10 +8340,15 @@
           "created_at": "2026-12-16T19:54:21.000Z",
           "id": "2133289649510777148",
           "text": "https://t.co/EDzHbVx26J"
+        },
+        {
+          "created_at": "2026-12-16T21:08:06.000Z",
+          "id": "2133308207242080328",
+          "quoted_text": "Your next favorite rip is on Coinbase.\n\n\u2192 Open packs to reveal real, authenticated Pok\u00e9mon cards\n\u2192 Keep them vaulted or have them shipped to your door\n\u2192 Or sell them back instantly for 94% of their value\n\nCollect what you love, now live. https://t.co/P9FiTgyFSC",
+          "text": "Coinbase is a 0 tbh. Completely late and out of ideas. https://t.co/XWomDLmfFY"
         }
       ],
       "reads": {
-        "2131043682308555093": "No call",
         "2131061760383676496": "No call",
         "2131072187289481475": "No call",
         "2131141078522949690": "No call",
@@ -8364,7 +8367,8 @@
         "2133226412958257556": "No call",
         "2133235223378665668": "No call",
         "2133237833771139288": "No call",
-        "2133289649510777148": "No call"
+        "2133289649510777148": "No call",
+        "2133308207242080328": "VIEW bearish on COIN"
       },
       "replies": [
         {
@@ -8462,10 +8466,6 @@
         }
       ],
       "threads": {
-        "2123875464200818903": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123882568290546109": {
           "alerted": [],
           "self_replies": 0
@@ -8873,6 +8873,12 @@
         "2133289649510777148": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133308207242080328": {
+          "alerted": [
+            "bias:coin:bearish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8884,7 +8890,6 @@
         "2129334093313708427": false,
         "2130808581012521040": true,
         "2130810346755744132": false,
-        "2131043682308555093": false,
         "2131061760383676496": true,
         "2131072187289481475": true,
         "2131114638905590040": false,
@@ -8910,7 +8915,8 @@
         "2133235223378665668": false,
         "2133237833771139288": true,
         "2133238051518509264": true,
-        "2133289649510777148": false
+        "2133289649510777148": false,
+        "2133308207242080328": true
       },
       "user_id": "809191427645181952"
     }
@@ -8933,5 +8939,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-16T21:04:19+00:00"
+  "updated_at": "2026-12-16T21:08:34+00:00"
 }
