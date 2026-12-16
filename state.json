@@ -1306,7 +1306,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133324362610885095",
+      "last_id": "2133325520515580312",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1344,11 +1344,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-16T01:53:31.000Z",
-          "id": "2133017648946667663",
-          "text": "BigTrout Mode"
-        },
         {
           "created_at": "2026-12-16T03:36:05.000Z",
           "id": "2133043459691053469",
@@ -1488,10 +1483,20 @@
           ],
           "reply_to_id": "2133307962143776871",
           "text": "36.0 &gt; 50.5 into the close\n45.9 &gt; 70 into the close. \n\nCrazy https://t.co/LYrwcerZLs"
+        },
+        {
+          "created_at": "2026-12-16T22:16:54.000Z",
+          "id": "2133325520515580312",
+          "images": [
+            "https://pbs.twimg.com/media/HZsX2w6asAEif1H.jpg",
+            "https://pbs.twimg.com/media/HZsX9FTaUAAJKC0.jpg",
+            "https://pbs.twimg.com/media/HZsYFsXbgAAcMYP.jpg",
+            "https://pbs.twimg.com/media/HZsYHtibIAAmJGE.jpg"
+          ],
+          "text": "Early warning? Or no problems?\n\nYou decide. https://t.co/gWMI6ehFMN"
         }
       ],
       "reads": {
-        "2133017648946667663": "No call",
         "2133043459691053469": "VIEW bearish on btc",
         "2133048819936092179": "No call",
         "2133138951083020777": "No call",
@@ -1507,7 +1512,8 @@
         "2133242869750370699": "No call",
         "2133298500238721346": "No call",
         "2133307962143776871": "No call: bearish on SPX (same view as before)",
-        "2133313573040332935": "No call"
+        "2133313573040332935": "No call",
+        "2133325520515580312": "No call: bearish on stocks/macro (65%, too unsure)"
       },
       "replies": [
         {
@@ -1605,10 +1611,6 @@
         }
       ],
       "threads": {
-        "2130650617156943903": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130661978263978383": {
           "alerted": [],
           "self_replies": 0
@@ -2020,10 +2022,13 @@
         "2133307962143776871": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2133325520515580312": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133017648946667663": false,
         "2133043459691053469": true,
         "2133048819936092179": true,
         "2133138951083020777": false,
@@ -2057,7 +2062,8 @@
         "2133313095456190777": false,
         "2133313573040332935": true,
         "2133316149182079191": true,
-        "2133324362610885095": true
+        "2133324362610885095": true,
+        "2133325520515580312": true
       },
       "user_id": "1841011241877168128"
     },
@@ -2419,7 +2425,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2133313215337578808",
+      "last_id": "2133325626732126358",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2819,12 +2825,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-15T23:13:12.000Z",
-          "id": "2132977302740877568",
-          "reply_to_id": "2132857519605260361",
-          "text": "@IterIntellectus dark"
-        },
-        {
           "created_at": "2026-12-15T23:14:57.000Z",
           "id": "2132977744296411346",
           "reply_to_id": "2132975258080571802",
@@ -2910,6 +2910,12 @@
           "id": "2133311960087138689",
           "reply_to_id": "2133311584655085618",
           "text": "@0x_tiago completely different game with a lot more factors, have to think about how volatility is priced also, leveraged perps are purely directional which is easier"
+        },
+        {
+          "created_at": "2026-12-16T22:17:19.000Z",
+          "id": "2133325626732126358",
+          "reply_to_id": "2133323487226040432",
+          "text": "i see this future clearly but am uncertain on three points \n\n\u2022 how fast the general population + investors realize this to be the case\n\n\u2022 is this necessarily bullish for existing blockchain tokens that do not capture much of the revenue from activity onchain\n\n\u2022 how bad is the overhang of supply from crypto holders from past 4-5 years who are mostly flat/down on their investments"
         }
       ],
       "threads": {
@@ -3363,7 +3369,6 @@
         "2132958822733893944": false,
         "2132959505533034769": true,
         "2132961991685783638": true,
-        "2132977302740877568": false,
         "2132977744296411346": false,
         "2132988427263951189": false,
         "2132989320675946802": true,
@@ -3381,7 +3386,8 @@
         "2133297775446004167": true,
         "2133304005786833019": false,
         "2133311960087138689": true,
-        "2133313215337578808": true
+        "2133313215337578808": true,
+        "2133325626732126358": true
       },
       "user_id": "973261472"
     },
@@ -8959,5 +8965,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-16T22:14:34+00:00"
+  "updated_at": "2026-12-16T22:18:33+00:00"
 }
