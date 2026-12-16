@@ -2362,7 +2362,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2132989320675946802",
+      "last_id": "2133056925055262857",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2611,14 +2611,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-13T19:28:00.000Z",
-          "id": "2132195852638634161",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2132064706399772672/img/q5KcOZiOfTP1lbAH.jpg"
-          ],
-          "text": "i think the long-term revenue potential of Anthropic is still difficult to price in, especially as frontier models unlock new scientific discoveries\n\nif these breakthroughs become strategically important to the US, i expect the government to step in with funding or facilitate access to cheaper capital to accelerate AI development"
-        },
-        {
           "created_at": "2026-12-13T22:34:04.000Z",
           "id": "2132242678868033677",
           "reply_to_id": "2132242615051645292",
@@ -2733,10 +2725,17 @@
           "created_at": "2026-12-15T22:12:21.000Z",
           "id": "2132961991685783638",
           "text": "2027 spx eoy"
+        },
+        {
+          "created_at": "2026-12-16T04:29:35.000Z",
+          "id": "2133056925055262857",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2133056731362349056/img/Q3s8v-HVgtN2S_vN.jpg"
+          ],
+          "text": "the bar for what makes an interesting crypto investment is much higher than in previous cycles\n\nequities now offer the kind of volatility and upside that once made crypto unique\n\nHyperliquid has demonstrated that a crypto protocol can operate like a real business, generate meaningful revenue and directly connect that revenue to its token\n\ni think that sets a new standard for crypto investments going forward"
         }
       ],
       "reads": {
-        "2132195852638634161": "No call: bullish on ANT (60%, too unsure)",
         "2132333332075851911": "No call",
         "2132345549408137595": "No call",
         "2132440361360605447": "No call",
@@ -2754,7 +2753,8 @@
         "2132920258964971637": "No call",
         "2132958822733893944": "No call",
         "2132959505533034769": "No call",
-        "2132961991685783638": "No call"
+        "2132961991685783638": "No call",
+        "2133056925055262857": "No call: bearish on crypto vs equities (65%, too unsure)"
       },
       "replies": [
         {
@@ -2849,12 +2849,6 @@
         }
       ],
       "threads": {
-        "2130047515605295315": {
-          "alerted": [
-            "bias:ant:bearish"
-          ],
-          "self_replies": 0
-        },
         "2130056994438721925": {
           "alerted": [],
           "self_replies": 0
@@ -3280,10 +3274,13 @@
         "2132961991685783638": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133056925055262857": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132195852638634161": true,
         "2132242678868033677": false,
         "2132333332075851911": false,
         "2132345549408137595": false,
@@ -3317,7 +3314,8 @@
         "2132977302740877568": false,
         "2132977744296411346": false,
         "2132988427263951189": false,
-        "2132989320675946802": true
+        "2132989320675946802": true,
+        "2133056925055262857": true
       },
       "user_id": "973261472"
     },
@@ -8885,5 +8883,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-16T04:28:24+00:00"
+  "updated_at": "2026-12-16T04:30:30+00:00"
 }
