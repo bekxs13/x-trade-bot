@@ -1270,7 +1270,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133017051908485189",
+      "last_id": "2133017648946667663",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1308,12 +1308,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-14T20:59:56.000Z",
-          "id": "2132581379322081459",
-          "reply_to_id": "2132581377510154529",
-          "text": "What the upgrade does, I have no idea. But, zCash is only truly a good bottom/long near the Halving historically. And only pumps when BTC nukes/ is about to roll over hard.\n\nBe careful, NFA"
-        },
         {
           "created_at": "2026-12-14T21:05:34.000Z",
           "id": "2132582795503714630",
@@ -1443,10 +1437,14 @@
           "created_at": "2026-12-16T01:50:49.000Z",
           "id": "2133016968391520336",
           "text": "So Jensen's fucking everybody but nobody is fuckin me,\n\nOk."
+        },
+        {
+          "created_at": "2026-12-16T01:53:31.000Z",
+          "id": "2133017648946667663",
+          "text": "BigTrout Mode"
         }
       ],
       "reads": {
-        "2132581379322081459": "Read together with the post it replies to",
         "2132582795503714630": "No call: bearish on ANT (65%, too unsure)",
         "2132583107983474805": "VIEW bearish on ANT",
         "2132592038998884766": "No call: bearish on ORCL (same view as before)",
@@ -1464,15 +1462,10 @@
         "2132941082585637267": "No call: bearish on SPX (same view as before)",
         "2132943067707834602": "No call",
         "2132944069907419312": "No call: bearish on SPX (same view as before)",
-        "2133016968391520336": "No call"
+        "2133016968391520336": "No call",
+        "2133017648946667663": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-15T21:37:01.000Z",
-          "id": "2132953096074747939",
-          "reply_to_id": "2132953001451200941",
-          "text": "@golfwangsnorlax @smol_intern Like do you know how sad I was \n\nI thought I had fish friends"
-        },
         {
           "created_at": "2026-12-15T21:38:09.000Z",
           "id": "2132953381690036442",
@@ -1559,13 +1552,15 @@
           "id": "2133017051908485189",
           "reply_to_id": "2133016926049980649",
           "text": "@Fred_qf1 yes!"
+        },
+        {
+          "created_at": "2026-12-16T01:52:56.000Z",
+          "id": "2133017500795461791",
+          "reply_to_id": "2133017431937564673",
+          "text": "@ShuaizhiC54843 OH HOW FOOLISH OF ME"
         }
       ],
       "threads": {
-        "2130048227164762522": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130142408994361494": {
           "alerted": [],
           "self_replies": 0
@@ -1973,10 +1968,13 @@
         "2133016968391520336": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133017648946667663": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132581379322081459": true,
         "2132582795503714630": true,
         "2132583107983474805": true,
         "2132592038998884766": true,
@@ -1995,7 +1993,6 @@
         "2132943067707834602": true,
         "2132944069907419312": true,
         "2132945014502424690": true,
-        "2132953096074747939": false,
         "2132953381690036442": false,
         "2132957400844169485": false,
         "2132958225368756658": false,
@@ -2010,7 +2007,9 @@
         "2133007571510534302": false,
         "2133009044462059886": false,
         "2133016968391520336": false,
-        "2133017051908485189": false
+        "2133017051908485189": false,
+        "2133017500795461791": false,
+        "2133017648946667663": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8877,5 +8876,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-16T01:52:20+00:00"
+  "updated_at": "2026-12-16T01:54:27+00:00"
 }
