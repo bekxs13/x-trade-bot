@@ -1302,7 +1302,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133313095456190777",
+      "last_id": "2133313573040332935",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1340,11 +1340,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-16T01:50:49.000Z",
-          "id": "2133016968391520336",
-          "text": "So Jensen's fucking everybody but nobody is fuckin me,\n\nOk."
-        },
         {
           "created_at": "2026-12-16T01:53:31.000Z",
           "id": "2133017648946667663",
@@ -1479,10 +1474,19 @@
           "created_at": "2026-12-16T21:07:07.000Z",
           "id": "2133307962143776871",
           "text": "What a fucking rug into the close lmaoooo\n\n7000 was the bearish LIS !  Crazy what the framework does.. right to 6970 balance area."
+        },
+        {
+          "created_at": "2026-12-16T21:29:25.000Z",
+          "id": "2133313573040332935",
+          "images": [
+            "https://pbs.twimg.com/media/HZsNOpJboAAMEcx.jpg",
+            "https://pbs.twimg.com/media/HZsNW4WagAEr-SY.jpg"
+          ],
+          "reply_to_id": "2133307962143776871",
+          "text": "36.0 &gt; 50.5 into the close\n45.9 &gt; 70 into the close. \n\nCrazy https://t.co/LYrwcerZLs"
         }
       ],
       "reads": {
-        "2133016968391520336": "No call",
         "2133017648946667663": "No call",
         "2133043459691053469": "VIEW bearish on btc",
         "2133048819936092179": "No call",
@@ -1498,7 +1502,8 @@
         "2133238287926182110": "No call",
         "2133242869750370699": "No call",
         "2133298500238721346": "No call",
-        "2133307962143776871": "No call: bearish on SPX (same view as before)"
+        "2133307962143776871": "No call: bearish on SPX (same view as before)",
+        "2133313573040332935": "No call"
       },
       "replies": [
         {
@@ -2013,11 +2018,10 @@
         },
         "2133307962143776871": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2133016968391520336": false,
         "2133017648946667663": false,
         "2133043459691053469": true,
         "2133048819936092179": true,
@@ -2051,7 +2055,8 @@
         "2133310285004058847": false,
         "2133311249408790569": false,
         "2133312545532358753": false,
-        "2133313095456190777": false
+        "2133313095456190777": false,
+        "2133313573040332935": true
       },
       "user_id": "1841011241877168128"
     },
@@ -6234,7 +6239,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2133303968642252984",
+      "last_id": "2133313441595105659",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6408,12 +6413,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-16T12:38:23.000Z",
-          "id": "2133179934994743446",
-          "reply_to_id": "2133054119787315536",
-          "text": "@ContrarianCurse thanks my man"
-        },
-        {
           "created_at": "2026-12-16T12:38:35.000Z",
           "id": "2133179984286245353",
           "reply_to_id": "2133036721709191489",
@@ -6496,6 +6495,12 @@
           "id": "2133303968642252984",
           "reply_to_id": "2132904005064089971",
           "text": "@DejaRu22 if i paid for the physiognomy review would you be down to do it on my stream?"
+        },
+        {
+          "created_at": "2026-12-16T21:28:54.000Z",
+          "id": "2133313441595105659",
+          "reply_to_id": "2133310936102437098",
+          "text": "@JehovaTrades @chumbawamba22"
         }
       ],
       "threads": {
@@ -6920,7 +6925,6 @@
         "2132986897693630729": false,
         "2132987550566424884": false,
         "2132998312219541624": false,
-        "2133179934994743446": false,
         "2133179984286245353": false,
         "2133180517516227012": true,
         "2133180680628797589": false,
@@ -6941,7 +6945,8 @@
         "2133275908517527722": false,
         "2133276181684482093": false,
         "2133280455638110486": false,
-        "2133303968642252984": false
+        "2133303968642252984": false,
+        "2133313441595105659": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8952,5 +8957,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-16T21:28:24+00:00"
+  "updated_at": "2026-12-16T21:30:28+00:00"
 }
