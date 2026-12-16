@@ -2407,7 +2407,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2133304005786833019",
+      "last_id": "2133311960087138689",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2805,12 +2805,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-15T23:08:16.000Z",
-          "id": "2132976062682574881",
-          "reply_to_id": "2132814883917885810",
-          "text": "@stogolp hey sgp"
-        },
-        {
           "created_at": "2026-12-15T23:13:12.000Z",
           "id": "2132977302740877568",
           "reply_to_id": "2132857519605260361",
@@ -2896,6 +2890,12 @@
           "id": "2133304005786833019",
           "reply_to_id": "2133303210664456639",
           "text": "@WestttC_ lmao"
+        },
+        {
+          "created_at": "2026-12-16T21:23:00.000Z",
+          "id": "2133311960087138689",
+          "reply_to_id": "2133311584655085618",
+          "text": "@0x_tiago completely different game with a lot more factors, have to think about how volatility is priced also, leveraged perps are purely directional which is easier"
         }
       ],
       "threads": {
@@ -3348,7 +3348,6 @@
         "2132958822733893944": false,
         "2132959505533034769": true,
         "2132961991685783638": true,
-        "2132976062682574881": false,
         "2132977302740877568": false,
         "2132977744296411346": false,
         "2132988427263951189": false,
@@ -3365,7 +3364,8 @@
         "2133284029864485033": true,
         "2133285494884905350": true,
         "2133297775446004167": true,
-        "2133304005786833019": false
+        "2133304005786833019": false,
+        "2133311960087138689": true
       },
       "user_id": "973261472"
     },
@@ -8036,12 +8036,12 @@
         },
         "coin": {
           "market": "stocks",
-          "post_id": "2133308207242080328",
-          "reason": "Says \"Coinbase is a 0 tbh. Completely late and out of ideas\", mocking its Pok\u00e9mon card launch; a bearish take on COIN stock.",
+          "post_id": "2133312213544993115",
+          "reason": "Mocks Coinbase launching Pok\u00e9mon packs while Binance earns $10M+/day on equity perps, \"It's fucking OVER\". This repeats his earlier \"Coinbase is a 0\" view.",
           "scope": "COIN",
           "since": "2026-12-16",
           "stance": "bearish",
-          "updated_at": "2026-12-16T21:08:06.000Z"
+          "updated_at": "2026-12-16T21:24:01.000Z"
         },
         "crypto market": {
           "market": "crypto",
@@ -8173,7 +8173,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2133311602539557340",
+      "last_id": "2133312213544993115",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -8243,11 +8243,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-10T17:02:57.000Z",
-          "id": "2131072187289481475",
-          "text": "Anyone with a trading mobile app in the app store that's a defunct hyperliquid wrapper project? If you're winding down operations, or second guessing your competitive prospects reach out I have something for you"
-        },
         {
           "created_at": "2026-12-10T21:36:42.000Z",
           "id": "2131141078522949690",
@@ -8348,10 +8343,15 @@
           "created_at": "2026-12-16T21:21:35.000Z",
           "id": "2133311602539557340",
           "text": "COIN + CRCL combined MCAP $35B. Feels like we're getting into acquisition territory."
+        },
+        {
+          "created_at": "2026-12-16T21:24:01.000Z",
+          "id": "2133312213544993115",
+          "quoted_text": "Your next favorite rip is on Coinbase.\n\n\u2192 Open packs to reveal real, authenticated Pok\u00e9mon cards\n\u2192 Keep them vaulted or have them shipped to your door\n\u2192 Or sell them back instantly for 94% of their value\n\nCollect what you love, now live. https://t.co/P9FiTgyFSC",
+          "text": "US equity perpetual swaps are trading tens of billions of volume generating $10,000,000+ of revenue for Binance every single day and our best and brightest at Coinbase are launching pokemon card packs.\n\nIt's fucking OVER. https://t.co/XWomDLmNvw"
         }
       ],
       "reads": {
-        "2131072187289481475": "No call",
         "2131141078522949690": "No call",
         "2131176834243154313": "No call",
         "2131544393110978849": "No call",
@@ -8370,7 +8370,8 @@
         "2133237833771139288": "No call",
         "2133289649510777148": "No call",
         "2133308207242080328": "VIEW bearish on COIN",
-        "2133311602539557340": "No call"
+        "2133311602539557340": "No call",
+        "2133312213544993115": "No call: bearish on COIN (same view as before)"
       },
       "replies": [
         {
@@ -8468,10 +8469,6 @@
         }
       ],
       "threads": {
-        "2123883834945011817": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2123992554240938341": {
           "alerted": [],
           "self_replies": 0
@@ -8881,6 +8878,10 @@
         "2133311602539557340": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133312213544993115": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8892,7 +8893,6 @@
         "2129334093313708427": false,
         "2130808581012521040": true,
         "2130810346755744132": false,
-        "2131072187289481475": true,
         "2131114638905590040": false,
         "2131141078522949690": false,
         "2131176834243154313": false,
@@ -8918,7 +8918,8 @@
         "2133238051518509264": true,
         "2133289649510777148": false,
         "2133308207242080328": true,
-        "2133311602539557340": true
+        "2133311602539557340": true,
+        "2133312213544993115": true
       },
       "user_id": "809191427645181952"
     }
@@ -8941,5 +8942,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-16T21:22:30+00:00"
+  "updated_at": "2026-12-16T21:24:22+00:00"
 }
