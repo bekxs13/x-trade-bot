@@ -2389,7 +2389,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2133272184319824205",
+      "last_id": "2133284029864485033",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2787,12 +2787,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-15T22:15:11.000Z",
-          "id": "2132962703614304382",
-          "reply_to_id": "2132962406435631445",
-          "text": "@youngstar898 @Rasmic what is that"
-        },
-        {
           "created_at": "2026-12-15T22:54:32.000Z",
           "id": "2132972605992784099",
           "reply_to_id": "2132972221979390349",
@@ -2878,6 +2872,12 @@
           "id": "2133272184319824205",
           "reply_to_id": "2133265810391171128",
           "text": "@bahubali_usd you are not using leverage properly, this forces you to be a better trader, you should never have super wide stops on entries"
+        },
+        {
+          "created_at": "2026-12-16T19:32:01.000Z",
+          "id": "2133284029864485033",
+          "reply_to_id": "2133275962116841732",
+          "text": "your stop is -50% on 2x leverage & -0.1% on 1000x leverage, -50% is very wide and you almost never should have an invalidation that far away, which is what i am saying\n\nyes .1% is a very tight stop and difficult to pull off, but spx does not move a lot, it is low volatility, & if you are trading low timeframes it is doable to have positions where your invalidation is this tight, with papertrade you are forced to make your position margin your entire risk for the trade because there are no stop losses, so that is what i am saying that it forces you to be a lot more precise with your entries\n\nleverage should be a tool such that you do not need to keep all of your balance on the exchange, keep ~10% of port there, if you ever want to fullport a position you have 10x leverage, and even if you get fully wiped you only lose 10% of your portfolio, you also can size up larger than your actual total portfolio size if you want, but you really should be risking 1% of port or less per trade\n\nleverage should actually reduce your chances of blowing up if you use it properly, you should never have your full port on an exchange"
         }
       ],
       "threads": {
@@ -3330,7 +3330,6 @@
         "2132958822733893944": false,
         "2132959505533034769": true,
         "2132961991685783638": true,
-        "2132962703614304382": false,
         "2132972605992784099": false,
         "2132973463350427978": true,
         "2132974909080928670": false,
@@ -3347,7 +3346,8 @@
         "2133252997735948622": false,
         "2133264660933509349": true,
         "2133265384597856342": true,
-        "2133272184319824205": true
+        "2133272184319824205": true,
+        "2133284029864485033": true
       },
       "user_id": "973261472"
     },
@@ -8917,5 +8917,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-16T19:18:15+00:00"
+  "updated_at": "2026-12-16T19:33:19+00:00"
 }
