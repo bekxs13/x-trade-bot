@@ -2386,7 +2386,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2133252997735948622",
+      "last_id": "2133264660933509349",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2785,12 +2785,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-15T22:12:49.000Z",
-          "id": "2132962107964727482",
-          "reply_to_id": "2132961907963572492",
-          "text": "@taco_eth whats that"
-        },
-        {
           "created_at": "2026-12-15T22:13:18.000Z",
           "id": "2132962229121089917",
           "reply_to_id": "2132922456092610987",
@@ -2876,6 +2870,12 @@
           "id": "2133252997735948622",
           "reply_to_id": "2133176364886839569",
           "text": "@IterIntellectus ive read that report mad times and still am having trouble conceptualizing this"
+        },
+        {
+          "created_at": "2026-12-16T18:15:03.000Z",
+          "id": "2133264660933509349",
+          "reply_to_id": "2133235511636443554",
+          "text": "@roboPBOC not true, indices do not move a lot, &amp; you do not need to 1000x your entire balance, it is actually optimal to have high leverage with risk paramaters so your \"stop\" on your individual position is just your liquidation"
         }
       ],
       "threads": {
@@ -3329,7 +3329,6 @@
         "2132958822733893944": false,
         "2132959505533034769": true,
         "2132961991685783638": true,
-        "2132962107964727482": false,
         "2132962229121089917": true,
         "2132962703614304382": false,
         "2132972605992784099": false,
@@ -3345,7 +3344,8 @@
         "2133117172989759869": false,
         "2133193185883201839": true,
         "2133252927934369913": true,
-        "2133252997735948622": false
+        "2133252997735948622": false,
+        "2133264660933509349": true
       },
       "user_id": "973261472"
     },
@@ -6202,7 +6202,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2133256400159563979",
+      "last_id": "2133264454066594217",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6375,12 +6375,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-16T00:57:16.000Z",
-          "id": "2133003490981015673",
-          "reply_to_id": "2133001131592999304",
-          "text": "@Quantingilous what are biggest blind spots"
-        },
-        {
           "created_at": "2026-12-16T00:57:40.000Z",
           "id": "2133003594224083049",
           "reply_to_id": "2132994542504648712",
@@ -6463,6 +6457,12 @@
           "id": "2133193931860877528",
           "reply_to_id": "2133181359501791470",
           "text": "@LeviGMI @Evan_ss6 ?"
+        },
+        {
+          "created_at": "2026-12-16T18:14:14.000Z",
+          "id": "2133264454066594217",
+          "reply_to_id": "2133264273208115432",
+          "text": "@GRITCULT you are using this daily?"
         }
       ],
       "threads": {
@@ -6889,7 +6889,6 @@
         "2132986897693630729": false,
         "2132987550566424884": false,
         "2132998312219541624": false,
-        "2133003490981015673": false,
         "2133003594224083049": false,
         "2133014585019945246": false,
         "2133024291541123499": false,
@@ -6908,7 +6907,8 @@
         "2133195011692941807": true,
         "2133207349972394184": true,
         "2133232859662156022": false,
-        "2133256400159563979": true
+        "2133256400159563979": true,
+        "2133264454066594217": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8911,5 +8911,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-16T18:02:39+00:00"
+  "updated_at": "2026-12-16T18:16:22+00:00"
 }
