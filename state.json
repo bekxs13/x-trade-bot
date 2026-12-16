@@ -1279,7 +1279,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133219131646472566",
+      "last_id": "2133219562510488003",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1317,11 +1317,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-15T15:55:59.000Z",
-          "id": "2132867272079536135",
-          "text": "Amex is being hacked &amp; we are still above 6800 SPX\n\nSomeone drop the grenade man"
-        },
         {
           "created_at": "2026-12-15T16:10:27.000Z",
           "id": "2132870915298034104",
@@ -1464,10 +1459,18 @@
           "created_at": "2026-12-16T15:10:32.000Z",
           "id": "2133218223638380669",
           "text": "If you're trading SPX today, 6950 is your line, below 7000 bad\n\nCharm in later half of the day implies more passive selling imho, navigate carefully."
+        },
+        {
+          "created_at": "2026-12-16T15:14:23.000Z",
+          "id": "2133219190798782915",
+          "images": [
+            "https://pbs.twimg.com/media/HZq3hbJboAAX6f3.jpg"
+          ],
+          "reply_to_id": "2133218223638380669",
+          "text": "cc @backquant https://t.co/GIIXh8Okrp"
         }
       ],
       "reads": {
-        "2132867272079536135": "No call: bearish on SPX (65%, too unsure)",
         "2132870915298034104": "No call: bearish on SPX (55%, too unsure)",
         "2132911289047630027": "No call: bearish on SPX (60%, too unsure)",
         "2132931382674600336": "No call: bearish on SPX (65%, too unsure)",
@@ -1484,15 +1487,10 @@
         "2133181706702409880": "VIEW bearish on stocks/macro",
         "2133212638314426750": "No call",
         "2133212640717701426": "Read together with the post it replies to",
-        "2133218223638380669": "No call: bearish on SPX (same view as before)"
+        "2133218223638380669": "No call: bearish on SPX (same view as before)",
+        "2133219190798782915": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-16T13:39:23.000Z",
-          "id": "2133195284306149553",
-          "reply_to_id": "2133193928945877489",
-          "text": "@IceSlayerMan @ShockedJS Shocked is a major piece of shit , extracted tons / rugged many things, printed off retail traders paying to join his group. \n\nAnything he says, take with a grain of salt lol"
-        },
         {
           "created_at": "2026-12-16T13:40:25.000Z",
           "id": "2133195545397301302",
@@ -1582,6 +1580,12 @@
           "id": "2133219131646472566",
           "reply_to_id": "2133218797372997661",
           "text": "@DsZahira74778 Seen yea, weird shit ngl"
+        },
+        {
+          "created_at": "2026-12-16T15:15:51.000Z",
+          "id": "2133219562510488003",
+          "reply_to_id": "2133219300458770774",
+          "text": "@ShadooowOnX truth!"
         }
       ],
       "threads": {
@@ -1999,11 +2003,10 @@
         },
         "2133218223638380669": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2132867272079536135": true,
         "2132870915298034104": true,
         "2132911289047630027": true,
         "2132931382674600336": true,
@@ -2019,7 +2022,6 @@
         "2133157263988957404": true,
         "2133173775730724954": true,
         "2133181706702409880": true,
-        "2133195284306149553": false,
         "2133195545397301302": true,
         "2133196091445432443": true,
         "2133196378390290507": false,
@@ -2037,7 +2039,9 @@
         "2133213261785137262": true,
         "2133214781549244919": true,
         "2133218223638380669": true,
-        "2133219131646472566": false
+        "2133219131646472566": false,
+        "2133219190798782915": false,
+        "2133219562510488003": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8918,5 +8922,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-16T15:14:21+00:00"
+  "updated_at": "2026-12-16T15:16:23+00:00"
 }
