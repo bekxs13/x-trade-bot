@@ -57,6 +57,15 @@
           "stance": "bearish",
           "updated_at": "2026-11-20T01:48:08.000Z"
         },
+        "speculative assets": {
+          "market": "macro",
+          "post_id": "2133302426665201754",
+          "reason": "Rebuts 'retail mania is over' by saying gambling is secular, prices just went down, and speculative stuff 'will rip insane as always'.",
+          "scope": "speculative assets",
+          "since": "2026-12-16",
+          "stance": "bullish",
+          "updated_at": "2026-12-16T20:45:08.000Z"
+        },
         "stocks/macro": {
           "market": "stocks",
           "post_id": "2132946683613020564",
@@ -214,7 +223,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2133295692911428067",
+      "last_id": "2133302426665201754",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -385,11 +394,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-15T05:22:55.000Z",
-          "id": "2132707958085877964",
-          "text": "https://t.co/RUKLMR63Gs"
-        },
-        {
           "created_at": "2026-12-15T06:42:03.000Z",
           "id": "2132727870174953932",
           "text": "Didn't hit the reshort now reading sto tweets isn't as fun"
@@ -509,10 +513,17 @@
           ],
           "reply_to_id": "2133290026222207267",
           "text": "Send it https://t.co/2kI8dCojJp"
+        },
+        {
+          "created_at": "2026-12-16T20:45:08.000Z",
+          "id": "2133302426665201754",
+          "images": [
+            "https://pbs.twimg.com/media/HZsDP-EboAAMJW7.png"
+          ],
+          "text": "(gambling is secular the prices just went down and speculative bullshit will rip insane as always) https://t.co/gTDjuCmjKA"
         }
       ],
       "reads": {
-        "2132707958085877964": "No call",
         "2132727870174953932": "No call",
         "2132877442125869531": "No call",
         "2132909829933195604": "No call",
@@ -523,7 +534,8 @@
         "2133260961171882174": "No call: bearish on btc (60%, too unsure)",
         "2133277073297092822": "No call",
         "2133290026222207267": "No call",
-        "2133292746333155450": "No call"
+        "2133292746333155450": "No call",
+        "2133302426665201754": "VIEW bullish on speculative assets"
       },
       "replies": [
         {
@@ -618,10 +630,6 @@
         }
       ],
       "threads": {
-        "2128311941609467940": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128316549941596306": {
           "alerted": [],
           "self_replies": 0
@@ -1042,10 +1050,15 @@
         "2133290026222207267": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2133302426665201754": {
+          "alerted": [
+            "bias:speculative assets:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132707958085877964": false,
         "2132727870174953932": true,
         "2132865780354293948": true,
         "2132866351039717879": false,
@@ -1079,7 +1092,8 @@
         "2133290026222207267": true,
         "2133292746333155450": true,
         "2133295670547386781": true,
-        "2133295692911428067": false
+        "2133295692911428067": false,
+        "2133302426665201754": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8919,5 +8933,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-16T20:36:21+00:00"
+  "updated_at": "2026-12-16T20:46:25+00:00"
 }
