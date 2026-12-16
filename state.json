@@ -6204,7 +6204,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2133274201972994344",
+      "last_id": "2133275457940590840",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6240,11 +6240,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-15T13:37:41.000Z",
-          "id": "2132832469913092167",
-          "text": "LIVE: OpenAI DID IT AGAIN, The SANTA RALLY &amp; The DEATH of Crypto https://t.co/looBwNQYoi"
-        },
         {
           "created_at": "2026-12-15T14:43:52.000Z",
           "id": "2132849125763039742",
@@ -6355,10 +6350,15 @@
           "created_at": "2026-12-16T18:30:28.000Z",
           "id": "2133268538219520487",
           "text": "i am trying extremely hard to not lose everything before the market aggressively bottoms and it\u2019s easy to get rich again but it\u2019s not going particularly well so far"
+        },
+        {
+          "created_at": "2026-12-16T18:57:58.000Z",
+          "id": "2133275457940590840",
+          "reply_to_id": "2133268538219520487",
+          "text": "i am not here to convince you i am the greatest trader in the world i am simply trying really hard to get really good and that\u2019s why we stream"
         }
       ],
       "reads": {
-        "2132832469913092167": "No call",
         "2132849125763039742": "No call",
         "2132924828340396123": "No call",
         "2132926229653147655": "No call",
@@ -6373,7 +6373,8 @@
         "2133207349972394184": "No call",
         "2133232859662156022": "No call",
         "2133256400159563979": "No call",
-        "2133268538219520487": "No call"
+        "2133268538219520487": "No call",
+        "2133275457940590840": "No call"
       },
       "replies": [
         {
@@ -6872,11 +6873,10 @@
         },
         "2133268538219520487": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2132832469913092167": true,
         "2132849125763039742": true,
         "2132882156490006740": false,
         "2132924828340396123": true,
@@ -6910,7 +6910,8 @@
         "2133264454066594217": false,
         "2133268538219520487": true,
         "2133270097242268097": false,
-        "2133274201972994344": false
+        "2133274201972994344": false,
+        "2133275457940590840": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8913,5 +8914,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-16T18:54:21+00:00"
+  "updated_at": "2026-12-16T18:58:23+00:00"
 }
