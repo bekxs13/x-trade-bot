@@ -1270,7 +1270,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133138507581551001",
+      "last_id": "2133138951083020777",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1308,11 +1308,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-14T21:42:18.000Z",
-          "id": "2132592038998884766",
-          "text": "Oracle negative within 48hrs or I am a small fry"
-        },
         {
           "created_at": "2026-12-14T22:42:01.000Z",
           "id": "2132607066204512695",
@@ -1443,10 +1438,17 @@
           "created_at": "2026-12-16T03:57:23.000Z",
           "id": "2133048819936092179",
           "text": "Friendly reminder \n\nMarket makers do not hunt your position. They hedge to stay delta neutral \n\n(Unless it\u2019s crypto) \ud83d\ude01\u2728\ud83d\udc1f"
+        },
+        {
+          "created_at": "2026-12-16T09:55:32.000Z",
+          "id": "2133138951083020777",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2133138924294094849/img/zy7Yt0K5A4iCTjuY.jpg"
+          ],
+          "text": "GPear, GTrout! \ud83d\udc1f\u2728\ud83c\udf50 https://t.co/t3Jpnz57Ye"
         }
       ],
       "reads": {
-        "2132592038998884766": "No call: bearish on ORCL (same view as before)",
         "2132607066204512695": "No call: bearish on ORCL (same view as before)",
         "2132608997681410175": "No call",
         "2132641969667289130": "No call",
@@ -1464,7 +1466,8 @@
         "2133016968391520336": "No call",
         "2133017648946667663": "No call",
         "2133043459691053469": "VIEW bearish on btc",
-        "2133048819936092179": "No call"
+        "2133048819936092179": "No call",
+        "2133138951083020777": "No call"
       },
       "replies": [
         {
@@ -1559,10 +1562,6 @@
         }
       ],
       "threads": {
-        "2130185658199310588": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130237019884597625": {
           "alerted": [],
           "self_replies": 0
@@ -1972,10 +1971,13 @@
         "2133048819936092179": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133138951083020777": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132592038998884766": true,
         "2132607066204512695": true,
         "2132608997681410175": true,
         "2132641969667289130": true,
@@ -2009,7 +2011,8 @@
         "2133057703539069246": false,
         "2133057980459630989": false,
         "2133138454796276192": false,
-        "2133138507581551001": false
+        "2133138507581551001": false,
+        "2133138951083020777": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8886,5 +8889,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-15",
-  "updated_at": "2026-12-16T09:54:17+00:00"
+  "updated_at": "2026-12-16T09:56:23+00:00"
 }
