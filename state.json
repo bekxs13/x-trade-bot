@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2133665396855349488",
+      "last_id": "2133666369787093057",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -409,12 +409,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-16T15:39:04.000Z",
-          "id": "2133225405087924446",
-          "reply_to_id": "2132865780354293948",
-          "text": "Yeah!"
-        },
-        {
           "created_at": "2026-12-16T18:00:21.000Z",
           "id": "2133260961171882174",
           "images": [
@@ -542,6 +536,13 @@
           "id": "2133655748517474715",
           "reply_to_id": "2133655663717016005",
           "text": "@0xsmac Too much tech beta to want to trade comfortably and bunch of narrative flows absorbed by ant itself for now"
+        },
+        {
+          "created_at": "2026-12-17T20:51:18.000Z",
+          "id": "2133666369787093057",
+          "quoted_text": "@0xsmac Too much tech beta to want to trade comfortably and bunch of narrative flows absorbed by ant itself for now",
+          "reply_to_id": "2133652343908635103",
+          "text": "Not a LTF call here will be high levg beta ltf which is sus spot rn https://t.co/U2YJbzYJrD"
         }
       ],
       "reads": {
@@ -557,7 +558,8 @@
         "2133571007567090073": "No call",
         "2133573205868810617": "No call: maybe trim  (60%, too unsure)",
         "2133623101057601542": "TRADE EXIT Cerebras",
-        "2133652343908635103": "No call: bullish on biotech (65%, too unsure)"
+        "2133652343908635103": "No call: bullish on biotech (65%, too unsure)",
+        "2133666369787093057": "No call"
       },
       "replies": [
         {
@@ -1085,11 +1087,10 @@
         },
         "2133652343908635103": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2133225405087924446": false,
         "2133260961171882174": true,
         "2133277073297092822": false,
         "2133290026222207267": true,
@@ -1123,7 +1124,8 @@
         "2133655663717016005": true,
         "2133655748517474715": true,
         "2133656968627999219": true,
-        "2133665396855349488": true
+        "2133665396855349488": true,
+        "2133666369787093057": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8979,5 +8981,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-17",
-  "updated_at": "2026-12-17T20:50:32+00:00"
+  "updated_at": "2026-12-17T20:52:55+00:00"
 }
