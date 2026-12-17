@@ -2415,7 +2415,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2133402353969840466",
+      "last_id": "2133460759682424900",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2813,12 +2813,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-16T21:23:00.000Z",
-          "id": "2133311960087138689",
-          "reply_to_id": "2133311584655085618",
-          "text": "@0x_tiago completely different game with a lot more factors, have to think about how volatility is priced also, leveraged perps are purely directional which is easier"
-        },
-        {
           "created_at": "2026-12-16T22:17:19.000Z",
           "id": "2133325626732126358",
           "reply_to_id": "2133323487226040432",
@@ -2901,6 +2895,12 @@
           "id": "2133402353969840466",
           "reply_to_id": "2133180014333993243",
           "text": "@buyerofponzi i disagree"
+        },
+        {
+          "created_at": "2026-12-17T07:14:17.000Z",
+          "id": "2133460759682424900",
+          "reply_to_id": "2133320194915258414",
+          "text": "@brexton ++"
         }
       ],
       "threads": {
@@ -3356,7 +3356,6 @@
         "2133056925055262857": true,
         "2133193185883201839": true,
         "2133265384597856342": true,
-        "2133311960087138689": true,
         "2133313215337578808": true,
         "2133325626732126358": true,
         "2133326848541204786": true,
@@ -3372,7 +3371,8 @@
         "2133393281249906853": false,
         "2133401087910826019": false,
         "2133401676065427686": false,
-        "2133402353969840466": false
+        "2133402353969840466": false,
+        "2133460759682424900": false
       },
       "user_id": "973261472"
     },
@@ -8954,5 +8954,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-17T06:44:21+00:00"
+  "updated_at": "2026-12-17T07:16:19+00:00"
 }
