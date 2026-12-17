@@ -6242,7 +6242,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2133374072872734791",
+      "last_id": "2133376045260607954",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6278,17 +6278,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-15T19:50:25.000Z",
-          "id": "2132926272473080000",
-          "reply_to_id": "2132926229653147655",
-          "text": "i haven\u2019t seen a single \u201cklarna\u201d holder on this app"
-        },
-        {
-          "created_at": "2026-12-15T19:52:29.000Z",
-          "id": "2132926792243519600",
-          "text": "are the ai labs spamming \u201chotel booking demos\u201d aware it\u2019s $1,000/night for a room in manhattan"
-        },
         {
           "created_at": "2026-12-15T20:22:06.000Z",
           "id": "2132934244439560341",
@@ -6397,10 +6386,21 @@
           "id": "2133374072872734791",
           "reply_to_id": "2133373141313552385",
           "text": "isn\u2019t it funny the narrative used to be it\u2019ll be so easy to hack everything when it\u2019s all ai code but actually the human code was just terrible"
+        },
+        {
+          "created_at": "2026-12-17T01:37:06.000Z",
+          "id": "2133375905347313923",
+          "reply_to_id": "2133374072872734791",
+          "text": "told gpt to stop being fucking retarded and it fixed my\nproblem lmao"
+        },
+        {
+          "created_at": "2026-12-17T01:37:40.000Z",
+          "id": "2133376045260607954",
+          "reply_to_id": "2133375905347313923",
+          "text": "wait the same human code behind all cryptography? yeah that\u2019s not great"
         }
       ],
       "reads": {
-        "2132926792243519600": "No call",
         "2132944790773797282": "No call",
         "2132984326333874214": "No call",
         "2132986865812901973": "No call",
@@ -6419,12 +6419,6 @@
         "2133374072872734791": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-16T18:59:45.000Z",
-          "id": "2133275908517527722",
-          "reply_to_id": "2133275692532191306",
-          "text": "@Evan_ss6 @robustus sounds fucking terrible"
-        },
         {
           "created_at": "2026-12-16T19:00:50.000Z",
           "id": "2133276181684482093",
@@ -6508,6 +6502,12 @@
           "id": "2133373245831483732",
           "reply_to_id": "2133373074263425383",
           "text": "@dgoldzz that would obviously be ideal given my stated goals here"
+        },
+        {
+          "created_at": "2026-12-17T01:36:44.000Z",
+          "id": "2133375810153419001",
+          "reply_to_id": "2133375540866216131",
+          "text": "@robustus insane"
         }
       ],
       "threads": {
@@ -6919,8 +6919,6 @@
         }
       },
       "trading": {
-        "2132926272473080000": true,
-        "2132926792243519600": false,
         "2132934244439560341": false,
         "2132944790773797282": false,
         "2132984326333874214": false,
@@ -6935,7 +6933,6 @@
         "2133256400159563979": true,
         "2133268538219520487": true,
         "2133275457940590840": true,
-        "2133275908517527722": false,
         "2133276181684482093": false,
         "2133280455638110486": false,
         "2133303968642252984": false,
@@ -6953,7 +6950,10 @@
         "2133365627528138752": false,
         "2133373141313552385": false,
         "2133373245831483732": false,
-        "2133374072872734791": false
+        "2133374072872734791": false,
+        "2133375810153419001": false,
+        "2133375905347313923": false,
+        "2133376045260607954": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8964,5 +8964,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-17T01:36:28+00:00"
+  "updated_at": "2026-12-17T01:38:17+00:00"
 }
