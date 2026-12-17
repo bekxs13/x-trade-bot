@@ -2087,12 +2087,12 @@
         },
         "alts": {
           "market": "crypto",
-          "post_id": "2131188464767123894",
-          "reason": "Says the era of tokens holding high valuations on pure speculation is ending, applying to memecoins, L1s and L2s. This flips his recorded bullish alts view.",
+          "post_id": "2133608779459768719",
+          "reason": "He replies \"correct\" to a post saying revenue-generating alts like $PUMP and $HYPE will outperform majors long term. That is a bullish view on revenue alts, versus his recorded bearish alts view.",
           "scope": "alts",
-          "since": "2026-12-11",
-          "stance": "bearish",
-          "updated_at": "2026-12-11T00:45:00.000Z"
+          "since": "2026-12-17",
+          "stance": "bullish",
+          "updated_at": "2026-12-17T17:02:28.000Z"
         },
         "ansem": {
           "market": "crypto",
@@ -2422,7 +2422,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2133608556536672393",
+      "last_id": "2133608779459768719",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2671,17 +2671,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-14T20:31:16.000Z",
-          "id": "2132574165127270498",
-          "text": "damn they are killing zcash"
-        },
-        {
-          "created_at": "2026-12-15T04:25:25.000Z",
-          "id": "2132693487397319125",
-          "quoted_text": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere.",
-          "text": "this is what ive always expected siri to do naturally https://t.co/BKS5z19q1L"
-        },
-        {
           "created_at": "2026-12-15T04:25:50.000Z",
           "id": "2132693591671615999",
           "text": "is there a trade in long the frontier labs / short aapl?"
@@ -2790,11 +2779,21 @@
           "id": "2133608556536672393",
           "quoted_text": "Actually calling a year for large position trading. Had a solid day today off the NVDA pop (already closed everything) and I think that\u2019s enough for me for the year. It\u2019s been a great year for me and honestly not something I ever expected could happen. When I made $8m last year I thought there was zero chance in hell I would even get close to that number again. Still really don\u2019t feel like I\u2019m a good trader compared to a lot of people I see but we all deal with imposter syndrome. Across all acco",
           "text": "ggs g https://t.co/5sy7f6eMz0"
+        },
+        {
+          "created_at": "2026-12-17T17:02:10.000Z",
+          "id": "2133608703869718648",
+          "quoted_text": "TPed 100% of tomorrow's calls across $QQQ and $SOXL. Letting the Jan calls ride for now and will revisit next week.\n\nThink there's still room for this bounce given positioning and sentiment. No change to my MT/HTF views, but no need to be married to them on tactical trades. https://t.co/FcOILuVKib https://t.co/0zDqeuWcuP",
+          "text": "noodle bob also bottom ticked this pretty nasty https://t.co/A4vzOWKPdF"
+        },
+        {
+          "created_at": "2026-12-17T17:02:28.000Z",
+          "id": "2133608779459768719",
+          "quoted_text": "Top revenue generating alts like $PUMP and $HYPE will probs be better long term holds than majors imo. \n\nThink the era of revenue generating projects outperforming has only just begun.   \n\nThe big question a lot of coins have right now is who will be the marginal buyer?  \n\nFor Bitcoin over the last 2 years it\u2019s been the DATs and the ETFs, but now who is going to step in? \n\nFor both $PUMP and $HYPE the answer is clear\n\nYou know there is a perpetual TWAP buying multi 6 figs a day (sometimes 7 figs",
+          "text": "correct https://t.co/pL5tkVDbvS"
         }
       ],
       "reads": {
-        "2132574165127270498": "No call",
-        "2132693487397319125": "No call",
         "2132693591671615999": "No call: bearish on AAPL (50%, too unsure)",
         "2132694064407384410": "No call",
         "2132712154633535935": "No call",
@@ -2811,7 +2810,9 @@
         "2133313215337578808": "VIEW bullish on ai coins",
         "2133401087910826019": "No call",
         "2133608425921855874": "No call",
-        "2133608556536672393": "No call"
+        "2133608556536672393": "No call",
+        "2133608703869718648": "No call",
+        "2133608779459768719": "VIEW bullish on alts"
       },
       "replies": [
         {
@@ -2906,14 +2907,6 @@
         }
       ],
       "threads": {
-        "2130126851829813339": {
-          "alerted": [],
-          "self_replies": 0
-        },
-        "2130131039615873403": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130135588280193043": {
           "alerted": [
             "trade:STRK:long"
@@ -3337,11 +3330,19 @@
         "2133608556536672393": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133608703869718648": {
+          "alerted": [],
+          "self_replies": 0
+        },
+        "2133608779459768719": {
+          "alerted": [
+            "bias:alts:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132574165127270498": true,
-        "2132693487397319125": false,
         "2132693591671615999": true,
         "2132694064407384410": false,
         "2132712154633535935": true,
@@ -3374,7 +3375,9 @@
         "2133524236103020587": false,
         "2133524426465427753": false,
         "2133608425921855874": true,
-        "2133608556536672393": true
+        "2133608556536672393": true,
+        "2133608703869718648": true,
+        "2133608779459768719": true
       },
       "user_id": "973261472"
     },
@@ -6231,7 +6234,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2133597581041385763",
+      "last_id": "2133608954077081701",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6403,12 +6406,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-17T00:21:25.000Z",
-          "id": "2133356859411046451",
-          "reply_to_id": "2133355548531937587",
-          "text": "@Tradermayne what?"
-        },
-        {
           "created_at": "2026-12-17T00:52:52.000Z",
           "id": "2133364771281895563",
           "reply_to_id": "2133352756714836051",
@@ -6491,6 +6488,12 @@
           "id": "2133597581041385763",
           "reply_to_id": "2133565128054604184",
           "text": "@jackbutcher @JeffDaly @altcap @EricJorgenson jack \ud83d\udc10"
+        },
+        {
+          "created_at": "2026-12-17T17:03:09.000Z",
+          "id": "2133608954077081701",
+          "reply_to_id": "2133594442841878983",
+          "text": "@Noodle__Bob sick"
         }
       ],
       "threads": {
@@ -6910,7 +6913,6 @@
         "2133275457940590840": true,
         "2133352789451702559": false,
         "2133354678117167177": true,
-        "2133356859411046451": false,
         "2133364771281895563": false,
         "2133365627528138752": false,
         "2133373141313552385": false,
@@ -6936,7 +6938,8 @@
         "2133568969533779987": false,
         "2133577412759949323": true,
         "2133597218070544874": false,
-        "2133597581041385763": false
+        "2133597581041385763": false,
+        "2133608954077081701": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8947,5 +8950,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-17",
-  "updated_at": "2026-12-17T17:02:27+00:00"
+  "updated_at": "2026-12-17T17:04:24+00:00"
 }
