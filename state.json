@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2133639726884425780",
+      "last_id": "2133639921063854195",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -409,11 +409,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-15T21:57:52.000Z",
-          "id": "2132958343379792274",
-          "text": "Looks like there\u2019s a subexponential classical algorithm for elliptic-curve discrete log in F_{2^N} so I\u2019ll be taking profit on my chillhouse tokens here"
-        },
-        {
           "created_at": "2026-12-15T22:09:01.000Z",
           "id": "2132961149218120149",
           "reply_to_id": "2132958343379792274",
@@ -542,10 +537,15 @@
             "https://pbs.twimg.com/media/HZwm1r8a0AAE5C4.jpg"
           ],
           "text": "Thank you @cerebras for the official gift as a call option community member (sold) https://t.co/qG3uvckdZM"
+        },
+        {
+          "created_at": "2026-12-17T19:06:12.000Z",
+          "id": "2133639921063854195",
+          "reply_to_id": "2133639726884425780",
+          "text": "@FortuneOptions Debating short side now vs chill"
         }
       ],
       "reads": {
-        "2132958343379792274": "No call",
         "2132961149218120149": "No call",
         "2133260961171882174": "No call: bearish on btc (60%, too unsure)",
         "2133277073297092822": "No call",
@@ -1087,7 +1087,6 @@
         }
       },
       "trading": {
-        "2132958343379792274": true,
         "2132961149218120149": true,
         "2132967787882746020": true,
         "2132967848209527053": true,
@@ -1121,7 +1120,8 @@
         "2133611775732101482": true,
         "2133623101057601542": true,
         "2133627038808584543": false,
-        "2133639726884425780": true
+        "2133639726884425780": true,
+        "2133639921063854195": true
       },
       "user_id": "1446541960181858315"
     },
@@ -1238,12 +1238,12 @@
         },
         "spx": {
           "market": "stocks",
-          "post_id": "2133307962143776871",
-          "reason": "Calls 7000 the bearish line in the sand and cheers the 'rug into the close' to 6970, which matches the recorded bearish SPX view.",
+          "post_id": "2133640349281337760",
+          "reason": "'Santa (Vanna) rally!!' with an S&P 500 chart showing a +2.8% bounce off the lows signals a bullish year-end view, versus the recorded bearish SPX stance.",
           "scope": "SPX",
-          "since": "2026-12-04",
-          "stance": "bearish",
-          "updated_at": "2026-12-16T21:07:07.000Z"
+          "since": "2026-12-17",
+          "stance": "bullish",
+          "updated_at": "2026-12-17T19:07:55.000Z"
         },
         "stocks/macro": {
           "market": "macro",
@@ -1330,7 +1330,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133639857243357681",
+      "last_id": "2133640349281337760",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1368,12 +1368,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-16T20:02:02.000Z",
-          "id": "2133291583982514181",
-          "reply_to_id": "2133289443490779264",
-          "text": "@GalleonCrypto @Evan_ss6 Also.. for everyone to keep saying \"365 day top to bottom..\" it would be really weird if every cycle played out that exact way ass the space grew.."
-        },
         {
           "created_at": "2026-12-16T20:29:31.000Z",
           "id": "2133298500238721346",
@@ -1501,6 +1495,14 @@
           "id": "2133585224256852092",
           "reply_to_id": "2133415723771048312",
           "text": "Congrats to anyone who tailed"
+        },
+        {
+          "created_at": "2026-12-17T19:07:55.000Z",
+          "id": "2133640349281337760",
+          "images": [
+            "https://pbs.twimg.com/media/HZw2gh9bYAAgw1L.jpg"
+          ],
+          "text": "Santa (Vanna) rally!! https://t.co/6SXmU4bMle"
         }
       ],
       "reads": {
@@ -1521,7 +1523,8 @@
         "2133554393215914155": "No call",
         "2133571117520658829": "No call",
         "2133571119533990125": "Read together with the post it replies to",
-        "2133585224256852092": "No call"
+        "2133585224256852092": "No call",
+        "2133640349281337760": "VIEW bullish on SPX"
       },
       "replies": [
         {
@@ -1626,10 +1629,6 @@
         }
       ],
       "threads": {
-        "2130841355622494277": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130946792758108220": {
           "alerted": [],
           "self_replies": 0
@@ -2041,10 +2040,15 @@
         "2133571117520658829": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2133640349281337760": {
+          "alerted": [
+            "bias:spx:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133291583982514181": true,
         "2133298500238721346": true,
         "2133307962143776871": true,
         "2133313573040332935": true,
@@ -2078,7 +2082,8 @@
         "2133604839993291152": false,
         "2133606662061896105": false,
         "2133609243299459387": true,
-        "2133639857243357681": false
+        "2133639857243357681": false,
+        "2133640349281337760": true
       },
       "user_id": "1841011241877168128"
     },
@@ -6261,7 +6266,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2133632827111714945",
+      "last_id": "2133640360937074903",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6433,12 +6438,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-17T12:17:33.000Z",
-          "id": "2133537078151618779",
-          "reply_to_id": "2133401087910826019",
-          "text": "@blknoiz06 wow let's go"
-        },
-        {
           "created_at": "2026-12-17T12:21:58.000Z",
           "id": "2133538189264437323",
           "reply_to_id": "2133526563949826090",
@@ -6521,6 +6520,12 @@
           "id": "2133632827111714945",
           "reply_to_id": "2133524728765964538",
           "text": "@chimpfone @notmigmist why should i do this too"
+        },
+        {
+          "created_at": "2026-12-17T19:07:57.000Z",
+          "id": "2133640360937074903",
+          "reply_to_id": "2133638581256433992",
+          "text": "@lBattleRhino @ChampionsA13751 agree"
         }
       ],
       "threads": {
@@ -6946,7 +6951,6 @@
         "2133376045260607954": false,
         "2133377157368013099": false,
         "2133385788729471199": false,
-        "2133537078151618779": false,
         "2133538189264437323": false,
         "2133538236706246900": false,
         "2133540025396781426": false,
@@ -6966,7 +6970,8 @@
         "2133627093690827203": false,
         "2133628421603246148": false,
         "2133632771964715064": false,
-        "2133632827111714945": false
+        "2133632827111714945": false,
+        "2133640360937074903": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8977,5 +8982,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-17",
-  "updated_at": "2026-12-17T19:06:27+00:00"
+  "updated_at": "2026-12-17T19:08:22+00:00"
 }
