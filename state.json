@@ -2420,7 +2420,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2133352975531995468",
+      "last_id": "2133360940422939014",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2820,12 +2820,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-16T18:44:57.000Z",
-          "id": "2133272184319824205",
-          "reply_to_id": "2133265810391171128",
-          "text": "@bahubali_usd you are not using leverage properly, this forces you to be a better trader, you should never have super wide stops on entries"
-        },
-        {
           "created_at": "2026-12-16T19:32:01.000Z",
           "id": "2133284029864485033",
           "reply_to_id": "2133275962116841732",
@@ -2908,6 +2902,12 @@
           "id": "2133352975531995468",
           "reply_to_id": "2133352474383659399",
           "text": "@dracodegen i am!"
+        },
+        {
+          "created_at": "2026-12-17T00:37:38.000Z",
+          "id": "2133360940422939014",
+          "reply_to_id": "2133284024810369413",
+          "text": "@redactedrain oh im def stealing this"
         }
       ],
       "threads": {
@@ -3364,7 +3364,6 @@
         "2133056925055262857": true,
         "2133193185883201839": true,
         "2133265384597856342": true,
-        "2133272184319824205": true,
         "2133284029864485033": true,
         "2133285494884905350": true,
         "2133297775446004167": true,
@@ -3379,7 +3378,8 @@
         "2133339632624709693": true,
         "2133339696076128690": false,
         "2133339936443220440": true,
-        "2133352975531995468": false
+        "2133352975531995468": false,
+        "2133360940422939014": false
       },
       "user_id": "973261472"
     },
@@ -8965,5 +8965,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-17T00:30:27+00:00"
+  "updated_at": "2026-12-17T00:38:15+00:00"
 }
