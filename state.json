@@ -8212,7 +8212,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2133665687998513640",
+      "last_id": "2133669773170851914",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -8282,11 +8282,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-10T23:58:47.000Z",
-          "id": "2131176834243154313",
-          "text": "Another day another existential threat to our industry in this nightmare of a year"
-        },
         {
           "created_at": "2026-12-12T00:19:20.000Z",
           "id": "2131544393110978849",
@@ -8388,10 +8383,14 @@
           "created_at": "2026-12-17T20:48:36.000Z",
           "id": "2133665687998513640",
           "text": "If you had a magic wand, what would you add to your current trading set up that are missing.\n\nMore assets as collateral/portfolio margin? More markets? Better cross chain access?"
+        },
+        {
+          "created_at": "2026-12-17T21:04:50.000Z",
+          "id": "2133669773170851914",
+          "text": "If you had a magic wand, what would you add to your current trading set up that you are missing.\n\nMore assets as collateral/portfolio margin? More markets? Better cross chain access?"
         }
       ],
       "reads": {
-        "2131176834243154313": "No call",
         "2131544393110978849": "No call",
         "2131570818878443728": "No call",
         "2131876724191211764": "No call: bullish on HYPE (same view as before)",
@@ -8410,7 +8409,8 @@
         "2133308207242080328": "VIEW bearish on COIN",
         "2133311602539557340": "No call",
         "2133312213544993115": "No call: bearish on COIN (same view as before)",
-        "2133665687998513640": "No call"
+        "2133665687998513640": "No call",
+        "2133669773170851914": "No call"
       },
       "replies": [
         {
@@ -8508,10 +8508,6 @@
         }
       ],
       "threads": {
-        "2123995791224426979": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2124346253504893118": {
           "alerted": [],
           "self_replies": 0
@@ -8921,6 +8917,10 @@
         "2133665687998513640": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133669773170851914": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8933,7 +8933,6 @@
         "2130808581012521040": true,
         "2130810346755744132": false,
         "2131114638905590040": false,
-        "2131176834243154313": false,
         "2131544393110978849": false,
         "2131570818878443728": false,
         "2131876724191211764": true,
@@ -8958,7 +8957,8 @@
         "2133308207242080328": true,
         "2133311602539557340": true,
         "2133312213544993115": true,
-        "2133665687998513640": true
+        "2133665687998513640": true,
+        "2133669773170851914": true
       },
       "user_id": "809191427645181952"
     }
@@ -8981,5 +8981,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-17",
-  "updated_at": "2026-12-17T21:04:16+00:00"
+  "updated_at": "2026-12-17T21:06:29+00:00"
 }
