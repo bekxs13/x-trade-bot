@@ -1310,7 +1310,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133375432376655968",
+      "last_id": "2133378394767134763",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1348,11 +1348,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-16T03:57:23.000Z",
-          "id": "2133048819936092179",
-          "text": "Friendly reminder \n\nMarket makers do not hunt your position. They hedge to stay delta neutral \n\n(Unless it\u2019s crypto) \ud83d\ude01\u2728\ud83d\udc1f"
-        },
         {
           "created_at": "2026-12-16T09:55:32.000Z",
           "id": "2133138951083020777",
@@ -1492,10 +1487,14 @@
           "created_at": "2026-12-16T23:47:34.000Z",
           "id": "2133348340020732252",
           "text": "Trout Capital x @pear_protocol raise $100,000 in 24hrs. Checkout how the Vault strategy will work, assets we will hold, some insight to how the Trout thinks! \n\nLet's swim upstream! \ud83d\udc1f\ud83c\udf1f https://t.co/dcWTa3Z1lm"
+        },
+        {
+          "created_at": "2026-12-17T01:47:00.000Z",
+          "id": "2133378394767134763",
+          "text": "DXY Up, Gold Down, Bitcoin Down, SPX Scary. \n\nWhat does Friday OPEX tell us? Is the risk actually gone into EOM ?\n\nDid Jim Cramer curse us buy calling it oversold? Can Huang keep the Wang in his pants? \n\nLet's navigate $MU earnings. https://t.co/EIQiZyn2YH"
         }
       ],
       "reads": {
-        "2133048819936092179": "No call",
         "2133138951083020777": "No call",
         "2133157263988957404": "No call: bullish on DXY (same view as before)",
         "2133173775730724954": "No call: bearish on btc (same view as before)",
@@ -1511,7 +1510,8 @@
         "2133307962143776871": "No call: bearish on SPX (same view as before)",
         "2133313573040332935": "No call",
         "2133325520515580312": "No call: bearish on stocks/macro (65%, too unsure)",
-        "2133348340020732252": "No call"
+        "2133348340020732252": "No call",
+        "2133378394767134763": "No call"
       },
       "replies": [
         {
@@ -1606,10 +1606,6 @@
         }
       ],
       "threads": {
-        "2130666095220813954": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130676827194790199": {
           "alerted": [],
           "self_replies": 1
@@ -2021,10 +2017,13 @@
         "2133348340020732252": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133378394767134763": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133048819936092179": true,
         "2133138951083020777": false,
         "2133157263988957404": true,
         "2133173775730724954": true,
@@ -2058,7 +2057,8 @@
         "2133371921610010767": false,
         "2133372440508317948": false,
         "2133375412705337558": false,
-        "2133375432376655968": false
+        "2133375432376655968": false,
+        "2133378394767134763": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8964,5 +8964,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-17T01:42:19+00:00"
+  "updated_at": "2026-12-17T01:48:20+00:00"
 }
