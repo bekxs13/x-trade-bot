@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2133655438508106061",
+      "last_id": "2133655748517474715",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -409,18 +409,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-15T22:37:26.000Z",
-          "id": "2132968303576690722",
-          "reply_to_id": "2132958343379792274",
-          "text": "Vol moving on this headline spot less so think could actually be another nuke catalyst maybe 20% of the time"
-        },
-        {
-          "created_at": "2026-12-15T22:41:16.000Z",
-          "id": "2132969268342063386",
-          "reply_to_id": "2132967848209527053",
-          "text": "@lukasgruber__ Whole thing really reminds me of NFTs tbh / ask only, hard to trade, status based markets"
-        },
-        {
           "created_at": "2026-12-16T15:39:04.000Z",
           "id": "2133225405087924446",
           "reply_to_id": "2132865780354293948",
@@ -542,6 +530,18 @@
           "id": "2133653098522640615",
           "reply_to_id": "2133652918645776420",
           "text": "@Franny8 I am debating moving my standard 80% cash allocation a bit higher beta tho"
+        },
+        {
+          "created_at": "2026-12-17T20:08:46.000Z",
+          "id": "2133655663717016005",
+          "reply_to_id": "2133654911623856370",
+          "text": "@0xsmac Went like 2% passive ARKG here and look more later"
+        },
+        {
+          "created_at": "2026-12-17T20:09:06.000Z",
+          "id": "2133655748517474715",
+          "reply_to_id": "2133655663717016005",
+          "text": "@0xsmac Too much tech beta to want to trade comfortably and bunch of narrative flows absorbed by ant itself for now"
         }
       ],
       "reads": {
@@ -1089,8 +1089,6 @@
         }
       },
       "trading": {
-        "2132968303576690722": true,
-        "2132969268342063386": true,
         "2133225405087924446": false,
         "2133260961171882174": true,
         "2133277073297092822": false,
@@ -1123,7 +1121,9 @@
         "2133652918645776420": false,
         "2133653098522640615": true,
         "2133654911623856370": true,
-        "2133655438508106061": true
+        "2133655438508106061": true,
+        "2133655663717016005": true,
+        "2133655748517474715": true
       },
       "user_id": "1446541960181858315"
     },
@@ -6266,7 +6266,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2133653344870674805",
+      "last_id": "2133655869724475657",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6438,12 +6438,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-17T12:29:15.000Z",
-          "id": "2133540025396781426",
-          "reply_to_id": "2133490917747388799",
-          "text": "@2cardtito dude can we go hangout and play together on friday can we please man"
-        },
-        {
           "created_at": "2026-12-17T13:05:31.000Z",
           "id": "2133549149815525489",
           "reply_to_id": "2133539898577523177",
@@ -6526,6 +6520,12 @@
           "id": "2133653344870674805",
           "reply_to_id": "2133649854639346111",
           "text": "@lbexplorer @counterpartytv thank you man appreciate you a lot"
+        },
+        {
+          "created_at": "2026-12-17T20:09:35.000Z",
+          "id": "2133655869724475657",
+          "reply_to_id": "2133355758511440064",
+          "text": "@bandidosanchez1 movie"
         }
       ],
       "threads": {
@@ -6951,7 +6951,6 @@
         "2133376045260607954": false,
         "2133377157368013099": false,
         "2133385788729471199": false,
-        "2133540025396781426": false,
         "2133540775543574574": false,
         "2133549149815525489": false,
         "2133550722767606209": false,
@@ -6971,7 +6970,8 @@
         "2133632827111714945": false,
         "2133640360937074903": false,
         "2133640518278033434": true,
-        "2133653344870674805": false
+        "2133653344870674805": false,
+        "2133655869724475657": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8982,5 +8982,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-17",
-  "updated_at": "2026-12-17T20:08:17+00:00"
+  "updated_at": "2026-12-17T20:10:25+00:00"
 }
