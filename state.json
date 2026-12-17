@@ -2272,6 +2272,15 @@
           "stance": "bullish",
           "updated_at": "2026-10-29T13:01:54.000Z"
         },
+        "x": {
+          "market": "stocks",
+          "post_id": "2133620265804546271",
+          "reason": "Says X will win social media + payments + streaming and XMoney beats typical banks; bullish thesis on X, but no tradable position stated.",
+          "scope": "X",
+          "since": "2026-12-17",
+          "stance": "bullish",
+          "updated_at": "2026-12-17T17:48:06.000Z"
+        },
         "zec": {
           "market": "crypto",
           "post_id": "2131183486375731580",
@@ -2420,7 +2429,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2133619698059124772",
+      "last_id": "2133620265804546271",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2669,11 +2678,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-15T05:39:36.000Z",
-          "id": "2132712154633535935",
-          "text": "ok so my worst two trades since october have been attempting a bitcoin long and shorting anthropic"
-        },
-        {
           "created_at": "2026-12-15T05:40:14.000Z",
           "id": "2132712314654900617",
           "quoted_text": "ok so my worst two trades since october have been attempting a bitcoin long and shorting anthropic",
@@ -2788,10 +2792,15 @@
           "created_at": "2026-12-17T17:30:31.000Z",
           "id": "2133615838309556386",
           "text": "eth +10% btc +5%\n\nive been the loudest eth hater on this app for years now, but believe that during this age of uncertainty with ai & quantum, there is good chance that they have advantage with being a secure settlement layer + post-quantum sov since they are much more organized than btc on the development front\n\nbelieve theyve suffered past few years bc theyve been worse sov than btc & worse execution layer than solana\n\nwill say that is very important for someone to come up with easy to configure multi sig wallet setup such that is it not easily hacked, especially since with improved models hacks of centralized systems are only going to increase, self custody should matter for first time in awhile\n\ndont own any but would like it ethereum do well here"
+        },
+        {
+          "created_at": "2026-12-17T17:48:06.000Z",
+          "id": "2133620265804546271",
+          "quoted_text": "What's your most non consensus trade idea right now?",
+          "text": "my most non consensus trade is @X winning social media + payments + streaming, believe ideas that come from discourse on this app are multiples better than on any other socials, &amp; @XMoney is much better experience than your typical bank https://t.co/m5Yln2V5II"
         }
       ],
       "reads": {
-        "2132712154633535935": "No call",
         "2132712314654900617": "No call: maybe exit ANT (65%, too unsure)",
         "2132712443323511064": "No call",
         "2132799306847625311": "No call: bearish on btc (65%, too unsure)",
@@ -2809,7 +2818,8 @@
         "2133608703869718648": "No call",
         "2133608779459768719": "VIEW bullish on alts",
         "2133609913096274390": "No call",
-        "2133615838309556386": "VIEW bullish on eth"
+        "2133615838309556386": "VIEW bullish on eth",
+        "2133620265804546271": "VIEW bullish on X"
       },
       "replies": [
         {
@@ -2904,10 +2914,6 @@
         }
       ],
       "threads": {
-        "2130156641987567815": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130169059258028484": {
           "alerted": [
             "trade:CRYPTO SHORTS:exit"
@@ -3337,10 +3343,15 @@
             "bias:eth:bullish"
           ],
           "self_replies": 0
+        },
+        "2133620265804546271": {
+          "alerted": [
+            "bias:x:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132712154633535935": true,
         "2132712314654900617": true,
         "2132712443323511064": true,
         "2132799306847625311": true,
@@ -3374,7 +3385,8 @@
         "2133616732132778030": false,
         "2133619245187559714": false,
         "2133619391262838809": false,
-        "2133619698059124772": false
+        "2133619698059124772": false,
+        "2133620265804546271": true
       },
       "user_id": "973261472"
     },
@@ -8950,5 +8962,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-17",
-  "updated_at": "2026-12-17T17:46:19+00:00"
+  "updated_at": "2026-12-17T17:48:22+00:00"
 }
