@@ -2454,7 +2454,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2133639616779743356",
+      "last_id": "2133645432761032767",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2703,14 +2703,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-15T11:25:54.000Z",
-          "id": "2132799306847625311",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2132799088358010880/img/dAnnKW3ufuYHtMS5.jpg"
-          ],
-          "text": "my biggest concern with Bitcoin right now is the uncertainty around whether we're facing a quantum or classical attack on its cryptography\n\nif a classical attack is possible, the timeline for upgrading Bitcoin becomes significantly more urgent\n\none of BTC's strongest attributes has always been the ability to hold it indefinitely without doing anything. a mandatory migration to new cryptography could fundamentally challenge that, especially for dormant wallets like Satoshi's"
-        },
-        {
           "created_at": "2026-12-15T18:27:34.000Z",
           "id": "2132905422772154685",
           "text": "hype showing signs of life bros"
@@ -2822,10 +2814,15 @@
           "created_at": "2026-12-17T18:40:15.000Z",
           "id": "2133633387101626676",
           "text": "champions adjust"
+        },
+        {
+          "created_at": "2026-12-17T19:28:07.000Z",
+          "id": "2133645432761032767",
+          "quoted_text": "genuinely insane\n\nin two months, thousands of claude agents generated tens of thousands of scientific conjectures, including:\n\norganisms that may read DNA in groups of 8 or 16 nucleotides instead of 3\nviruses that may use previously unknown letters of DNA\nbacteria that may incorporate a previously unknown amino acid\n\nclaude can apparently stare at sequences of 64,000 nucleotides and infer the structure and sometimes even the function of the proteins they encode.\n\nanthropic\u2019s biologists said they",
+          "text": "crazy https://t.co/7SRRWhYf50"
         }
       ],
       "reads": {
-        "2132799306847625311": "No call: bearish on btc (65%, too unsure)",
         "2132905422772154685": "No call: bullish on HYPE (same view as before)",
         "2132920258964971637": "No call",
         "2132958822733893944": "No call",
@@ -2843,7 +2840,8 @@
         "2133615838309556386": "VIEW bullish on eth",
         "2133620265804546271": "VIEW bullish on X",
         "2133621118334271796": "No call",
-        "2133633387101626676": "No call"
+        "2133633387101626676": "No call",
+        "2133645432761032767": "No call"
       },
       "replies": [
         {
@@ -2938,10 +2936,6 @@
         }
       ],
       "threads": {
-        "2130361862256746745": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130363092299129043": {
           "alerted": [],
           "self_replies": 0
@@ -3371,10 +3365,13 @@
         "2133633387101626676": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133645432761032767": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132799306847625311": true,
         "2132905422772154685": true,
         "2132920258964971637": false,
         "2132958822733893944": false,
@@ -3408,7 +3405,8 @@
         "2133627292043649222": true,
         "2133632926755467562": true,
         "2133633387101626676": false,
-        "2133639616779743356": true
+        "2133639616779743356": true,
+        "2133645432761032767": false
       },
       "user_id": "973261472"
     },
@@ -8982,5 +8980,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-17",
-  "updated_at": "2026-12-17T19:10:24+00:00"
+  "updated_at": "2026-12-17T19:28:22+00:00"
 }
