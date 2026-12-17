@@ -223,7 +223,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2133359023315685485",
+      "last_id": "2133366374991110307",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -544,12 +544,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-15T16:56:31.000Z",
-          "id": "2132882507855249504",
-          "reply_to_id": "2132881452559909160",
-          "text": "@24_gutta My LLM thinks 40% chance skydive fast runs on cerebras directly given pricing and a few other factors (vs no official announce for the no case). + live apps is bringing speed in focus overall here. + OAI proxy. Works in every way to me on this"
-        },
-        {
           "created_at": "2026-12-15T17:26:04.000Z",
           "id": "2132889942162592223",
           "reply_to_id": "2132889269526282641",
@@ -632,6 +626,15 @@
           "id": "2133305422929158436",
           "reply_to_id": "2133305369036538189",
           "text": "@BasedShillBH Movie!"
+        },
+        {
+          "created_at": "2026-12-17T00:59:14.000Z",
+          "id": "2133366374991110307",
+          "images": [
+            "https://pbs.twimg.com/media/HZs9aV2a8AAdcNO.jpg"
+          ],
+          "reply_to_id": "2133364836142891071",
+          "text": "@reaIityobserver https://t.co/3zI0UFC6b6"
         }
       ],
       "threads": {
@@ -1064,7 +1067,6 @@
         }
       },
       "trading": {
-        "2132882507855249504": true,
         "2132889942162592223": false,
         "2132903991784997127": true,
         "2132909829933195604": true,
@@ -1098,7 +1100,8 @@
         "2133305422929158436": false,
         "2133316419073024447": true,
         "2133324762231570850": true,
-        "2133359023315685485": false
+        "2133359023315685485": false,
+        "2133366374991110307": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8965,5 +8968,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-17T00:58:22+00:00"
+  "updated_at": "2026-12-17T01:00:32+00:00"
 }
