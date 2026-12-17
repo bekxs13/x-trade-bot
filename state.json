@@ -2429,7 +2429,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2133620265804546271",
+      "last_id": "2133621118334271796",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2678,12 +2678,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-15T05:40:14.000Z",
-          "id": "2132712314654900617",
-          "quoted_text": "ok so my worst two trades since october have been attempting a bitcoin long and shorting anthropic",
-          "text": "we will not be doing either of these things for the foreseeable future until things change https://t.co/RuhymIDJqc"
-        },
-        {
           "created_at": "2026-12-15T05:40:45.000Z",
           "id": "2132712443323511064",
           "text": "crypto shorts have been getting free rides nonstop its nuts man"
@@ -2798,10 +2792,14 @@
           "id": "2133620265804546271",
           "quoted_text": "What's your most non consensus trade idea right now?",
           "text": "my most non consensus trade is @X winning social media + payments + streaming, believe ideas that come from discourse on this app are multiples better than on any other socials, &amp; @XMoney is much better experience than your typical bank https://t.co/m5Yln2V5II"
+        },
+        {
+          "created_at": "2026-12-17T17:51:30.000Z",
+          "id": "2133621118334271796",
+          "text": "which biotech stock should i buy"
         }
       ],
       "reads": {
-        "2132712314654900617": "No call: maybe exit ANT (65%, too unsure)",
         "2132712443323511064": "No call",
         "2132799306847625311": "No call: bearish on btc (65%, too unsure)",
         "2132905422772154685": "No call: bullish on HYPE (same view as before)",
@@ -2819,7 +2817,8 @@
         "2133608779459768719": "VIEW bullish on alts",
         "2133609913096274390": "No call",
         "2133615838309556386": "VIEW bullish on eth",
-        "2133620265804546271": "VIEW bullish on X"
+        "2133620265804546271": "VIEW bullish on X",
+        "2133621118334271796": "No call"
       },
       "replies": [
         {
@@ -2914,12 +2913,6 @@
         }
       ],
       "threads": {
-        "2130169059258028484": {
-          "alerted": [
-            "trade:CRYPTO SHORTS:exit"
-          ],
-          "self_replies": 0
-        },
         "2130358045968335117": {
           "alerted": [],
           "self_replies": 0
@@ -3349,10 +3342,13 @@
             "bias:x:bullish"
           ],
           "self_replies": 0
+        },
+        "2133621118334271796": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132712314654900617": true,
         "2132712443323511064": true,
         "2132799306847625311": true,
         "2132905422772154685": true,
@@ -3386,7 +3382,8 @@
         "2133619245187559714": false,
         "2133619391262838809": false,
         "2133619698059124772": false,
-        "2133620265804546271": true
+        "2133620265804546271": true,
+        "2133621118334271796": true
       },
       "user_id": "973261472"
     },
@@ -8962,5 +8959,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-17",
-  "updated_at": "2026-12-17T17:48:22+00:00"
+  "updated_at": "2026-12-17T17:52:23+00:00"
 }
