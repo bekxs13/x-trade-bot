@@ -1137,12 +1137,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2133173775730724954",
-          "reason": "Says 'seller market > bearish delta across the board' and is unsatisfied with perps, despite noting spot absorption below. This matches the recorded bearish BTC view.",
+          "post_id": "2133414207811178854",
+          "reason": "Allows a short push to 45.7-46.3 but expects a 'roll over around the 21st' and a test of the low, matching the recorded bearish BTC view.",
           "scope": "btc",
           "since": "2026-12-16",
           "stance": "bearish",
-          "updated_at": "2026-12-16T12:13:55.000Z"
+          "updated_at": "2026-12-17T04:09:18.000Z"
         },
         "btc forks": {
           "market": "crypto",
@@ -1310,7 +1310,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133412871325524286",
+      "last_id": "2133414207811178854",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1348,15 +1348,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-16T14:48:20.000Z",
-          "id": "2133212638314426750",
-          "images": [
-            "https://pbs.twimg.com/media/HZqxIFHbUAE8vV8.png",
-            "https://pbs.twimg.com/media/HZqxLzEakAAYFcN.png"
-          ],
-          "text": "$ANT Dec 19 EXP . \n\nAs stated before 130-140 is the watch. 135 could be a huge call wall, hard to say. Need to see firm squeezing higher to continue. https://t.co/FzaXgrnCED"
-        },
         {
           "created_at": "2026-12-16T14:48:21.000Z",
           "id": "2133212640717701426",
@@ -1490,10 +1481,14 @@
           ],
           "quoted_text": "Japan's next fiscal year budget calls for about 40 trillion yen in new government bond issuance: sources",
           "text": "\ud83c\udf1e https://t.co/5CJDQDiRrm https://t.co/O86hH1Z5t9"
+        },
+        {
+          "created_at": "2026-12-17T04:09:18.000Z",
+          "id": "2133414207811178854",
+          "text": "We might push BTC to 45.7-46.3 range. \n\nBut, we have been doing this odd trend in a \"new range\" where we turn near the 15 - 17th, before testing the low. \n\nLike I said prior.. I expect more of a roll over around the 21st/after it."
         }
       ],
       "reads": {
-        "2133212638314426750": "No call",
         "2133212640717701426": "Read together with the post it replies to",
         "2133218223638380669": "No call: bearish on SPX (same view as before)",
         "2133219190798782915": "No call",
@@ -1509,7 +1504,8 @@
         "2133380098560794955": "No call",
         "2133397676385563060": "No call",
         "2133409316644507792": "No call",
-        "2133411373560578438": "No call"
+        "2133411373560578438": "No call",
+        "2133414207811178854": "No call: bearish on btc (same view as before)"
       },
       "replies": [
         {
@@ -1607,10 +1603,6 @@
         }
       ],
       "threads": {
-        "2130761290918637585": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130766009611235655": {
           "alerted": [],
           "self_replies": 1
@@ -2022,10 +2014,13 @@
         "2133411373560578438": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133414207811178854": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133212638314426750": true,
         "2133212640717701426": true,
         "2133212643091730554": true,
         "2133218223638380669": true,
@@ -2059,7 +2054,8 @@
         "2133404686296424584": false,
         "2133409316644507792": false,
         "2133411373560578438": true,
-        "2133412871325524286": false
+        "2133412871325524286": false,
+        "2133414207811178854": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8957,5 +8953,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-17T04:04:27+00:00"
+  "updated_at": "2026-12-17T04:10:27+00:00"
 }
