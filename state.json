@@ -2157,12 +2157,12 @@
         },
         "eth": {
           "market": "crypto",
-          "post_id": "2114719900367466659",
-          "reason": "ETH daily chart with gap-fill line near 1800 and quoted reasoning: weekly bearish engulfing breaks trend, inefficient move likely filled. Matches recorded bearish ETH view.",
+          "post_id": "2133615838309556386",
+          "reason": "The self-described \"loudest eth hater\" now argues ETH has an edge as a secure settlement layer and post-quantum store of value, and says he \"would like it ethereum do well here\". That flips his recorded bearish view on ETH to constructive.",
           "scope": "eth",
-          "since": "2026-10-18",
-          "stance": "bearish",
-          "updated_at": "2026-10-26T14:04:48.000Z"
+          "since": "2026-12-17",
+          "stance": "bullish",
+          "updated_at": "2026-12-17T17:30:31.000Z"
         },
         "hype": {
           "market": "crypto",
@@ -2420,7 +2420,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2133609913096274390",
+      "last_id": "2133615838309556386",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2669,12 +2669,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-15T04:27:43.000Z",
-          "id": "2132694064407384410",
-          "quoted_text": "Being \"good with computers\u201d is going to sound antiquated soon. Our kids will grow up talking to computers and ordering them around like it's second nature. The things we spent years learning how to build they'll literally just speak into existence. https://t.co/5NIPThW4vP",
-          "text": "ability to eloquently describe what you want to build in detail + having good ideas will be the moat\n\nfortunately for most this will be rare because nobody reads anymore https://t.co/nDIIvxJig2"
-        },
-        {
           "created_at": "2026-12-15T05:39:36.000Z",
           "id": "2132712154633535935",
           "text": "ok so my worst two trades since october have been attempting a bitcoin long and shorting anthropic"
@@ -2789,10 +2783,14 @@
           "created_at": "2026-12-17T17:06:58.000Z",
           "id": "2133609913096274390",
           "text": "coolest part of the future will be figuring out how companies price the incremental spend on superintelligence, your ability to efficiently use tokens to generate revenue for your company or yourself will be the new metric for success\n\nyou need to be tokenmaxxing"
+        },
+        {
+          "created_at": "2026-12-17T17:30:31.000Z",
+          "id": "2133615838309556386",
+          "text": "eth +10% btc +5%\n\nive been the loudest eth hater on this app for years now, but believe that during this age of uncertainty with ai & quantum, there is good chance that they have advantage with being a secure settlement layer + post-quantum sov since they are much more organized than btc on the development front\n\nbelieve theyve suffered past few years bc theyve been worse sov than btc & worse execution layer than solana\n\nwill say that is very important for someone to come up with easy to configure multi sig wallet setup such that is it not easily hacked, especially since with improved models hacks of centralized systems are only going to increase, self custody should matter for first time in awhile\n\ndont own any but would like it ethereum do well here"
         }
       ],
       "reads": {
-        "2132694064407384410": "No call",
         "2132712154633535935": "No call",
         "2132712314654900617": "No call: maybe exit ANT (65%, too unsure)",
         "2132712443323511064": "No call",
@@ -2810,7 +2808,8 @@
         "2133608556536672393": "No call",
         "2133608703869718648": "No call",
         "2133608779459768719": "VIEW bullish on alts",
-        "2133609913096274390": "No call"
+        "2133609913096274390": "No call",
+        "2133615838309556386": "VIEW bullish on eth"
       },
       "replies": [
         {
@@ -2905,10 +2904,6 @@
         }
       ],
       "threads": {
-        "2130136226657136914": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130156641987567815": {
           "alerted": [],
           "self_replies": 0
@@ -3336,10 +3331,15 @@
         "2133609913096274390": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133615838309556386": {
+          "alerted": [
+            "bias:eth:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132694064407384410": false,
         "2132712154633535935": true,
         "2132712314654900617": true,
         "2132712443323511064": true,
@@ -3373,7 +3373,8 @@
         "2133608556536672393": true,
         "2133608703869718648": true,
         "2133608779459768719": true,
-        "2133609913096274390": false
+        "2133609913096274390": false,
+        "2133615838309556386": true
       },
       "user_id": "973261472"
     },
@@ -3797,7 +3798,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2133615336884728057",
+      "last_id": "2133616087870980405",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3985,12 +3986,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-16T15:44:00.000Z",
-          "id": "2133226647549550848",
-          "reply_to_id": "2133213596897390939",
-          "text": "@Merridew__ welcome to the club"
-        },
-        {
           "created_at": "2026-12-16T18:40:09.000Z",
           "id": "2133270973734371589",
           "images": [
@@ -4076,6 +4071,15 @@
           "id": "2133615336884728057",
           "reply_to_id": "2133613881117560940",
           "text": "@dampedspring yea i was a bit confused and didn't know what to say lol"
+        },
+        {
+          "created_at": "2026-12-17T17:31:30.000Z",
+          "id": "2133616087870980405",
+          "images": [
+            "https://pbs.twimg.com/media/HZwghdpXcAA8ARv.png"
+          ],
+          "reply_to_id": "2133589139048276081",
+          "text": "@TheRealDanSaedi ???? https://t.co/arHbrUzK2N"
         }
       ],
       "threads": {
@@ -4494,7 +4498,6 @@
         "2132987736927637625": true,
         "2133003787442991435": true,
         "2133028828846919922": false,
-        "2133226647549550848": false,
         "2133270973734371589": false,
         "2133309437431488763": false,
         "2133315793693655218": false,
@@ -4519,7 +4522,8 @@
         "2133590227184926834": false,
         "2133593282886386106": false,
         "2133605702346432656": true,
-        "2133615336884728057": false
+        "2133615336884728057": false,
+        "2133616087870980405": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8946,5 +8950,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-17",
-  "updated_at": "2026-12-17T17:30:35+00:00"
+  "updated_at": "2026-12-17T17:32:19+00:00"
 }
