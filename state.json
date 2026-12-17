@@ -2419,7 +2419,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2133339936443220440",
+      "last_id": "2133352975531995468",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2819,12 +2819,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-16T18:15:03.000Z",
-          "id": "2133264660933509349",
-          "reply_to_id": "2133235511636443554",
-          "text": "@roboPBOC not true, indices do not move a lot, &amp; you do not need to 1000x your entire balance, it is actually optimal to have high leverage with risk paramaters so your \"stop\" on your individual position is just your liquidation"
-        },
-        {
           "created_at": "2026-12-16T18:44:57.000Z",
           "id": "2133272184319824205",
           "reply_to_id": "2133265810391171128",
@@ -2907,6 +2901,12 @@
           "id": "2133339936443220440",
           "reply_to_id": "2133335559636652308",
           "text": "@deepvaluedude makes sense, why those 4 &amp; you're bearish semis &amp; everything else? &amp; what about microsoft &amp; apple"
+        },
+        {
+          "created_at": "2026-12-17T00:05:59.000Z",
+          "id": "2133352975531995468",
+          "reply_to_id": "2133352474383659399",
+          "text": "@dracodegen i am!"
         }
       ],
       "threads": {
@@ -3362,7 +3362,6 @@
         "2132961991685783638": true,
         "2133056925055262857": true,
         "2133193185883201839": true,
-        "2133264660933509349": true,
         "2133265384597856342": true,
         "2133272184319824205": true,
         "2133284029864485033": true,
@@ -3378,7 +3377,8 @@
         "2133339247096565859": false,
         "2133339632624709693": true,
         "2133339696076128690": false,
-        "2133339936443220440": true
+        "2133339936443220440": true,
+        "2133352975531995468": false
       },
       "user_id": "973261472"
     },
@@ -6241,7 +6241,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2133343095613792521",
+      "last_id": "2133352871827480790",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6277,11 +6277,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-15T14:43:52.000Z",
-          "id": "2132849125763039742",
-          "text": "my worst trade of the year was long ant how is that even possible"
-        },
         {
           "created_at": "2026-12-15T16:55:07.000Z",
           "id": "2132882156490006740",
@@ -6393,10 +6388,18 @@
           "id": "2133275457940590840",
           "reply_to_id": "2133268538219520487",
           "text": "i am not here to convince you i am the greatest trader in the world i am simply trying really hard to get really good and that\u2019s why we stream"
+        },
+        {
+          "created_at": "2026-12-17T00:05:15.000Z",
+          "id": "2133352789451702559",
+          "images": [
+            "https://pbs.twimg.com/media/HZsw_3OW0AAgk3Z.jpg"
+          ],
+          "quoted_text": "I built my girlfriend a task completion game using GPT 6.3 Astra. It plays just like hello kitty island adventure and animal crossing. \n\nHer actual to do list is the quest log. I can add tasks. Completing tasks irl unlocks new islands, quests, outfits, etc. She loves it lol. https://t.co/ZG0uaOhStu",
+          "text": "bro genuinely uncovered the GOD unpatched method. I've never been so back https://t.co/gUlT1mKzGe https://t.co/ZsAdxAZadS"
         }
       ],
       "reads": {
-        "2132849125763039742": "No call",
         "2132924828340396123": "No call",
         "2132926229653147655": "No call",
         "2132926792243519600": "No call",
@@ -6411,15 +6414,10 @@
         "2133232859662156022": "No call",
         "2133256400159563979": "No call",
         "2133268538219520487": "No call",
-        "2133275457940590840": "No call"
+        "2133275457940590840": "No call",
+        "2133352789451702559": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-16T13:18:30.000Z",
-          "id": "2133190029530763373",
-          "reply_to_id": "2133189703121739827",
-          "text": "@goodalexander @code_kartik ask over how long it\u2019s been doing it for too"
-        },
         {
           "created_at": "2026-12-16T13:34:00.000Z",
           "id": "2133193931860877528",
@@ -6503,13 +6501,15 @@
           "id": "2133343095613792521",
           "reply_to_id": "2133340064088535508",
           "text": "@judethad my goat mannnnn"
+        },
+        {
+          "created_at": "2026-12-17T00:05:35.000Z",
+          "id": "2133352871827480790",
+          "reply_to_id": "2133351767375044928",
+          "text": "@TheDailyJerker1 @kai_xbt lemme see what i can do"
         }
       ],
       "threads": {
-        "2129004016667435063": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129004659847377364": {
           "alerted": [],
           "self_replies": 0
@@ -6911,10 +6911,13 @@
         "2133268538219520487": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2133352789451702559": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132849125763039742": true,
         "2132882156490006740": false,
         "2132924828340396123": true,
         "2132926229653147655": false,
@@ -6928,7 +6931,6 @@
         "2132987550566424884": false,
         "2132998312219541624": false,
         "2133187125080432856": true,
-        "2133190029530763373": false,
         "2133193931860877528": false,
         "2133195011692941807": true,
         "2133207349972394184": true,
@@ -6948,7 +6950,9 @@
         "2133337879749517462": true,
         "2133338156045062576": false,
         "2133338538745659618": false,
-        "2133343095613792521": false
+        "2133343095613792521": false,
+        "2133352789451702559": false,
+        "2133352871827480790": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8959,5 +8963,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-17T00:04:16+00:00"
+  "updated_at": "2026-12-17T00:06:19+00:00"
 }
