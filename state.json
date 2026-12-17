@@ -3803,7 +3803,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2133593282886386106",
+      "last_id": "2133605702346432656",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3839,14 +3839,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-15T19:23:06.000Z",
-          "id": "2132919395697426787",
-          "images": [
-            "https://pbs.twimg.com/media/HZmmw0BXwAAGIVP.jpg"
-          ],
-          "text": "people are dunking on these but post asi the super intelligence is going to have to read 8 billion of these https://t.co/c72P0jqxYO"
-        },
         {
           "created_at": "2026-12-15T19:47:54.000Z",
           "id": "2132925636209488279",
@@ -3970,10 +3962,14 @@
           "id": "2133588595638202434",
           "reply_to_id": "2133588525173952566",
           "text": "@hopes_revenge @Merridew__ @GroundhogStrat i'd like to see more instances of hard decisions made when the bottom line actually gets worse for them"
+        },
+        {
+          "created_at": "2026-12-17T16:50:14.000Z",
+          "id": "2133605702346432656",
+          "text": "anthropic enters the nasdaq on monday"
         }
       ],
       "reads": {
-        "2132919395697426787": "No call",
         "2132925636209488279": "No call",
         "2132943699575455753": "No call",
         "2132946347506675883": "No call",
@@ -3990,7 +3986,8 @@
         "2133418576069501388": "No call",
         "2133424594597871969": "No call",
         "2133428402401198110": "No call",
-        "2133428436551287152": "Read together with the post it replies to"
+        "2133428436551287152": "Read together with the post it replies to",
+        "2133605702346432656": "No call"
       },
       "replies": [
         {
@@ -4088,10 +4085,6 @@
         }
       ],
       "threads": {
-        "2128339943176958299": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128352374691680470": {
           "alerted": [],
           "self_replies": 0
@@ -4491,10 +4484,13 @@
         "2133428402401198110": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2133605702346432656": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132919395697426787": false,
         "2132925636209488279": false,
         "2132943699575455753": false,
         "2132946347506675883": false,
@@ -4528,7 +4524,8 @@
         "2133588525173952566": false,
         "2133588595638202434": false,
         "2133590227184926834": false,
-        "2133593282886386106": false
+        "2133593282886386106": false,
+        "2133605702346432656": true
       },
       "user_id": "1598545553327067137"
     },
@@ -8955,5 +8952,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-17",
-  "updated_at": "2026-12-17T16:48:40+00:00"
+  "updated_at": "2026-12-17T16:52:25+00:00"
 }
