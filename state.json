@@ -6242,7 +6242,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2133376595461288206",
+      "last_id": "2133377157368013099",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6278,12 +6278,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-15T20:22:06.000Z",
-          "id": "2132934244439560341",
-          "reply_to_id": "2132924720798392412",
-          "text": "@sethharpesq dm"
-        },
         {
           "created_at": "2026-12-15T21:04:00.000Z",
           "id": "2132944790773797282",
@@ -6398,6 +6392,12 @@
           "id": "2133376045260607954",
           "reply_to_id": "2133375905347313923",
           "text": "wait the same human code behind all cryptography? yeah that\u2019s not great"
+        },
+        {
+          "created_at": "2026-12-17T01:42:05.000Z",
+          "id": "2133377157368013099",
+          "reply_to_id": "2133376045260607954",
+          "text": "i realize my task for today is relatively valueless but i for sure feel the acceleration after not coding anything for 6 months"
         }
       ],
       "reads": {
@@ -6919,7 +6919,6 @@
         }
       },
       "trading": {
-        "2132934244439560341": false,
         "2132944790773797282": false,
         "2132984326333874214": false,
         "2132986865812901973": true,
@@ -6953,7 +6952,8 @@
         "2133375810153419001": false,
         "2133375905347313923": false,
         "2133376045260607954": false,
-        "2133376595461288206": false
+        "2133376595461288206": false,
+        "2133377157368013099": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8964,5 +8964,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-17T01:40:30+00:00"
+  "updated_at": "2026-12-17T01:42:19+00:00"
 }
