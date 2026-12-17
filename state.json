@@ -1310,7 +1310,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133427675620651335",
+      "last_id": "2133428411985211761",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1504,12 +1504,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-17T03:25:55.000Z",
-          "id": "2133403288775377222",
-          "reply_to_id": "2133403143761453102",
-          "text": "@pooop_real @ThePumponomics @notthreadguy and what happened after??"
-        },
-        {
           "created_at": "2026-12-17T03:27:59.000Z",
           "id": "2133403807174533294",
           "reply_to_id": "2133403580027793795",
@@ -1598,6 +1592,12 @@
           "id": "2133427675620651335",
           "reply_to_id": "2133427613456883723",
           "text": "@chrisgrx_ @pear_protocol \ud83e\udd29"
+        },
+        {
+          "created_at": "2026-12-17T05:05:45.000Z",
+          "id": "2133428411985211761",
+          "reply_to_id": "2133428316162207953",
+          "text": "@harveyspec09 @Stoiiic who is the character in the gif"
         }
       ],
       "threads": {
@@ -2034,7 +2034,6 @@
         "2133378394767134763": true,
         "2133380098560794955": true,
         "2133397676385563060": true,
-        "2133403288775377222": false,
         "2133403807174533294": false,
         "2133404094413054459": false,
         "2133404686296424584": false,
@@ -2053,7 +2052,8 @@
         "2133421952966832160": false,
         "2133424291425476947": false,
         "2133427133842342333": true,
-        "2133427675620651335": false
+        "2133427675620651335": false,
+        "2133428411985211761": false
       },
       "user_id": "1841011241877168128"
     },
@@ -3796,7 +3796,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2133424594597871969",
+      "last_id": "2133428436551287152",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3832,19 +3832,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-15T17:44:46.000Z",
-          "id": "2132894651644572138",
-          "text": "there are more people on this website that are able to actively envision life with asi than more concrete things like the fact that chipotle burritos are going to be literally 50 dollars each"
-        },
-        {
-          "created_at": "2026-12-15T18:18:25.000Z",
-          "id": "2132903118879010888",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2132902930156011520/img/QTyhJDgLvvND7nIG.jpg"
-          ],
-          "text": "and futures go back and forth and i go weeeeeeeeeeeeee https://t.co/frvHrMANk6"
-        },
         {
           "created_at": "2026-12-15T18:31:46.000Z",
           "id": "2132906476133924967",
@@ -3966,11 +3953,21 @@
           "id": "2133424594597871969",
           "quoted_text": "President Trump has vetoed the Epstein Files Transparency Act II.\n\nCongress will have the opportunity to override.",
           "text": "there comes a point https://t.co/41Y7Uxj8tV"
+        },
+        {
+          "created_at": "2026-12-17T05:05:42.000Z",
+          "id": "2133428402401198110",
+          "quoted_text": "WTF did i just read?\n\n> work at anthropic\n> get told \"you aren't accepting a job, you're volunteering to fight in a war\"\n> lead the team stopping claude from helping people make bioweapons\n> at full mobilization there are 10 of you\n> also have to cover chemical, radiological and nuclear weapons\n\n> get invited to the meetings where you decide how dangerous claude is allowed to be\n> 15 to 25 people in the room\n> company has 1500 employees\n\n> apparently you have to beat sam altman to AGI because yo",
+          "text": "Jesus. Please read, internalize, and share this. https://t.co/2HjfjTCHo4"
+        },
+        {
+          "created_at": "2026-12-17T05:05:51.000Z",
+          "id": "2133428436551287152",
+          "reply_to_id": "2133428402401198110",
+          "text": "@based16z"
         }
       ],
       "reads": {
-        "2132894651644572138": "No call",
-        "2132903118879010888": "No call",
         "2132907932253667341": "No call",
         "2132919395697426787": "No call",
         "2132925636209488279": "No call",
@@ -3987,7 +3984,9 @@
         "2133342536395550931": "No call",
         "2133386433452761197": "No call",
         "2133418576069501388": "No call",
-        "2133424594597871969": "No call"
+        "2133424594597871969": "No call",
+        "2133428402401198110": "No call",
+        "2133428436551287152": "Read together with the post it replies to"
       },
       "replies": [
         {
@@ -4085,10 +4084,6 @@
         }
       ],
       "threads": {
-        "2128289841632923720": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128339943176958299": {
           "alerted": [],
           "self_replies": 0
@@ -4488,11 +4483,13 @@
         "2133424594597871969": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133428402401198110": {
+          "alerted": [],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2132894651644572138": false,
-        "2132903118879010888": true,
         "2132906476133924967": false,
         "2132907932253667341": true,
         "2132919395697426787": false,
@@ -4525,7 +4522,9 @@
         "2133418576069501388": false,
         "2133421067813163196": false,
         "2133424226904211473": false,
-        "2133424594597871969": false
+        "2133424594597871969": false,
+        "2133428402401198110": false,
+        "2133428436551287152": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8954,5 +8953,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-17T05:04:16+00:00"
+  "updated_at": "2026-12-17T05:06:33+00:00"
 }
