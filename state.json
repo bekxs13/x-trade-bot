@@ -2420,7 +2420,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2133360940422939014",
+      "last_id": "2133361887916220872",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2820,12 +2820,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-16T19:32:01.000Z",
-          "id": "2133284029864485033",
-          "reply_to_id": "2133275962116841732",
-          "text": "your stop is -50% on 2x leverage & -0.1% on 1000x leverage, -50% is very wide and you almost never should have an invalidation that far away, which is what i am saying\n\nyes .1% is a very tight stop and difficult to pull off, but spx does not move a lot, it is low volatility, & if you are trading low timeframes it is doable to have positions where your invalidation is this tight, with papertrade you are forced to make your position margin your entire risk for the trade because there are no stop losses, so that is what i am saying that it forces you to be a lot more precise with your entries\n\nleverage should be a tool such that you do not need to keep all of your balance on the exchange, keep ~10% of port there, if you ever want to fullport a position you have 10x leverage, and even if you get fully wiped you only lose 10% of your portfolio, you also can size up larger than your actual total portfolio size if you want, but you really should be risking 1% of port or less per trade\n\nleverage should actually reduce your chances of blowing up if you use it properly, you should never have your full port on an exchange"
-        },
-        {
           "created_at": "2026-12-16T19:37:51.000Z",
           "id": "2133285494884905350",
           "reply_to_id": "2133284399592755601",
@@ -2908,6 +2902,12 @@
           "id": "2133360940422939014",
           "reply_to_id": "2133284024810369413",
           "text": "@redactedrain oh im def stealing this"
+        },
+        {
+          "created_at": "2026-12-17T00:41:24.000Z",
+          "id": "2133361887916220872",
+          "reply_to_id": "2133194444572918144",
+          "text": "@xenoexyne kk"
         }
       ],
       "threads": {
@@ -3364,7 +3364,6 @@
         "2133056925055262857": true,
         "2133193185883201839": true,
         "2133265384597856342": true,
-        "2133284029864485033": true,
         "2133285494884905350": true,
         "2133297775446004167": true,
         "2133304005786833019": false,
@@ -3379,7 +3378,8 @@
         "2133339696076128690": false,
         "2133339936443220440": true,
         "2133352975531995468": false,
-        "2133360940422939014": false
+        "2133360940422939014": false,
+        "2133361887916220872": false
       },
       "user_id": "973261472"
     },
@@ -8965,5 +8965,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-17T00:38:15+00:00"
+  "updated_at": "2026-12-17T00:42:24+00:00"
 }
