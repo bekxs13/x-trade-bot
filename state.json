@@ -220,10 +220,25 @@
           "opened": "2026-11-30T17:44:26.000Z",
           "partial": false,
           "structure": "long calls"
+        },
+        {
+          "asset": "Cerebras",
+          "close_price": null,
+          "close_url": "https://x.com/based16z/status/2133623101057601542",
+          "closed": "2026-12-17T17:59:22.000Z",
+          "direction": "",
+          "flipped": false,
+          "market": "stocks",
+          "move": null,
+          "open_price": null,
+          "open_url": "",
+          "opened": "",
+          "partial": false,
+          "structure": ""
         }
       ],
       "handle": "based16z",
-      "last_id": "2133611775732101482",
+      "last_id": "2133623101057601542",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -394,11 +409,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-15T21:11:32.000Z",
-          "id": "2132946683613020564",
-          "text": "S&amp;P negative year 1 of 10 loading\u2026"
-        },
-        {
           "created_at": "2026-12-15T21:57:52.000Z",
           "id": "2132958343379792274",
           "text": "Looks like there\u2019s a subexponential classical algorithm for elliptic-curve discrete log in F_{2^N} so I\u2019ll be taking profit on my chillhouse tokens here"
@@ -524,10 +534,17 @@
           "quoted_text": "TPed 100% of tomorrow's calls across $QQQ and $SOXL. Letting the Jan calls ride for now and will revisit next week.\n\nThink there's still room for this bounce given positioning and sentiment. No change to my MT/HTF views, but no need to be married to them on tactical trades. https://t.co/FcOILuVKib https://t.co/0zDqeuWcuP",
           "reply_to_id": "2133573205868810617",
           "text": "Full tp for me and my quant here maybe chill til eoy, kinda flowing tho https://t.co/OOTwVFBtk2"
+        },
+        {
+          "created_at": "2026-12-17T17:59:22.000Z",
+          "id": "2133623101057601542",
+          "images": [
+            "https://pbs.twimg.com/media/HZwm1r8a0AAE5C4.jpg"
+          ],
+          "text": "Thank you @cerebras for the official gift as a call option community member (sold) https://t.co/qG3uvckdZM"
         }
       ],
       "reads": {
-        "2132946683613020564": "No call: bearish on stocks/macro (same view as before)",
         "2132958343379792274": "No call",
         "2132961149218120149": "No call",
         "2133260961171882174": "No call: bearish on btc (60%, too unsure)",
@@ -540,7 +557,8 @@
         "2133324762231570850": "No call",
         "2133359023315685485": "No call",
         "2133571007567090073": "No call",
-        "2133573205868810617": "No call: maybe trim  (60%, too unsure)"
+        "2133573205868810617": "No call: maybe trim  (60%, too unsure)",
+        "2133623101057601542": "TRADE EXIT Cerebras"
       },
       "replies": [
         {
@@ -638,10 +656,6 @@
         }
       ],
       "threads": {
-        "2128368488544969116": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128374789500998004": {
           "alerted": [],
           "self_replies": 1
@@ -1064,10 +1078,15 @@
         "2133571007567090073": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2133623101057601542": {
+          "alerted": [
+            "trade:CEREBRAS:exit"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132946683613020564": true,
         "2132948677132271714": false,
         "2132954486671048935": false,
         "2132958343379792274": true,
@@ -1101,7 +1120,8 @@
         "2133571007567090073": true,
         "2133573205868810617": true,
         "2133575210293223454": true,
-        "2133611775732101482": true
+        "2133611775732101482": true,
+        "2133623101057601542": true
       },
       "user_id": "1446541960181858315"
     },
@@ -2429,7 +2449,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2133621118334271796",
+      "last_id": "2133623254619136004",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2822,18 +2842,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-17T07:21:02.000Z",
-          "id": "2133462456651665613",
-          "reply_to_id": "2133323914440753410",
-          "text": "@gloccnem shit was crazy"
-        },
-        {
-          "created_at": "2026-12-17T10:26:34.000Z",
-          "id": "2133509150067831056",
-          "reply_to_id": "2133505736537702444",
-          "text": "@QwQiao which 10"
-        },
-        {
           "created_at": "2026-12-17T10:27:35.000Z",
           "id": "2133509405387682102",
           "reply_to_id": "2133508525825438118",
@@ -2910,6 +2918,18 @@
           "id": "2133619698059124772",
           "reply_to_id": "2133609259669881016",
           "text": "@genwealthXD how long does it take you guys to read?"
+        },
+        {
+          "created_at": "2026-12-17T17:59:34.000Z",
+          "id": "2133623149828669594",
+          "reply_to_id": "2133622721053683807",
+          "text": "@404flipped @X @XMoney spcx owns x &amp; xai"
+        },
+        {
+          "created_at": "2026-12-17T17:59:59.000Z",
+          "id": "2133623254619136004",
+          "reply_to_id": "2133613990924431699",
+          "text": "@404flipped smoked me"
         }
       ],
       "threads": {
@@ -3361,8 +3381,6 @@
         "2133265384597856342": true,
         "2133313215337578808": true,
         "2133401087910826019": false,
-        "2133462456651665613": false,
-        "2133509150067831056": false,
         "2133509405387682102": true,
         "2133509783886172511": true,
         "2133510141970678049": false,
@@ -3383,7 +3401,9 @@
         "2133619391262838809": false,
         "2133619698059124772": false,
         "2133620265804546271": true,
-        "2133621118334271796": true
+        "2133621118334271796": true,
+        "2133623149828669594": true,
+        "2133623254619136004": false
       },
       "user_id": "973261472"
     },
@@ -8959,5 +8979,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-17",
-  "updated_at": "2026-12-17T17:52:23+00:00"
+  "updated_at": "2026-12-17T18:00:29+00:00"
 }
