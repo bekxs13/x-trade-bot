@@ -50,12 +50,12 @@
         },
         "semis/ai stocks": {
           "market": "stocks",
-          "post_id": "2133316419073024447",
-          "reason": "\"I stand with Gavin Baker\" quotes a post rejecting 2026 as the peak and backing 40% AWS growth. That fits his recent replies about covering his short and going into semis, plus \"semis led rally into EOY would go psycho\", and it flips his recorded bearish view.",
+          "post_id": "2133671235854950601",
+          "reason": "Quotes his own 'Mu/soxx weak into print sus' and adds 'Sus / goodbye / fun bull market', which reads as calling the end of the semis run. That flips his recorded bullish semis view from yesterday.",
           "scope": "semis/ai stocks",
-          "since": "2026-12-16",
-          "stance": "bullish",
-          "updated_at": "2026-12-16T21:40:44.000Z"
+          "since": "2026-12-17",
+          "stance": "bearish",
+          "updated_at": "2026-12-17T21:10:38.000Z"
         },
         "speculative assets": {
           "market": "macro",
@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2133667413636137220",
+      "last_id": "2133671235854950601",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -409,14 +409,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-16T18:00:21.000Z",
-          "id": "2133260961171882174",
-          "images": [
-            "https://pbs.twimg.com/media/HZrdgn5aQAAeML4.jpg"
-          ],
-          "text": "Ok licks 34-35 this time \ud83d\ude80 https://t.co/XGCxlmWCVC"
-        },
-        {
           "created_at": "2026-12-16T19:04:23.000Z",
           "id": "2133277073297092822",
           "images": [
@@ -543,10 +535,15 @@
           "quoted_text": "@0xsmac Too much tech beta to want to trade comfortably and bunch of narrative flows absorbed by ant itself for now",
           "reply_to_id": "2133652343908635103",
           "text": "Not a LTF call here will be high levg beta ltf which is sus spot rn https://t.co/U2YJbzYJrD"
+        },
+        {
+          "created_at": "2026-12-17T21:10:38.000Z",
+          "id": "2133671235854950601",
+          "quoted_text": "@Wild_Randomness Mu/soxx weak into print sussussu imo but lessee blowout would go crazy",
+          "text": "Sus / goodbye / fun bull market / happy holidays https://t.co/9ybRWxbnkC"
         }
       ],
       "reads": {
-        "2133260961171882174": "No call: bearish on btc (60%, too unsure)",
         "2133277073297092822": "No call",
         "2133290026222207267": "No call",
         "2133292746333155450": "No call",
@@ -559,7 +556,8 @@
         "2133573205868810617": "No call: maybe trim  (60%, too unsure)",
         "2133623101057601542": "TRADE EXIT Cerebras",
         "2133652343908635103": "No call: bullish on biotech (65%, too unsure)",
-        "2133666369787093057": "No call"
+        "2133666369787093057": "No call",
+        "2133671235854950601": "VIEW bearish on semis/ai stocks"
       },
       "replies": [
         {
@@ -660,10 +658,6 @@
         }
       ],
       "threads": {
-        "2128375395510812988": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128422084342895062": {
           "alerted": [],
           "self_replies": 0
@@ -1088,10 +1082,15 @@
         "2133652343908635103": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2133671235854950601": {
+          "alerted": [
+            "bias:semis/ai stocks:bearish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133260961171882174": true,
         "2133277073297092822": false,
         "2133290026222207267": true,
         "2133292746333155450": true,
@@ -1125,7 +1124,8 @@
         "2133656968627999219": true,
         "2133665396855349488": true,
         "2133666369787093057": true,
-        "2133667413636137220": true
+        "2133667413636137220": true,
+        "2133671235854950601": true
       },
       "user_id": "1446541960181858315"
     },
@@ -3831,7 +3831,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2133667713079808157",
+      "last_id": "2133671435788865696",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3867,15 +3867,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-15T20:59:40.000Z",
-          "id": "2132943699575455753",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2132943656956899328/img/OevjpxlZqFaK7zsy.jpg"
-          ],
-          "quoted_text": "https://t.co/j2sDlLawpY",
-          "text": "https://t.co/Kc341wA17u https://t.co/ks3RFRG4B8"
-        },
         {
           "created_at": "2026-12-15T21:10:12.000Z",
           "id": "2132946347506675883",
@@ -3996,10 +3987,14 @@
           "id": "2133634128281206977",
           "quoted_text": "Some of you are panicking and you should be.\n\nIf you are a founder and didn\u2019t go to a top undergrad and work at a lab and also tweet really good tweets (like one banger a day), I\u2019m sorry it\u2019s time to cut your balls off. It\u2019s over. https://t.co/9RUXX7KuO1",
           "text": "i went to a top stem school and post bangers\n\nstarting a venture called \"a company for carrying on an undertaking of great advantage, but nobody to know what it is\" if you are interested in early backing please dm. minimum check size 10 million targeting a 6.7 billion valuation https://t.co/9eEESTstQq"
+        },
+        {
+          "created_at": "2026-12-17T21:11:26.000Z",
+          "id": "2133671435788865696",
+          "text": "lol what the heck is this past 15-20 minutes in futures"
         }
       ],
       "reads": {
-        "2132943699575455753": "No call",
         "2132946347506675883": "No call",
         "2132953314442527156": "No call: bearish on crypto market (60%, too unsure)",
         "2132961974614999495": "No call",
@@ -4016,7 +4011,8 @@
         "2133428402401198110": "No call",
         "2133428436551287152": "Read together with the post it replies to",
         "2133605702346432656": "No call",
-        "2133634128281206977": "No call"
+        "2133634128281206977": "No call",
+        "2133671435788865696": "No call"
       },
       "replies": [
         {
@@ -4114,10 +4110,6 @@
         }
       ],
       "threads": {
-        "2128474441000579192": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128474812003869083": {
           "alerted": [],
           "self_replies": 0
@@ -4517,10 +4509,13 @@
         "2133634128281206977": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133671435788865696": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132943699575455753": false,
         "2132946347506675883": false,
         "2132953314442527156": true,
         "2132961974614999495": false,
@@ -4554,7 +4549,8 @@
         "2133616087870980405": false,
         "2133633455896342752": false,
         "2133634128281206977": false,
-        "2133667713079808157": false
+        "2133667713079808157": false,
+        "2133671435788865696": true
       },
       "user_id": "1598545553327067137"
     },
@@ -8981,5 +8977,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-17",
-  "updated_at": "2026-12-17T21:08:37+00:00"
+  "updated_at": "2026-12-17T21:12:34+00:00"
 }
