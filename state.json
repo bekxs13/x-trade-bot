@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2133645703213891988",
+      "last_id": "2133652343908635103",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -409,12 +409,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-15T22:09:01.000Z",
-          "id": "2132961149218120149",
-          "reply_to_id": "2132958343379792274",
-          "text": "(Jk I already sold my chill house tokens)"
-        },
-        {
           "created_at": "2026-12-15T22:35:38.000Z",
           "id": "2132967848209527053",
           "reply_to_id": "2132967787882746020",
@@ -543,10 +537,14 @@
           "id": "2133639921063854195",
           "reply_to_id": "2133639726884425780",
           "text": "@FortuneOptions Debating short side now vs chill"
+        },
+        {
+          "created_at": "2026-12-17T19:55:34.000Z",
+          "id": "2133652343908635103",
+          "text": "Feels kinda tempting to just own biotech indices for 27 if I had to be passive"
         }
       ],
       "reads": {
-        "2132961149218120149": "No call",
         "2133260961171882174": "No call: bearish on btc (60%, too unsure)",
         "2133277073297092822": "No call",
         "2133290026222207267": "No call",
@@ -558,7 +556,8 @@
         "2133359023315685485": "No call",
         "2133571007567090073": "No call",
         "2133573205868810617": "No call: maybe trim  (60%, too unsure)",
-        "2133623101057601542": "TRADE EXIT Cerebras"
+        "2133623101057601542": "TRADE EXIT Cerebras",
+        "2133652343908635103": "No call: bullish on biotech (65%, too unsure)"
       },
       "replies": [
         {
@@ -656,10 +655,6 @@
         }
       ],
       "threads": {
-        "2128374789500998004": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2128375395510812988": {
           "alerted": [],
           "self_replies": 0
@@ -1084,10 +1079,13 @@
             "trade:CEREBRAS:exit"
           ],
           "self_replies": 0
+        },
+        "2133652343908635103": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132961149218120149": true,
         "2132967848209527053": true,
         "2132968303576690722": true,
         "2132969268342063386": true,
@@ -1121,7 +1119,8 @@
         "2133627038808584543": false,
         "2133639726884425780": true,
         "2133639921063854195": true,
-        "2133645703213891988": true
+        "2133645703213891988": true,
+        "2133652343908635103": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8980,5 +8979,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-17",
-  "updated_at": "2026-12-17T19:30:49+00:00"
+  "updated_at": "2026-12-17T19:56:22+00:00"
 }
