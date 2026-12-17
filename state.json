@@ -223,7 +223,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2133324762231570850",
+      "last_id": "2133359023315685485",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -394,11 +394,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-15T16:36:23.000Z",
-          "id": "2132877442125869531",
-          "text": "IReallyLikeToUseCash"
-        },
-        {
           "created_at": "2026-12-15T18:21:53.000Z",
           "id": "2132903991784997127",
           "reply_to_id": "2132882507855249504",
@@ -521,10 +516,17 @@
           "id": "2133324762231570850",
           "quoted_text": "They won. The yield bugs won. Hope they're happy. https://t.co/as6V17d8Sm https://t.co/kt1446DtMX",
           "text": "Top on money market chads\u2026 https://t.co/EGFuBZTVw5"
+        },
+        {
+          "created_at": "2026-12-17T00:30:01.000Z",
+          "id": "2133359023315685485",
+          "images": [
+            "https://pbs.twimg.com/media/HZs2twUasAA-t9A.jpg"
+          ],
+          "text": "https://t.co/chyEV1Bxtl"
         }
       ],
       "reads": {
-        "2132877442125869531": "No call",
         "2132909829933195604": "No call",
         "2132919349908517055": "VIEW bullish on RVI",
         "2132946683613020564": "No call: bearish on stocks/macro (same view as before)",
@@ -537,7 +539,8 @@
         "2133302426665201754": "VIEW bullish on speculative assets",
         "2133305294021349724": "No call",
         "2133316419073024447": "VIEW bullish on semis/ai stocks",
-        "2133324762231570850": "No call"
+        "2133324762231570850": "No call",
+        "2133359023315685485": "No call"
       },
       "replies": [
         {
@@ -632,12 +635,6 @@
         }
       ],
       "threads": {
-        "2128361929106497970": {
-          "alerted": [
-            "trade:BTC:short"
-          ],
-          "self_replies": 1
-        },
         "2128362288646422823": {
           "alerted": [],
           "self_replies": 1
@@ -1060,10 +1057,13 @@
         "2133324762231570850": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133359023315685485": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132877442125869531": false,
         "2132882507855249504": true,
         "2132889942162592223": false,
         "2132903991784997127": true,
@@ -1097,7 +1097,8 @@
         "2133305294021349724": false,
         "2133305422929158436": false,
         "2133316419073024447": true,
-        "2133324762231570850": true
+        "2133324762231570850": true,
+        "2133359023315685485": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8964,5 +8965,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-17T00:22:16+00:00"
+  "updated_at": "2026-12-17T00:30:27+00:00"
 }
