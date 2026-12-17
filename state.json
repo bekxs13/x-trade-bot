@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2133652918645776420",
+      "last_id": "2133653098522640615",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -409,12 +409,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-15T22:35:38.000Z",
-          "id": "2132967848209527053",
-          "reply_to_id": "2132967787882746020",
-          "text": "@lukasgruber__ Stripe SPV vehicle felt like the last train out vibe"
-        },
-        {
           "created_at": "2026-12-15T22:37:26.000Z",
           "id": "2132968303576690722",
           "reply_to_id": "2132958343379792274",
@@ -542,6 +536,12 @@
           "created_at": "2026-12-17T19:55:34.000Z",
           "id": "2133652343908635103",
           "text": "Feels kinda tempting to just own biotech indices for 27 if I had to be passive"
+        },
+        {
+          "created_at": "2026-12-17T19:58:34.000Z",
+          "id": "2133653098522640615",
+          "reply_to_id": "2133652918645776420",
+          "text": "@Franny8 I am debating moving my standard 80% cash allocation a bit higher beta tho"
         }
       ],
       "reads": {
@@ -1086,7 +1086,6 @@
         }
       },
       "trading": {
-        "2132967848209527053": true,
         "2132968303576690722": true,
         "2132969268342063386": true,
         "2133225405087924446": false,
@@ -1120,7 +1119,8 @@
         "2133639921063854195": true,
         "2133645703213891988": true,
         "2133652343908635103": true,
-        "2133652918645776420": false
+        "2133652918645776420": false,
+        "2133653098522640615": true
       },
       "user_id": "1446541960181858315"
     },
@@ -6263,7 +6263,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2133640518278033434",
+      "last_id": "2133653344870674805",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6435,12 +6435,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-17T12:22:09.000Z",
-          "id": "2133538236706246900",
-          "reply_to_id": "2133525769221800401",
-          "text": "@LH_exe gg."
-        },
-        {
           "created_at": "2026-12-17T12:29:15.000Z",
           "id": "2133540025396781426",
           "reply_to_id": "2133490917747388799",
@@ -6523,6 +6517,12 @@
           "id": "2133640518278033434",
           "reply_to_id": "2133629018767577241",
           "text": "@usr_bin_roygbiv @mostluckiestmax roy i need ant to start tanking now"
+        },
+        {
+          "created_at": "2026-12-17T19:59:33.000Z",
+          "id": "2133653344870674805",
+          "reply_to_id": "2133649854639346111",
+          "text": "@lbexplorer @counterpartytv thank you man appreciate you a lot"
         }
       ],
       "threads": {
@@ -6948,7 +6948,6 @@
         "2133376045260607954": false,
         "2133377157368013099": false,
         "2133385788729471199": false,
-        "2133538236706246900": false,
         "2133540025396781426": false,
         "2133540775543574574": false,
         "2133549149815525489": false,
@@ -6968,7 +6967,8 @@
         "2133632771964715064": false,
         "2133632827111714945": false,
         "2133640360937074903": false,
-        "2133640518278033434": true
+        "2133640518278033434": true,
+        "2133653344870674805": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8979,5 +8979,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-17",
-  "updated_at": "2026-12-17T19:58:22+00:00"
+  "updated_at": "2026-12-17T20:00:34+00:00"
 }
