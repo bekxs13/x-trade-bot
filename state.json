@@ -1310,7 +1310,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133424291425476947",
+      "last_id": "2133427133842342333",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1348,16 +1348,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-16T14:48:21.000Z",
-          "id": "2133212643091730554",
-          "images": [
-            "https://pbs.twimg.com/media/HZqxY6qaEAAau8h.png",
-            "https://pbs.twimg.com/media/HZqxgc8akAEG25x.png"
-          ],
-          "reply_to_id": "2133212640717701426",
-          "text": "$ANT Jan EXP https://t.co/tTJ95M21Vc"
-        },
         {
           "created_at": "2026-12-16T15:10:32.000Z",
           "id": "2133218223638380669",
@@ -1481,6 +1471,15 @@
           "created_at": "2026-12-17T04:15:20.000Z",
           "id": "2133415723771048312",
           "text": "We might push BTC to 45-46.3 range. A big wall just moved in. I don't expect much. \n\nBut, we have been doing this odd trend in a \"new range\" where we turn near the 15 - 17th, before testing the low. \n\nLike I said prior.. I expect more of a roll over around the 21st/after it."
+        },
+        {
+          "created_at": "2026-12-17T05:00:40.000Z",
+          "id": "2133427133842342333",
+          "images": [
+            "https://pbs.twimg.com/media/HZt0o41bQAAWfQ-.png"
+          ],
+          "reply_to_id": "2131149876100764034",
+          "text": "https://t.co/tavgV0W8T1 1hr https://t.co/bSUG4D6z9y"
         }
       ],
       "reads": {
@@ -1500,7 +1499,8 @@
         "2133409316644507792": "No call",
         "2133411373560578438": "No call",
         "2133414207811178854": "No call: bearish on btc (same view as before)",
-        "2133415723771048312": "No call: bearish on btc (same view as before)"
+        "2133415723771048312": "No call: bearish on btc (same view as before)",
+        "2133427133842342333": "No call"
       },
       "replies": [
         {
@@ -1647,7 +1647,7 @@
         },
         "2131149876100764034": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         },
         "2131161229754524125": {
           "alerted": [],
@@ -2019,7 +2019,6 @@
         }
       },
       "trading": {
-        "2133212643091730554": true,
         "2133218223638380669": true,
         "2133219190798782915": false,
         "2133224150781366751": true,
@@ -2053,7 +2052,8 @@
         "2133420134173991270": false,
         "2133420339984232647": false,
         "2133421952966832160": false,
-        "2133424291425476947": false
+        "2133424291425476947": false,
+        "2133427133842342333": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8954,5 +8954,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-17T04:52:19+00:00"
+  "updated_at": "2026-12-17T05:02:23+00:00"
 }
