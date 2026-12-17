@@ -6240,7 +6240,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2133379789721313338",
+      "last_id": "2133385788729471199",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6276,15 +6276,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-15T21:04:00.000Z",
-          "id": "2132944790773797282",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2132944719441227776/img/qFKEJg94CtklWGVt.jpg"
-          ],
-          "quoted_text": "I asked GPT-6.3 Astra to reconstruct Meghan Markle\u2019s handwriting from a video recorded in 2019\n\nturns out this works on archival footage too https://t.co/6UM9XB8qU6 https://t.co/OBZPsCdu5c",
-          "text": "this does not work. surely everyone isn't lying to generate hype about a new model release https://t.co/FfoHaQR0Ch https://t.co/FVnwkpQYNl"
-        },
         {
           "created_at": "2026-12-15T23:41:06.000Z",
           "id": "2132984326333874214",
@@ -6396,10 +6387,14 @@
           "id": "2133377157368013099",
           "reply_to_id": "2133376045260607954",
           "text": "i realize my task for today is relatively valueless but i for sure feel the acceleration after not coding anything for 6 months"
+        },
+        {
+          "created_at": "2026-12-17T02:16:23.000Z",
+          "id": "2133385788729471199",
+          "text": "wait what do you mean my bank account is frozen because i asked claude a question about building a bomb?"
         }
       ],
       "reads": {
-        "2132944790773797282": "No call",
         "2132984326333874214": "No call",
         "2132986865812901973": "No call",
         "2132986897693630729": "Read together with the post it replies to",
@@ -6414,7 +6409,8 @@
         "2133352789451702559": "No call",
         "2133354678117167177": "No call",
         "2133373141313552385": "No call",
-        "2133374072872734791": "No call"
+        "2133374072872734791": "No call",
+        "2133385788729471199": "No call"
       },
       "replies": [
         {
@@ -6509,10 +6505,6 @@
         }
       ],
       "threads": {
-        "2129008810442571976": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129039530640408577": {
           "alerted": [],
           "self_replies": 0
@@ -6914,10 +6906,13 @@
         "2133373141313552385": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2133385788729471199": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132944790773797282": false,
         "2132984326333874214": false,
         "2132986865812901973": true,
         "2132986897693630729": false,
@@ -6951,7 +6946,8 @@
         "2133376045260607954": false,
         "2133376595461288206": false,
         "2133377157368013099": false,
-        "2133379789721313338": false
+        "2133379789721313338": false,
+        "2133385788729471199": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8962,5 +8958,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-16",
-  "updated_at": "2026-12-17T02:16:20+00:00"
+  "updated_at": "2026-12-17T02:18:21+00:00"
 }
