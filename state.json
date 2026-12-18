@@ -2164,12 +2164,12 @@
         },
         "hype": {
           "market": "crypto",
-          "post_id": "2132905422772154685",
-          "reason": "\"hype showing signs of life\" is a bullish read on HYPE, matching his recorded bullish view.",
+          "post_id": "2133972759437070434",
+          "reason": "\"up, up a lot\" quoting Hyperliquid revenue growth and \"gonna be a big year\" restates his bullish HYPE view.",
           "scope": "HYPE",
           "since": "2026-12-04",
           "stance": "bullish",
-          "updated_at": "2026-12-15T18:27:34.000Z"
+          "updated_at": "2026-12-18T17:08:47.000Z"
         },
         "memecoins": {
           "market": "crypto",
@@ -2427,7 +2427,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2133972425247187217",
+      "last_id": "2133972759437070434",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2676,11 +2676,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-15T21:59:46.000Z",
-          "id": "2132958822733893944",
-          "text": "think i need a new pc &amp; stream setup bros"
-        },
-        {
           "created_at": "2026-12-15T22:02:29.000Z",
           "id": "2132959505533034769",
           "text": "papertrade has 1000x leverage now on the s&amp;p500, still believe this'll be one of the most popular hyperliquid frontends going forward, very good for intraday trading low timeframes"
@@ -2793,10 +2788,15 @@
             "https://pbs.twimg.com/amplify_video_thumb/2133863447792431104/img/X-gNKpW2Sz2onYTa.jpg"
           ],
           "text": "earlier this month, i talked with @VentureCoinist about why i think retail trading will continue to grow\n\nas asset prices continue to outpace wage growth, more people are turning to financial markets as a way to build wealth and improve their socioeconomic status\n\nwe're already seeing crypto traders expand into equities and other asset classes. i don't see this trend slowing down anytime soon"
+        },
+        {
+          "created_at": "2026-12-18T17:08:47.000Z",
+          "id": "2133972759437070434",
+          "quoted_text": "hyperliquid is on track to generate $100m+ in revenue this month\n\nthat would be five consecutive months of revenue growth in a pretty terrible market and i see very few reasons for that growth to slow down in 2027 tbh\n\ngonna be a big year https://t.co/rV63EZsOO1",
+          "text": "up, up a lot https://t.co/6jVVxzHVYs"
         }
       ],
       "reads": {
-        "2132958822733893944": "No call",
         "2132959505533034769": "No call",
         "2132961991685783638": "No call",
         "2133056925055262857": "No call: bearish on crypto vs equities (65%, too unsure)",
@@ -2814,7 +2814,8 @@
         "2133633387101626676": "No call",
         "2133645432761032767": "No call",
         "2133824588924539193": "No call",
-        "2133863627048263712": "No call"
+        "2133863627048263712": "No call",
+        "2133972759437070434": "No call: bullish on HYPE (same view as before)"
       },
       "replies": [
         {
@@ -2909,10 +2910,6 @@
         }
       ],
       "threads": {
-        "2130383628701938018": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130394818828493160": {
           "alerted": [],
           "self_replies": 0
@@ -3340,10 +3337,13 @@
         "2133863627048263712": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133972759437070434": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132958822733893944": false,
         "2132959505533034769": true,
         "2132961991685783638": true,
         "2133056925055262857": true,
@@ -3377,7 +3377,8 @@
         "2133970584480432234": true,
         "2133972165317820750": true,
         "2133972312932167789": false,
-        "2133972425247187217": false
+        "2133972425247187217": false,
+        "2133972759437070434": true
       },
       "user_id": "973261472"
     },
@@ -8950,5 +8951,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-18",
-  "updated_at": "2026-12-18T17:08:24+00:00"
+  "updated_at": "2026-12-18T17:10:31+00:00"
 }
