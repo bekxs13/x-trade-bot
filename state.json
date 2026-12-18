@@ -1234,12 +1234,12 @@
         },
         "spx": {
           "market": "stocks",
-          "post_id": "2133953076944093330",
-          "reason": "\"90% sure we are going to 7400 SPX\" matches the recorded bullish SPX view and the earlier post about a push to 7400-7500 into January.",
+          "post_id": "2133960170925597110",
+          "reason": "'90% sure we are going to 7400 SPX', citing a strong mechanical end-of-quarter bid. This matches the recorded bullish SPX view and repeats his post from earlier today.",
           "scope": "SPX",
           "since": "2026-12-17",
           "stance": "bullish",
-          "updated_at": "2026-12-18T15:50:35.000Z"
+          "updated_at": "2026-12-18T16:18:46.000Z"
         },
         "stocks/macro": {
           "market": "macro",
@@ -1326,7 +1326,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133956836823113791",
+      "last_id": "2133960170925597110",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1364,11 +1364,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-17T20:53:00.000Z",
-          "id": "2133666795802550424",
-          "text": "Finally slept for a full 8hrs and I AM BUZZING LIKE A FUCKIN BEE BOYS \ud83d\udc1d\ud83d\udc1d"
-        },
         {
           "created_at": "2026-12-17T22:52:17.000Z",
           "id": "2133696815006613987",
@@ -1489,10 +1484,14 @@
           "created_at": "2026-12-18T16:05:31.000Z",
           "id": "2133956836823113791",
           "text": "This is where I've always wondered what the driver is behind Quarterlys. \n\nSometimes even in the harshest conditions it catches a brief bid. I've seen this a few times where the quarterly OPEX is bullish af for no reason, doesn't matter. Passive bid? Vanna? Algo? \n\nBut.. then the Quarterly + month end throws a weird axe in the road. \n\nI kinda think this has to do with 0DTE, maybe shorter expiries? Or.. too many customer shorts on the book add long delta > driver to the upside ? \n\nI really wanna see if we try 7400 and what happens there."
+        },
+        {
+          "created_at": "2026-12-18T16:18:46.000Z",
+          "id": "2133960170925597110",
+          "text": "I am like 90% sure we are going to 7400 SPX (week/EOM thing. Mechanical Bid is too strong end of Quarter, like September.)"
         }
       ],
       "reads": {
-        "2133666795802550424": "No call",
         "2133696815006613987": "No call",
         "2133719717315801210": "No call",
         "2133733182436725042": "No call: bearish on crypto market (same view as before)",
@@ -1509,15 +1508,10 @@
         "2133939394713407631": "No call",
         "2133943441650585789": "No call",
         "2133953076944093330": "No call: bullish on SPX (same view as before)",
-        "2133956836823113791": "No call: bullish on SPX (65%, too unsure)"
+        "2133956836823113791": "No call: bullish on SPX (65%, too unsure)",
+        "2133960170925597110": "No call: bullish on SPX (same view as before)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-18T14:35:59.000Z",
-          "id": "2133934305302970771",
-          "reply_to_id": "2133934248151134539",
-          "text": "@diamondxbt bingo"
-        },
         {
           "created_at": "2026-12-18T14:36:49.000Z",
           "id": "2133934513009090966",
@@ -1601,15 +1595,15 @@
           "id": "2133947417217429639",
           "reply_to_id": "2133947100903952711",
           "text": "@TradeBrigadeCo You'll get it, first 2 weeks of Jan."
+        },
+        {
+          "created_at": "2026-12-18T16:18:26.000Z",
+          "id": "2133960087685529936",
+          "reply_to_id": "2133959698051145865",
+          "text": "@gardn3rr no like week/EOM thing"
         }
       ],
       "threads": {
-        "2131494071889981942": {
-          "alerted": [
-            "trade:SPX:exit"
-          ],
-          "self_replies": 1
-        },
         "2131503960964174256": {
           "alerted": [],
           "self_replies": 0
@@ -2021,10 +2015,13 @@
         "2133956836823113791": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133960170925597110": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133666795802550424": false,
         "2133696815006613987": false,
         "2133699151603044597": false,
         "2133719717315801210": false,
@@ -2040,7 +2037,6 @@
         "2133917899035484210": true,
         "2133928593059361118": false,
         "2133934114596340023": true,
-        "2133934305302970771": false,
         "2133934513009090966": true,
         "2133935372359102602": true,
         "2133936333831930149": false,
@@ -2058,7 +2054,9 @@
         "2133944863859323183": true,
         "2133947417217429639": false,
         "2133953076944093330": true,
-        "2133956836823113791": true
+        "2133956836823113791": true,
+        "2133960087685529936": false,
+        "2133960170925597110": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8955,5 +8953,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-18",
-  "updated_at": "2026-12-18T16:06:39+00:00"
+  "updated_at": "2026-12-18T16:20:29+00:00"
 }
