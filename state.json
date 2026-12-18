@@ -3810,7 +3810,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2134042884760301807",
+      "last_id": "2134043400177332602",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3846,11 +3846,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-15T22:12:17.000Z",
-          "id": "2132961974614999495",
-          "text": "hey man want this box with bright neon letters stating \"i dare you need to try to hack me i triple dog dare you\" painted all over it? well if you want it you're going to have to pay me fourty five thousand us dollars \n\ninside is a prime number or something"
-        },
         {
           "created_at": "2026-12-15T23:31:26.000Z",
           "id": "2132981891791995213",
@@ -3971,10 +3966,15 @@
           "created_at": "2026-12-18T20:33:44.000Z",
           "id": "2134024334159340019",
           "text": "man this anthropic index rebalance is disgusting"
+        },
+        {
+          "created_at": "2026-12-18T21:49:29.000Z",
+          "id": "2134043400177332602",
+          "reply_to_id": "2134042884760301807",
+          "text": "@inerati @Franny8 like 1) volatile recently ipo'd stocks shouldn't be added to major indices and 2) the accumulation should be much more gradual and not a disgustingly large MOC"
         }
       ],
       "reads": {
-        "2132961974614999495": "No call",
         "2132981891791995213": "No call",
         "2132987736927637625": "No call: bearish on btc (60%, too unsure)",
         "2133003787442991435": "No call",
@@ -4498,7 +4498,6 @@
         }
       },
       "trading": {
-        "2132961974614999495": false,
         "2132981891791995213": true,
         "2132987736927637625": true,
         "2133003787442991435": true,
@@ -4532,7 +4531,8 @@
         "2134029153989226770": true,
         "2134031391675314432": false,
         "2134037172369887702": false,
-        "2134042884760301807": true
+        "2134042884760301807": true,
+        "2134043400177332602": true
       },
       "user_id": "1598545553327067137"
     },
@@ -8964,5 +8964,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-18",
-  "updated_at": "2026-12-18T21:48:22+00:00"
+  "updated_at": "2026-12-18T21:50:27+00:00"
 }
