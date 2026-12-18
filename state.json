@@ -1239,13 +1239,13 @@
           "updated_at": "2026-12-18T17:29:43.000Z"
         },
         "stocks/macro": {
-          "market": "macro",
-          "post_id": "2133903455299445085",
-          "reason": "Expects a possible BTC 'scam pump' around Dec 21 'before the final drop with SPX', tied to an Oil/Iran thesis, and says 'little change in view'. That matches the recorded bearish stocks/macro view.",
+          "market": "stocks",
+          "post_id": "2133985578475753580",
+          "reason": "Says 'Not the reason I am bearish' with only a few days of bull bias as a 'bearmarket rally', matching the recorded bearish stocks/macro view; the short-term SPX bullish view is already recorded.",
           "scope": "stocks/macro",
           "since": "2026-12-16",
           "stance": "bearish",
-          "updated_at": "2026-12-18T12:33:24.000Z"
+          "updated_at": "2026-12-18T17:59:44.000Z"
         },
         "strc": {
           "market": "stocks",
@@ -1323,7 +1323,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133978025117298774",
+      "last_id": "2133985578475753580",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1361,12 +1361,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-17T23:01:34.000Z",
-          "id": "2133699151603044597",
-          "reply_to_id": "2133699126831509801",
-          "text": "@Evan_ss6 day* FUCK"
-        },
         {
           "created_at": "2026-12-18T00:23:17.000Z",
           "id": "2133719717315801210",
@@ -1486,6 +1480,14 @@
             "https://pbs.twimg.com/media/HZ1prbsaMAAKPhJ.jpg"
           ],
           "text": "Always works, unsure why! https://t.co/0pySE1epH7"
+        },
+        {
+          "created_at": "2026-12-18T17:59:44.000Z",
+          "id": "2133985578475753580",
+          "images": [
+            "https://pbs.twimg.com/media/HZ1wczdbYAAqw0i.png"
+          ],
+          "text": "Is the recession in the room with us? \n\nNo..\n\nNot the reason I am bearish, with a few days bull bias bearmarket rally bias. https://t.co/AQeu6rouQI"
         }
       ],
       "reads": {
@@ -1506,7 +1508,8 @@
         "2133953076944093330": "No call: bullish on SPX (same view as before)",
         "2133956836823113791": "No call: bullish on SPX (65%, too unsure)",
         "2133960170925597110": "No call: bullish on SPX (same view as before)",
-        "2133978025117298774": "No call: bullish on SPX (same view as before)"
+        "2133978025117298774": "No call: bullish on SPX (same view as before)",
+        "2133985578475753580": "No call: bearish on stocks/macro (same view as before)"
       },
       "replies": [
         {
@@ -1601,10 +1604,6 @@
         }
       ],
       "threads": {
-        "2131525884041679159": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131542527673348553": {
           "alerted": [],
           "self_replies": 0
@@ -2016,10 +2015,13 @@
         "2133978025117298774": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133985578475753580": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133699151603044597": false,
         "2133719717315801210": false,
         "2133733182436725042": true,
         "2133762211294413245": true,
@@ -2053,7 +2055,8 @@
         "2133961823229772190": false,
         "2133965595096088741": false,
         "2133967861815410922": false,
-        "2133978025117298774": true
+        "2133978025117298774": true,
+        "2133985578475753580": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8948,5 +8951,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-18",
-  "updated_at": "2026-12-18T17:58:20+00:00"
+  "updated_at": "2026-12-18T18:00:32+00:00"
 }
