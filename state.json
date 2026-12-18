@@ -1234,12 +1234,12 @@
         },
         "spx": {
           "market": "stocks",
-          "post_id": "2133640349281337760",
-          "reason": "'Santa (Vanna) rally!!' with an S&P 500 chart showing a +2.8% bounce off the lows signals a bullish year-end view, versus the recorded bearish SPX stance.",
+          "post_id": "2133953076944093330",
+          "reason": "\"90% sure we are going to 7400 SPX\" matches the recorded bullish SPX view and the earlier post about a push to 7400-7500 into January.",
           "scope": "SPX",
           "since": "2026-12-17",
           "stance": "bullish",
-          "updated_at": "2026-12-17T19:07:55.000Z"
+          "updated_at": "2026-12-18T15:50:35.000Z"
         },
         "stocks/macro": {
           "market": "macro",
@@ -1326,7 +1326,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133947417217429639",
+      "last_id": "2133953076944093330",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1364,14 +1364,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-17T19:07:55.000Z",
-          "id": "2133640349281337760",
-          "images": [
-            "https://pbs.twimg.com/media/HZw2gh9bYAAgw1L.jpg"
-          ],
-          "text": "Santa (Vanna) rally!! https://t.co/6SXmU4bMle"
-        },
         {
           "created_at": "2026-12-17T20:36:44.000Z",
           "id": "2133662702300266764",
@@ -1496,10 +1488,14 @@
             "https://pbs.twimg.com/media/HZ1KPVbb0AEKxQm.png"
           ],
           "text": "This is funny cuz we either sit up here in the SPX all day or we drop 50-100 points https://t.co/mvbLV2AV9B"
+        },
+        {
+          "created_at": "2026-12-18T15:50:35.000Z",
+          "id": "2133953076944093330",
+          "text": "I am like 90% sure we are going to 7400 SPX"
         }
       ],
       "reads": {
-        "2133640349281337760": "VIEW bullish on SPX",
         "2133662702300266764": "No call",
         "2133666795802550424": "No call",
         "2133696815006613987": "No call",
@@ -1516,7 +1512,8 @@
         "2133928593059361118": "No call",
         "2133934114596340023": "No call: bearish on btc (same view as before)",
         "2133939394713407631": "No call",
-        "2133943441650585789": "No call"
+        "2133943441650585789": "No call",
+        "2133953076944093330": "No call: bullish on SPX (same view as before)"
       },
       "replies": [
         {
@@ -1611,10 +1608,6 @@
         }
       ],
       "threads": {
-        "2131466113477460094": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131473831521079333": {
           "alerted": [],
           "self_replies": 1
@@ -2028,10 +2021,13 @@
         "2133943441650585789": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133953076944093330": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133640349281337760": true,
         "2133662702300266764": true,
         "2133666795802550424": false,
         "2133696815006613987": false,
@@ -2065,7 +2061,8 @@
         "2133943441650585789": true,
         "2133944035211706444": true,
         "2133944863859323183": true,
-        "2133947417217429639": false
+        "2133947417217429639": false,
+        "2133953076944093330": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8962,5 +8959,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-18",
-  "updated_at": "2026-12-18T15:28:21+00:00"
+  "updated_at": "2026-12-18T15:52:26+00:00"
 }
