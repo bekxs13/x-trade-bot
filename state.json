@@ -1244,12 +1244,12 @@
         },
         "stocks/macro": {
           "market": "macro",
-          "post_id": "2133181706702409880",
-          "reason": "He lists only risks (private credit refinancing, a possible rate hike, NVDA 'spooky', Iran, BTC 3 years post ETF) as January's direction-setters. That fits his recent run of bearish posts ('6500 comin up', 'where are the buyers').",
+          "post_id": "2133852487644041488",
+          "reason": "Concerned about gold price action and widening credit spreads, and doesn't buy the V-shape reversal argument, which is a bearish risk view matching the recorded bearish stocks/macro view.",
           "scope": "stocks/macro",
           "since": "2026-12-16",
           "stance": "bearish",
-          "updated_at": "2026-12-16T12:45:26.000Z"
+          "updated_at": "2026-12-18T09:10:52.000Z"
         },
         "strc": {
           "market": "stocks",
@@ -1327,7 +1327,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133850093396906341",
+      "last_id": "2133852669823594956",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1365,16 +1365,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-17T03:58:02.000Z",
-          "id": "2133411373560578438",
-          "images": [
-            "https://pbs.twimg.com/media/HZtmPPkbcAA6iMD.png",
-            "https://pbs.twimg.com/media/HZtmSnObgAAvLPH.png"
-          ],
-          "quoted_text": "Japan's next fiscal year budget calls for about 40 trillion yen in new government bond issuance: sources",
-          "text": "\ud83c\udf1e https://t.co/5CJDQDiRrm https://t.co/O86hH1Z5t9"
-        },
         {
           "created_at": "2026-12-17T04:09:18.000Z",
           "id": "2133414207811178854",
@@ -1500,10 +1490,14 @@
           "created_at": "2026-12-18T08:11:41.000Z",
           "id": "2133837591929839760",
           "text": "\u201cAnd so I joined Trout Capital. We went to Troutillions.\u201d \n\n\ud83d\udc1f\u2728\ud83c\udf50"
+        },
+        {
+          "created_at": "2026-12-18T09:10:52.000Z",
+          "id": "2133852487644041488",
+          "text": "I\u2019m quite concerned with Gold\u2019s PA, and credit spreads still widening.\n\nI really don\u2019t get the argument for this vshape reversal."
         }
       ],
       "reads": {
-        "2133411373560578438": "No call",
         "2133414207811178854": "No call: bearish on btc (same view as before)",
         "2133415723771048312": "No call: bearish on btc (same view as before)",
         "2133427133842342333": "No call",
@@ -1520,15 +1514,10 @@
         "2133733182436725042": "No call: bearish on crypto market (same view as before)",
         "2133762211294413245": "No call: bearish on crypto market (same view as before)",
         "2133775060771180631": "No call",
-        "2133837591929839760": "No call"
+        "2133837591929839760": "No call",
+        "2133852487644041488": "No call: bearish on stocks/macro (same view as before)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-18T03:18:24.000Z",
-          "id": "2133763783290142777",
-          "reply_to_id": "2133763548442755548",
-          "text": "@ezcontra bout time eh!?"
-        },
         {
           "created_at": "2026-12-18T03:28:37.000Z",
           "id": "2133766357623996783",
@@ -1612,13 +1601,15 @@
           "id": "2133850093396906341",
           "reply_to_id": "2133849866337915005",
           "text": "@wabsiee You as well"
+        },
+        {
+          "created_at": "2026-12-18T09:11:36.000Z",
+          "id": "2133852669823594956",
+          "reply_to_id": "2133852501304893594",
+          "text": "@RyzoBlue Nice brother \ud83e\udd42\ud83d\udc1f"
         }
       ],
       "threads": {
-        "2131161229754524125": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131176982625104338": {
           "alerted": [],
           "self_replies": 0
@@ -2032,10 +2023,13 @@
         "2133837591929839760": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133852487644041488": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133411373560578438": true,
         "2133414207811178854": true,
         "2133415723771048312": true,
         "2133427133842342333": true,
@@ -2053,7 +2047,6 @@
         "2133719717315801210": false,
         "2133733182436725042": true,
         "2133762211294413245": true,
-        "2133763783290142777": false,
         "2133766357623996783": true,
         "2133768533805036007": false,
         "2133770621607944291": true,
@@ -2069,7 +2062,9 @@
         "2133847731802354081": true,
         "2133847807408947608": false,
         "2133849614696821175": false,
-        "2133850093396906341": false
+        "2133850093396906341": false,
+        "2133852487644041488": true,
+        "2133852669823594956": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8966,5 +8961,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-17",
-  "updated_at": "2026-12-18T09:02:24+00:00"
+  "updated_at": "2026-12-18T09:12:46+00:00"
 }
