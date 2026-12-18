@@ -1172,12 +1172,12 @@
         },
         "crypto market": {
           "market": "crypto",
-          "post_id": "2133733182436725042",
-          "reason": "\"bored of being a bear\" and \"I just want my final flush\" say he still expects one more leg down before he starts accumulating, which matches his recorded bearish crypto view.",
+          "post_id": "2133762211294413245",
+          "reason": "Mocks those who believed in the 'crypto president & supercycle' as now wage-slaving (wojak in McDonald's), consistent with recorded bearish crypto view.",
           "scope": "crypto market",
           "since": "2026-12-03",
           "stance": "bearish",
-          "updated_at": "2026-12-18T01:16:48.000Z"
+          "updated_at": "2026-12-18T03:12:09.000Z"
         },
         "dxy": {
           "market": "macro",
@@ -1327,7 +1327,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133738607102116287",
+      "last_id": "2133762211294413245",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1365,12 +1365,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-17T01:53:46.000Z",
-          "id": "2133380098560794955",
-          "quoted_text": "\ud83d\udd25 \ud83d\udd25 \ud83d\udd25 \ud83d\udd25 \ud83d\udd25 \ud83d\udd25 \ud83d\udd25 \ud83d\udd25 \ud83d\udd25 \ud83d\udd25  2,500,000,000 $USDT (2,499,162,500 USD) burned at Tether Treasury\n\nhttps://t.co/EcD17lzmo2",
-          "text": "Hmm.. https://t.co/NDMsMksmeD"
-        },
         {
           "created_at": "2026-12-17T03:03:37.000Z",
           "id": "2133397676385563060",
@@ -1494,10 +1488,17 @@
           "created_at": "2026-12-18T01:16:48.000Z",
           "id": "2133733182436725042",
           "text": "I\u2019m getting so bored of being a bear\n\nI just want my final flush and to start the Trout Capital TWAP with Pear \ud83c\udf50"
+        },
+        {
+          "created_at": "2026-12-18T03:12:09.000Z",
+          "id": "2133762211294413245",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2133762083288461312/img/-uUqJ_3sXNfscM9J.jpg"
+          ],
+          "text": "Those who believed in the crypto president & the supercycle:\n\nWage Cuckin It"
         }
       ],
       "reads": {
-        "2133380098560794955": "No call",
         "2133397676385563060": "No call",
         "2133409316644507792": "No call",
         "2133411373560578438": "No call",
@@ -1514,7 +1515,8 @@
         "2133666795802550424": "No call",
         "2133696815006613987": "No call",
         "2133719717315801210": "No call",
-        "2133733182436725042": "No call: bearish on crypto market (same view as before)"
+        "2133733182436725042": "No call: bearish on crypto market (same view as before)",
+        "2133762211294413245": "No call: bearish on crypto market (same view as before)"
       },
       "replies": [
         {
@@ -1609,10 +1611,6 @@
         }
       ],
       "threads": {
-        "2131113465918247399": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131116649600450989": {
           "alerted": [],
           "self_replies": 0
@@ -2026,10 +2024,13 @@
         "2133733182436725042": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133762211294413245": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133380098560794955": true,
         "2133397676385563060": true,
         "2133409316644507792": false,
         "2133411373560578438": true,
@@ -2063,7 +2064,8 @@
         "2133736214561960182": false,
         "2133736362738393479": false,
         "2133737748507119920": false,
-        "2133738607102116287": false
+        "2133738607102116287": false,
+        "2133762211294413245": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8960,5 +8962,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-17",
-  "updated_at": "2026-12-18T03:00:34+00:00"
+  "updated_at": "2026-12-18T03:12:29+00:00"
 }
