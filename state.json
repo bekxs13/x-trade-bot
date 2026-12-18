@@ -3810,7 +3810,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2134037172369887702",
+      "last_id": "2134042884760301807",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3995,12 +3995,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-18T02:10:06.000Z",
-          "id": "2133746597817401503",
-          "reply_to_id": "2133746460122615868",
-          "text": "@bryancsk vice signalling"
-        },
-        {
           "created_at": "2026-12-18T02:17:58.000Z",
           "id": "2133748578082312196",
           "reply_to_id": "2133688080217649513",
@@ -4089,6 +4083,12 @@
           "id": "2134037172369887702",
           "reply_to_id": "2134036378069397654",
           "text": "@0xcryptus yeah this i don't even have a mental model of what's going on"
+        },
+        {
+          "created_at": "2026-12-18T21:47:26.000Z",
+          "id": "2134042884760301807",
+          "reply_to_id": "2134038523280056517",
+          "text": "@inerati @Franny8 well sorry the \"bad\" thing is that indices are doing this to begin with to be clear"
         }
       ],
       "threads": {
@@ -4517,7 +4517,6 @@
         "2133634128281206977": false,
         "2133671435788865696": true,
         "2133745871489491087": false,
-        "2133746597817401503": false,
         "2133748578082312196": false,
         "2133756912223047739": false,
         "2133758759411580949": false,
@@ -4532,7 +4531,8 @@
         "2134027273917411588": true,
         "2134029153989226770": true,
         "2134031391675314432": false,
-        "2134037172369887702": false
+        "2134037172369887702": false,
+        "2134042884760301807": true
       },
       "user_id": "1598545553327067137"
     },
@@ -8964,5 +8964,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-18",
-  "updated_at": "2026-12-18T21:26:25+00:00"
+  "updated_at": "2026-12-18T21:48:22+00:00"
 }
