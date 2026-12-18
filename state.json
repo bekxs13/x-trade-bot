@@ -2440,7 +2440,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2133801184293277769",
+      "last_id": "2133824588924539193",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2689,11 +2689,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-15T18:27:34.000Z",
-          "id": "2132905422772154685",
-          "text": "hype showing signs of life bros"
-        },
-        {
           "created_at": "2026-12-15T19:26:32.000Z",
           "id": "2132920258964971637",
           "images": [
@@ -2806,10 +2801,14 @@
           "id": "2133645432761032767",
           "quoted_text": "genuinely insane\n\nin two months, thousands of claude agents generated tens of thousands of scientific conjectures, including:\n\norganisms that may read DNA in groups of 8 or 16 nucleotides instead of 3\nviruses that may use previously unknown letters of DNA\nbacteria that may incorporate a previously unknown amino acid\n\nclaude can apparently stare at sequences of 64,000 nucleotides and infer the structure and sometimes even the function of the proteins they encode.\n\nanthropic\u2019s biologists said they",
           "text": "crazy https://t.co/7SRRWhYf50"
+        },
+        {
+          "created_at": "2026-12-18T07:20:01.000Z",
+          "id": "2133824588924539193",
+          "text": "madness, as you know, is like gravity, all it takes is a little push"
         }
       ],
       "reads": {
-        "2132905422772154685": "No call: bullish on HYPE (same view as before)",
         "2132920258964971637": "No call",
         "2132958822733893944": "No call",
         "2132959505533034769": "No call",
@@ -2827,7 +2826,8 @@
         "2133620265804546271": "VIEW bullish on X",
         "2133621118334271796": "No call",
         "2133633387101626676": "No call",
-        "2133645432761032767": "No call"
+        "2133645432761032767": "No call",
+        "2133824588924539193": "No call"
       },
       "replies": [
         {
@@ -2922,10 +2922,6 @@
         }
       ],
       "threads": {
-        "2130363092299129043": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130381024077210051": {
           "alerted": [
             "bias:btc:bullish"
@@ -3355,10 +3351,13 @@
         "2133645432761032767": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133824588924539193": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132905422772154685": true,
         "2132920258964971637": false,
         "2132958822733893944": false,
         "2132959505533034769": true,
@@ -3392,7 +3391,8 @@
         "2133752978914107758": false,
         "2133762671963144237": false,
         "2133765809021595714": false,
-        "2133801184293277769": true
+        "2133801184293277769": true,
+        "2133824588924539193": false
       },
       "user_id": "973261472"
     },
@@ -8966,5 +8966,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-17",
-  "updated_at": "2026-12-18T06:50:28+00:00"
+  "updated_at": "2026-12-18T07:20:31+00:00"
 }
