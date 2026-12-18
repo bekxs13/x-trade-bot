@@ -1323,7 +1323,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2134013897497833565",
+      "last_id": "2134048651366600953",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1361,11 +1361,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-18T01:16:48.000Z",
-          "id": "2133733182436725042",
-          "text": "I\u2019m getting so bored of being a bear\n\nI just want my final flush and to start the Trout Capital TWAP with Pear \ud83c\udf50"
-        },
         {
           "created_at": "2026-12-18T03:12:09.000Z",
           "id": "2133762211294413245",
@@ -1489,10 +1484,14 @@
           "id": "2133987069152362697",
           "quoted_text": "I am like 90% sure we are going to 7400 SPX (week/EOM thing. Mechanical Bid is too strong end of Quarter, like September.)",
           "text": "Must meaningfully clear 7300-7325. https://t.co/FesroX5jvs"
+        },
+        {
+          "created_at": "2026-12-18T22:10:21.000Z",
+          "id": "2134048651366600953",
+          "text": "Fantastic day\n\nHave a great weekend everyone !"
         }
       ],
       "reads": {
-        "2133733182436725042": "No call: bearish on crypto market (same view as before)",
         "2133762211294413245": "No call: bearish on crypto market (same view as before)",
         "2133775060771180631": "No call",
         "2133837591929839760": "No call",
@@ -1510,7 +1509,8 @@
         "2133960170925597110": "No call: bullish on SPX (same view as before)",
         "2133978025117298774": "No call: bullish on SPX (same view as before)",
         "2133985578475753580": "No call: bearish on stocks/macro (same view as before)",
-        "2133987069152362697": "No call"
+        "2133987069152362697": "No call",
+        "2134048651366600953": "No call"
       },
       "replies": [
         {
@@ -1605,10 +1605,6 @@
         }
       ],
       "threads": {
-        "2131550777886035991": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131555463221375259": {
           "alerted": [],
           "self_replies": 0
@@ -2020,10 +2016,13 @@
         "2133987069152362697": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2134048651366600953": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133733182436725042": true,
         "2133762211294413245": true,
         "2133775060771180631": false,
         "2133837591929839760": false,
@@ -2057,7 +2056,8 @@
         "2133988625407005013": false,
         "2133988904168767825": true,
         "2133996122914140189": false,
-        "2134013897497833565": false
+        "2134013897497833565": false,
+        "2134048651366600953": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8962,5 +8962,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-18",
-  "updated_at": "2026-12-18T22:04:24+00:00"
+  "updated_at": "2026-12-18T22:12:29+00:00"
 }
