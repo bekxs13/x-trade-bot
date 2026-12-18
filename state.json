@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2133704371619959140",
+      "last_id": "2133733185758671184",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -558,12 +558,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-17T06:42:20.000Z",
-          "id": "2133452717129716103",
-          "reply_to_id": "2133368683443421454",
-          "text": "@jbulltard1 A 1 bedroom in the lower east side costs $8k a month it\u2019s pretty hard for anything to go down in nominal terms still"
-        },
-        {
           "created_at": "2026-12-17T14:49:04.000Z",
           "id": "2133575210293223454",
           "reply_to_id": "2133574643089014789",
@@ -649,6 +643,12 @@
           "id": "2133682041216798926",
           "reply_to_id": "2133678081579872320",
           "text": "@ContrarianCurse I want a system that defines medical incentives to not do anything. I guess could set this up with private doctor but even having private doctor sets up wrong incentive to justify existence"
+        },
+        {
+          "created_at": "2026-12-18T01:16:48.000Z",
+          "id": "2133733185758671184",
+          "reply_to_id": "2133723901641535755",
+          "text": "@Evan_ss6 Bot100spx7kdec31p@38"
         }
       ],
       "threads": {
@@ -1093,7 +1093,6 @@
         "2133316419073024447": true,
         "2133324762231570850": true,
         "2133359023315685485": false,
-        "2133452717129716103": true,
         "2133571007567090073": true,
         "2133573205868810617": true,
         "2133575210293223454": true,
@@ -1119,7 +1118,8 @@
         "2133674330827669849": false,
         "2133677328421319051": true,
         "2133682041216798926": false,
-        "2133704371619959140": true
+        "2133704371619959140": true,
+        "2133733185758671184": true
       },
       "user_id": "1446541960181858315"
     },
@@ -1172,13 +1172,13 @@
           "updated_at": "2026-12-07T00:20:58.000Z"
         },
         "crypto market": {
-          "market": "macro",
-          "post_id": "2131887471772520657",
-          "reason": "States 'I am still quite bearish', sees no low structure 'across the board' and says metals aren't bottomed, which matches the bearish views already on record.",
+          "market": "crypto",
+          "post_id": "2133733182436725042",
+          "reason": "\"bored of being a bear\" and \"I just want my final flush\" say he still expects one more leg down before he starts accumulating, which matches his recorded bearish crypto view.",
           "scope": "crypto market",
           "since": "2026-12-03",
           "stance": "bearish",
-          "updated_at": "2026-12-12T23:02:36.000Z"
+          "updated_at": "2026-12-18T01:16:48.000Z"
         },
         "dxy": {
           "market": "macro",
@@ -1328,7 +1328,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133731463543820491",
+      "last_id": "2133733182436725042",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1366,11 +1366,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-17T01:47:00.000Z",
-          "id": "2133378394767134763",
-          "text": "DXY Up, Gold Down, Bitcoin Down, SPX Scary. \n\nWhat does Friday OPEX tell us? Is the risk actually gone into EOM ?\n\nDid Jim Cramer curse us buy calling it oversold? Can Huang keep the Wang in his pants? \n\nLet's navigate $MU earnings. https://t.co/EIQiZyn2YH"
-        },
         {
           "created_at": "2026-12-17T01:53:46.000Z",
           "id": "2133380098560794955",
@@ -1495,10 +1490,14 @@
           "created_at": "2026-12-18T00:23:17.000Z",
           "id": "2133719717315801210",
           "text": "80+ unread DMs from platforms who want you to use them but no one pays the price &amp; are just marketing to try and get volume for you in a dead market until bull , BDs from every fucking CEX you can name bukkaking me, I\u2019m worth more than $500\n\n0 girls in my DMs\n\n1 BigTrout \n\nWow"
+        },
+        {
+          "created_at": "2026-12-18T01:16:48.000Z",
+          "id": "2133733182436725042",
+          "text": "I\u2019m getting so bored of being a bear\n\nI just want my final flush and to start the Trout Capital TWAP with Pear \ud83c\udf50"
         }
       ],
       "reads": {
-        "2133378394767134763": "No call",
         "2133380098560794955": "No call",
         "2133397676385563060": "No call",
         "2133409316644507792": "No call",
@@ -1515,7 +1514,8 @@
         "2133662702300266764": "No call",
         "2133666795802550424": "No call",
         "2133696815006613987": "No call",
-        "2133719717315801210": "No call"
+        "2133719717315801210": "No call",
+        "2133733182436725042": "No call: bearish on crypto market (same view as before)"
       },
       "replies": [
         {
@@ -1610,10 +1610,6 @@
         }
       ],
       "threads": {
-        "2131086289797804166": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131113465918247399": {
           "alerted": [],
           "self_replies": 0
@@ -2027,10 +2023,13 @@
         "2133719717315801210": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133733182436725042": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133378394767134763": true,
         "2133380098560794955": true,
         "2133397676385563060": true,
         "2133409316644507792": false,
@@ -2064,7 +2063,8 @@
         "2133729501813293244": false,
         "2133729537922044074": false,
         "2133729819926159383": false,
-        "2133731463543820491": false
+        "2133731463543820491": false,
+        "2133733182436725042": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8957,5 +8957,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-17",
-  "updated_at": "2026-12-18T01:14:44+00:00"
+  "updated_at": "2026-12-18T01:18:22+00:00"
 }
