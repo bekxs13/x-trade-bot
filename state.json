@@ -3810,7 +3810,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2133967588514214253",
+      "last_id": "2134024334159340019",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3846,14 +3846,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-15T21:37:53.000Z",
-          "id": "2132953314442527156",
-          "images": [
-            "https://pbs.twimg.com/media/HZnE-hQWcAEz3pQ.jpg"
-          ],
-          "text": "discrete log is subexponential for elliptic curves over any prime field\n\ni am sure crypto will react level-headedly to this https://t.co/VXUVCThJn8"
-        },
         {
           "created_at": "2026-12-15T22:12:17.000Z",
           "id": "2132961974614999495",
@@ -3974,10 +3966,14 @@
             "https://pbs.twimg.com/media/HZyWjtkXMAASnf1.jpg"
           ],
           "text": "p4 sus detection skills unparalleled https://t.co/YmqmX1suKp"
+        },
+        {
+          "created_at": "2026-12-18T20:33:44.000Z",
+          "id": "2134024334159340019",
+          "text": "man this anthropic index rebalance is disgusting"
         }
       ],
       "reads": {
-        "2132953314442527156": "No call: bearish on crypto market (60%, too unsure)",
         "2132961974614999495": "No call",
         "2132981891791995213": "No call",
         "2132987736927637625": "No call: bearish on btc (60%, too unsure)",
@@ -3994,7 +3990,8 @@
         "2133605702346432656": "No call",
         "2133634128281206977": "No call",
         "2133671435788865696": "No call",
-        "2133745871489491087": "No call"
+        "2133745871489491087": "No call",
+        "2134024334159340019": "No call"
       },
       "replies": [
         {
@@ -4092,10 +4089,6 @@
         }
       ],
       "threads": {
-        "2128491522127778101": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128647600748544178": {
           "alerted": [],
           "self_replies": 0
@@ -4495,10 +4488,13 @@
         "2133745871489491087": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2134024334159340019": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132953314442527156": true,
         "2132961974614999495": false,
         "2132981891791995213": true,
         "2132987736927637625": true,
@@ -4532,7 +4528,8 @@
         "2133787652176461982": false,
         "2133921606498164931": false,
         "2133922986356809840": false,
-        "2133967588514214253": false
+        "2133967588514214253": false,
+        "2134024334159340019": true
       },
       "user_id": "1598545553327067137"
     },
@@ -6243,7 +6240,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2134018002106347856",
+      "last_id": "2134024422294278404",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6420,12 +6417,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-17T23:17:44.000Z",
-          "id": "2133703221117911144",
-          "reply_to_id": "2133702021765112167",
-          "text": "@rleshner @_choppingblock looking good man"
-        },
-        {
           "created_at": "2026-12-17T23:18:45.000Z",
           "id": "2133703475858997612",
           "reply_to_id": "2133364482814656715",
@@ -6508,6 +6499,12 @@
           "id": "2134018002106347856",
           "reply_to_id": "2134017563432521765",
           "text": "@sjf_keef you\u2019re rich unc"
+        },
+        {
+          "created_at": "2026-12-18T20:34:05.000Z",
+          "id": "2134024422294278404",
+          "reply_to_id": "2134008296172376511",
+          "text": "@usr_bin_roygbiv dude what"
         }
       ],
       "threads": {
@@ -6935,7 +6932,6 @@
         "2133564021400089015": true,
         "2133568969533779987": false,
         "2133577412759949323": true,
-        "2133703221117911144": false,
         "2133703475858997612": false,
         "2133707427761775069": false,
         "2133736121808863725": false,
@@ -6953,7 +6949,8 @@
         "2134011967434379652": false,
         "2134012470268432764": true,
         "2134017241029197917": false,
-        "2134018002106347856": false
+        "2134018002106347856": false,
+        "2134024422294278404": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8964,5 +8961,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-18",
-  "updated_at": "2026-12-18T20:28:26+00:00"
+  "updated_at": "2026-12-18T20:34:24+00:00"
 }
