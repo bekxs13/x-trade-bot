@@ -2101,13 +2101,13 @@
           "updated_at": "2026-12-04T10:09:22.000Z"
         },
         "ant": {
-          "market": "crypto",
-          "post_id": "2130709814351479109",
-          "reason": "Points to ~100B of investor unlock sell pressure hitting ANT until Jan 19, a bearish read that matches the recorded bearish ANT view.",
+          "market": "stocks",
+          "post_id": "2134008128064602437",
+          "reason": "He quotes his own \"four horsemen\" S-tier list with ANT (Anthropic) first and captions it \"champions adjust\", which reads as dropping his recorded bearish ANT view.",
           "scope": "ANT",
-          "since": "2026-12-07",
-          "stance": "bearish",
-          "updated_at": "2026-12-09T17:03:01.000Z"
+          "since": "2026-12-18",
+          "stance": "bullish",
+          "updated_at": "2026-12-18T19:29:20.000Z"
         },
         "banks": {
           "market": "stocks",
@@ -2428,7 +2428,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2133997278025167074",
+      "last_id": "2134008128064602437",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2677,11 +2677,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-15T22:02:29.000Z",
-          "id": "2132959505533034769",
-          "text": "papertrade has 1000x leverage now on the s&amp;p500, still believe this'll be one of the most popular hyperliquid frontends going forward, very good for intraday trading low timeframes"
-        },
-        {
           "created_at": "2026-12-15T22:12:21.000Z",
           "id": "2132961991685783638",
           "text": "2027 spx eoy"
@@ -2795,10 +2790,18 @@
           "id": "2133972759437070434",
           "quoted_text": "hyperliquid is on track to generate $100m+ in revenue this month\n\nthat would be five consecutive months of revenue growth in a pretty terrible market and i see very few reasons for that growth to slow down in 2027 tbh\n\ngonna be a big year https://t.co/rV63EZsOO1",
           "text": "up, up a lot https://t.co/6jVVxzHVYs"
+        },
+        {
+          "created_at": "2026-12-18T19:29:20.000Z",
+          "id": "2134008128064602437",
+          "images": [
+            "https://pbs.twimg.com/media/HZ2FFBCWUAAblOd.jpg"
+          ],
+          "quoted_text": "the four horsemen https://t.co/7YSrKsY4xD",
+          "text": "champions adjust https://t.co/IfqH6Q3MiS https://t.co/wYLPo9CooD"
         }
       ],
       "reads": {
-        "2132959505533034769": "No call",
         "2132961991685783638": "No call",
         "2133056925055262857": "No call: bearish on crypto vs equities (65%, too unsure)",
         "2133193185883201839": "No call",
@@ -2816,7 +2819,8 @@
         "2133645432761032767": "No call",
         "2133824588924539193": "No call",
         "2133863627048263712": "No call",
-        "2133972759437070434": "No call: bullish on HYPE (same view as before)"
+        "2133972759437070434": "No call: bullish on HYPE (same view as before)",
+        "2134008128064602437": "VIEW bullish on ANT"
       },
       "replies": [
         {
@@ -2911,10 +2915,6 @@
         }
       ],
       "threads": {
-        "2130394818828493160": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130397351617634598": {
           "alerted": [],
           "self_replies": 0
@@ -3342,10 +3342,15 @@
         "2133972759437070434": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2134008128064602437": {
+          "alerted": [
+            "bias:ant:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132959505533034769": true,
         "2132961991685783638": true,
         "2133056925055262857": true,
         "2133193185883201839": true,
@@ -3379,7 +3384,8 @@
         "2133984769981440483": false,
         "2133994054258241991": false,
         "2133996903088169061": false,
-        "2133997278025167074": false
+        "2133997278025167074": false,
+        "2134008128064602437": false
       },
       "user_id": "973261472"
     },
@@ -8952,5 +8958,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-18",
-  "updated_at": "2026-12-18T18:48:24+00:00"
+  "updated_at": "2026-12-18T19:30:38+00:00"
 }
