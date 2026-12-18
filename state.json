@@ -1327,7 +1327,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133834255365247363",
+      "last_id": "2133837591929839760",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1365,11 +1365,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-17T03:49:52.000Z",
-          "id": "2133409316644507792",
-          "text": "@bull_genius https://t.co/clUjWlbqFn"
-        },
         {
           "created_at": "2026-12-17T03:58:02.000Z",
           "id": "2133411373560578438",
@@ -1500,10 +1495,14 @@
             "https://pbs.twimg.com/media/HZyxHC7a8AAilPv.jpg"
           ],
           "text": "Struck a nerve! https://t.co/7qOcfNgcHl"
+        },
+        {
+          "created_at": "2026-12-18T08:11:41.000Z",
+          "id": "2133837591929839760",
+          "text": "\u201cAnd so I joined Trout Capital. We went to Troutillions.\u201d \n\n\ud83d\udc1f\u2728\ud83c\udf50"
         }
       ],
       "reads": {
-        "2133409316644507792": "No call",
         "2133411373560578438": "No call",
         "2133414207811178854": "No call: bearish on btc (same view as before)",
         "2133415723771048312": "No call: bearish on btc (same view as before)",
@@ -1520,7 +1519,8 @@
         "2133719717315801210": "No call",
         "2133733182436725042": "No call: bearish on crypto market (same view as before)",
         "2133762211294413245": "No call: bearish on crypto market (same view as before)",
-        "2133775060771180631": "No call"
+        "2133775060771180631": "No call",
+        "2133837591929839760": "No call"
       },
       "replies": [
         {
@@ -1615,10 +1615,6 @@
         }
       ],
       "threads": {
-        "2131149876100764034": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2131161229754524125": {
           "alerted": [],
           "self_replies": 0
@@ -2032,10 +2028,13 @@
         "2133775060771180631": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133837591929839760": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133409316644507792": false,
         "2133411373560578438": true,
         "2133414207811178854": true,
         "2133415723771048312": true,
@@ -2069,7 +2068,8 @@
         "2133768533805036007": false,
         "2133770621607944291": true,
         "2133775060771180631": false,
-        "2133834255365247363": false
+        "2133834255365247363": false,
+        "2133837591929839760": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8966,5 +8966,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-17",
-  "updated_at": "2026-12-18T07:58:38+00:00"
+  "updated_at": "2026-12-18T08:12:28+00:00"
 }
