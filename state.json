@@ -1234,12 +1234,12 @@
         },
         "spx": {
           "market": "stocks",
-          "post_id": "2133960170925597110",
-          "reason": "'90% sure we are going to 7400 SPX', citing a strong mechanical end-of-quarter bid. This matches the recorded bullish SPX view and repeats his post from earlier today.",
+          "post_id": "2133978025117298774",
+          "reason": "'Always works' is posted over an SPX bounce off the green CSEO oversold signal, right after they called 7400 SPX. That matches the bullish SPX view already on record.",
           "scope": "SPX",
           "since": "2026-12-17",
           "stance": "bullish",
-          "updated_at": "2026-12-18T16:18:46.000Z"
+          "updated_at": "2026-12-18T17:29:43.000Z"
         },
         "stocks/macro": {
           "market": "macro",
@@ -1326,7 +1326,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2133967861815410922",
+      "last_id": "2133978025117298774",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1364,14 +1364,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-17T22:52:17.000Z",
-          "id": "2133696815006613987",
-          "images": [
-            "https://pbs.twimg.com/media/HZxp7YKbYAE63cH.jpg"
-          ],
-          "text": "This could really hurt someone! https://t.co/lHlSMujClS"
-        },
         {
           "created_at": "2026-12-17T23:01:34.000Z",
           "id": "2133699151603044597",
@@ -1489,10 +1481,17 @@
           "created_at": "2026-12-18T16:18:46.000Z",
           "id": "2133960170925597110",
           "text": "I am like 90% sure we are going to 7400 SPX (week/EOM thing. Mechanical Bid is too strong end of Quarter, like September.)"
+        },
+        {
+          "created_at": "2026-12-18T17:29:43.000Z",
+          "id": "2133978025117298774",
+          "images": [
+            "https://pbs.twimg.com/media/HZ1prbsaMAAKPhJ.jpg"
+          ],
+          "text": "Always works, unsure why! https://t.co/0pySE1epH7"
         }
       ],
       "reads": {
-        "2133696815006613987": "No call",
         "2133719717315801210": "No call",
         "2133733182436725042": "No call: bearish on crypto market (same view as before)",
         "2133762211294413245": "No call: bearish on crypto market (same view as before)",
@@ -1509,7 +1508,8 @@
         "2133943441650585789": "No call",
         "2133953076944093330": "No call: bullish on SPX (same view as before)",
         "2133956836823113791": "No call: bullish on SPX (65%, too unsure)",
-        "2133960170925597110": "No call: bullish on SPX (same view as before)"
+        "2133960170925597110": "No call: bullish on SPX (same view as before)",
+        "2133978025117298774": "No call: bullish on SPX (same view as before)"
       },
       "replies": [
         {
@@ -1604,10 +1604,6 @@
         }
       ],
       "threads": {
-        "2131503960964174256": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131525884041679159": {
           "alerted": [],
           "self_replies": 0
@@ -2019,10 +2015,13 @@
         "2133960170925597110": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2133978025117298774": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133696815006613987": false,
         "2133699151603044597": false,
         "2133719717315801210": false,
         "2133733182436725042": true,
@@ -2056,7 +2055,8 @@
         "2133960170925597110": true,
         "2133961823229772190": false,
         "2133965595096088741": false,
-        "2133967861815410922": false
+        "2133967861815410922": false,
+        "2133978025117298774": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8951,5 +8951,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-18",
-  "updated_at": "2026-12-18T17:22:23+00:00"
+  "updated_at": "2026-12-18T17:30:29+00:00"
 }
