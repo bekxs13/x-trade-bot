@@ -1150,12 +1150,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2133934114596340023",
-          "reason": "Mocks people telling followers to long BTC at 43-46k (\"Have you ever traded before?\"), implying longs at the current price are a bad idea, consistent with the recorded bearish BTC view.",
+          "post_id": "2134076975090422086",
+          "reason": "Mocks $80k January recovery targets with BTC at ~$45.8k and expects a 'false' (likely fake) rally in the first 2 weeks of January, consistent with his bearish BTC view.",
           "scope": "btc",
           "since": "2026-12-16",
           "stance": "bearish",
-          "updated_at": "2026-12-18T14:35:14.000Z"
+          "updated_at": "2026-12-19T00:02:54.000Z"
         },
         "btc forks": {
           "market": "crypto",
@@ -1323,7 +1323,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2134075394454438053",
+      "last_id": "2134077205508726988",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1361,14 +1361,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-18T03:12:09.000Z",
-          "id": "2133762211294413245",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2133762083288461312/img/-uUqJ_3sXNfscM9J.jpg"
-          ],
-          "text": "Those who believed in the crypto president & the supercycle:\n\nWage Cuckin It"
-        },
         {
           "created_at": "2026-12-18T04:03:12.000Z",
           "id": "2133775060771180631",
@@ -1489,10 +1481,14 @@
           "created_at": "2026-12-18T22:10:21.000Z",
           "id": "2134048651366600953",
           "text": "Fantastic day\n\nHave a great weekend everyone !"
+        },
+        {
+          "created_at": "2026-12-19T00:02:54.000Z",
+          "id": "2134076975090422086",
+          "text": "Bitcoin has not even consolidated for 20 days in a sideways range and I have seen people for $80,000 January recovery targets\n\nI\u2019ll take a false blaming event in the 1st 2 weeks of January for $5"
         }
       ],
       "reads": {
-        "2133762211294413245": "No call: bearish on crypto market (same view as before)",
         "2133775060771180631": "No call",
         "2133837591929839760": "No call",
         "2133852487644041488": "No call: bearish on stocks/macro (same view as before)",
@@ -1510,15 +1506,10 @@
         "2133978025117298774": "No call: bullish on SPX (same view as before)",
         "2133985578475753580": "No call: bearish on stocks/macro (same view as before)",
         "2133987069152362697": "No call",
-        "2134048651366600953": "No call"
+        "2134048651366600953": "No call",
+        "2134076975090422086": "No call: bearish on btc (same view as before)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-18T18:12:57.000Z",
-          "id": "2133988904168767825",
-          "reply_to_id": "2133958473402695931",
-          "text": "@DareM333 @3PeaksTrading @D_web17 Dan was literally saying VIX lower and re-rally possible.\n\nNegative gamma doesn't mean it's just short/down bias, it can be unstable / price is volatile both ways."
-        },
         {
           "created_at": "2026-12-18T18:41:38.000Z",
           "id": "2133996122914140189",
@@ -1602,13 +1593,15 @@
           "id": "2134075394454438053",
           "reply_to_id": "2133981400814764453",
           "text": "@0xPunishedFren I hate you"
+        },
+        {
+          "created_at": "2026-12-19T00:03:49.000Z",
+          "id": "2134077205508726988",
+          "reply_to_id": "2134077111900016647",
+          "text": "@logtradez Yes it\u2019s capped at 2x due to a increase of open interest for the Anthropic IPO"
         }
       ],
       "threads": {
-        "2131555463221375259": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131559974719594678": {
           "alerted": [],
           "self_replies": 0
@@ -2020,10 +2013,13 @@
         "2134048651366600953": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2134076975090422086": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133762211294413245": true,
         "2133775060771180631": false,
         "2133837591929839760": false,
         "2133852487644041488": true,
@@ -2042,7 +2038,6 @@
         "2133978025117298774": true,
         "2133985578475753580": true,
         "2133987069152362697": true,
-        "2133988904168767825": true,
         "2133996122914140189": false,
         "2134013897497833565": false,
         "2134048651366600953": false,
@@ -2057,7 +2052,9 @@
         "2134053091360321760": false,
         "2134060158473138219": false,
         "2134060222390108619": false,
-        "2134075394454438053": false
+        "2134075394454438053": false,
+        "2134076975090422086": true,
+        "2134077205508726988": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8962,5 +8959,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-18",
-  "updated_at": "2026-12-19T00:00:33+00:00"
+  "updated_at": "2026-12-19T00:04:48+00:00"
 }
