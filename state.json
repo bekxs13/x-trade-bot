@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2134152056055222440",
+      "last_id": "2134161767593111790",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -409,12 +409,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-17T14:32:22.000Z",
-          "id": "2133571007567090073",
-          "quoted_text": "Send it https://t.co/2kI8dCojJp",
-          "text": "https://t.co/tCWt5nUYFM https://t.co/J18X8zKCbu"
-        },
-        {
           "created_at": "2026-12-17T14:41:06.000Z",
           "id": "2133573205868810617",
           "reply_to_id": "2133571007567090073",
@@ -525,10 +519,15 @@
           "created_at": "2026-12-19T04:26:38.000Z",
           "id": "2134143343051374917",
           "text": "Intro]\nWait, wait, wait, wow\n\n[Verse]\nBitch, I wake up with my sound (ok is the hardest, I swear to God)\nPull up, let's get high\nAll these hoes like to fuck, huh, I keep it in a tuck (We gon' be okay)\nI say, \"Guns gon' blaze and I make the trap jump\"\nIn the TrapGoth castle, free ZAYGUAP\nLike, pools of the blood, sippin' lean, feel like a treesh, huh (Sippin')\nI don't wanna sleep, I just wanna geek (That's right)\nTwenty, 2024, huh, 2018 (2024, twenty, twenty, twenty)\n2024, swervin' in that fast shit, fuck\nI spilt the pint and now I'm mad, bitch, yeah\nShe gave me dome and now I'm glad, thank you, bitch, uh\nWe flip your crib, no cap, shit\nG63 (Three, fee), I'm poppin' tabs in it, if you pull up\nLike, put a four up, huh, if you pour up, uh\nThis one for my brothers that be pourin' up, mhm\n\n[Refrain]\nP-pull up, uh-huh, uh\nPut a-put a four up\nPut a four up, put a four up\nP-p-put a-put a four up\nPut a four up, put a four up\nLike, put a four up, put a four up\nPut a four up, put a four up\nP-p-put a-put a four up"
+        },
+        {
+          "created_at": "2026-12-19T05:39:50.000Z",
+          "id": "2134161767593111790",
+          "quoted_text": "Holy shit. Three-Body Problem is PSPACE-hard. So no closed form solution. The universe really does not give up its secrets easily. Incredible to have this result. https://t.co/9pSoc0aEBZ",
+          "text": "So BTC to $1m guaranteed basically? https://t.co/UOOeU0Uwm4"
         }
       ],
       "reads": {
-        "2133571007567090073": "No call",
         "2133573205868810617": "No call: maybe trim  (60%, too unsure)",
         "2133623101057601542": "TRADE EXIT Cerebras",
         "2133652343908635103": "No call: bullish on biotech (65%, too unsure)",
@@ -541,7 +540,8 @@
         "2134046839552823523": "No call",
         "2134133496268349925": "No call",
         "2134133575502962918": "No call",
-        "2134143343051374917": "No call"
+        "2134143343051374917": "No call",
+        "2134161767593111790": "No call"
       },
       "replies": [
         {
@@ -642,13 +642,6 @@
         }
       ],
       "threads": {
-        "2128704064120934890": {
-          "alerted": [
-            "trade:STOCKS (LIKELY QQQ/SPX PUTS):short",
-            "bias:strc:bearish"
-          ],
-          "self_replies": 1
-        },
         "2128781101657370968": {
           "alerted": [],
           "self_replies": 0
@@ -1072,10 +1065,13 @@
         "2134143343051374917": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2134161767593111790": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133571007567090073": true,
         "2133573205868810617": true,
         "2133611775732101482": true,
         "2133623101057601542": true,
@@ -1109,7 +1105,8 @@
         "2134133496268349925": false,
         "2134133575502962918": false,
         "2134143343051374917": false,
-        "2134152056055222440": false
+        "2134152056055222440": false,
+        "2134161767593111790": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8962,5 +8959,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-18",
-  "updated_at": "2026-12-19T05:24:43+00:00"
+  "updated_at": "2026-12-19T05:40:29+00:00"
 }
