@@ -1137,12 +1137,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2134123382455300237",
-          "reason": "He doubts the BTC bounce to ~46.7k, calling it a thin-book, holiday short-covering rally with no consolidation. This matches his recorded bearish btc view.",
+          "post_id": "2134414439604687299",
+          "reason": "He allows a volatility burst toward 58k but expects 'sellers & underwater longs to be wanting out' there and stresses an SPX lower high. That reads as a bearish view where any rally gets sold.",
           "scope": "btc",
           "since": "2026-12-16",
           "stance": "bearish",
-          "updated_at": "2026-12-19T03:07:19.000Z"
+          "updated_at": "2026-12-19T22:23:52.000Z"
         },
         "btc forks": {
           "market": "crypto",
@@ -1310,7 +1310,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2134413403192180894",
+      "last_id": "2134414439604687299",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1348,14 +1348,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-18T11:13:30.000Z",
-          "id": "2133883347420189088",
-          "images": [
-            "https://pbs.twimg.com/media/HZ0Tgq8a8AAmqto.png"
-          ],
-          "text": "975 days post halving come Dec 21. $BTC ! https://t.co/iJJiFgtXpI"
-        },
         {
           "created_at": "2026-12-18T12:33:24.000Z",
           "id": "2133903455299445085",
@@ -1478,10 +1470,14 @@
           "id": "2134146920939680144",
           "quoted_text": "Remember how I said short $STRC / sell premiums in it?\n\nEvery day.. 80-120k was sitting just making sure it never got to peg. \n\nNever tell WS you are never giving the penny or tapping the ATM.. sure enough, these \u201ccrypto credit\u201d (idk what to call it \ud83e\udd21) stocks are nuking. https://t.co/GiFpdXF1Tq https://t.co/3n9JlPyVw5",
           "text": "I do want to say 1 thing about Saylor and the Wall Street hunting rumour going around. \n\nIt was extremely odd this kept happening all summer while trying to get $STRC to peg. It was part of my big warnings & unsurity of the market. \n\nSome days, this was 120,000-160,000. But it was why I was selling premiums above cuz it was literally impossible to go above $100. \n\nNot exactly sure how the debt maturity walls are gonna play out in 2027-2028 either. \n\nThe buyback hasn\u2019t worked, there is no interest. Adding options was a mistake, a short sellers dream. Diluting MSTR, issuing too many shares, a now infinite cash drain. \n\nI don\u2019t understand some of these crypto companies long term goals."
+        },
+        {
+          "created_at": "2026-12-19T22:23:52.000Z",
+          "id": "2134414439604687299",
+          "text": "The Bitcoin STH Realized Price sits at just under 58k. \n\nThis cycle has had a lot of previous attempts at run ups to previous range breakdowns.\n\nIt\u2019s hard to say late cycle if we get a volatility burst that high, but it is something to be open to. \n\nI would expect sellers & underwater longs to be wanting out if it goes there. \n\nWhat matters is the SPX lower high it sets, and how this admin navigates January."
         }
       ],
       "reads": {
-        "2133883347420189088": "No call",
         "2133903455299445085": "No call: bearish on stocks/macro (same view as before)",
         "2133917899035484210": "No call",
         "2133928593059361118": "No call",
@@ -1499,7 +1495,8 @@
         "2134084974236360986": "No call",
         "2134113306206163322": "No call: bearish on btc (65%, too unsure)",
         "2134123382455300237": "No call: bearish on btc (same view as before)",
-        "2134146920939680144": "No call: bearish on MSTR (same view as before)"
+        "2134146920939680144": "No call: bearish on MSTR (same view as before)",
+        "2134414439604687299": "No call: bearish on btc (same view as before)"
       },
       "replies": [
         {
@@ -1594,10 +1591,6 @@
         }
       ],
       "threads": {
-        "2131696270452609347": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2131711423369888101": {
           "alerted": [],
           "self_replies": 0
@@ -2009,10 +2002,13 @@
         "2134146920939680144": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2134414439604687299": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133883347420189088": true,
         "2133903455299445085": true,
         "2133909359176692182": false,
         "2133917899035484210": true,
@@ -2046,7 +2042,8 @@
         "2134396783115772221": false,
         "2134410861037207580": false,
         "2134410916313919749": false,
-        "2134413403192180894": true
+        "2134413403192180894": true,
+        "2134414439604687299": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8943,5 +8940,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-19",
-  "updated_at": "2026-12-19T22:20:45+00:00"
+  "updated_at": "2026-12-19T22:24:29+00:00"
 }
