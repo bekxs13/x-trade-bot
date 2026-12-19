@@ -1208,12 +1208,12 @@
         },
         "mstr": {
           "market": "stocks",
-          "post_id": "2128938725975679480",
-          "reason": "Quotes his earlier '$MSTR is a mess' and laughs that the fractal predicted the -20% weekly candle, which is a bearish view on MSTR.",
+          "post_id": "2134146920939680144",
+          "reason": "He calls MSTR's dilution and options 'a short sellers dream' and 'a now infinite cash drain', and doubts the 2027-2028 debt maturity walls. This matches his recorded bearish MSTR view.",
           "scope": "MSTR",
           "since": "2026-12-04",
           "stance": "bearish",
-          "updated_at": "2026-12-04T19:45:20.000Z"
+          "updated_at": "2026-12-19T04:40:51.000Z"
         },
         "orcl": {
           "market": "stocks",
@@ -1318,7 +1318,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2134138714947498108",
+      "last_id": "2134146920939680144",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1356,14 +1356,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-18T10:29:21.000Z",
-          "id": "2133872235874238501",
-          "images": [
-            "https://pbs.twimg.com/media/HZ0JbLXaMAAeX5S.jpg"
-          ],
-          "text": "Clean rotation in weekly VWAP.\n\nAm I going to be right about the pivot date? https://t.co/VL1pv6T630"
-        },
         {
           "created_at": "2026-12-18T11:13:30.000Z",
           "id": "2133883347420189088",
@@ -1488,10 +1480,15 @@
           ],
           "reply_to_id": "2133939394713407631",
           "text": "\"how much trust can you have in thin books, short covering rallies where traders are on Holidays, and systematics haven't flipped , with a lack of consolidation period?\" https://t.co/JMDY38I28O"
+        },
+        {
+          "created_at": "2026-12-19T04:40:51.000Z",
+          "id": "2134146920939680144",
+          "quoted_text": "Remember how I said short $STRC / sell premiums in it?\n\nEvery day.. 80-120k was sitting just making sure it never got to peg. \n\nNever tell WS you are never giving the penny or tapping the ATM.. sure enough, these \u201ccrypto credit\u201d (idk what to call it \ud83e\udd21) stocks are nuking. https://t.co/GiFpdXF1Tq https://t.co/3n9JlPyVw5",
+          "text": "I do want to say 1 thing about Saylor and the Wall Street hunting rumour going around. \n\nIt was extremely odd this kept happening all summer while trying to get $STRC to peg. It was part of my big warnings & unsurity of the market. \n\nSome days, this was 120,000-160,000. But it was why I was selling premiums above cuz it was literally impossible to go above $100. \n\nNot exactly sure how the debt maturity walls are gonna play out in 2027-2028 either. \n\nThe buyback hasn\u2019t worked, there is no interest. Adding options was a mistake, a short sellers dream. Diluting MSTR, issuing too many shares, a now infinite cash drain. \n\nI don\u2019t understand some of these crypto companies long term goals."
         }
       ],
       "reads": {
-        "2133872235874238501": "No call: bearish on btc (65%, too unsure)",
         "2133883347420189088": "No call",
         "2133903455299445085": "No call: bearish on stocks/macro (same view as before)",
         "2133917899035484210": "No call",
@@ -1509,7 +1506,8 @@
         "2134076975090422086": "No call: bearish on btc (same view as before)",
         "2134084974236360986": "No call",
         "2134113306206163322": "No call: bearish on btc (65%, too unsure)",
-        "2134123382455300237": "No call: bearish on btc (same view as before)"
+        "2134123382455300237": "No call: bearish on btc (same view as before)",
+        "2134146920939680144": "No call: bearish on MSTR (same view as before)"
       },
       "replies": [
         {
@@ -1607,10 +1605,6 @@
         }
       ],
       "threads": {
-        "2131562846844813380": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131696270452609347": {
           "alerted": [],
           "self_replies": 1
@@ -2022,10 +2016,13 @@
         "2134113306206163322": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2134146920939680144": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133872235874238501": true,
         "2133883347420189088": true,
         "2133903455299445085": true,
         "2133909359176692182": false,
@@ -2059,7 +2056,8 @@
         "2134136930715746514": true,
         "2134138004537266547": false,
         "2134138691430056125": false,
-        "2134138714947498108": false
+        "2134138714947498108": false,
+        "2134146920939680144": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8964,5 +8962,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-18",
-  "updated_at": "2026-12-19T04:28:25+00:00"
+  "updated_at": "2026-12-19T04:42:28+00:00"
 }
