@@ -3800,7 +3800,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2134051851716936077",
+      "last_id": "2134290072446890381",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3836,12 +3836,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-15T23:31:26.000Z",
-          "id": "2132981891791995213",
-          "quoted_text": "@DeepDishEnjoyer @mackless_ This makes it more likely the lab result is subexponential with a lower constant, seems more likely to be further improveable on that an n^(1/3)",
-          "text": "wait is this actually bad for crypto in a non meme way https://t.co/O2QIgCQVwU"
-        },
         {
           "created_at": "2026-12-15T23:54:40.000Z",
           "id": "2132987736927637625",
@@ -3962,10 +3956,15 @@
           "id": "2134043400177332602",
           "reply_to_id": "2134042884760301807",
           "text": "@inerati @Franny8 like 1) volatile recently ipo'd stocks shouldn't be added to major indices and 2) the accumulation should be much more gradual and not a disgustingly large MOC"
+        },
+        {
+          "created_at": "2026-12-19T14:09:41.000Z",
+          "id": "2134290072446890381",
+          "quoted_text": "BREAKING: The SEC has scrapped the 2005 \"trade-through\" rule, which barred trades at worse prices than the best quote shown on another exchange.\n\nSEC Chair Paul Atkins says it \"impeded investor choice.\" Brokers still have a duty to seek the best execution.",
+          "text": "???? https://t.co/uQ99L87Yyn"
         }
       ],
       "reads": {
-        "2132981891791995213": "No call",
         "2132987736927637625": "No call: bearish on btc (60%, too unsure)",
         "2133003787442991435": "No call",
         "2133028828846919922": "No call",
@@ -3981,7 +3980,8 @@
         "2133634128281206977": "No call",
         "2133671435788865696": "No call",
         "2133745871489491087": "No call",
-        "2134024334159340019": "No call"
+        "2134024334159340019": "No call",
+        "2134290072446890381": "No call"
       },
       "replies": [
         {
@@ -4082,10 +4082,6 @@
         }
       ],
       "threads": {
-        "2128647600748544178": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128666108789973497": {
           "alerted": [],
           "self_replies": 0
@@ -4485,10 +4481,13 @@
         "2134024334159340019": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2134290072446890381": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2132981891791995213": true,
         "2132987736927637625": true,
         "2133003787442991435": true,
         "2133028828846919922": false,
@@ -4522,7 +4521,8 @@
         "2134037172369887702": false,
         "2134042884760301807": true,
         "2134043400177332602": true,
-        "2134051851716936077": false
+        "2134051851716936077": false,
+        "2134290072446890381": true
       },
       "user_id": "1598545553327067137"
     },
@@ -8954,5 +8954,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-19",
-  "updated_at": "2026-12-19T14:00:32+00:00"
+  "updated_at": "2026-12-19T14:10:29+00:00"
 }
