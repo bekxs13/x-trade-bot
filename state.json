@@ -3800,7 +3800,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2134296428436414706",
+      "last_id": "2134337807212802512",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3836,20 +3836,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-15T23:54:40.000Z",
-          "id": "2132987736927637625",
-          "images": [
-            "https://pbs.twimg.com/media/HZnlCWgWsAAL6-y.jpg"
-          ],
-          "quoted_text": "JUST IN: Peter Schiff predicts Bitcoin will crash to $25,000 by end of this year. https://t.co/nPd72av7Nh",
-          "text": "https://t.co/mcCsbwNgao https://t.co/Affky9EIxr"
-        },
-        {
-          "created_at": "2026-12-16T00:58:26.000Z",
-          "id": "2133003787442991435",
-          "text": "BREAKING NYT:\n\nJensen Huang admitted at a closed-door congressional hearing last week to fucking more domestic investors than he had previously acknowledged, including at least one 28 year old unemployed male who was in fintwit, according to people familiar with his presentation."
-        },
         {
           "created_at": "2026-12-16T02:37:57.000Z",
           "id": "2133028828846919922",
@@ -3962,11 +3948,20 @@
           "id": "2134290072446890381",
           "quoted_text": "BREAKING: The SEC has scrapped the 2005 \"trade-through\" rule, which barred trades at worse prices than the best quote shown on another exchange.\n\nSEC Chair Paul Atkins says it \"impeded investor choice.\" Brokers still have a duty to seek the best execution.",
           "text": "???? https://t.co/uQ99L87Yyn"
+        },
+        {
+          "created_at": "2026-12-19T17:19:21.000Z",
+          "id": "2134337805937496559",
+          "text": "there's a prevailing sense on here that anthropic is the only relevant lab now and while i understand that markets drive sentiment, this doesn't really make sense to me. not only are there us competitors, chinese labs will have a massive advantage in recursive hardware research"
+        },
+        {
+          "created_at": "2026-12-19T17:19:21.000Z",
+          "id": "2134337807212802512",
+          "reply_to_id": "2134337805937496559",
+          "text": "this is because there is a lot of upfront cost and time investment in setting up chip fabs - china has a TON of unused ghost fabs and I would be outright shocked if the chinese government doesn't orchestrate a handover to say deepseek for national security reasons"
         }
       ],
       "reads": {
-        "2132987736927637625": "No call: bearish on btc (60%, too unsure)",
-        "2133003787442991435": "No call",
         "2133028828846919922": "No call",
         "2133309437431488763": "No call",
         "2133320995813663209": "No call",
@@ -3981,7 +3976,9 @@
         "2133671435788865696": "No call",
         "2133745871489491087": "No call",
         "2134024334159340019": "No call",
-        "2134290072446890381": "No call"
+        "2134290072446890381": "No call",
+        "2134337805937496559": "No call",
+        "2134337807212802512": "Read together with the post it replies to"
       },
       "replies": [
         {
@@ -4082,10 +4079,6 @@
         }
       ],
       "threads": {
-        "2128666108789973497": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128682728715378958": {
           "alerted": [],
           "self_replies": 0
@@ -4485,11 +4478,13 @@
         "2134290072446890381": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2134337805937496559": {
+          "alerted": [],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2132987736927637625": true,
-        "2133003787442991435": true,
         "2133028828846919922": false,
         "2133309437431488763": false,
         "2133320995813663209": true,
@@ -4522,7 +4517,9 @@
         "2134051851716936077": false,
         "2134290072446890381": true,
         "2134293959211995580": true,
-        "2134296428436414706": false
+        "2134296428436414706": false,
+        "2134337805937496559": false,
+        "2134337807212802512": false
       },
       "user_id": "1598545553327067137"
     },
@@ -6233,7 +6230,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2134334984353730611",
+      "last_id": "2134337811612332230",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6410,12 +6407,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-18T20:05:33.000Z",
-          "id": "2134017241029197917",
-          "reply_to_id": "2134016548872634609",
-          "text": "@Wild_Randomness wow!"
-        },
-        {
           "created_at": "2026-12-18T20:08:34.000Z",
           "id": "2134018002106347856",
           "reply_to_id": "2134017563432521765",
@@ -6498,6 +6489,12 @@
           "id": "2134334984353730611",
           "reply_to_id": "2134190114377228402",
           "text": "@ThinkingUSD damn"
+        },
+        {
+          "created_at": "2026-12-19T17:19:23.000Z",
+          "id": "2134337811612332230",
+          "reply_to_id": "2134175178632593842",
+          "text": "@0xRacist best tweet on this platform maybe ever. free bro"
         }
       ],
       "threads": {
@@ -6929,7 +6926,6 @@
         "2133920257165173024": true,
         "2134010191972605958": true,
         "2134012470268432764": true,
-        "2134017241029197917": false,
         "2134018002106347856": false,
         "2134024422294278404": false,
         "2134035596784099705": true,
@@ -6943,7 +6939,8 @@
         "2134111031861637216": false,
         "2134120891705446839": false,
         "2134157882476175546": false,
-        "2134334984353730611": false
+        "2134334984353730611": false,
+        "2134337811612332230": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8954,5 +8951,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-19",
-  "updated_at": "2026-12-19T17:08:22+00:00"
+  "updated_at": "2026-12-19T17:20:30+00:00"
 }
