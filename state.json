@@ -1323,7 +1323,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2134088602091176399",
+      "last_id": "2134114024908619807",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1361,11 +1361,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-18T08:11:41.000Z",
-          "id": "2133837591929839760",
-          "text": "\u201cAnd so I joined Trout Capital. We went to Troutillions.\u201d \n\n\ud83d\udc1f\u2728\ud83c\udf50"
-        },
         {
           "created_at": "2026-12-18T09:10:52.000Z",
           "id": "2133852487644041488",
@@ -1486,10 +1481,14 @@
           ],
           "reply_to_id": "2133719717315801210",
           "text": "I swear to Christ man https://t.co/IGhyj6G7xU"
+        },
+        {
+          "created_at": "2026-12-19T02:27:16.000Z",
+          "id": "2134113306206163322",
+          "text": "The most Bitcoin Alpha in 1 thread, &amp; my outlook on Stocks, Volatility &amp; the conditions we are in. \n\nEveryone nailed the low &amp; is screaming for a euphoric recovery! \n\nEnjoy! @pear_protocol https://t.co/MK2G1umDej"
         }
       ],
       "reads": {
-        "2133837591929839760": "No call",
         "2133852487644041488": "No call: bearish on stocks/macro (same view as before)",
         "2133872235874238501": "No call: bearish on btc (65%, too unsure)",
         "2133883347420189088": "No call",
@@ -1507,15 +1506,10 @@
         "2133987069152362697": "No call",
         "2134048651366600953": "No call",
         "2134076975090422086": "No call: bearish on btc (same view as before)",
-        "2134084974236360986": "No call"
+        "2134084974236360986": "No call",
+        "2134113306206163322": "No call: bearish on btc (65%, too unsure)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-18T22:56:05.000Z",
-          "id": "2134060158473138219",
-          "reply_to_id": "2134059957452435689",
-          "text": "@chadxbt \ud83d\ude01\ud83c\udf7b\ud83e\udd42\ud83e\ude77"
-        },
         {
           "created_at": "2026-12-18T22:56:20.000Z",
           "id": "2134060222390108619",
@@ -1602,13 +1596,15 @@
           "id": "2134088602091176399",
           "reply_to_id": "2134088463511171365",
           "text": "@slawtistt OH\n\nYou should really watch Jan 3"
+        },
+        {
+          "created_at": "2026-12-19T02:30:08.000Z",
+          "id": "2134114024908619807",
+          "reply_to_id": "2134098181042434121",
+          "text": "@intheworldex Just go to the bottoms &amp; measure ranges :)"
         }
       ],
       "threads": {
-        "2131559974719594678": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131562846844813380": {
           "alerted": [],
           "self_replies": 0
@@ -2020,10 +2016,13 @@
         "2134076975090422086": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2134113306206163322": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133837591929839760": false,
         "2133852487644041488": true,
         "2133872235874238501": true,
         "2133883347420189088": true,
@@ -2041,7 +2040,6 @@
         "2133985578475753580": true,
         "2133987069152362697": true,
         "2134048651366600953": false,
-        "2134060158473138219": false,
         "2134060222390108619": false,
         "2134075394454438053": false,
         "2134076975090422086": true,
@@ -2057,7 +2055,9 @@
         "2134084974236360986": false,
         "2134086339536818506": false,
         "2134087614575813112": true,
-        "2134088602091176399": false
+        "2134088602091176399": false,
+        "2134113306206163322": true,
+        "2134114024908619807": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8962,5 +8962,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-18",
-  "updated_at": "2026-12-19T02:18:31+00:00"
+  "updated_at": "2026-12-19T02:31:43+00:00"
 }
