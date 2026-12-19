@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2134233979695882389",
+      "last_id": "2134268109838315535",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -409,13 +409,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-17T17:14:22.000Z",
-          "id": "2133611775732101482",
-          "quoted_text": "TPed 100% of tomorrow's calls across $QQQ and $SOXL. Letting the Jan calls ride for now and will revisit next week.\n\nThink there's still room for this bounce given positioning and sentiment. No change to my MT/HTF views, but no need to be married to them on tactical trades. https://t.co/FcOILuVKib https://t.co/0zDqeuWcuP",
-          "reply_to_id": "2133573205868810617",
-          "text": "Full tp for me and my quant here maybe chill til eoy, kinda flowing tho https://t.co/OOTwVFBtk2"
-        },
-        {
           "created_at": "2026-12-17T17:59:22.000Z",
           "id": "2133623101057601542",
           "images": [
@@ -524,6 +517,11 @@
           "created_at": "2026-12-19T10:26:47.000Z",
           "id": "2134233979695882389",
           "text": "Dune 3: Hard Eight / OBAA. Third act movie"
+        },
+        {
+          "created_at": "2026-12-19T12:42:24.000Z",
+          "id": "2134268109838315535",
+          "text": "First they came for the programmers, and I did not care for I was not a programmer\n\nThen they came for the mathematicians, and I did not care for I was not a mathematician \n\nThen they came for the biologists, and I\u2026 in the future I still won\u2019t care tbh super ambivalent"
         }
       ],
       "reads": {
@@ -540,7 +538,8 @@
         "2134133575502962918": "No call",
         "2134143343051374917": "No call",
         "2134161767593111790": "No call",
-        "2134233979695882389": "No call"
+        "2134233979695882389": "No call",
+        "2134268109838315535": "No call"
       },
       "replies": [
         {
@@ -638,10 +637,6 @@
         }
       ],
       "threads": {
-        "2128782161792954495": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128868875437834675": {
           "alerted": [
             "trade:SPX:short"
@@ -1065,10 +1060,13 @@
         "2134233979695882389": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2134268109838315535": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133611775732101482": true,
         "2133623101057601542": true,
         "2133639921063854195": true,
         "2133652343908635103": true,
@@ -1102,7 +1100,8 @@
         "2134161767593111790": true,
         "2134165258583605423": false,
         "2134174229742694570": false,
-        "2134233979695882389": false
+        "2134233979695882389": false,
+        "2134268109838315535": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8955,5 +8954,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-18",
-  "updated_at": "2026-12-19T12:32:19+00:00"
+  "updated_at": "2026-12-19T12:44:26+00:00"
 }
