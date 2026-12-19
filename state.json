@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2134268109838315535",
+      "last_id": "2134424588381749721",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -409,14 +409,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-17T17:59:22.000Z",
-          "id": "2133623101057601542",
-          "images": [
-            "https://pbs.twimg.com/media/HZwm1r8a0AAE5C4.jpg"
-          ],
-          "text": "Thank you @cerebras for the official gift as a call option community member (sold) https://t.co/qG3uvckdZM"
-        },
-        {
           "created_at": "2026-12-17T19:06:12.000Z",
           "id": "2133639921063854195",
           "reply_to_id": "2133639726884425780",
@@ -522,10 +514,14 @@
           "created_at": "2026-12-19T12:42:24.000Z",
           "id": "2134268109838315535",
           "text": "First they came for the programmers, and I did not care for I was not a programmer\n\nThen they came for the mathematicians, and I did not care for I was not a mathematician \n\nThen they came for the biologists, and I\u2026 in the future I still won\u2019t care tbh super ambivalent"
+        },
+        {
+          "created_at": "2026-12-19T23:04:12.000Z",
+          "id": "2134424588381749721",
+          "text": "Denis Villeneueve\u2019s Vultures 2"
         }
       ],
       "reads": {
-        "2133623101057601542": "TRADE EXIT Cerebras",
         "2133652343908635103": "No call: bullish on biotech (65%, too unsure)",
         "2133666369787093057": "No call",
         "2133671235854950601": "VIEW bearish on semis/ai stocks",
@@ -539,7 +535,8 @@
         "2134143343051374917": "No call",
         "2134161767593111790": "No call",
         "2134233979695882389": "No call",
-        "2134268109838315535": "No call"
+        "2134268109838315535": "No call",
+        "2134424588381749721": "No call"
       },
       "replies": [
         {
@@ -637,12 +634,6 @@
         }
       ],
       "threads": {
-        "2128868875437834675": {
-          "alerted": [
-            "trade:SPX:short"
-          ],
-          "self_replies": 0
-        },
         "2128897038826017256": {
           "alerted": [],
           "self_replies": 0
@@ -1064,10 +1055,13 @@
         "2134268109838315535": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2134424588381749721": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133623101057601542": true,
         "2133639921063854195": true,
         "2133652343908635103": true,
         "2133653098522640615": true,
@@ -1101,7 +1095,8 @@
         "2134165258583605423": false,
         "2134174229742694570": false,
         "2134233979695882389": false,
-        "2134268109838315535": false
+        "2134268109838315535": false,
+        "2134424588381749721": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8939,5 +8934,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-19",
-  "updated_at": "2026-12-19T23:02:38+00:00"
+  "updated_at": "2026-12-19T23:06:30+00:00"
 }
