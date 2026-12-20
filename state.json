@@ -6218,7 +6218,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2134721659022316030",
+      "last_id": "2134723060473233890",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6254,11 +6254,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-17T13:31:42.000Z",
-          "id": "2133555740056887591",
-          "text": "LIVE: The Howard Lutnick TRIALS, Raise Rates NOW, RIP Anna's Archive https://t.co/LR7l5ZnLrR"
-        },
         {
           "created_at": "2026-12-17T14:04:37.000Z",
           "id": "2133564021400089015",
@@ -6366,10 +6361,15 @@
           "created_at": "2026-12-20T18:44:39.000Z",
           "id": "2134721659022316030",
           "text": "the only moat left is the thing i am uniquely well positioned to benefit from"
+        },
+        {
+          "created_at": "2026-12-20T18:49:03.000Z",
+          "id": "2134722766041403746",
+          "reply_to_id": "2134721659022316030",
+          "text": "the human content creators seem to unanimously agree there will be a huge premium on human content, i tend to agree (as a human content creator) but might be cope. i\u2019m not streaming to position for the singularity or whatever i just want to get skilled and competent and it\u2019s the obvious thing i should probably do when i wake up tmrw morning to accomplish that goal"
         }
       ],
       "reads": {
-        "2133555740056887591": "No call",
         "2133564021400089015": "No call",
         "2133568969533779987": "No call",
         "2133577412759949323": "No call",
@@ -6385,15 +6385,10 @@
         "2134711409141305477": "No call",
         "2134712011074211929": "No call",
         "2134713274541432880": "No call",
-        "2134721659022316030": "No call"
+        "2134721659022316030": "No call",
+        "2134722766041403746": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-19T22:39:00.000Z",
-          "id": "2134418246157885803",
-          "reply_to_id": "2134364444784214241",
-          "text": "@0xpusk @splitbycomma lmao"
-        },
         {
           "created_at": "2026-12-19T22:43:13.000Z",
           "id": "2134419307430088927",
@@ -6477,6 +6472,12 @@
           "id": "2134721164119286226",
           "reply_to_id": "2134721052349763655",
           "text": "@404flipped ideally i\u2019m in this for like 4 more days max"
+        },
+        {
+          "created_at": "2026-12-20T18:50:13.000Z",
+          "id": "2134723060473233890",
+          "reply_to_id": "2134722444946723127",
+          "text": "@DavidSacks why did you not front run and or significantly contribute to writing these rules as the ai czar? how did we get here"
         }
       ],
       "threads": {
@@ -6884,11 +6885,10 @@
         },
         "2134721659022316030": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2133555740056887591": true,
         "2133564021400089015": true,
         "2133568969533779987": false,
         "2133577412759949323": true,
@@ -6899,7 +6899,6 @@
         "2134355205538164947": false,
         "2134368647238037692": false,
         "2134373578611323086": false,
-        "2134418246157885803": false,
         "2134419307430088927": false,
         "2134422885661909348": false,
         "2134423651739177313": false,
@@ -6922,7 +6921,9 @@
         "2134712011074211929": false,
         "2134713274541432880": true,
         "2134721164119286226": true,
-        "2134721659022316030": false
+        "2134721659022316030": false,
+        "2134722766041403746": false,
+        "2134723060473233890": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8933,5 +8934,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-20",
-  "updated_at": "2026-12-20T18:46:29+00:00"
+  "updated_at": "2026-12-20T18:50:28+00:00"
 }
