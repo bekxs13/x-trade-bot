@@ -3806,7 +3806,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2134689404522484071",
+      "last_id": "2134690085266198627",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3842,12 +3842,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-17T05:05:51.000Z",
-          "id": "2133428436551287152",
-          "reply_to_id": "2133428402401198110",
-          "text": "@based16z"
-        },
         {
           "created_at": "2026-12-17T05:13:01.000Z",
           "id": "2133430241943060984",
@@ -3959,10 +3953,18 @@
           "created_at": "2026-12-20T16:36:29.000Z",
           "id": "2134689404522484071",
           "text": "anthropic did the right thing in restricting use of their models for ai research after seeing the rapid self-improvement gains of ibm bob"
+        },
+        {
+          "created_at": "2026-12-20T16:39:11.000Z",
+          "id": "2134690085266198627",
+          "images": [
+            "https://pbs.twimg.com/tweet_video_thumb/HZ_xUJ1W8AEfSMm.jpg"
+          ],
+          "quoted_text": "BREAKING: JPMorgan accuser Chirayu Rana admits in court he has never been married. https://t.co/BoVbNy6nkq",
+          "text": "https://t.co/JtJ5MPVS0d https://t.co/SHfRqA7vhg"
         }
       ],
       "reads": {
-        "2133428436551287152": "Read together with the post it replies to",
         "2133605702346432656": "No call",
         "2133634128281206977": "No call",
         "2133671435788865696": "No call",
@@ -3978,7 +3980,8 @@
         "2134473508553887816": "No call",
         "2134477836287087103": "No call",
         "2134542421480579541": "No call",
-        "2134689404522484071": "No call"
+        "2134689404522484071": "No call",
+        "2134690085266198627": "No call"
       },
       "replies": [
         {
@@ -4073,12 +4076,6 @@
         }
       ],
       "threads": {
-        "2128978615408972264": {
-          "alerted": [
-            "bias:crypto market:bearish"
-          ],
-          "self_replies": 0
-        },
         "2128984917954445488": {
           "alerted": [
             "bias:btc:bearish"
@@ -4476,10 +4473,13 @@
         "2134689404522484071": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2134690085266198627": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133428436551287152": false,
         "2133430241943060984": false,
         "2133588595638202434": false,
         "2133605702346432656": true,
@@ -4513,7 +4513,8 @@
         "2134511309056029139": false,
         "2134542421480579541": false,
         "2134659456889663662": false,
-        "2134689404522484071": false
+        "2134689404522484071": false,
+        "2134690085266198627": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8940,5 +8941,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-20",
-  "updated_at": "2026-12-20T16:38:25+00:00"
+  "updated_at": "2026-12-20T16:40:29+00:00"
 }
