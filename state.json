@@ -6225,7 +6225,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2134684737017143531",
+      "last_id": "2134685528557810112",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6261,11 +6261,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-17T01:26:07.000Z",
-          "id": "2133373141313552385",
-          "text": "as a non engineer it\u2019s genuinely hard to believe people used to code everything by hand"
-        },
         {
           "created_at": "2026-12-17T01:29:49.000Z",
           "id": "2133374072872734791",
@@ -6373,10 +6368,15 @@
           "created_at": "2026-12-20T16:09:37.000Z",
           "id": "2134682644927369380",
           "text": "david sacks had two years to try and stop the Anthropic orwell terror reign while he was the ai czar, didn\u2019t do it now spends all of his effort begging someone else to. like bro it was you!! it was supposed to be you"
+        },
+        {
+          "created_at": "2026-12-20T16:21:05.000Z",
+          "id": "2134685528557810112",
+          "reply_to_id": "2134682644927369380",
+          "text": "look i don\u2019t work in government, have no concept for how shit it is and am an enjoyer of the all in podcast. just not sure what to make of DS begging for help. doesn\u2019t feel great"
         }
       ],
       "reads": {
-        "2133373141313552385": "No call",
         "2133374072872734791": "No call",
         "2133385788729471199": "No call",
         "2133540775543574574": "No call",
@@ -6392,7 +6392,8 @@
         "2134355205538164947": "No call",
         "2134368647238037692": "No call",
         "2134373578611323086": "No call",
-        "2134682644927369380": "No call"
+        "2134682644927369380": "No call",
+        "2134685528557810112": "No call"
       },
       "replies": [
         {
@@ -6891,11 +6892,10 @@
         },
         "2134682644927369380": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2133373141313552385": false,
         "2133374072872734791": false,
         "2133375905347313923": false,
         "2133376045260607954": false,
@@ -6929,7 +6929,8 @@
         "2134485237610746352": false,
         "2134682644927369380": false,
         "2134683322743955900": false,
-        "2134684737017143531": false
+        "2134684737017143531": false,
+        "2134685528557810112": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8940,5 +8941,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-20",
-  "updated_at": "2026-12-20T16:18:24+00:00"
+  "updated_at": "2026-12-20T16:22:26+00:00"
 }
