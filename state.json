@@ -3794,7 +3794,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2134473165678289369",
+      "last_id": "2134473508553887816",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3830,12 +3830,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-17T02:18:56.000Z",
-          "id": "2133386433452761197",
-          "quoted_text": "Using the coding of Codex (GPT-6.3 Astra) and a weird idea I had about gradient libraries, I created a new NES 3D engine prototype that runs on original hardware (MMC5) without 3D acceleration\n\nBX3D can display 3D objects or power a Mario 64-style platformer\n\n#Buildermas day 10 https://t.co/sQpfNnawoG",
-          "text": "that's cool as shit https://t.co/Ylu6gCcbV2"
-        },
         {
           "created_at": "2026-12-17T04:26:40.000Z",
           "id": "2133418576069501388",
@@ -3952,10 +3946,14 @@
             "https://pbs.twimg.com/media/HZ8sA4mWgAA6wQR.png"
           ],
           "text": "https://t.co/fidh9EouHt"
+        },
+        {
+          "created_at": "2026-12-20T02:18:35.000Z",
+          "id": "2134473508553887816",
+          "text": "arithmetic tensor geometry can solve multiple millennium prize problems but it can't help me find a wife"
         }
       ],
       "reads": {
-        "2133386433452761197": "No call",
         "2133418576069501388": "No call",
         "2133424594597871969": "No call",
         "2133428402401198110": "No call",
@@ -3971,7 +3969,8 @@
         "2134380836103532997": "No call",
         "2134468109838794949": "No call",
         "2134471045193277943": "No call",
-        "2134473165678289369": "No call"
+        "2134473165678289369": "No call",
+        "2134473508553887816": "No call"
       },
       "replies": [
         {
@@ -4069,10 +4068,6 @@
         }
       ],
       "threads": {
-        "2128928097189699677": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128950387088728281": {
           "alerted": [],
           "self_replies": 0
@@ -4472,10 +4467,13 @@
         "2134473165678289369": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2134473508553887816": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133386433452761197": false,
         "2133418576069501388": false,
         "2133424594597871969": false,
         "2133428402401198110": false,
@@ -4509,7 +4507,8 @@
         "2134471617140936815": false,
         "2134471978371428835": false,
         "2134472941941227759": false,
-        "2134473165678289369": false
+        "2134473165678289369": false,
+        "2134473508553887816": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8936,5 +8935,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-19",
-  "updated_at": "2026-12-20T02:18:40+00:00"
+  "updated_at": "2026-12-20T02:20:39+00:00"
 }
