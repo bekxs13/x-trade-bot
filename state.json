@@ -1306,7 +1306,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2134732332364177673",
+      "last_id": "2134735435662590420",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1344,14 +1344,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-18T15:12:17.000Z",
-          "id": "2133943441650585789",
-          "images": [
-            "https://pbs.twimg.com/media/HZ1KPVbb0AEKxQm.png"
-          ],
-          "text": "This is funny cuz we either sit up here in the SPX all day or we drop 50-100 points https://t.co/mvbLV2AV9B"
-        },
         {
           "created_at": "2026-12-18T15:50:35.000Z",
           "id": "2133953076944093330",
@@ -1478,10 +1470,14 @@
           "id": "2134721732057682129",
           "quoted_text": "@CobraBitcoin i think he'll move them :) let's see...\n\n(the idea that he's dead, or burned his keys, because lots of old coins didnt move - pure speculation)",
           "text": "*BigTrout\u2019s \u201cSatoshi comes online\u201d back in 2026 tweet gets brought up* https://t.co/yHmjVS0TVZ"
+        },
+        {
+          "created_at": "2026-12-20T19:39:23.000Z",
+          "id": "2134735435662590420",
+          "text": "Guy who is short XMR doesn\u2019t realize a DPRK member accidentally lost access to his full stack into the chart, which created a permanent higher floor  \n\nAs always, fuck zcash"
         }
       ],
       "reads": {
-        "2133943441650585789": "No call",
         "2133953076944093330": "No call: bullish on SPX (same view as before)",
         "2133956836823113791": "No call: bullish on SPX (65%, too unsure)",
         "2133960170925597110": "No call: bullish on SPX (same view as before)",
@@ -1500,7 +1496,8 @@
         "2134488697798324629": "No call",
         "2134521758162288957": "No call: neutral on btc (60%, too unsure)",
         "2134716590147199487": "No call",
-        "2134721732057682129": "No call"
+        "2134721732057682129": "No call",
+        "2134735435662590420": "No call: bullish on XMR (55%, too unsure)"
       },
       "replies": [
         {
@@ -1595,10 +1592,6 @@
         }
       ],
       "threads": {
-        "2131880563363770681": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131885304676270187": {
           "alerted": [],
           "self_replies": 1
@@ -2010,10 +2003,13 @@
         "2134721732057682129": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2134735435662590420": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133943441650585789": true,
         "2133953076944093330": true,
         "2133956836823113791": true,
         "2133960170925597110": true,
@@ -2047,7 +2043,8 @@
         "2134721732057682129": true,
         "2134721815608254763": false,
         "2134731517922521428": false,
-        "2134732332364177673": false
+        "2134732332364177673": false,
+        "2134735435662590420": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8934,5 +8931,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-20",
-  "updated_at": "2026-12-20T19:28:24+00:00"
+  "updated_at": "2026-12-20T19:42:28+00:00"
 }
