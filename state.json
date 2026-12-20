@@ -1306,7 +1306,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2134747206746005919",
+      "last_id": "2134758172833485085",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1501,12 +1501,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-20T18:01:24.000Z",
-          "id": "2134710776711856216",
-          "reply_to_id": "2134692229897687183",
-          "text": "@ItsCrptoRick @InsilicoTrading \ud83e\ude77"
-        },
-        {
           "created_at": "2026-12-20T18:02:02.000Z",
           "id": "2134710936187584830",
           "reply_to_id": "2134638166774628515",
@@ -1589,6 +1583,15 @@
           "id": "2134747206746005919",
           "reply_to_id": "2134747000272765313",
           "text": "@skyiszen Nice to meet you, I am Trout!"
+        },
+        {
+          "created_at": "2026-12-20T21:09:44.000Z",
+          "id": "2134758172833485085",
+          "images": [
+            "https://pbs.twimg.com/media/HaAvGn1aoAAiiXM.png"
+          ],
+          "reply_to_id": "2134754757860622835",
+          "text": "To be 100% honest I'm kinda baiting here for clicks, BUT there is some truth behind it: \n\nAs the story goes (as I remember it) someone laundered like $330m+ thru XMR but; it's basically just stuck there now & is now irretrievable. \n\nSo it's like.. locked supply I guess lmao (and obvs the MC of Monero isn't that big compared to something like BTC) \n\n*Update I just got Gemini to verify this lmao*"
         }
       ],
       "threads": {
@@ -2027,7 +2030,6 @@
         "2134438316682756498": true,
         "2134488697798324629": true,
         "2134521758162288957": true,
-        "2134710776711856216": false,
         "2134710936187584830": false,
         "2134716590147199487": false,
         "2134718254077927927": false,
@@ -2044,7 +2046,8 @@
         "2134735435662590420": true,
         "2134737184104288653": false,
         "2134737907768517099": false,
-        "2134747206746005919": false
+        "2134747206746005919": false,
+        "2134758172833485085": true
       },
       "user_id": "1841011241877168128"
     },
@@ -6214,7 +6217,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2134757744720900604",
+      "last_id": "2134758046110793811",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6250,12 +6253,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-18T19:46:35.000Z",
-          "id": "2134012470268432764",
-          "reply_to_id": "2134010191972605958",
-          "text": "don\u2019t check my fomo wallet lmfao"
-        },
         {
           "created_at": "2026-12-19T18:28:30.000Z",
           "id": "2134355205538164947",
@@ -6360,10 +6357,15 @@
           "created_at": "2026-12-20T21:08:02.000Z",
           "id": "2134757744720900604",
           "text": "just finished my will and i\u2019m donating all that shit to charity there\u2019s no way all these lunatics are right. i changed my mind. shoutout buffett"
+        },
+        {
+          "created_at": "2026-12-20T21:09:14.000Z",
+          "id": "2134758046110793811",
+          "reply_to_id": "2134757744720900604",
+          "text": "it\u2019s not my kids fault they\u2019re retarded, blame their mother"
         }
       ],
       "reads": {
-        "2134012470268432764": "No call",
         "2134355205538164947": "No call",
         "2134368647238037692": "No call",
         "2134373578611323086": "No call",
@@ -6378,7 +6380,8 @@
         "2134732167385149890": "No call",
         "2134754999754260759": "No call",
         "2134755803978690955": "No call",
-        "2134757744720900604": "No call"
+        "2134757744720900604": "No call",
+        "2134758046110793811": "No call"
       },
       "replies": [
         {
@@ -6877,11 +6880,10 @@
         },
         "2134757744720900604": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2134012470268432764": true,
         "2134355205538164947": false,
         "2134368647238037692": false,
         "2134373578611323086": false,
@@ -6915,7 +6917,8 @@
         "2134754999754260759": false,
         "2134755803978690955": false,
         "2134755967917281483": false,
-        "2134757744720900604": false
+        "2134757744720900604": false,
+        "2134758046110793811": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8926,5 +8929,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-20",
-  "updated_at": "2026-12-20T21:08:41+00:00"
+  "updated_at": "2026-12-20T21:10:31+00:00"
 }
