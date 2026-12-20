@@ -1306,7 +1306,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2134758876738379810",
+      "last_id": "2134763046191149175",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1344,11 +1344,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-18T15:50:35.000Z",
-          "id": "2133953076944093330",
-          "text": "I am like 90% sure we are going to 7400 SPX"
-        },
         {
           "created_at": "2026-12-18T16:05:31.000Z",
           "id": "2133956836823113791",
@@ -1475,10 +1470,17 @@
           "created_at": "2026-12-20T19:39:23.000Z",
           "id": "2134735435662590420",
           "text": "Guy who is short XMR doesn\u2019t realize a DPRK member accidentally lost access to his full stack into the chart, which created a permanent higher floor  \n\nAs always, fuck zcash"
+        },
+        {
+          "created_at": "2026-12-20T21:28:29.000Z",
+          "id": "2134762888061648920",
+          "images": [
+            "https://pbs.twimg.com/media/HaAzTLrWEAAA1FV.png"
+          ],
+          "text": "As we get closer and closer to the end of the cycle, I am debating at taking my first stab in a position within the next few days to weeks. \n\nIf you haven't already, checkout the Trout Capital Vault &amp; join us for the next cycle. \n\nSuper stoked &amp; thankful! @pear_protocol \ud83c\udf50\ud83d\udc1f\u2728 https://t.co/jJ09FvYqrg"
         }
       ],
       "reads": {
-        "2133953076944093330": "No call: bullish on SPX (same view as before)",
         "2133956836823113791": "No call: bullish on SPX (65%, too unsure)",
         "2133960170925597110": "No call: bullish on SPX (same view as before)",
         "2133978025117298774": "No call: bullish on SPX (same view as before)",
@@ -1497,15 +1499,10 @@
         "2134521758162288957": "No call: neutral on btc (60%, too unsure)",
         "2134716590147199487": "No call",
         "2134721732057682129": "No call",
-        "2134735435662590420": "No call: bullish on XMR (55%, too unsure)"
+        "2134735435662590420": "No call: bullish on XMR (55%, too unsure)",
+        "2134762888061648920": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-20T18:31:07.000Z",
-          "id": "2134718254077927927",
-          "reply_to_id": "2134718120594145763",
-          "text": "@SnipedSol Ayeee"
-        },
         {
           "created_at": "2026-12-20T18:35:26.000Z",
           "id": "2134719340624933356",
@@ -1592,13 +1589,15 @@
           "id": "2134758876738379810",
           "reply_to_id": "2134755472460874041",
           "text": "I do not trust the asset.\n\nI do not like the team & it's history\n\nIt got hacked by Opus by a multi year exploit that went unfound, no true way to verify its safety\n\nIt's shilled by underwater SOL KOLs/DEVs\n\nLot's offshore \"Hacks\" have laundered thru it, while it has an ETF & Monero doesn't screams that there has to be a way to trace it / backdoor it. \n\nI personally believe there is more .. \"intelligence\" tracking behind it."
+        },
+        {
+          "created_at": "2026-12-20T21:29:06.000Z",
+          "id": "2134763046191149175",
+          "reply_to_id": "2134762992353124758",
+          "text": "@judethad @pear_protocol JUDE MODE"
         }
       ],
       "threads": {
-        "2131885304676270187": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2131887471772520657": {
           "alerted": [],
           "self_replies": 0
@@ -2010,10 +2009,13 @@
         "2134735435662590420": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2134762888061648920": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133953076944093330": true,
         "2133956836823113791": true,
         "2133960170925597110": true,
         "2133978025117298774": true,
@@ -2031,7 +2033,6 @@
         "2134488697798324629": true,
         "2134521758162288957": true,
         "2134716590147199487": false,
-        "2134718254077927927": false,
         "2134719340624933356": false,
         "2134719356169011572": false,
         "2134719372614946877": false,
@@ -2047,7 +2048,9 @@
         "2134737907768517099": false,
         "2134747206746005919": false,
         "2134758172833485085": true,
-        "2134758876738379810": true
+        "2134758876738379810": true,
+        "2134762888061648920": true,
+        "2134763046191149175": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8929,5 +8932,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-20",
-  "updated_at": "2026-12-20T21:14:23+00:00"
+  "updated_at": "2026-12-20T21:30:24+00:00"
 }
