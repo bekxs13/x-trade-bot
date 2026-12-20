@@ -1306,7 +1306,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2134731517922521428",
+      "last_id": "2134732332364177673",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1504,12 +1504,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-20T08:08:09.000Z",
-          "id": "2134561478502215712",
-          "reply_to_id": "2134552463084863660",
-          "text": "@0xaranz @morphPOGdot23 @FortunaResearch Hmmm"
-        },
-        {
           "created_at": "2026-12-20T09:23:33.000Z",
           "id": "2134580453923487995",
           "reply_to_id": "2134579505243050308",
@@ -1592,6 +1586,12 @@
           "id": "2134731517922521428",
           "reply_to_id": "2134731196722507799",
           "text": "@Richard__324 \ud83d\ude2d"
+        },
+        {
+          "created_at": "2026-12-20T19:27:04.000Z",
+          "id": "2134732332364177673",
+          "reply_to_id": "2134732003866251635",
+          "text": "@RickyPrimes LMAO"
         }
       ],
       "threads": {
@@ -2031,7 +2031,6 @@
         "2134438316682756498": true,
         "2134488697798324629": true,
         "2134521758162288957": true,
-        "2134561478502215712": false,
         "2134580453923487995": false,
         "2134580505920336207": true,
         "2134582528250192243": false,
@@ -2047,7 +2046,8 @@
         "2134719467263607086": false,
         "2134721732057682129": true,
         "2134721815608254763": false,
-        "2134731517922521428": false
+        "2134731517922521428": false,
+        "2134732332364177673": false
       },
       "user_id": "1841011241877168128"
     },
@@ -6218,7 +6218,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2134723887627923473",
+      "last_id": "2134732167385149890",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6254,11 +6254,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-17T14:24:16.000Z",
-          "id": "2133568969533779987",
-          "text": "terrible news but howard lutnik has some juice  that was an incredible opening statement"
-        },
         {
           "created_at": "2026-12-17T14:57:49.000Z",
           "id": "2133577412759949323",
@@ -6366,10 +6361,15 @@
           "created_at": "2026-12-20T18:53:30.000Z",
           "id": "2134723887627923473",
           "text": "hey quick question for the chef: did he hand pick these vegetables or order them online?"
+        },
+        {
+          "created_at": "2026-12-20T19:26:24.000Z",
+          "id": "2134732167385149890",
+          "quoted_text": "@CobraBitcoin i think he'll move them :) let's see...\n\n(the idea that he's dead, or burned his keys, because lots of old coins didnt move - pure speculation)",
+          "text": "uh what https://t.co/hWTyTNhUWR"
         }
       ],
       "reads": {
-        "2133568969533779987": "No call",
         "2133577412759949323": "No call",
         "2133737683142766940": "No call",
         "2133920257165173024": "No call",
@@ -6385,7 +6385,8 @@
         "2134713274541432880": "No call",
         "2134721659022316030": "No call",
         "2134722766041403746": "No call",
-        "2134723887627923473": "No call"
+        "2134723887627923473": "No call",
+        "2134732167385149890": "No call"
       },
       "replies": [
         {
@@ -6480,10 +6481,6 @@
         }
       ],
       "threads": {
-        "2130318327834943589": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130352327400067225": {
           "alerted": [],
           "self_replies": 0
@@ -6885,10 +6882,13 @@
         "2134723887627923473": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2134732167385149890": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133568969533779987": false,
         "2133577412759949323": true,
         "2133737683142766940": false,
         "2133920257165173024": true,
@@ -6922,7 +6922,8 @@
         "2134721659022316030": false,
         "2134722766041403746": false,
         "2134723060473233890": false,
-        "2134723887627923473": false
+        "2134723887627923473": false,
+        "2134732167385149890": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8933,5 +8934,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-20",
-  "updated_at": "2026-12-20T19:24:23+00:00"
+  "updated_at": "2026-12-20T19:28:24+00:00"
 }
