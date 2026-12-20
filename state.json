@@ -1306,7 +1306,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2134758172833485085",
+      "last_id": "2134758876738379810",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1501,12 +1501,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-20T18:02:02.000Z",
-          "id": "2134710936187584830",
-          "reply_to_id": "2134638166774628515",
-          "text": "@thagoat168 Yup"
-        },
-        {
           "created_at": "2026-12-20T18:31:07.000Z",
           "id": "2134718254077927927",
           "reply_to_id": "2134718120594145763",
@@ -1592,6 +1586,12 @@
           ],
           "reply_to_id": "2134754757860622835",
           "text": "To be 100% honest I'm kinda baiting here for clicks, BUT there is some truth behind it: \n\nAs the story goes (as I remember it) someone laundered like $330m+ thru XMR but; it's basically just stuck there now & is now irretrievable. \n\nSo it's like.. locked supply I guess lmao (and obvs the MC of Monero isn't that big compared to something like BTC) \n\n*Update I just got Gemini to verify this lmao*"
+        },
+        {
+          "created_at": "2026-12-20T21:12:32.000Z",
+          "id": "2134758876738379810",
+          "reply_to_id": "2134755472460874041",
+          "text": "I do not trust the asset.\n\nI do not like the team & it's history\n\nIt got hacked by Opus by a multi year exploit that went unfound, no true way to verify its safety\n\nIt's shilled by underwater SOL KOLs/DEVs\n\nLot's offshore \"Hacks\" have laundered thru it, while it has an ETF & Monero doesn't screams that there has to be a way to trace it / backdoor it. \n\nI personally believe there is more .. \"intelligence\" tracking behind it."
         }
       ],
       "threads": {
@@ -2030,7 +2030,6 @@
         "2134438316682756498": true,
         "2134488697798324629": true,
         "2134521758162288957": true,
-        "2134710936187584830": false,
         "2134716590147199487": false,
         "2134718254077927927": false,
         "2134719340624933356": false,
@@ -2047,7 +2046,8 @@
         "2134737184104288653": false,
         "2134737907768517099": false,
         "2134747206746005919": false,
-        "2134758172833485085": true
+        "2134758172833485085": true,
+        "2134758876738379810": true
       },
       "user_id": "1841011241877168128"
     },
@@ -6217,7 +6217,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2134758532616475047",
+      "last_id": "2134758970112008682",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6253,11 +6253,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-19T19:21:54.000Z",
-          "id": "2134368647238037692",
-          "text": "artists should disclose if photoshop was used in their work"
-        },
         {
           "created_at": "2026-12-19T19:41:30.000Z",
           "id": "2134373578611323086",
@@ -6364,10 +6359,14 @@
           "id": "2134758319097082237",
           "reply_to_id": "2134758046110793811",
           "text": "the american red cross knows wtf is up. @RedCross big money for you"
+        },
+        {
+          "created_at": "2026-12-20T21:12:55.000Z",
+          "id": "2134758970112008682",
+          "text": "are we more afraid of china or the american company anthropic because it seems we\u2019re double losing"
         }
       ],
       "reads": {
-        "2134368647238037692": "No call",
         "2134373578611323086": "No call",
         "2134682644927369380": "No call",
         "2134685528557810112": "No call",
@@ -6381,7 +6380,8 @@
         "2134754999754260759": "No call",
         "2134755803978690955": "No call",
         "2134757744720900604": "No call",
-        "2134758046110793811": "No call"
+        "2134758046110793811": "No call",
+        "2134758970112008682": "No call"
       },
       "replies": [
         {
@@ -6476,10 +6476,6 @@
         }
       ],
       "threads": {
-        "2130376981464399876": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130383246315974785": {
           "alerted": [],
           "self_replies": 1
@@ -6881,10 +6877,13 @@
         "2134757744720900604": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2134758970112008682": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134368647238037692": false,
         "2134373578611323086": false,
         "2134423651739177313": false,
         "2134439243103805881": false,
@@ -6918,7 +6917,8 @@
         "2134757744720900604": false,
         "2134758046110793811": false,
         "2134758319097082237": false,
-        "2134758532616475047": false
+        "2134758532616475047": false,
+        "2134758970112008682": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8929,5 +8929,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-20",
-  "updated_at": "2026-12-20T21:12:24+00:00"
+  "updated_at": "2026-12-20T21:14:23+00:00"
 }
