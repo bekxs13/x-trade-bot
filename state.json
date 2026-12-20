@@ -6225,7 +6225,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2134711409141305477",
+      "last_id": "2134712011074211929",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6261,11 +6261,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-17T02:16:23.000Z",
-          "id": "2133385788729471199",
-          "text": "wait what do you mean my bank account is frozen because i asked claude a question about building a bomb?"
-        },
         {
           "created_at": "2026-12-17T12:32:14.000Z",
           "id": "2133540775543574574",
@@ -6374,10 +6369,15 @@
           "created_at": "2026-12-20T18:03:55.000Z",
           "id": "2134711409141305477",
           "text": "idk if it\u2019s just ant price but i am feeling the acceleration in an intense way this past month. it\u2019s endless"
+        },
+        {
+          "created_at": "2026-12-20T18:06:19.000Z",
+          "id": "2134712011074211929",
+          "reply_to_id": "2134711409141305477",
+          "text": "i spend every waking second on this app, preparing to run my live stream for three hours a day five days a week and i still hardly know how to figure out what\u2019s actually happening what matters and where we\u2019re at\n\nit\u2019s ridiculous"
         }
       ],
       "reads": {
-        "2133385788729471199": "No call",
         "2133540775543574574": "No call",
         "2133553308916912411": "No call",
         "2133555740056887591": "No call",
@@ -6393,7 +6393,8 @@
         "2134373578611323086": "No call",
         "2134682644927369380": "No call",
         "2134685528557810112": "No call",
-        "2134711409141305477": "No call"
+        "2134711409141305477": "No call",
+        "2134712011074211929": "No call"
       },
       "replies": [
         {
@@ -6892,11 +6893,10 @@
         },
         "2134711409141305477": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2133385788729471199": false,
         "2133540775543574574": false,
         "2133553308916912411": false,
         "2133555740056887591": true,
@@ -6930,7 +6930,8 @@
         "2134706195185520723": false,
         "2134706225795240300": false,
         "2134706547208921257": true,
-        "2134711409141305477": false
+        "2134711409141305477": false,
+        "2134712011074211929": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8941,5 +8942,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-20",
-  "updated_at": "2026-12-20T18:04:42+00:00"
+  "updated_at": "2026-12-20T18:06:39+00:00"
 }
