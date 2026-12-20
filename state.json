@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2134456162271584328",
+      "last_id": "2134477961835254231",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -409,12 +409,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-17T19:06:12.000Z",
-          "id": "2133639921063854195",
-          "reply_to_id": "2133639726884425780",
-          "text": "@FortuneOptions Debating short side now vs chill"
-        },
-        {
           "created_at": "2026-12-17T19:55:34.000Z",
           "id": "2133652343908635103",
           "text": "Feels kinda tempting to just own biotech indices for 27 if I had to be passive"
@@ -519,6 +513,12 @@
           "created_at": "2026-12-19T23:04:12.000Z",
           "id": "2134424588381749721",
           "text": "Denis Villeneueve\u2019s Vultures 2"
+        },
+        {
+          "created_at": "2026-12-20T02:36:17.000Z",
+          "id": "2134477961835254231",
+          "reply_to_id": "2134161767593111790",
+          "text": "1.7k likes \u201csentiment\u201d @lBattleRhino @stoicsavage"
         }
       ],
       "reads": {
@@ -536,7 +536,8 @@
         "2134161767593111790": "No call",
         "2134233979695882389": "No call",
         "2134268109838315535": "No call",
-        "2134424588381749721": "No call"
+        "2134424588381749721": "No call",
+        "2134477961835254231": "No call"
       },
       "replies": [
         {
@@ -1046,7 +1047,7 @@
         },
         "2134161767593111790": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         },
         "2134233979695882389": {
           "alerted": [],
@@ -1062,7 +1063,6 @@
         }
       },
       "trading": {
-        "2133639921063854195": true,
         "2133652343908635103": true,
         "2133653098522640615": true,
         "2133655663717016005": true,
@@ -1096,7 +1096,8 @@
         "2134268109838315535": false,
         "2134424588381749721": false,
         "2134431816664981918": false,
-        "2134456162271584328": true
+        "2134456162271584328": true,
+        "2134477961835254231": false
       },
       "user_id": "1446541960181858315"
     },
@@ -1305,7 +1306,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2134451317729050980",
+      "last_id": "2134478243743047775",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1497,12 +1498,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-19T21:01:12.000Z",
-          "id": "2134393635835982223",
-          "reply_to_id": "2134368650530632042",
-          "text": "@Stoiiic Yes we are setting lower lows in a down trend and lower highs and are losing 2024 higher lows / higher highs \n\nThis is safe to 80x long and I think you should be confident in thin books over the holidays on any relief rally.\n\n/s"
-        },
-        {
           "created_at": "2026-12-19T21:13:42.000Z",
           "id": "2134396783115772221",
           "reply_to_id": "2134394412281348277",
@@ -1585,6 +1580,12 @@
           "id": "2134451317729050980",
           "reply_to_id": "2134451207972548880",
           "text": "@chrisgrx_ Cheers my friend!! &lt;3"
+        },
+        {
+          "created_at": "2026-12-20T02:37:24.000Z",
+          "id": "2134478243743047775",
+          "reply_to_id": "2134478106195075402",
+          "text": "@Elve_eth @chrisgrx_ You ever put my name in a tweet with that guy's name beside it again and I'm going to have to do something about it"
         }
       ],
       "threads": {
@@ -2023,7 +2024,6 @@
         "2134113306206163322": true,
         "2134123382455300237": true,
         "2134146920939680144": true,
-        "2134393635835982223": true,
         "2134396783115772221": false,
         "2134410861037207580": false,
         "2134410916313919749": false,
@@ -2040,7 +2040,8 @@
         "2134443868552872180": false,
         "2134444095028531549": true,
         "2134446392190046606": false,
-        "2134451317729050980": false
+        "2134451317729050980": false,
+        "2134478243743047775": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8929,5 +8930,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-19",
-  "updated_at": "2026-12-20T02:36:29+00:00"
+  "updated_at": "2026-12-20T02:38:25+00:00"
 }
