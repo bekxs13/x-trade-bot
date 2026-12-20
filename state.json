@@ -6225,7 +6225,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2134706547208921257",
+      "last_id": "2134711409141305477",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6261,12 +6261,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-17T01:42:05.000Z",
-          "id": "2133377157368013099",
-          "reply_to_id": "2133376045260607954",
-          "text": "i realize my task for today is relatively valueless but i for sure feel the acceleration after not coding anything for 6 months"
-        },
         {
           "created_at": "2026-12-17T02:16:23.000Z",
           "id": "2133385788729471199",
@@ -6375,6 +6369,11 @@
           "id": "2134706225795240300",
           "reply_to_id": "2134706195185520723",
           "text": "dog YOU are the war \ud83d\ude2d"
+        },
+        {
+          "created_at": "2026-12-20T18:03:55.000Z",
+          "id": "2134711409141305477",
+          "text": "idk if it\u2019s just ant price but i am feeling the acceleration in an intense way this past month. it\u2019s endless"
         }
       ],
       "reads": {
@@ -6393,7 +6392,8 @@
         "2134368647238037692": "No call",
         "2134373578611323086": "No call",
         "2134682644927369380": "No call",
-        "2134685528557810112": "No call"
+        "2134685528557810112": "No call",
+        "2134711409141305477": "No call"
       },
       "replies": [
         {
@@ -6488,10 +6488,6 @@
         }
       ],
       "threads": {
-        "2130106235718631843": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2130276096469762266": {
           "alerted": [],
           "self_replies": 1
@@ -6893,10 +6889,13 @@
         "2134682644927369380": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2134711409141305477": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133377157368013099": false,
         "2133385788729471199": false,
         "2133540775543574574": false,
         "2133553308916912411": false,
@@ -6930,7 +6929,8 @@
         "2134703952885391555": false,
         "2134706195185520723": false,
         "2134706225795240300": false,
-        "2134706547208921257": true
+        "2134706547208921257": true,
+        "2134711409141305477": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8941,5 +8941,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-20",
-  "updated_at": "2026-12-20T18:02:21+00:00"
+  "updated_at": "2026-12-20T18:04:42+00:00"
 }
