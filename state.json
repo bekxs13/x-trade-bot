@@ -6225,7 +6225,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2134712011074211929",
+      "last_id": "2134713274541432880",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6261,12 +6261,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-17T12:32:14.000Z",
-          "id": "2133540775543574574",
-          "quoted_text": "waking up with each morning with schizophrenia about the state of the world",
-          "text": "wake up to a few seconds of pure bliss until i open this app and am immediately exposed to more horrors than a seventieth century world leader would experience in their entire life https://t.co/JkTXcsKzEj"
-        },
         {
           "created_at": "2026-12-17T13:22:03.000Z",
           "id": "2133553308916912411",
@@ -6375,10 +6369,14 @@
           "id": "2134712011074211929",
           "reply_to_id": "2134711409141305477",
           "text": "i spend every waking second on this app, preparing to run my live stream for three hours a day five days a week and i still hardly know how to figure out what\u2019s actually happening what matters and where we\u2019re at\n\nit\u2019s ridiculous"
+        },
+        {
+          "created_at": "2026-12-20T18:11:20.000Z",
+          "id": "2134713274541432880",
+          "text": "the only way to protest against anthropic is buying VVV on leverage"
         }
       ],
       "reads": {
-        "2133540775543574574": "No call",
         "2133553308916912411": "No call",
         "2133555740056887591": "No call",
         "2133564021400089015": "No call",
@@ -6394,7 +6392,8 @@
         "2134682644927369380": "No call",
         "2134685528557810112": "No call",
         "2134711409141305477": "No call",
-        "2134712011074211929": "No call"
+        "2134712011074211929": "No call",
+        "2134713274541432880": "No call"
       },
       "replies": [
         {
@@ -6489,10 +6488,6 @@
         }
       ],
       "threads": {
-        "2130276096469762266": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2130293426163974427": {
           "alerted": [],
           "self_replies": 0
@@ -6894,10 +6889,13 @@
         "2134711409141305477": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2134713274541432880": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133540775543574574": false,
         "2133553308916912411": false,
         "2133555740056887591": true,
         "2133564021400089015": true,
@@ -6931,7 +6929,8 @@
         "2134706225795240300": false,
         "2134706547208921257": true,
         "2134711409141305477": false,
-        "2134712011074211929": false
+        "2134712011074211929": false,
+        "2134713274541432880": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8942,5 +8941,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-20",
-  "updated_at": "2026-12-20T18:08:22+00:00"
+  "updated_at": "2026-12-20T18:12:24+00:00"
 }
