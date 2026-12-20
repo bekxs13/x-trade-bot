@@ -6214,7 +6214,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2134754999754260759",
+      "last_id": "2134755967917281483",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6250,17 +6250,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-18T01:34:41.000Z",
-          "id": "2133737683142766940",
-          "quoted_text": "xQc reveals what he worked on off-stream\n\nHe cooked. https://t.co/jmQ9wr9Rgh",
-          "text": "yeah i\u2019m about to get one shot again https://t.co/vjdKBJj3Sr"
-        },
-        {
-          "created_at": "2026-12-18T13:40:10.000Z",
-          "id": "2133920257165173024",
-          "text": "LIVE: Best Trades of the YEAR, xQc SAVED the AI Trade, WSOP Update, The Bio Rotation https://t.co/F1117BtVlF"
-        },
         {
           "created_at": "2026-12-18T19:37:32.000Z",
           "id": "2134010191972605958",
@@ -6363,11 +6352,21 @@
           "created_at": "2026-12-20T20:57:08.000Z",
           "id": "2134754999754260759",
           "text": "everytime i feel slightest grasp of wtf is going on a new rabbit hole appears and i\u2019m further away from when i started. i absolutely understand why most people will opt out from the \u201csingularity\u201d"
+        },
+        {
+          "created_at": "2026-12-20T21:00:20.000Z",
+          "id": "2134755803978690955",
+          "reply_to_id": "2134754999754260759",
+          "text": "surely the gov is gonna handle this well"
+        },
+        {
+          "created_at": "2026-12-20T21:00:59.000Z",
+          "id": "2134755967917281483",
+          "reply_to_id": "2134755803978690955",
+          "text": "yo imma play red dead for the rest of the day good luck"
         }
       ],
       "reads": {
-        "2133737683142766940": "No call",
-        "2133920257165173024": "No call",
         "2134010191972605958": "No call",
         "2134012470268432764": "No call",
         "2134355205538164947": "No call",
@@ -6382,7 +6381,8 @@
         "2134722766041403746": "No call",
         "2134723887627923473": "No call",
         "2134732167385149890": "No call",
-        "2134754999754260759": "No call"
+        "2134754999754260759": "No call",
+        "2134755803978690955": "No call"
       },
       "replies": [
         {
@@ -6881,12 +6881,10 @@
         },
         "2134754999754260759": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2133737683142766940": false,
-        "2133920257165173024": true,
         "2134010191972605958": true,
         "2134012470268432764": true,
         "2134355205538164947": false,
@@ -6919,7 +6917,9 @@
         "2134723887627923473": false,
         "2134732167385149890": true,
         "2134753298720735435": false,
-        "2134754999754260759": false
+        "2134754999754260759": false,
+        "2134755803978690955": false,
+        "2134755967917281483": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8930,5 +8930,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-20",
-  "updated_at": "2026-12-20T21:00:31+00:00"
+  "updated_at": "2026-12-20T21:01:41+00:00"
 }
