@@ -6217,7 +6217,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2134758046110793811",
+      "last_id": "2134758532616475047",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6253,11 +6253,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-19T18:28:30.000Z",
-          "id": "2134355205538164947",
-          "text": "weird time capsule right now where every viral youtube video has \u201cno ai\u201d in the title. this probably lasts for 6ish months then never again"
-        },
         {
           "created_at": "2026-12-19T19:21:54.000Z",
           "id": "2134368647238037692",
@@ -6363,10 +6358,15 @@
           "id": "2134758046110793811",
           "reply_to_id": "2134757744720900604",
           "text": "it\u2019s not my kids fault they\u2019re retarded, blame their mother"
+        },
+        {
+          "created_at": "2026-12-20T21:10:19.000Z",
+          "id": "2134758319097082237",
+          "reply_to_id": "2134758046110793811",
+          "text": "the american red cross knows wtf is up. @RedCross big money for you"
         }
       ],
       "reads": {
-        "2134355205538164947": "No call",
         "2134368647238037692": "No call",
         "2134373578611323086": "No call",
         "2134682644927369380": "No call",
@@ -6384,12 +6384,6 @@
         "2134758046110793811": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-19T22:57:26.000Z",
-          "id": "2134422885661909348",
-          "reply_to_id": "2134420911428358309",
-          "text": "@thokani cut em off"
-        },
         {
           "created_at": "2026-12-19T23:00:28.000Z",
           "id": "2134423651739177313",
@@ -6473,6 +6467,12 @@
           "id": "2134753298720735435",
           "reply_to_id": "2134744098963956202",
           "text": "@bystevenr unironically believe this"
+        },
+        {
+          "created_at": "2026-12-20T21:11:10.000Z",
+          "id": "2134758532616475047",
+          "reply_to_id": "2134758415205601539",
+          "text": "@frankdegods \ud83d\ude2d"
         }
       ],
       "threads": {
@@ -6884,10 +6884,8 @@
         }
       },
       "trading": {
-        "2134355205538164947": false,
         "2134368647238037692": false,
         "2134373578611323086": false,
-        "2134422885661909348": false,
         "2134423651739177313": false,
         "2134439243103805881": false,
         "2134442267893289062": false,
@@ -6918,7 +6916,9 @@
         "2134755803978690955": false,
         "2134755967917281483": false,
         "2134757744720900604": false,
-        "2134758046110793811": false
+        "2134758046110793811": false,
+        "2134758319097082237": false,
+        "2134758532616475047": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8929,5 +8929,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-20",
-  "updated_at": "2026-12-20T21:10:31+00:00"
+  "updated_at": "2026-12-20T21:12:24+00:00"
 }
