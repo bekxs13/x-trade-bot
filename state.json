@@ -2422,7 +2422,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2134941185797988423",
+      "last_id": "2134974524328403172",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2671,12 +2671,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-17T03:17:10.000Z",
-          "id": "2133401087910826019",
-          "quoted_text": "Year of Threadguy 2026 https://t.co/s9UG1YFAXB",
-          "text": "my goat https://t.co/tdpPCLIYuY"
-        },
-        {
           "created_at": "2026-12-17T17:01:03.000Z",
           "id": "2133608425921855874",
           "text": "qwerty really came back and max longed the bottom"
@@ -2787,10 +2781,17 @@
           "created_at": "2026-12-21T02:13:36.000Z",
           "id": "2134834639684473016",
           "text": "merry christmas"
+        },
+        {
+          "created_at": "2026-12-21T11:29:27.000Z",
+          "id": "2134974524328403172",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2134974395827539970/img/IbXa5Jg4TIJCGdlo.jpg"
+          ],
+          "text": "i think what separates good traders from great ones is how much money they're able to keep over time\n\nmaking money in favorable market conditions is easy. having a repeatable process, preserving capital during bad years and consistently compounding is what matters https://t.co/uO6zfwzT0V"
         }
       ],
       "reads": {
-        "2133401087910826019": "No call",
         "2133608425921855874": "No call",
         "2133608556536672393": "No call",
         "2133608703869718648": "No call",
@@ -2809,7 +2810,8 @@
         "2134044836286079136": "No call",
         "2134713721759162691": "No call",
         "2134743763058663577": "No call",
-        "2134834639684473016": "No call"
+        "2134834639684473016": "No call",
+        "2134974524328403172": "No call"
       },
       "replies": [
         {
@@ -2907,10 +2909,6 @@
         }
       ],
       "threads": {
-        "2130458771709210888": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130488059296694391": {
           "alerted": [],
           "self_replies": 0
@@ -3338,10 +3336,13 @@
         "2134834639684473016": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2134974524328403172": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133401087910826019": false,
         "2133608425921855874": true,
         "2133608556536672393": true,
         "2133608703869718648": true,
@@ -3375,7 +3376,8 @@
         "2134777807029080306": false,
         "2134809582442627293": false,
         "2134834639684473016": false,
-        "2134941185797988423": true
+        "2134941185797988423": true,
+        "2134974524328403172": true
       },
       "user_id": "973261472"
     },
@@ -8939,5 +8941,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-20",
-  "updated_at": "2026-12-21T11:14:43+00:00"
+  "updated_at": "2026-12-21T11:30:31+00:00"
 }
