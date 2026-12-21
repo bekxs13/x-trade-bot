@@ -1312,7 +1312,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135016589015859553",
+      "last_id": "2135017144954093701",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1508,12 +1508,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-21T05:19:54.000Z",
-          "id": "2134881525993025692",
-          "reply_to_id": "2134881300985082281",
-          "text": "@Tradermayne Tell me this is fake"
-        },
-        {
           "created_at": "2026-12-21T07:32:09.000Z",
           "id": "2134914808139157738",
           "reply_to_id": "2134913295295619185",
@@ -1596,6 +1590,12 @@
           "id": "2135016589015859553",
           "reply_to_id": "2135016308014305319",
           "text": "@Perpetual_long YOLO?"
+        },
+        {
+          "created_at": "2026-12-21T14:18:48.000Z",
+          "id": "2135017144954093701",
+          "reply_to_id": "2135016854825423130",
+          "text": "@Nomaticcap Adam Back replied to a tweet saying he thinks he will move his coins lol \n\nNow everyone\u2019s debating it and how awful and catastrophic it could be or how euphorically bullish, but trying to say Adam is Satoshi or who is Satoshi"
         }
       ],
       "threads": {
@@ -2035,7 +2035,6 @@
         "2134832765434757181": true,
         "2134843897507709305": true,
         "2134869490643132453": true,
-        "2134881525993025692": false,
         "2134914808139157738": false,
         "2134942312715456780": false,
         "2134944127133663360": true,
@@ -2051,7 +2050,8 @@
         "2135013340305141890": false,
         "2135014767899332998": false,
         "2135015653862191256": false,
-        "2135016589015859553": false
+        "2135016589015859553": false,
+        "2135017144954093701": true
       },
       "user_id": "1841011241877168128"
     },
@@ -3801,7 +3801,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2135001580466319477",
+      "last_id": "2135017243821895887",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3837,11 +3837,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-17T21:11:26.000Z",
-          "id": "2133671435788865696",
-          "text": "lol what the heck is this past 15-20 minutes in futures"
-        },
         {
           "created_at": "2026-12-18T02:07:13.000Z",
           "id": "2133745871489491087",
@@ -3958,10 +3953,15 @@
           "created_at": "2026-12-21T13:16:57.000Z",
           "id": "2135001580466319477",
           "text": "do you guys think aliens have a dmv"
+        },
+        {
+          "created_at": "2026-12-21T14:19:12.000Z",
+          "id": "2135017243821895887",
+          "reply_to_id": "2135017134157599160",
+          "text": "@zagrebbi (to be clear im implying normal people never liked him)"
         }
       ],
       "reads": {
-        "2133671435788865696": "No call",
         "2133745871489491087": "No call",
         "2134024334159340019": "No call",
         "2134290072446890381": "No call",
@@ -3982,12 +3982,6 @@
         "2135001580466319477": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-20T02:11:04.000Z",
-          "id": "2134471617140936815",
-          "reply_to_id": "2134471484810887267",
-          "text": "@DemocraticLuntz drug wars was cool but i was busy coding my own games on my ti-83"
-        },
         {
           "created_at": "2026-12-20T02:12:30.000Z",
           "id": "2134471978371428835",
@@ -4077,6 +4071,12 @@
           "id": "2134996015610544316",
           "reply_to_id": "2134907423316140343",
           "text": "@wmlaidley @crosstown_line okay, so? the infrastructure is obviously there and there are pedestrians everywhere"
+        },
+        {
+          "created_at": "2026-12-21T14:18:46.000Z",
+          "id": "2135017134157599160",
+          "reply_to_id": "2134775380523262225",
+          "text": "@zagrebbi you are in the most retarded bubble"
         }
       ],
       "threads": {
@@ -4482,7 +4482,6 @@
         }
       },
       "trading": {
-        "2133671435788865696": true,
         "2133745871489491087": false,
         "2134024334159340019": true,
         "2134043400177332602": true,
@@ -4492,7 +4491,6 @@
         "2134380836103532997": false,
         "2134468109838794949": false,
         "2134471045193277943": false,
-        "2134471617140936815": false,
         "2134471978371428835": false,
         "2134472941941227759": false,
         "2134473165678289369": false,
@@ -4516,7 +4514,9 @@
         "2134872070354018355": false,
         "2134873794921849212": false,
         "2134996015610544316": false,
-        "2135001580466319477": false
+        "2135001580466319477": false,
+        "2135017134157599160": false,
+        "2135017243821895887": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8939,5 +8939,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-21",
-  "updated_at": "2026-12-21T14:18:42+00:00"
+  "updated_at": "2026-12-21T14:20:25+00:00"
 }
