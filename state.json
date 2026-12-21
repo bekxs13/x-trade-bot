@@ -50,12 +50,12 @@
         },
         "semis/ai stocks": {
           "market": "stocks",
-          "post_id": "2133671235854950601",
-          "reason": "Quotes his own 'Mu/soxx weak into print sus' and adds 'Sus / goodbye / fun bull market', which reads as calling the end of the semis run. That flips his recorded bullish semis view from yesterday.",
+          "post_id": "2135095015441572040",
+          "reason": "He replies \"Yeah\" to a quoted post calling something \"incredibly bearish semis/compute\", which matches his recorded bearish view on semis/AI stocks.",
           "scope": "semis/ai stocks",
           "since": "2026-12-17",
           "stance": "bearish",
-          "updated_at": "2026-12-17T21:10:38.000Z"
+          "updated_at": "2026-12-21T19:28:14.000Z"
         },
         "speculative assets": {
           "market": "macro",
@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135082389974163599",
+      "last_id": "2135095015441572040",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -409,12 +409,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-17T21:10:38.000Z",
-          "id": "2133671235854950601",
-          "quoted_text": "@Wild_Randomness Mu/soxx weak into print sussussu imo but lessee blowout would go crazy",
-          "text": "Sus / goodbye / fun bull market / happy holidays https://t.co/9ybRWxbnkC"
-        },
-        {
           "created_at": "2026-12-17T23:22:19.000Z",
           "id": "2133704371619959140",
           "text": "Fc us500 d 21ema"
@@ -527,10 +521,15 @@
             "https://pbs.twimg.com/media/HaFWGcmXEAA_dzd.jpg"
           ],
           "text": "I hate commercial air travel https://t.co/hiayA92R4B"
+        },
+        {
+          "created_at": "2026-12-21T19:28:14.000Z",
+          "id": "2135095015441572040",
+          "quoted_text": "FYI this is incredibly bearish semis/compute. https://t.co/JULkNue8qH",
+          "text": "Yeah https://t.co/4N28koGvGW"
         }
       ],
       "reads": {
-        "2133671235854950601": "VIEW bearish on semis/ai stocks",
         "2133704371619959140": "No call",
         "2133734711604437195": "No call",
         "2133981863295516942": "No call",
@@ -548,7 +547,8 @@
         "2134845544841515175": "No call",
         "2134891217259466905": "No call",
         "2135021498188325108": "No call",
-        "2135082389974163599": "No call"
+        "2135082389974163599": "No call",
+        "2135095015441572040": "No call: bearish on semis/ai stocks (same view as before)"
       },
       "replies": [
         {
@@ -646,12 +646,6 @@
         }
       ],
       "threads": {
-        "2129003422494105878": {
-          "alerted": [
-            "trade:BTC:long"
-          ],
-          "self_replies": 1
-        },
         "2129013412562935947": {
           "alerted": [],
           "self_replies": 0
@@ -1069,10 +1063,13 @@
         "2135082389974163599": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135095015441572040": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133671235854950601": true,
         "2133704371619959140": true,
         "2133734711604437195": false,
         "2133735832301506881": true,
@@ -1106,7 +1103,8 @@
         "2135006829193113786": false,
         "2135021498188325108": true,
         "2135024072631128074": true,
-        "2135082389974163599": false
+        "2135082389974163599": false,
+        "2135095015441572040": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8946,5 +8944,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-21",
-  "updated_at": "2026-12-21T19:12:20+00:00"
+  "updated_at": "2026-12-21T19:30:32+00:00"
 }
