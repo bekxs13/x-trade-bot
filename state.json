@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135006829193113786",
+      "last_id": "2135021498188325108",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -409,12 +409,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-17T20:09:06.000Z",
-          "id": "2133655748517474715",
-          "reply_to_id": "2133655663717016005",
-          "text": "@0xsmac Too much tech beta to want to trade comfortably and bunch of narrative flows absorbed by ant itself for now"
-        },
-        {
           "created_at": "2026-12-17T20:51:18.000Z",
           "id": "2133666369787093057",
           "quoted_text": "@0xsmac Too much tech beta to want to trade comfortably and bunch of narrative flows absorbed by ant itself for now",
@@ -523,6 +517,14 @@
             "https://pbs.twimg.com/media/HaCoNwOXUAAt-AB.jpg"
           ],
           "text": "https://t.co/bTThS2GclL"
+        },
+        {
+          "created_at": "2026-12-21T14:36:06.000Z",
+          "id": "2135021498188325108",
+          "images": [
+            "https://pbs.twimg.com/media/HaEety-WYAAFQWL.jpg"
+          ],
+          "text": "Welcome to the Nasdaq! https://t.co/uBqBcMc0fB"
         }
       ],
       "reads": {
@@ -543,7 +545,8 @@
         "2134477961835254231": "No call",
         "2134820370595086383": "No call",
         "2134845544841515175": "No call",
-        "2134891217259466905": "No call"
+        "2134891217259466905": "No call",
+        "2135021498188325108": "No call"
       },
       "replies": [
         {
@@ -641,12 +644,6 @@
         }
       ],
       "threads": {
-        "2128951208501248067": {
-          "alerted": [
-            "trade:BTC:trim"
-          ],
-          "self_replies": 1
-        },
         "2128975671838072888": {
           "alerted": [],
           "self_replies": 0
@@ -1066,10 +1063,13 @@
         "2134891217259466905": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135021498188325108": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133655748517474715": true,
         "2133666369787093057": true,
         "2133671235854950601": true,
         "2133704371619959140": true,
@@ -1103,7 +1103,8 @@
         "2134840520279290179": false,
         "2134845544841515175": false,
         "2134891217259466905": false,
-        "2135006829193113786": false
+        "2135006829193113786": false,
+        "2135021498188325108": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8943,5 +8944,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-21",
-  "updated_at": "2026-12-21T14:32:37+00:00"
+  "updated_at": "2026-12-21T14:36:23+00:00"
 }
