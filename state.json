@@ -1313,7 +1313,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135034138659041411",
+      "last_id": "2135034795478720543",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1505,12 +1505,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-21T15:02:56.000Z",
-          "id": "2135028249994629382",
-          "reply_to_id": "2135028074584457258",
-          "text": "@BudoBudoquant \ud83c\udf7b\ud83d\ude01\ud83e\udd1d\ud83e\ude77"
-        },
-        {
           "created_at": "2026-12-21T15:03:21.000Z",
           "id": "2135028355976364466",
           "reply_to_id": "2135028144788939107",
@@ -1593,6 +1587,12 @@
           "id": "2135034138659041411",
           "reply_to_id": "2135033421596422484",
           "text": "@ItsCrptoRick MEAH"
+        },
+        {
+          "created_at": "2026-12-21T15:28:56.000Z",
+          "id": "2135034795478720543",
+          "reply_to_id": "2135034700775469365",
+          "text": "@tptrades Wow"
         }
       ],
       "threads": {
@@ -2033,7 +2033,6 @@
         "2134945386657923573": false,
         "2135012622156329014": false,
         "2135027370591686679": true,
-        "2135028249994629382": false,
         "2135028355976364466": false,
         "2135028918130446438": false,
         "2135029037676519902": false,
@@ -2048,7 +2047,8 @@
         "2135032652180963466": true,
         "2135032689443140049": false,
         "2135033177538539668": false,
-        "2135034138659041411": false
+        "2135034138659041411": false,
+        "2135034795478720543": false
       },
       "user_id": "1841011241877168128"
     },
@@ -3798,7 +3798,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2135033752929603742",
+      "last_id": "2135034748049268740",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3834,11 +3834,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-19T17:19:21.000Z",
-          "id": "2134337805937496559",
-          "text": "there's a prevailing sense on here that anthropic is the only relevant lab now and while i understand that markets drive sentiment, this doesn't really make sense to me. not only are there us competitors, chinese labs will have a massive advantage in recursive hardware research"
-        },
         {
           "created_at": "2026-12-19T17:19:21.000Z",
           "id": "2134337807212802512",
@@ -3957,10 +3952,17 @@
           "id": "2135033508145860902",
           "reply_to_id": "2135030976833032652",
           "text": "this is the ultra conservative number btw, it's actually well above this"
+        },
+        {
+          "created_at": "2026-12-21T15:28:45.000Z",
+          "id": "2135034748049268740",
+          "images": [
+            "https://pbs.twimg.com/media/HaEqva9WAAAF_cQ.jpg"
+          ],
+          "text": "\ud83d\udd01 https://t.co/wExgl7hyuj"
         }
       ],
       "reads": {
-        "2134337805937496559": "No call",
         "2134337807212802512": "Read together with the post it replies to",
         "2134380836103532997": "No call",
         "2134468109838794949": "No call",
@@ -3977,7 +3979,8 @@
         "2135001580466319477": "No call",
         "2135022496978030750": "No call",
         "2135030976833032652": "No call",
-        "2135033508145860902": "No call"
+        "2135033508145860902": "No call",
+        "2135034748049268740": "No call"
       },
       "replies": [
         {
@@ -4081,10 +4084,6 @@
         }
       ],
       "threads": {
-        "2129075262008803822": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129238236065329165": {
           "alerted": [],
           "self_replies": 0
@@ -4480,10 +4479,13 @@
         "2135030976833032652": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2135034748049268740": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134337805937496559": false,
         "2134337807212802512": false,
         "2134380836103532997": false,
         "2134468109838794949": false,
@@ -4517,7 +4519,8 @@
         "2135030976833032652": false,
         "2135031966005342457": true,
         "2135033508145860902": false,
-        "2135033752929603742": false
+        "2135033752929603742": false,
+        "2135034748049268740": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8942,5 +8945,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-21",
-  "updated_at": "2026-12-21T15:28:23+00:00"
+  "updated_at": "2026-12-21T15:30:53+00:00"
 }
