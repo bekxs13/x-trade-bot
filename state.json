@@ -1313,7 +1313,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135032689443140049",
+      "last_id": "2135033177538539668",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1505,12 +1505,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-21T15:02:03.000Z",
-          "id": "2135028027348459712",
-          "reply_to_id": "2135027595528020295",
-          "text": "@meadowmarque Let\u2019s just say\n\nHighways are closed\n\nCars are in ditches\n\nI can hear a snow plow every 10\u2019mimutes\n\nI could jump off my roof and be fine \n\nI\u2019m 6\u20191 and it\u2019s above my shins"
-        },
-        {
           "created_at": "2026-12-21T15:02:15.000Z",
           "id": "2135028077097082980",
           "reply_to_id": "2135028014413177063",
@@ -1593,6 +1587,12 @@
           "id": "2135032689443140049",
           "reply_to_id": "2135032527689822423",
           "text": "@nellyeeee hey. \u2728\ud83d\udc1f"
+        },
+        {
+          "created_at": "2026-12-21T15:22:31.000Z",
+          "id": "2135033177538539668",
+          "reply_to_id": "2135032934495289570",
+          "text": "@Shishir42069 Most people are retarded and can\u2019t read / have attention spans\n\nSpacing it out as a list is easier"
         }
       ],
       "threads": {
@@ -2033,7 +2033,6 @@
         "2134945386657923573": false,
         "2135012622156329014": false,
         "2135027370591686679": true,
-        "2135028027348459712": false,
         "2135028077097082980": false,
         "2135028249994629382": false,
         "2135028355976364466": false,
@@ -2048,7 +2047,8 @@
         "2135031913563947284": false,
         "2135032157949272505": false,
         "2135032652180963466": true,
-        "2135032689443140049": false
+        "2135032689443140049": false,
+        "2135033177538539668": false
       },
       "user_id": "1841011241877168128"
     },
@@ -3798,7 +3798,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2135031966005342457",
+      "last_id": "2135033508145860902",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3834,12 +3834,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-19T14:09:41.000Z",
-          "id": "2134290072446890381",
-          "quoted_text": "BREAKING: The SEC has scrapped the 2005 \"trade-through\" rule, which barred trades at worse prices than the best quote shown on another exchange.\n\nSEC Chair Paul Atkins says it \"impeded investor choice.\" Brokers still have a duty to seek the best execution.",
-          "text": "???? https://t.co/uQ99L87Yyn"
-        },
         {
           "created_at": "2026-12-19T17:19:21.000Z",
           "id": "2134337805937496559",
@@ -3957,10 +3951,15 @@
             "https://pbs.twimg.com/media/HaEnW3nW4AACdhf.jpg"
           ],
           "text": "https://t.co/v0Eozk2snc"
+        },
+        {
+          "created_at": "2026-12-21T15:23:50.000Z",
+          "id": "2135033508145860902",
+          "reply_to_id": "2135030976833032652",
+          "text": "this is the ultra conservative number btw, it's actually well above this"
         }
       ],
       "reads": {
-        "2134290072446890381": "No call",
         "2134337805937496559": "No call",
         "2134337807212802512": "Read together with the post it replies to",
         "2134380836103532997": "No call",
@@ -3977,7 +3976,8 @@
         "2134873794921849212": "No call",
         "2135001580466319477": "No call",
         "2135022496978030750": "No call",
-        "2135030976833032652": "No call"
+        "2135030976833032652": "No call",
+        "2135033508145860902": "No call"
       },
       "replies": [
         {
@@ -4479,11 +4479,10 @@
         },
         "2135030976833032652": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2134290072446890381": true,
         "2134337805937496559": false,
         "2134337807212802512": false,
         "2134380836103532997": false,
@@ -4517,7 +4516,8 @@
         "2135028011606892663": false,
         "2135028323067863428": true,
         "2135030976833032652": false,
-        "2135031966005342457": true
+        "2135031966005342457": true,
+        "2135033508145860902": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8942,5 +8942,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-21",
-  "updated_at": "2026-12-21T15:22:33+00:00"
+  "updated_at": "2026-12-21T15:24:28+00:00"
 }
