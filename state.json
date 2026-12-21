@@ -1313,7 +1313,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135062755199877470",
+      "last_id": "2135102091446329562",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1351,18 +1351,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-19T03:07:19.000Z",
-          "id": "2134123382455300237",
-          "images": [
-            "https://pbs.twimg.com/media/HZ3tneNaEAAEG72.jpg",
-            "https://pbs.twimg.com/media/HZ3tu1cbcAA-auL.jpg",
-            "https://pbs.twimg.com/media/HZ3twNZacAABU5X.jpg",
-            "https://pbs.twimg.com/media/HZ3txbga0AAcJP1.jpg"
-          ],
-          "reply_to_id": "2133939394713407631",
-          "text": "\"how much trust can you have in thin books, short covering rallies where traders are on Holidays, and systematics haven't flipped , with a lack of consolidation period?\" https://t.co/JMDY38I28O"
-        },
         {
           "created_at": "2026-12-19T04:40:51.000Z",
           "id": "2134146920939680144",
@@ -1479,10 +1467,16 @@
           "created_at": "2026-12-21T16:52:42.000Z",
           "id": "2135055874876182695",
           "text": "Bybit?"
+        },
+        {
+          "created_at": "2026-12-21T19:56:02.000Z",
+          "id": "2135102012882911609",
+          "quoted_text": "one of the most atrocious customer experiences i've ever had with a crypto CEX is with @Bybit_Official\n\nhere's what happened:\n\non December 18, i attempted to withdraw funds from Bybit to my KuCoin wallet\n\nthe transaction was rejected\n\ni contacted Bybit customer support to understand what happened and was explicitly advised to try the withdrawal again\n\nminutes later, they emailed me that my account had been CLOSED and that the decision was final\n\ni tried appealing the decision, but Bybit insisted",
+          "reply_to_id": "2135055874876182695",
+          "text": "ByBit employee me stole $30,000 earlier this year. \n\nI\u2019ve seen numerous affiliates not get paid, customer withdrawals not given.\n\nI can\u2019t confirm anything as it\u2019s one exchange I don\u2019t have a contact to; but I will say this. After the hack they started moving very odd, and I am sure losing EU market hasn\u2019t helped + if more Asia entities are being blocked it can\u2019t help. \n\nhttps://t.co/Cnrf8gphv8"
         }
       ],
       "reads": {
-        "2134123382455300237": "No call: bearish on btc (same view as before)",
         "2134146920939680144": "No call: bearish on MSTR (same view as before)",
         "2134414439604687299": "No call: bearish on btc (same view as before)",
         "2134419286492151910": "No call: bearish on btc (65%, too unsure)",
@@ -1501,15 +1495,10 @@
         "2135012622156329014": "No call",
         "2135027370591686679": "No call",
         "2135031651914928543": "No call",
-        "2135055874876182695": "No call"
+        "2135055874876182695": "No call",
+        "2135102012882911609": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-21T15:28:56.000Z",
-          "id": "2135034795478720543",
-          "reply_to_id": "2135034700775469365",
-          "text": "@tptrades Wow"
-        },
         {
           "created_at": "2026-12-21T15:35:39.000Z",
           "id": "2135036485955154164",
@@ -1593,6 +1582,12 @@
           "id": "2135062755199877470",
           "reply_to_id": "2135061892330840548",
           "text": "@gsm739 ??"
+        },
+        {
+          "created_at": "2026-12-21T19:56:21.000Z",
+          "id": "2135102091446329562",
+          "reply_to_id": "2135097056821907796",
+          "text": "@wet_knuckle \u2026 I have been doing this all summer ? Fuck you"
         }
       ],
       "threads": {
@@ -2010,11 +2005,10 @@
         },
         "2135055874876182695": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2134123382455300237": true,
         "2134146920939680144": true,
         "2134414439604687299": true,
         "2134419286492151910": true,
@@ -2033,7 +2027,6 @@
         "2135012622156329014": false,
         "2135027370591686679": true,
         "2135031651914928543": true,
-        "2135034795478720543": false,
         "2135036485955154164": false,
         "2135036602506527031": false,
         "2135037361214112126": false,
@@ -2048,7 +2041,9 @@
         "2135059423429284334": false,
         "2135059958219862137": false,
         "2135060871982588092": false,
-        "2135062755199877470": false
+        "2135062755199877470": false,
+        "2135102012882911609": true,
+        "2135102091446329562": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8944,5 +8939,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-21",
-  "updated_at": "2026-12-21T19:42:25+00:00"
+  "updated_at": "2026-12-21T19:56:42+00:00"
 }
