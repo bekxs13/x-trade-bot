@@ -1313,7 +1313,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135029955373445262",
+      "last_id": "2135030978485825663",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1509,12 +1509,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-21T14:42:18.000Z",
-          "id": "2135023058100633940",
-          "reply_to_id": "2135022699982524764",
-          "text": "@ezcontra Why am I in a frank screenshot man"
-        },
-        {
           "created_at": "2026-12-21T14:43:35.000Z",
           "id": "2135023379472322933",
           "reply_to_id": "2135023256776344013",
@@ -1597,6 +1591,12 @@
           "id": "2135029955373445262",
           "reply_to_id": "2135027531455643845",
           "text": "@itsminutess BTM \ud83c\udf7b"
+        },
+        {
+          "created_at": "2026-12-21T15:13:46.000Z",
+          "id": "2135030978485825663",
+          "reply_to_id": "2135030598456721544",
+          "text": "@slappy_bunz Who the hell is in your pfp"
         }
       ],
       "threads": {
@@ -2037,7 +2037,6 @@
         "2134869490643132453": true,
         "2134945386657923573": false,
         "2135012622156329014": false,
-        "2135023058100633940": false,
         "2135023379472322933": false,
         "2135023611207713001": false,
         "2135023942176022946": true,
@@ -2052,7 +2051,8 @@
         "2135029037676519902": false,
         "2135029198352007244": false,
         "2135029715455062134": false,
-        "2135029955373445262": false
+        "2135029955373445262": false,
+        "2135030978485825663": false
       },
       "user_id": "1841011241877168128"
     },
@@ -3802,7 +3802,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2135028323067863428",
+      "last_id": "2135030976833032652",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3838,12 +3838,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-18T21:49:29.000Z",
-          "id": "2134043400177332602",
-          "reply_to_id": "2134042884760301807",
-          "text": "@inerati @Franny8 like 1) volatile recently ipo'd stocks shouldn't be added to major indices and 2) the accumulation should be much more gradual and not a disgustingly large MOC"
-        },
         {
           "created_at": "2026-12-19T14:09:41.000Z",
           "id": "2134290072446890381",
@@ -3959,6 +3953,14 @@
           "id": "2135028011606892663",
           "reply_to_id": "2135023619315294600",
           "text": "@JerryCap @grok *rolls"
+        },
+        {
+          "created_at": "2026-12-21T15:13:46.000Z",
+          "id": "2135030976833032652",
+          "images": [
+            "https://pbs.twimg.com/media/HaEnW3nW4AACdhf.jpg"
+          ],
+          "text": "https://t.co/v0Eozk2snc"
         }
       ],
       "reads": {
@@ -3978,7 +3980,8 @@
         "2134803819871756544": "No call",
         "2134873794921849212": "No call",
         "2135001580466319477": "No call",
-        "2135022496978030750": "No call"
+        "2135022496978030750": "No call",
+        "2135030976833032652": "No call"
       },
       "replies": [
         {
@@ -4082,10 +4085,6 @@
         }
       ],
       "threads": {
-        "2129045409439854866": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129075262008803822": {
           "alerted": [],
           "self_replies": 0
@@ -4481,10 +4480,13 @@
         "2135022496978030750": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135030976833032652": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134043400177332602": true,
         "2134290072446890381": true,
         "2134337805937496559": false,
         "2134337807212802512": false,
@@ -4518,7 +4520,8 @@
         "2135026712723206364": true,
         "2135027624938176821": false,
         "2135028011606892663": false,
-        "2135028323067863428": true
+        "2135028323067863428": true,
+        "2135030976833032652": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8943,5 +8946,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-21",
-  "updated_at": "2026-12-21T15:12:44+00:00"
+  "updated_at": "2026-12-21T15:14:24+00:00"
 }
