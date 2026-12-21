@@ -1313,7 +1313,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135055370842444217",
+      "last_id": "2135055874876182695",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1351,11 +1351,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-19T02:27:16.000Z",
-          "id": "2134113306206163322",
-          "text": "The most Bitcoin Alpha in 1 thread, &amp; my outlook on Stocks, Volatility &amp; the conditions we are in. \n\nEveryone nailed the low &amp; is screaming for a euphoric recovery! \n\nEnjoy! @pear_protocol https://t.co/MK2G1umDej"
-        },
         {
           "created_at": "2026-12-19T03:07:19.000Z",
           "id": "2134123382455300237",
@@ -1479,10 +1474,14 @@
           "created_at": "2026-12-21T15:16:27.000Z",
           "id": "2135031651914928543",
           "text": "Some alpha today:\n\nDon\u2019t trade the first 30 minutes\n\nThe VIX tells all\n\nSkew is important \n\nOptions by strike not by GEX\n\nOptions are not Gamma \n\nDon\u2019t fight the FED \n\nOil and BTC have a deep correlation \n\nUSDT tells all \n\nBuy fear sell greed \n\nDow Jones\n\nBigTrout Mode"
+        },
+        {
+          "created_at": "2026-12-21T16:52:42.000Z",
+          "id": "2135055874876182695",
+          "text": "Bybit?"
         }
       ],
       "reads": {
-        "2134113306206163322": "No call: bearish on btc (65%, too unsure)",
         "2134123382455300237": "No call: bearish on btc (same view as before)",
         "2134146920939680144": "No call: bearish on MSTR (same view as before)",
         "2134414439604687299": "No call: bearish on btc (same view as before)",
@@ -1501,7 +1500,8 @@
         "2134945386657923573": "No call",
         "2135012622156329014": "No call",
         "2135027370591686679": "No call",
-        "2135031651914928543": "No call"
+        "2135031651914928543": "No call",
+        "2135055874876182695": "No call"
       },
       "replies": [
         {
@@ -1596,10 +1596,6 @@
         }
       ],
       "threads": {
-        "2132313672810963358": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132318910309597524": {
           "alerted": [],
           "self_replies": 0
@@ -2011,10 +2007,13 @@
         "2135031651914928543": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135055874876182695": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134113306206163322": true,
         "2134123382455300237": true,
         "2134146920939680144": true,
         "2134414439604687299": true,
@@ -2048,7 +2047,8 @@
         "2135037592043393036": false,
         "2135042695571939647": false,
         "2135046387884830971": true,
-        "2135055370842444217": false
+        "2135055370842444217": false,
+        "2135055874876182695": true
       },
       "user_id": "1841011241877168128"
     },
@@ -3798,7 +3798,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2135054863528583628",
+      "last_id": "2135056083534397450",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3989,12 +3989,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-21T12:54:51.000Z",
-          "id": "2134996015610544316",
-          "reply_to_id": "2134907423316140343",
-          "text": "@wmlaidley @crosstown_line okay, so? the infrastructure is obviously there and there are pedestrians everywhere"
-        },
-        {
           "created_at": "2026-12-21T14:18:46.000Z",
           "id": "2135017134157599160",
           "reply_to_id": "2134775380523262225",
@@ -4080,6 +4074,12 @@
           "id": "2135054863528583628",
           "reply_to_id": "2135053661608804414",
           "text": "@hedge815987 @lolknicks okay then keep getting scammed\n\nalso stop not courtesy liking"
+        },
+        {
+          "created_at": "2026-12-21T16:53:32.000Z",
+          "id": "2135056083534397450",
+          "reply_to_id": "2135055448927822208",
+          "text": "@oghowie how the hell is this related to 1) the tech right or 2) pro or anti anthropic? this is anti index methodology and etf execution"
         }
       ],
       "threads": {
@@ -4496,7 +4496,6 @@
         "2134746148573262294": false,
         "2134803819871756544": false,
         "2134873794921849212": false,
-        "2134996015610544316": false,
         "2135001580466319477": false,
         "2135017134157599160": false,
         "2135017243821895887": false,
@@ -4519,7 +4518,8 @@
         "2135041906899911162": false,
         "2135047703868612935": true,
         "2135052865240703355": false,
-        "2135054863528583628": false
+        "2135054863528583628": false,
+        "2135056083534397450": true
       },
       "user_id": "1598545553327067137"
     },
@@ -8944,5 +8944,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-21",
-  "updated_at": "2026-12-21T16:52:25+00:00"
+  "updated_at": "2026-12-21T16:54:28+00:00"
 }
