@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135024072631128074",
+      "last_id": "2135082389974163599",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -409,13 +409,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-17T20:51:18.000Z",
-          "id": "2133666369787093057",
-          "quoted_text": "@0xsmac Too much tech beta to want to trade comfortably and bunch of narrative flows absorbed by ant itself for now",
-          "reply_to_id": "2133652343908635103",
-          "text": "Not a LTF call here will be high levg beta ltf which is sus spot rn https://t.co/U2YJbzYJrD"
-        },
-        {
           "created_at": "2026-12-17T21:10:38.000Z",
           "id": "2133671235854950601",
           "quoted_text": "@Wild_Randomness Mu/soxx weak into print sussussu imo but lessee blowout would go crazy",
@@ -525,10 +518,18 @@
             "https://pbs.twimg.com/media/HaEety-WYAAFQWL.jpg"
           ],
           "text": "Welcome to the Nasdaq! https://t.co/uBqBcMc0fB"
+        },
+        {
+          "created_at": "2026-12-21T18:38:04.000Z",
+          "id": "2135082389974163599",
+          "images": [
+            "https://pbs.twimg.com/media/HaFWGbGWYAAuHrl.jpg",
+            "https://pbs.twimg.com/media/HaFWGcmXEAA_dzd.jpg"
+          ],
+          "text": "I hate commercial air travel https://t.co/hiayA92R4B"
         }
       ],
       "reads": {
-        "2133666369787093057": "No call",
         "2133671235854950601": "VIEW bearish on semis/ai stocks",
         "2133704371619959140": "No call",
         "2133734711604437195": "No call",
@@ -546,7 +547,8 @@
         "2134820370595086383": "No call",
         "2134845544841515175": "No call",
         "2134891217259466905": "No call",
-        "2135021498188325108": "No call"
+        "2135021498188325108": "No call",
+        "2135082389974163599": "No call"
       },
       "replies": [
         {
@@ -644,10 +646,6 @@
         }
       ],
       "threads": {
-        "2128975671838072888": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129003422494105878": {
           "alerted": [
             "trade:BTC:long"
@@ -1067,10 +1065,13 @@
         "2135021498188325108": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135082389974163599": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133666369787093057": true,
         "2133671235854950601": true,
         "2133704371619959140": true,
         "2133734711604437195": false,
@@ -1104,7 +1105,8 @@
         "2134891217259466905": false,
         "2135006829193113786": false,
         "2135021498188325108": true,
-        "2135024072631128074": true
+        "2135024072631128074": true,
+        "2135082389974163599": false
       },
       "user_id": "1446541960181858315"
     },
@@ -8944,5 +8946,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-21",
-  "updated_at": "2026-12-21T18:36:24+00:00"
+  "updated_at": "2026-12-21T18:38:24+00:00"
 }
