@@ -50,12 +50,12 @@
         },
         "semis/ai stocks": {
           "market": "stocks",
-          "post_id": "2135102730561548734",
-          "reason": "'Saaspocalypse (semiconductors edition)' frames the Blackwell vs Rubin efficiency data as bad for semis, matching his recorded bearish semis/ai view.",
+          "post_id": "2135285894022324475",
+          "reason": "Shares an AI note calling the chart 'legitimately bearish for semis' and points to NVDA -5%, matching his recorded bearish semis view.",
           "scope": "semis/ai stocks",
           "since": "2026-12-17",
           "stance": "bearish",
-          "updated_at": "2026-12-21T19:58:53.000Z"
+          "updated_at": "2026-12-22T08:06:43.000Z"
         },
         "speculative assets": {
           "market": "macro",
@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135254369289515069",
+      "last_id": "2135285894022324475",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -409,11 +409,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-19T03:47:30.000Z",
-          "id": "2134133496268349925",
-          "text": "Howard Lutnick Mode"
-        },
-        {
           "created_at": "2026-12-19T03:47:49.000Z",
           "id": "2134133575502962918",
           "text": "Stull poppin xans, 2019"
@@ -532,10 +527,18 @@
           "id": "2135251945497780409",
           "reply_to_id": "2135249622591582525",
           "text": "@Franny8 Dec28 125p nvda maybe fun"
+        },
+        {
+          "created_at": "2026-12-22T08:06:43.000Z",
+          "id": "2135285894022324475",
+          "images": [
+            "https://pbs.twimg.com/media/HaIPAhYWsAAMXh-.jpg",
+            "https://pbs.twimg.com/media/HaIPD8vWAAAD9iN.jpg"
+          ],
+          "text": "3k views -&gt; 100k views, NVDA -5%, this is the new economy https://t.co/HWG7pu6Wg9"
         }
       ],
       "reads": {
-        "2134133496268349925": "No call",
         "2134133575502962918": "No call",
         "2134143343051374917": "No call",
         "2134161767593111790": "No call",
@@ -550,7 +553,8 @@
         "2135082389974163599": "No call",
         "2135095015441572040": "No call: bearish on semis/ai stocks (same view as before)",
         "2135102730561548734": "No call: bearish on semis/ai stocks (same view as before)",
-        "2135117594235400298": "Read together with the post it replies to"
+        "2135117594235400298": "Read together with the post it replies to",
+        "2135285894022324475": "No call: bearish on semis/ai stocks (same view as before)"
       },
       "replies": [
         {
@@ -648,10 +652,6 @@
         }
       ],
       "threads": {
-        "2129039832017965223": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129047592256569844": {
           "alerted": [],
           "self_replies": 0
@@ -1069,10 +1069,13 @@
         "2135102730561548734": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2135285894022324475": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134133496268349925": false,
         "2134133575502962918": false,
         "2134143343051374917": false,
         "2134161767593111790": true,
@@ -1106,7 +1109,8 @@
         "2135246717305917508": true,
         "2135249622591582525": true,
         "2135251945497780409": true,
-        "2135254369289515069": true
+        "2135254369289515069": true,
+        "2135285894022324475": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8939,5 +8943,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-21",
-  "updated_at": "2026-12-22T07:50:48+00:00"
+  "updated_at": "2026-12-22T08:08:26+00:00"
 }
