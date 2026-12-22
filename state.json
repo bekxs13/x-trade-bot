@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135475947327644055",
+      "last_id": "2135476581501936013",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,14 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-21T14:36:06.000Z",
-          "id": "2135021498188325108",
-          "images": [
-            "https://pbs.twimg.com/media/HaEety-WYAAFQWL.jpg"
-          ],
-          "text": "Welcome to the Nasdaq! https://t.co/uBqBcMc0fB"
-        },
-        {
           "created_at": "2026-12-21T18:38:04.000Z",
           "id": "2135082389974163599",
           "images": [
@@ -546,10 +538,15 @@
             "https://pbs.twimg.com/media/HaK8DoNWIAAX_Wd.jpg"
           ],
           "text": "When in doubt buy 10 delta weeklies on headline. Took initials maybe undersized let it ride in case 13ema trend break! https://t.co/IEsRd5GBoj"
+        },
+        {
+          "created_at": "2026-12-22T20:44:26.000Z",
+          "id": "2135476581501936013",
+          "reply_to_id": "2135475947327644055",
+          "text": "Really should\u2019ve sized bigger on some longer dated where getting in and out easier tbh but happy with it, 60k plz"
         }
       ],
       "reads": {
-        "2135021498188325108": "No call",
         "2135082389974163599": "No call",
         "2135095015441572040": "No call: bearish on semis/ai stocks (same view as before)",
         "2135102730561548734": "No call: bearish on semis/ai stocks (same view as before)",
@@ -563,7 +560,8 @@
         "2135471464078049331": "No call",
         "2135471586291728792": "Read together with the post it replies to",
         "2135472279744020817": "No call",
-        "2135475947327644055": "TRADE LONG IBIT"
+        "2135475947327644055": "TRADE LONG IBIT",
+        "2135476581501936013": "No call"
       },
       "replies": [
         {
@@ -1086,11 +1084,10 @@
           "alerted": [
             "trade:IBIT:long"
           ],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2135021498188325108": true,
         "2135024072631128074": true,
         "2135082389974163599": false,
         "2135095015441572040": true,
@@ -1124,7 +1121,8 @@
         "2135471586291728792": false,
         "2135472009827991670": true,
         "2135472279744020817": true,
-        "2135475947327644055": true
+        "2135475947327644055": true,
+        "2135476581501936013": true
       },
       "user_id": "1446541960181858315"
     },
@@ -6190,12 +6188,12 @@
       "biases": {
         "btc": {
           "market": "crypto",
-          "post_id": "2132604601400492118",
-          "reason": "He endorses the 'bitcoin is safer than banks' narrative, saying there is 'zero reasonable explanation why this narrative isn't dominating markets', which implies BTC should be bid.",
+          "post_id": "2135476637655589306",
+          "reason": "Laughs at 'everybody is already long' while showing BTC crashed to ~46.7k, implying positioning isn't crowded and there's room up; fits their recent bullish crypto posts.",
           "scope": "btc",
           "since": "2026-12-14",
           "stance": "bullish",
-          "updated_at": "2026-12-14T22:32:13.000Z"
+          "updated_at": "2026-12-22T20:44:40.000Z"
         },
         "crypto market": {
           "market": "crypto",
@@ -6276,7 +6274,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2135473609699364896",
+      "last_id": "2135476637655589306",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6312,12 +6310,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-21T14:28:12.000Z",
-          "id": "2135019508989366440",
-          "reply_to_id": "2135007714421981360",
-          "text": "STOCK MARKET OPEN PU"
-        },
         {
           "created_at": "2026-12-21T15:11:41.000Z",
           "id": "2135030454201860279",
@@ -6423,10 +6415,17 @@
           "created_at": "2026-12-22T20:31:44.000Z",
           "id": "2135473384993505730",
           "text": "the only crypto bear case because the ultimate bull case WHAT AM I MISSING"
+        },
+        {
+          "created_at": "2026-12-22T20:44:40.000Z",
+          "id": "2135476637655589306",
+          "images": [
+            "https://pbs.twimg.com/media/HaK8riMWwAAWVAq.jpg"
+          ],
+          "text": "\u201ceverybody is already long\u201d LMFAOOOO WHAT?? https://t.co/cXRy5oCf6j"
         }
       ],
       "reads": {
-        "2135019508989366440": "No call",
         "2135030454201860279": "No call",
         "2135054227147993168": "No call",
         "2135119571396804690": "No call",
@@ -6442,7 +6441,8 @@
         "2135466641479655668": "VIEW bullish on ZEC",
         "2135467075049242770": "No call: bullish on ZEC (same view as before)",
         "2135467592147951954": "No call: bullish on ZEC (same view as before)",
-        "2135473384993505730": "No call: bullish on crypto market (same view as before)"
+        "2135473384993505730": "No call: bullish on crypto market (same view as before)",
+        "2135476637655589306": "No call: bullish on btc (same view as before)"
       },
       "replies": [
         {
@@ -6537,10 +6537,6 @@
         }
       ],
       "threads": {
-        "2130755773336842724": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130762067909222416": {
           "alerted": [],
           "self_replies": 0
@@ -6944,10 +6940,13 @@
         "2135473384993505730": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135476637655589306": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135019508989366440": true,
         "2135030454201860279": true,
         "2135054227147993168": false,
         "2135119571396804690": false,
@@ -6981,7 +6980,8 @@
         "2135467592147951954": true,
         "2135470327547511026": true,
         "2135473384993505730": true,
-        "2135473609699364896": true
+        "2135473609699364896": true,
+        "2135476637655589306": true
       },
       "user_id": "1426732252768182281"
     },
@@ -9028,5 +9028,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T20:44:27+00:00"
+  "updated_at": "2026-12-22T20:46:31+00:00"
 }
