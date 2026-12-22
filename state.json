@@ -1339,7 +1339,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135471727811645492",
+      "last_id": "2135473214981865861",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1541,12 +1541,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-22T19:34:47.000Z",
-          "id": "2135459052943757695",
-          "reply_to_id": "2135458947423252752",
-          "text": "@CikiTrades Wow!\n\nThank you for bringing this to my attention!"
-        },
-        {
           "created_at": "2026-12-22T19:38:53.000Z",
           "id": "2135460082032984502",
           "images": [
@@ -1632,6 +1626,12 @@
           "id": "2135471727811645492",
           "reply_to_id": "2135471470960906390",
           "text": "@FullStack___ https://t.co/jsIJmRDL70"
+        },
+        {
+          "created_at": "2026-12-22T20:31:04.000Z",
+          "id": "2135473214981865861",
+          "reply_to_id": "2135471902605083061",
+          "text": "@islnone why is he posting the same as a bot lmao"
         }
       ],
       "threads": {
@@ -2068,7 +2068,6 @@
         "2135446034038112392": true,
         "2135455292548850121": true,
         "2135457992674005322": true,
-        "2135459052943757695": false,
         "2135460082032984502": false,
         "2135460528281768367": false,
         "2135461909893951528": false,
@@ -2085,7 +2084,8 @@
         "2135470431817920989": true,
         "2135470987810644172": false,
         "2135471472139465068": true,
-        "2135471727811645492": false
+        "2135471727811645492": false,
+        "2135473214981865861": false
       },
       "user_id": "1841011241877168128"
     },
@@ -6196,12 +6196,12 @@
         },
         "crypto market": {
           "market": "crypto",
-          "post_id": "2119559301391938001",
-          "reason": "Ironic framing of crypto as an 'alternative financial system' he won't sell amid US tech/political chaos is a bullish crypto stance, matching his recorded bullish view.",
+          "post_id": "2135473384993505730",
+          "reason": "Says the crypto bear case has become the 'ultimate bull case', which fits his run of bullish Zcash/Anthropic posts. This matches his recorded bullish crypto view.",
           "scope": "crypto market",
           "since": "2026-10-21",
           "stance": "bullish",
-          "updated_at": "2026-11-08T22:34:51.000Z"
+          "updated_at": "2026-12-22T20:31:44.000Z"
         },
         "eth": {
           "market": "crypto",
@@ -6273,7 +6273,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2135470327547511026",
+      "last_id": "2135473384993505730",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6309,11 +6309,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-21T13:41:20.000Z",
-          "id": "2135007714421981360",
-          "text": "LIVE: The WAR Against Open Source AI, Adam Back is SATOSHI?, Best Trades of 2027 https://t.co/ink3j4TiGb"
-        },
         {
           "created_at": "2026-12-21T14:28:12.000Z",
           "id": "2135019508989366440",
@@ -6420,10 +6415,14 @@
           "id": "2135470327547511026",
           "reply_to_id": "2135466641479655668",
           "text": "stabled money should unstable to bid this"
+        },
+        {
+          "created_at": "2026-12-22T20:31:44.000Z",
+          "id": "2135473384993505730",
+          "text": "the only crypto bear case because the ultimate bull case WHAT AM I MISSING"
         }
       ],
       "reads": {
-        "2135007714421981360": "No call",
         "2135019508989366440": "No call",
         "2135030454201860279": "No call",
         "2135054227147993168": "No call",
@@ -6439,7 +6438,8 @@
         "2135465933791801491": "No call",
         "2135466641479655668": "VIEW bullish on ZEC",
         "2135467075049242770": "No call: bullish on ZEC (same view as before)",
-        "2135467592147951954": "No call: bullish on ZEC (same view as before)"
+        "2135467592147951954": "No call: bullish on ZEC (same view as before)",
+        "2135473384993505730": "No call: bullish on crypto market (same view as before)"
       },
       "replies": [
         {
@@ -6534,10 +6534,6 @@
         }
       ],
       "threads": {
-        "2130751504789164462": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130755773336842724": {
           "alerted": [],
           "self_replies": 0
@@ -6941,10 +6937,13 @@
         "2135467592147951954": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135473384993505730": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135007714421981360": true,
         "2135019508989366440": true,
         "2135030454201860279": true,
         "2135054227147993168": false,
@@ -6978,7 +6977,8 @@
         "2135466641479655668": true,
         "2135467075049242770": true,
         "2135467592147951954": true,
-        "2135470327547511026": true
+        "2135470327547511026": true,
+        "2135473384993505730": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8990,5 +8990,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T20:28:27+00:00"
+  "updated_at": "2026-12-22T20:32:28+00:00"
 }
