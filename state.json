@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135479225419202611",
+      "last_id": "2135482041047384119",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,12 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-21T19:28:14.000Z",
-          "id": "2135095015441572040",
-          "quoted_text": "FYI this is incredibly bearish semis/compute. https://t.co/JULkNue8qH",
-          "text": "Yeah https://t.co/4N28koGvGW"
-        },
-        {
           "created_at": "2026-12-21T19:58:53.000Z",
           "id": "2135102730561548734",
           "quoted_text": "GB300 NVL72 running OpenAI\u2019s stack outperforms the best public Vera Rubin NVL72 implementation in tokens/$ above 300 tok/s/user.\n\nAt 500 tok/s/user, Blackwell delivers 2.14x more tokens/$ than Rubin.\n\nEven after removing the TCO advantage ($2.31 vs $3.61/GPU/hr), Blackwell still delivers 37% MORE throughput per GPU at the same interactivity. (4/5)",
@@ -540,10 +534,14 @@
           "created_at": "2026-12-22T20:48:29.000Z",
           "id": "2135477599765942631",
           "text": "@clavicular thoughts on Anthropic\u2019s GitHub repo outlining bitcoin cryptography commentary"
+        },
+        {
+          "created_at": "2026-12-22T21:06:08.000Z",
+          "id": "2135482041047384119",
+          "text": "Gettin paid on digital Ponzi schemes as usual https://t.co/huqcPw95Of"
         }
       ],
       "reads": {
-        "2135095015441572040": "No call: bearish on semis/ai stocks (same view as before)",
         "2135102730561548734": "No call: bearish on semis/ai stocks (same view as before)",
         "2135117594235400298": "Read together with the post it replies to",
         "2135285894022324475": "No call: bearish on semis/ai stocks (same view as before)",
@@ -557,15 +555,10 @@
         "2135472279744020817": "No call",
         "2135475947327644055": "TRADE LONG IBIT",
         "2135476581501936013": "No call",
-        "2135477599765942631": "No call"
+        "2135477599765942631": "No call",
+        "2135482041047384119": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-21T20:59:49.000Z",
-          "id": "2135118062781374730",
-          "reply_to_id": "2135117821726077236",
-          "text": "@liquidity4yew Ken Griffin with the \u201cfuck semi analysis\u201d close"
-        },
         {
           "created_at": "2026-12-21T22:34:00.000Z",
           "id": "2135141763962839366",
@@ -652,13 +645,15 @@
           "id": "2135479225419202611",
           "reply_to_id": "2135477969514627148",
           "text": "@solanadoomer1 I like options I hate perps I\u2019m bad at them"
+        },
+        {
+          "created_at": "2026-12-22T21:04:53.000Z",
+          "id": "2135481727749697690",
+          "reply_to_id": "2135481676536947102",
+          "text": "@Franny8 Send it!"
         }
       ],
       "threads": {
-        "2129476093031882769": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129482061790712184": {
           "alerted": [],
           "self_replies": 0
@@ -1078,13 +1073,15 @@
         "2135477599765942631": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135482041047384119": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135095015441572040": true,
         "2135102730561548734": true,
         "2135117594235400298": true,
-        "2135118062781374730": true,
         "2135119696777122032": true,
         "2135141763962839366": false,
         "2135198612124733754": false,
@@ -1115,7 +1112,9 @@
         "2135476581501936013": true,
         "2135477599765942631": false,
         "2135478248972980251": false,
-        "2135479225419202611": true
+        "2135479225419202611": true,
+        "2135481727749697690": true,
+        "2135482041047384119": true
       },
       "user_id": "1446541960181858315"
     },
@@ -9020,5 +9019,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T21:02:45+00:00"
+  "updated_at": "2026-12-22T21:06:43+00:00"
 }
