@@ -1320,7 +1320,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135382031446290510",
+      "last_id": "2135385784945688656",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1358,11 +1358,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-19T22:43:08.000Z",
-          "id": "2134419286492151910",
-          "text": "The most disappointing trend for both SPX &amp; BTC bulls would be to stall out within a few points towards the end of the month, and set lower highs that trap people looking for the further push towards that 58k level. \n\nIE SPX doesn\u2019t go over 7600, BTC doesn\u2019t get passed 52k."
-        },
         {
           "created_at": "2026-12-19T23:58:45.000Z",
           "id": "2134438316682756498",
@@ -1484,10 +1479,14 @@
           "created_at": "2026-12-22T13:45:54.000Z",
           "id": "2135371251661275314",
           "text": "Good morning to everyone not using linear charts on long term growth indexed &amp; assets !\n\n\ud83d\udc1f\ud83c\udf50\u2728\ud83e\udd42\ud83e\ude77"
+        },
+        {
+          "created_at": "2026-12-22T14:43:39.000Z",
+          "id": "2135385784945688656",
+          "text": "Customer owns the Fly today targeting a rotation into SPX 7300 &gt; 7250. \n\nIf 7300 holds thru year end, good for bulls. \n\nIf not..\n\nI think we have some poor lows to go retest! (By that point I think it\u2019s night night.)"
         }
       ],
       "reads": {
-        "2134419286492151910": "No call: bearish on btc (65%, too unsure)",
         "2134438316682756498": "No call",
         "2134488697798324629": "No call",
         "2134521758162288957": "No call: neutral on btc (60%, too unsure)",
@@ -1506,7 +1505,8 @@
         "2135055874876182695": "No call",
         "2135102012882911609": "No call",
         "2135205846472929775": "No call",
-        "2135371251661275314": "No call"
+        "2135371251661275314": "No call",
+        "2135385784945688656": "No call: bearish on SPX (60%, too unsure)"
       },
       "replies": [
         {
@@ -1601,10 +1601,6 @@
         }
       ],
       "threads": {
-        "2132333428158980208": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132343280331530377": {
           "alerted": [],
           "self_replies": 0
@@ -2016,10 +2012,13 @@
         "2135371251661275314": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135385784945688656": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134419286492151910": true,
         "2134438316682756498": true,
         "2134488697798324629": true,
         "2134521758162288957": true,
@@ -2053,7 +2052,8 @@
         "2135381302438400081": false,
         "2135381337121194052": false,
         "2135381357903892655": false,
-        "2135382031446290510": false
+        "2135382031446290510": false,
+        "2135385784945688656": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8943,5 +8943,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T14:30:34+00:00"
+  "updated_at": "2026-12-22T14:44:31+00:00"
 }
