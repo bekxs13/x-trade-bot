@@ -1341,7 +1341,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135466307261010309",
+      "last_id": "2135466786942542027",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1536,12 +1536,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-22T19:25:48.000Z",
-          "id": "2135456788959162454",
-          "reply_to_id": "2135456423148749234",
-          "text": "@riskbasis @Vi7luck This guy listens"
-        },
-        {
           "created_at": "2026-12-22T19:26:03.000Z",
           "id": "2135456853945675915",
           "reply_to_id": "2135456785603416306",
@@ -1627,6 +1621,12 @@
           "id": "2135466307261010309",
           "reply_to_id": "2135466165866578326",
           "text": "@onchainrapist Guy who lost it all on the Canucks"
+        },
+        {
+          "created_at": "2026-12-22T20:05:31.000Z",
+          "id": "2135466786942542027",
+          "reply_to_id": "2135466497111679124",
+          "text": "@Stoiiic 52Skew, XO, Stoic, Trout &amp;.. ? are having a hog fest. life is good."
         }
       ],
       "threads": {
@@ -2065,7 +2065,6 @@
         "2135427651573895581": false,
         "2135446034038112392": true,
         "2135455292548850121": true,
-        "2135456788959162454": false,
         "2135456853945675915": false,
         "2135457635700965426": true,
         "2135457705540354205": false,
@@ -2080,7 +2079,8 @@
         "2135462629250576767": true,
         "2135463048962068666": false,
         "2135463146844516712": false,
-        "2135466307261010309": false
+        "2135466307261010309": false,
+        "2135466786942542027": false
       },
       "user_id": "1841011241877168128"
     },
@@ -6224,6 +6224,15 @@
           "since": "2026-10-21",
           "stance": "bearish",
           "updated_at": "2026-10-21T00:41:35.000Z"
+        },
+        "zec": {
+          "market": "crypto",
+          "post_id": "2135466641479655668",
+          "reason": "\"why is zcash not mooning harder is this not a complete narrative altering post\" says he thinks the Anthropic note praising Zcash cryptography should send ZEC higher.",
+          "scope": "ZEC",
+          "since": "2026-12-22",
+          "stance": "bullish",
+          "updated_at": "2026-12-22T20:04:57.000Z"
         }
       },
       "closed": [
@@ -6259,7 +6268,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2135465933791801491",
+      "last_id": "2135466641479655668",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6295,11 +6304,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-20T21:12:55.000Z",
-          "id": "2134758970112008682",
-          "text": "are we more afraid of china or the american company anthropic because it seems we\u2019re double losing"
-        },
         {
           "created_at": "2026-12-20T22:04:37.000Z",
           "id": "2134771984789831883",
@@ -6406,10 +6410,15 @@
           "created_at": "2026-12-22T20:02:08.000Z",
           "id": "2135465933791801491",
           "text": "total mert vindication"
+        },
+        {
+          "created_at": "2026-12-22T20:04:57.000Z",
+          "id": "2135466641479655668",
+          "reply_to_id": "2135465304708858105",
+          "text": "why is zcash not mooning harder is this not a complete narrative altering post"
         }
       ],
       "reads": {
-        "2134758970112008682": "No call",
         "2134771984789831883": "No call",
         "2134772093611053401": "Read together with the post it replies to",
         "2134789263757648196": "No call",
@@ -6426,7 +6435,8 @@
         "2135411694977626483": "No call",
         "2135414453977980980": "No call",
         "2135465304708858105": "No call",
-        "2135465933791801491": "No call"
+        "2135465933791801491": "No call",
+        "2135466641479655668": "VIEW bullish on ZEC"
       },
       "replies": [
         {
@@ -6920,8 +6930,10 @@
           "self_replies": 1
         },
         "2135465304708858105": {
-          "alerted": [],
-          "self_replies": 0
+          "alerted": [
+            "bias:zec:bullish"
+          ],
+          "self_replies": 1
         },
         "2135465933791801491": {
           "alerted": [],
@@ -6929,7 +6941,6 @@
         }
       },
       "trading": {
-        "2134758970112008682": false,
         "2134771984789831883": true,
         "2134772093611053401": true,
         "2134789263757648196": false,
@@ -6963,7 +6974,8 @@
         "2135430275547185330": false,
         "2135462291856371830": false,
         "2135465304708858105": true,
-        "2135465933791801491": false
+        "2135465933791801491": false,
+        "2135466641479655668": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8974,5 +8986,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T20:04:25+00:00"
+  "updated_at": "2026-12-22T20:06:30+00:00"
 }
