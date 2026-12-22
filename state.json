@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135476581501936013",
+      "last_id": "2135477599765942631",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,15 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-21T18:38:04.000Z",
-          "id": "2135082389974163599",
-          "images": [
-            "https://pbs.twimg.com/media/HaFWGbGWYAAuHrl.jpg",
-            "https://pbs.twimg.com/media/HaFWGcmXEAA_dzd.jpg"
-          ],
-          "text": "I hate commercial air travel https://t.co/hiayA92R4B"
-        },
-        {
           "created_at": "2026-12-21T19:28:14.000Z",
           "id": "2135095015441572040",
           "quoted_text": "FYI this is incredibly bearish semis/compute. https://t.co/JULkNue8qH",
@@ -544,10 +535,14 @@
           "id": "2135476581501936013",
           "reply_to_id": "2135475947327644055",
           "text": "Really should\u2019ve sized bigger on some longer dated where getting in and out easier tbh but happy with it, 60k plz"
+        },
+        {
+          "created_at": "2026-12-22T20:48:29.000Z",
+          "id": "2135477599765942631",
+          "text": "@clavicular thoughts on Anthropic\u2019s GitHub repo outlining bitcoin cryptography commentary"
         }
       ],
       "reads": {
-        "2135082389974163599": "No call",
         "2135095015441572040": "No call: bearish on semis/ai stocks (same view as before)",
         "2135102730561548734": "No call: bearish on semis/ai stocks (same view as before)",
         "2135117594235400298": "Read together with the post it replies to",
@@ -561,7 +556,8 @@
         "2135471586291728792": "Read together with the post it replies to",
         "2135472279744020817": "No call",
         "2135475947327644055": "TRADE LONG IBIT",
-        "2135476581501936013": "No call"
+        "2135476581501936013": "No call",
+        "2135477599765942631": "No call"
       },
       "replies": [
         {
@@ -662,10 +658,6 @@
         }
       ],
       "threads": {
-        "2129467814419517829": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129476093031882769": {
           "alerted": [],
           "self_replies": 0
@@ -1085,11 +1077,14 @@
             "trade:IBIT:long"
           ],
           "self_replies": 1
+        },
+        "2135477599765942631": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
         "2135024072631128074": true,
-        "2135082389974163599": false,
         "2135095015441572040": true,
         "2135102730561548734": true,
         "2135110352031412590": false,
@@ -1122,7 +1117,8 @@
         "2135472009827991670": true,
         "2135472279744020817": true,
         "2135475947327644055": true,
-        "2135476581501936013": true
+        "2135476581501936013": true,
+        "2135477599765942631": false
       },
       "user_id": "1446541960181858315"
     },
@@ -6274,7 +6270,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2135477277882286211",
+      "last_id": "2135477739104669779",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6310,11 +6306,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-21T16:46:09.000Z",
-          "id": "2135054227147993168",
-          "text": "alright i tried skydive on stream\nits pretty insane. mostly because i am awful at using a computer and its just so fast"
-        },
         {
           "created_at": "2026-12-21T21:05:49.000Z",
           "id": "2135119571396804690",
@@ -6422,10 +6413,15 @@
           "created_at": "2026-12-22T20:47:12.000Z",
           "id": "2135477277882286211",
           "text": "the only crypto bear case became the ultimate bull case WHAT AM I MISSING"
+        },
+        {
+          "created_at": "2026-12-22T20:49:02.000Z",
+          "id": "2135477739104669779",
+          "reply_to_id": "2135467075049242770",
+          "text": "community note fuck you lol"
         }
       ],
       "reads": {
-        "2135054227147993168": "No call",
         "2135119571396804690": "No call",
         "2135120250748518458": "Read together with the post it replies to",
         "2135133045124481440": "No call",
@@ -6441,7 +6437,8 @@
         "2135467592147951954": "No call: bullish on ZEC (same view as before)",
         "2135473384993505730": "No call: bullish on crypto market (same view as before)",
         "2135476637655589306": "No call: bullish on btc (same view as before)",
-        "2135477277882286211": "No call: bullish on crypto market (same view as before)"
+        "2135477277882286211": "No call: bullish on crypto market (same view as before)",
+        "2135477739104669779": "No call"
       },
       "replies": [
         {
@@ -6926,7 +6923,7 @@
         },
         "2135467075049242770": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         },
         "2135467592147951954": {
           "alerted": [],
@@ -6946,7 +6943,6 @@
         }
       },
       "trading": {
-        "2135054227147993168": false,
         "2135119571396804690": false,
         "2135120250748518458": false,
         "2135133045124481440": false,
@@ -6980,7 +6976,8 @@
         "2135473384993505730": true,
         "2135473609699364896": true,
         "2135476637655589306": true,
-        "2135477277882286211": true
+        "2135477277882286211": true,
+        "2135477739104669779": false
       },
       "user_id": "1426732252768182281"
     },
@@ -9027,5 +9024,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T20:48:23+00:00"
+  "updated_at": "2026-12-22T20:50:34+00:00"
 }
