@@ -6272,7 +6272,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2135482610688393447",
+      "last_id": "2135483969294553484",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6308,12 +6308,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-21T21:59:21.000Z",
-          "id": "2135133045124481440",
-          "quoted_text": "FYI, my other theory about the pretraining lockdown. The brain is 1000x more data efficient than LLMs, it learns to talk from so little data. How? I suspect it'll be a pretty simple trick when it's found, then 1 GPU replaces 1000. They won't be able to keep it secret \ud83d\ude01",
-          "text": "insane post wow lol https://t.co/gAzGhxnabc"
-        },
         {
           "created_at": "2026-12-21T22:17:53.000Z",
           "id": "2135137710818099620",
@@ -6419,10 +6413,15 @@
           "created_at": "2026-12-22T21:08:24.000Z",
           "id": "2135482610688393447",
           "text": "aight fuck it emergency stream ten minutes"
+        },
+        {
+          "created_at": "2026-12-22T21:13:48.000Z",
+          "id": "2135483969294553484",
+          "reply_to_id": "2135482610688393447",
+          "text": "who wants to call in"
         }
       ],
       "reads": {
-        "2135133045124481440": "No call",
         "2135137710818099620": "No call",
         "2135359706596290658": "No call",
         "2135370387848302862": "No call",
@@ -6438,7 +6437,8 @@
         "2135477277882286211": "No call: bullish on crypto market (same view as before)",
         "2135477739104669779": "No call",
         "2135479635244888432": "No call",
-        "2135482610688393447": "No call"
+        "2135482610688393447": "No call",
+        "2135483969294553484": "No call"
       },
       "replies": [
         {
@@ -6939,11 +6939,10 @@
         },
         "2135482610688393447": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2135133045124481440": false,
         "2135137710818099620": false,
         "2135148541278347351": false,
         "2135175616714719653": false,
@@ -6977,7 +6976,8 @@
         "2135477277882286211": true,
         "2135477739104669779": false,
         "2135479635244888432": false,
-        "2135482610688393447": false
+        "2135482610688393447": false,
+        "2135483969294553484": false
       },
       "user_id": "1426732252768182281"
     },
@@ -9024,5 +9024,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T21:12:31+00:00"
+  "updated_at": "2026-12-22T21:14:24+00:00"
 }
