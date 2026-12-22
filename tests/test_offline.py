@@ -91,6 +91,8 @@ class Base(unittest.TestCase):
             mock.patch.object(bot, "FEEDBACK_PATH", self.tmp / "feedback.jsonl"),
             mock.patch.object(bot, "LESSONS_DIR", self.tmp / "lessons"),
             mock.patch.object(bot, "PUSH_PATH", self.tmp / "push.json"),
+            mock.patch.object(bot, "WALLETS_PATH", self.tmp / "wallets.txt"),
+            mock.patch.object(bot, "WALLET_EVENTS_PATH", self.tmp / "wallets.jsonl"),
             mock.patch.object(bot, "price_context", lambda text: ["BTC: $84,000.00"]),
             mock.patch.object(bot, "coinbase_price", lambda sym: None),
             mock.patch.object(bot, "dexscreener_lookup", lambda q: None),
@@ -897,3 +899,160 @@ class LabelMarketsTest(Base):
         self.run_poll({"data": [tweet("2", "(Discl long puts) NVDA 2w")]}, nvda)
         self.assertEqual(self.sent[0][1]["embeds"][0]["title"], "TRADE · @based16z: SHORT NVDA (long puts) · stocks")
         self.assertEqual(self.state()["positions"]["NVDA"]["market"], "stocks")
+
+
+# ---------- Hyperliquid wallets ----------
+
+ADDR = "0x" + "ab" * 20
+
+
+def fill(coin, side, sz, px, start, t, pnl="0.0", **extra):
+    return {"coin": coin, "side": side, "sz": str(sz), "px": str(px), "startPosition": str(start), "time": t,
+            "closedPnl": pnl, "fee": "0.1", "tid": t, "hash": "0x", "oid": t, **extra}
+
+
+class WalletEventsTest(unittest.TestCase):
+    def kinds(self, fills):
+        return [(e["what"], e["side"], round(e["size"], 6)) for e in bot.wallet_events(fills)]
+
+    def test_open_close_flip(self):
+        self.assertEqual(self.kinds([fill("BTC", "B", 1, 100000, 0, 1)]), [("open", "long", 1)])
+        evs = bot.wallet_events([fill("BTC", "A", 1, 101000, 1, 1, pnl="1000")])
+        self.assertEqual([(e["what"], e["side"], e["pnl"]) for e in evs], [("close", "long", 1000.0)])
+        self.assertEqual(self.kinds([fill("ETH", "A", 3, 3000, 1, 1)]), [("close", "long", 1), ("open", "short", 2)])
+
+    def test_open_and_close_between_runs(self):
+        fills = [fill("SOL", "B", 2, 100, 0, 1), fill("SOL", "B", 1, 102, 2, 2), fill("SOL", "A", 3, 110, 3, 3, pnl="28")]
+        evs = bot.wallet_events(fills)
+        self.assertEqual([(e["what"], round(e["size"], 6)) for e in evs], [("open", 3), ("close", 3)])
+        self.assertAlmostEqual(evs[0]["px"], (200 + 102) / 3)
+        self.assertEqual(evs[1]["pnl"], 28.0)
+
+    def test_adds_and_trims(self):
+        self.assertEqual(self.kinds([fill("BTC", "B", 1, 100, 1, 1)]), [("add", "long", 1)])
+        self.assertEqual(self.kinds([fill("BTC", "B", 0.5, 100, -1, 1)]), [("trim", "short", 0.5)])
+        add = bot.wallet_events([fill("BTC", "B", 1, 100, 1, 1)])[0]
+        small = bot.wallet_events([fill("BTC", "B", 0.1, 100, 1, 1)])[0]
+        self.assertTrue(bot.worth_ping(add))
+        self.assertFalse(bot.worth_ping(small))
+
+    def test_dust_and_min_size(self):
+        self.assertEqual(self.kinds([fill("PEPE", "B", 1, 0.5, 0, 1)]), [])  # $0.50 is dust
+        e = bot.wallet_events([fill("BTC", "B", 0.01, 100000, 0, 1)])[0]
+        with mock.patch.object(bot, "HL_MIN_USD", 5000):
+            self.assertFalse(bot.worth_ping(e))
+        with mock.patch.object(bot, "HL_MIN_USD", 500):
+            self.assertTrue(bot.worth_ping(e))
+
+    def test_liquidation(self):
+        e = bot.wallet_events([fill("HYPE", "A", 10, 20, 10, 1, liquidation={"method": "market"})])[0]
+        title, _ = bot.wallet_ping_text("whale", e)
+        self.assertEqual(title, "whale LIQUIDATED long HYPE")
+        self.assertTrue(bot.worth_ping(e))
+
+    def test_ping_text(self):
+        e = bot.wallet_events([fill("BTC", "B", 2, 100000, 0, 1)])[0]
+        title, body = bot.wallet_ping_text("whale", e, {"lev": 20, "margin": "cross", "liq": 91000.0})
+        self.assertEqual(title, "whale opened LONG BTC")
+        self.assertEqual(body, "$200.0k at $100,000.00 · 20x cross · liq $91,000.00")
+        e = bot.wallet_events([fill("BTC", "B", 2, 99000, -2, 1, pnl="2000")])[0]
+        title, body = bot.wallet_ping_text("whale", e, held="3h")
+        self.assertEqual(title, "whale closed SHORT BTC")
+        self.assertEqual(body, "$198.0k out at $99,000.00 · PnL +$2,000\nHeld 3h")
+
+
+class WalletPollTest(Base):
+    def setUp(self):
+        super().setUp()
+        bot._SPOT_NAMES = None
+        bot._PERP_DEXES = None
+        (self.tmp / "wallets.txt").write_text(f"# who\n{ADDR} big whale\nnot an address\n")
+        self.fills, self.live, self.bodies = [], {}, []
+
+    def hl(self, body):
+        self.bodies.append(body)
+        if body["type"] == "userFillsByTime":
+            return [f for f in self.fills if f["time"] >= body["startTime"]]
+        if body["type"] == "clearinghouseState":
+            pos = [{"position": p} for c, p in self.live.items() if (body.get("dex", "") == (c.split(":")[0] if ":" in c else ""))]
+            return {"marginSummary": {"accountValue": "50000"}, "assetPositions": pos}
+        if body["type"] == "perpDexs":
+            return [None, {"name": "xyz"}]
+        if body["type"] == "spotMeta":
+            return {"tokens": [{"name": "USDC", "index": 0}, {"name": "HYPE", "index": 150}],
+                    "universe": [{"name": "@107", "tokens": [150, 0], "index": 107}]}
+        raise AssertionError(body)
+
+    def poll(self):
+        with mock.patch.object(bot, "hl_info", side_effect=self.hl), \
+                mock.patch.dict(os.environ, {"X_BEARER_TOKEN": "", "NTFY_TOPIC": "t"}):
+            return bot.poll()
+
+    def wallet(self):
+        return json.loads((self.tmp / "state.json").read_text())["wallets"][ADDR]
+
+    def test_first_look_then_pings(self):
+        self.live = {"ETH": {"coin": "ETH", "szi": "-5", "entryPx": "3000", "positionValue": "15000",
+                             "unrealizedPnl": "10", "leverage": {"type": "cross", "value": 10}, "liquidationPx": "3500"}}
+        self.assertEqual(self.poll(), 0)  # works with no X token
+        w = self.wallet()
+        self.assertEqual(list(w["positions"]), ["ETH"])
+        self.assertEqual(self.sent, [])
+        start = w["last_ms"]
+        self.fills = [fill("BTC", "B", 1, 100000, 0, start + 10), fill("ETH", "B", 5, 2900, -5, start + 20, pnl="500"),
+                      fill("xyz:TSLA", "A", 100, 400, 0, start + 30), fill("@107", "B", 100, 25, 0, start + 40)]
+        self.live = {"BTC": {"coin": "BTC", "szi": "1", "entryPx": "100000", "positionValue": "100000",
+                             "unrealizedPnl": "0", "leverage": {"type": "cross", "value": 20}, "liquidationPx": "95000"},
+                     "xyz:TSLA": {"coin": "xyz:TSLA", "szi": "-100", "entryPx": "400", "positionValue": "40000",
+                                  "unrealizedPnl": "0", "leverage": {"type": "isolated", "value": 5}, "liquidationPx": None}}
+        self.assertEqual(self.poll(), 0)
+        self.sent = [(u, m) for u, m in self.sent if "ntfy" in u]
+        titles = [m["title"] for _, m in self.sent]
+        self.assertEqual(titles, ["big whale opened LONG BTC", "big whale closed SHORT ETH",
+                                  "big whale opened SHORT xyz:TSLA", "big whale bought HYPE (spot)"])
+        self.assertIn("20x cross · liq $95,000.00", self.sent[0][1]["message"])
+        self.assertEqual(self.sent[0][1]["click"], f"https://hyperdash.com/trader/{ADDR}")  # no dashboard here
+        with mock.patch.dict(os.environ, {"GITHUB_REPOSITORY": "bekxs13/x-trade-bot"}):
+            self.assertEqual(bot.dashboard_url() + f"#w/{ADDR}", f"https://bekxs13.github.io/x-trade-bot/#w/{ADDR}")
+        self.assertIn({"type": "clearinghouseState", "user": ADDR, "dex": "xyz"}, self.bodies)
+        w = self.wallet()
+        self.assertEqual(sorted(w["positions"]), ["BTC", "xyz:TSLA"])
+        self.assertTrue(w["positions"]["BTC"]["opened"])
+        self.assertEqual(w["closed"][0]["pnl"], 500)
+        self.assertEqual(w["last_ms"], start + 40)
+        log = [json.loads(l) for l in (self.tmp / "wallets.jsonl").read_text().splitlines()]
+        self.assertEqual([l["what"] for l in log], ["open", "close", "open", "open"])
+        # Nothing new: no pings, no new fills asked from before last_ms.
+        self.sent.clear()
+        self.poll()
+        self.assertEqual(self.sent, [])
+        self.assertEqual(sum(b["type"] == "userFillsByTime" and b["startTime"] == start + 41 for b in self.bodies), 1)
+
+    def test_removed_wallet_is_forgotten(self):
+        self.poll()
+        (self.tmp / "wallets.txt").write_text("")
+        self.poll()
+        self.assertEqual(json.loads((self.tmp / "state.json").read_text())["wallets"], {})
+
+    def test_api_failure_is_retried(self):
+        self.poll()
+        start = self.wallet()["last_ms"]
+        with mock.patch.object(bot, "hl_info", side_effect=bot.requests.ConnectionError("down")), \
+                mock.patch.dict(os.environ, {"X_BEARER_TOKEN": ""}):
+            self.assertEqual(bot.poll(), 1)
+        self.assertEqual(self.wallet()["last_ms"], start)
+
+    def test_close_pnl_counts_trims(self):
+        self.poll()
+        start = self.wallet()["last_ms"]
+        self.fills = [fill("BTC", "B", 2, 100, 0, start + 1)]
+        self.live = {"BTC": {"coin": "BTC", "szi": "2", "entryPx": "100", "positionValue": "200", "unrealizedPnl": "0",
+                             "leverage": {"type": "cross", "value": 5}}}
+        self.poll()
+        self.fills.append(fill("BTC", "A", 1, 110, 2, start + 2, pnl="10"))
+        with mock.patch.object(bot, "HL_SIZE_CHANGE", 0.5):
+            self.poll()
+        self.fills.append(fill("BTC", "A", 1, 120, 1, start + 3, pnl="20"))
+        self.poll()
+        log = [json.loads(l) for l in (self.tmp / "wallets.jsonl").read_text().splitlines()]
+        self.assertEqual([(l["what"], l["pnl"]) for l in log], [("open", 0.0), ("trim", 10.0), ("close", 30.0)])

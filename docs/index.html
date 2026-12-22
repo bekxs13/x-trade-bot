@@ -245,6 +245,22 @@ textarea { min-height: 110px; resize: vertical; line-height: 1.55; }
 .btn.danger { color: var(--down); border-color: var(--down); }
 .btn.small { padding: 6px 10px; font-size: 11.5px; }
 .btn:disabled { opacity: .45; cursor: default; }
+.wallet-pos { padding: 8px 0 0 0; }
+.w-addr-btn { border: 0; background: none; padding: 0; font: inherit; color: var(--muted); font-size: 12px; cursor: pointer; }
+.pnl-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.pnl-big { font-size: 26px; font-weight: 700; margin-top: 2px; }
+.pnl-big.up { color: var(--up); } .pnl-big.down { color: var(--down); }
+.pnl-chart { position: relative; margin-top: 12px; height: 170px; touch-action: pan-y; }
+.pnl-chart svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.pnl-chart .axis { font-size: 10px; fill: var(--faint); }
+.pnl-tip { position: absolute; top: 0; pointer-events: none; background: var(--surface); border: 1px solid var(--rule); padding: 4px 8px;
+  font-size: 11.5px; white-space: nowrap; transform: translateX(-50%); display: none; z-index: 2; }
+.pnl-tip b { display: block; font-size: 12.5px; }
+.w-seg button { padding: 6px 10px; font-size: 11px; }
+
+.wallet-pos .item-row { padding: 8px 0; }
+.wallet-pos .item-row + .item-row { border-top: 1px dashed var(--line); }
+.wallet-addr { font-size: 11.5px; color: var(--faint); }
 .acct { padding: 14px; }
 .acct + .acct { border-top: 1px solid var(--line); }
 .acct-head { display: flex; align-items: center; gap: 12px; }
@@ -419,6 +435,25 @@ ol.steps { padding-left: 20px; margin: 10px 0; font-size: 13px; } ol.steps li { 
   </section>
 
   <section id="tab-profile" class="hidden"></section>
+  <section id="tab-wallet" class="hidden"></section>
+
+  <section id="tab-wallets" class="hidden">
+    <div class="section-title"><h2>Recent moves</h2><span id="w-moves-sub"></span></div>
+    <div class="card list" id="w-moves"></div>
+    <div class="section-title"><h2>Hyperliquid wallets</h2><span id="w-count"></span></div>
+    <div class="card" id="w-list"></div>
+    <p class="hint" id="w-live-hint"></p>
+    <div class="section-title"><h2>Follow a wallet</h2></div>
+    <div class="card pad">
+      <input id="w-addr" type="text" placeholder="0x… address or Hyperdash link" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <div class="field" style="margin-top:8px">
+        <input id="w-label" type="text" placeholder="Name (optional), e.g. big BTC whale" autocomplete="off">
+        <button id="w-add" class="btn primary">Follow</button>
+      </div>
+      <div id="w-msg" class="msg"></div>
+      <p class="hint">The bot pings you when this wallet opens, closes or flips a position, or gets liquidated, including builder-dex perps (stocks) and spot buys. Adds and trims of 50% or more ping too. It looks every couple of minutes, so a ping lands a few minutes after the trade. The first check only notes what's already open.</p>
+    </div>
+  </section>
 
   <section id="tab-accounts" class="hidden">
     <div class="section-title"><h2>Notifications</h2></div>
@@ -474,6 +509,7 @@ ol.steps { padding-left: 20px; margin: 10px 0; font-size: 13px; } ol.steps li { 
   <button data-tab="feed"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Calls</button>
   <button data-tab="journal"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M5 3h12l2 2v16H5z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>Journal</button>
   <button data-tab="posts"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Posts</button>
+  <button data-tab="wallets"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 10h18M16 15h2M7 6V4h10v2"/></svg>Wallets</button>
   <button data-tab="accounts"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/><path d="M17 4a4 4 0 0 1 0 8M22 21c0-3-1.8-5.6-4.5-6.6"/></svg>Accounts</button>
 </nav>
 <div id="toast" class="toast"></div>
@@ -598,10 +634,15 @@ function parseAccounts(text) {
 async function load() {
   $("refresh").classList.add("spin");
   try {
-    const [s, a, acc, fb, pj] = await Promise.all([getFile("state.json"), getFile("alerts.jsonl"), getFile("accounts.txt"),
-      getFile("feedback.jsonl"), getFile("push.json").catch(() => null)]);
+    const [s, a, acc, fb, pj, wt, wj] = await Promise.all([getFile("state.json"), getFile("alerts.jsonl"), getFile("accounts.txt"),
+      getFile("feedback.jsonl"), getFile("push.json").catch(() => null), getFile("wallets.txt").catch(() => null),
+      getFile("wallets.jsonl").catch(() => null)]);
+    wallets = parseWallets(wt);
+    walletMoves = (wj || "").split("\n").filter(Boolean).map(l => { try { return JSON.parse(l); } catch { return null; } })
+      .filter(Boolean).reverse();
+    if (currentTab === "wallets") loadWalletsLive();
     // An open chart would reload on every refresh, so leave the page alone while nothing has changed.
-    const sig = [s, a, acc, fb, pj].join("\u0000");
+    const sig = [s, a, acc, fb, pj, wt, wj].join("\u0000");
     if (sig === lastSig && openCharts.size) { renderStatus(); return; }
     lastSig = sig;
     try { pushCfg = pj ? JSON.parse(pj) : {}; } catch { pushCfg = {}; }
@@ -677,8 +718,10 @@ function render() {
   renderFeed();
   renderPosts();
   renderAccounts();
+  renderWallets();
   renderLearned();
   if (profile) renderProfile();
+  if (walletView) { renderWalletPage(); loadWalletPage(walletView); }
   restoreCharts();
   renderJCrowd();
 }
@@ -1284,12 +1327,13 @@ $("learned").onclick = async e => {
 };
 
 // ---- tabs, filters, refresh ----
-const TABS = ["board", "feed", "journal", "posts", "accounts"];
+const TABS = ["board", "feed", "journal", "posts", "wallets", "accounts"];
 function showTab(tab) {
   if (!TABS.includes(tab)) tab = "board";
   if (currentTab === "journal" && tab !== "journal") saveJournal();
   currentTab = tab;
   if (profile) { history.replaceState(null, "", location.pathname + location.search); profile = ""; profileFromApp = false; $("tab-profile").classList.add("hidden"); }
+  if (walletView) { history.replaceState(null, "", location.pathname + location.search); walletView = ""; profileFromApp = false; $("tab-wallet").classList.add("hidden"); }
   document.querySelectorAll(".tabbar button").forEach(b => b.classList.toggle("on", b.dataset.tab === tab));
   TABS.forEach(t => $(`tab-${t}`).classList.toggle("hidden", t !== tab));
   try { localStorage.setItem("xtb-tab", tab); } catch {}
@@ -1297,6 +1341,7 @@ function showTab(tab) {
   if (tab === "feed") renderFeed();  // measure post clamps once visible (and fill open charts)
   if (tab === "posts") renderPosts();
   if (tab === "journal") loadJournal(true);
+  if (tab === "wallets") { renderWallets(); loadWalletsLive(); }
 }
 document.querySelector(".tabbar").onclick = e => { const b = e.target.closest("button"); if (b) showTab(b.dataset.tab); };
 $("kind-seg").onclick = e => {
@@ -1329,13 +1374,17 @@ document.addEventListener("click", e => {
 
 // ---- profiles: tap any name or avatar ----
 const profileFromHash = () => (decodeURIComponent(location.hash).match(/^#@([A-Za-z0-9_]{1,15})$/) || [])[1] || "";
+const walletFromHash = () => ((location.hash.match(/^#w\/(0x[0-9a-fA-F]{40})$/) || [])[1] || "").toLowerCase();
 function applyRoute() {
-  const h = profileFromHash();
-  const wasOpen = !!profile;
+  const h = profileFromHash(), w = walletFromHash();
+  const wasOpen = !!profile || !!walletView;
   profile = h;
-  TABS.forEach(t => $(`tab-${t}`).classList.toggle("hidden", !!h || t !== currentTab));
+  walletView = w;
+  TABS.forEach(t => $(`tab-${t}`).classList.toggle("hidden", !!h || !!w || t !== currentTab));
   $("tab-profile").classList.toggle("hidden", !h);
+  $("tab-wallet").classList.toggle("hidden", !w);
   if (h) { renderProfile(); window.scrollTo({top: 0}); }
+  else if (w) { renderWalletPage(); loadWalletPage(w); window.scrollTo({top: 0}); }
   else if (wasOpen) { profileFromApp = false; renderFeed(); renderPosts(); window.scrollTo({top: tabScroll}); }
 }
 function openProfile(h) {
@@ -1878,8 +1927,294 @@ window.addEventListener("pagehide", () => saveJournal());
 // The accounts' lean next to yours, once the bot's data is in.
 function renderJCrowd() { document.querySelectorAll("[data-jlean]").forEach(seg => { seg.nextElementSibling.textContent = crowdLine(seg.dataset.jlean); }); }
 
+// ---- Hyperliquid wallets: wallets.txt (this page) is the list, state.wallets and wallets.jsonl (the bot) what they did ----
+let wallets = [], walletMoves = [];
+const walletLive = {};  // address -> {positions, value, at} read straight from Hyperliquid while this tab is open
+let walletLiveOk = null, walletLiveAt = 0;
+function parseWallets(text) {
+  const seen = new Set();
+  return (text || "").split("\n").map(l => l.split("#")[0].trim().match(/^(0x[0-9a-fA-F]{40})\b\s*(.*)$/)).filter(Boolean)
+    .map(m => ({addr: m[1].toLowerCase(), label: m[2].trim()})).filter(w => !seen.has(w.addr) && seen.add(w.addr));
+}
+const shortAddr = a => `${a.slice(0, 6)}…${a.slice(-4)}`;
+const walletName = w => w.label || shortAddr(w.addr);
+const hyperdash = a => `https://hyperdash.com/trader/${a}`;
+const usd = v => { const a = Math.abs(v), s = a >= 1e6 ? `$${(a / 1e6).toFixed(2)}M` : a >= 1e4 ? `$${(a / 1e3).toFixed(1)}k` : `$${Math.round(a).toLocaleString("en-US")}`; return (v < 0 ? "-" : "") + s; };
+const pxStr = p => p == null ? "" : p >= 1 ? "$" + Number(p).toLocaleString("en-US", {maximumFractionDigits: 2}) : "$" + Number(p).toPrecision(4);
+async function loadWalletsLive(force = false) {
+  if (!wallets.length || (!force && Date.now() - walletLiveAt < 30000)) return;
+  walletLiveAt = Date.now();
+  const res = await Promise.all(wallets.map(async w => {
+    try {
+      const dexes = [""].concat([...new Set(Object.keys(((state.wallets || {})[w.addr] || {}).positions || {}).filter(c => c.includes(":")).map(c => c.split(":")[0]))]);
+      const sts = await Promise.all(dexes.map(dex => fetch("https://api.hyperliquid.xyz/info", {method: "POST", headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({type: "clearinghouseState", user: w.addr, ...(dex ? {dex} : {})})}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })));
+      const st = {marginSummary: {accountValue: sts.reduce((t, x) => t + Number((x.marginSummary || {}).accountValue || 0), 0)},
+        assetPositions: sts.flatMap(x => x.assetPositions || [])}, positions = {};
+      for (const ap of st.assetPositions || []) {
+        const p = ap.position || {}, szi = Number(p.szi || 0);
+        if (!szi) continue;
+        positions[p.coin] = {size: szi, side: szi > 0 ? "long" : "short", entry: Number(p.entryPx), value: Math.abs(Number(p.positionValue || 0)),
+          upnl: Number(p.unrealizedPnl || 0), lev: (p.leverage || {}).value, margin: (p.leverage || {}).type, liq: p.liquidationPx ? Number(p.liquidationPx) : null};
+      }
+      walletLive[w.addr] = {positions, value: Number((st.marginSummary || {}).accountValue || 0), at: new Date().toISOString()};
+      return true;
+    } catch { return false; }
+  }));
+  walletLiveOk = res.some(Boolean);
+  renderWallets();
+}
+function walletPosRow(coin, p, opened) {
+  const bits = [usd(p.value || Math.abs(p.size * p.entry)), p.entry ? `entry ${pxStr(p.entry)}` : "", p.lev ? `${p.lev}x ${p.margin || ""}`.trim() : "",
+    p.liq ? `liq ${pxStr(p.liq)}` : "", opened ? `in ${ago(opened).replace(" ago", "")}` : ""].filter(Boolean).join(" · ");
+  const pnl = p.upnl == null ? "" : `<span class="${p.upnl >= 0 ? "move-up" : "move-down"}">${p.upnl >= 0 ? "+" : ""}${usd(p.upnl)}</span>`;
+  return `<a class="item-row" href="https://app.hyperliquid.xyz/trade/${esc(coin)}" target="_blank" rel="noopener">
+    <div class="grow"><div class="line1"><span class="badge ${esc(p.side)}">${esc(p.side)}</span><span class="asset">${esc(coin)}</span></div>
+    <div class="line2 num">${esc(bits)}</div></div><div class="right num">${pnl}</div></a>`;
+}
+function renderWallets() {
+  if (!$("w-list")) return;
+  const token = getToken(), saved = state.wallets || {};
+  $("w-count").textContent = wallets.length ? `${wallets.length}` : "";
+  $("w-list").innerHTML = wallets.map(w => {
+    const s = saved[w.addr] || {}, live = walletLive[w.addr];
+    const positions = live ? live.positions : (s.positions || {});
+    const value = live ? live.value : s.account_value;
+    const rows = Object.entries(positions).sort((a, b) => (b[1].value || 0) - (a[1].value || 0))
+      .map(([c, p]) => walletPosRow(c, p, ((s.positions || {})[c] || {}).opened)).join("");
+    const sub = !s.checked_at ? "Starts on next check" : [value != null ? `${usd(value)} account` : "", `${Object.keys(positions).length} open`].filter(Boolean).join(" · ");
+    return `<div class="acct">
+      <div class="acct-head">
+        <div class="grow" data-wallet="${esc(w.addr)}" style="cursor:pointer"><span style="font-weight:700">${esc(walletName(w))}</span> <span class="wallet-addr num">${esc(shortAddr(w.addr))}</span><div class="line2">${esc(sub)}</div></div>
+        <div class="acct-actions"><a class="btn small" href="${esc(hyperdash(w.addr))}" target="_blank" rel="noopener">Hyperdash ↗</a>
+          ${token ? `<button class="btn small danger" data-wremove="${esc(w.addr)}" aria-label="Stop following" title="Stop following"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg></button>` : ""}</div>
+      </div>${rows ? `<div class="wallet-pos">${rows}</div>` : s.checked_at ? `<div class="line2" style="margin-top:6px">No open positions</div>` : ""}
+    </div>`;
+  }).join("") || `<div class="empty">No wallets yet. Paste an address below.</div>`;
+  $("w-live-hint").textContent = !wallets.length ? "" : walletLiveOk ? "Positions are live from Hyperliquid. Tap a wallet for its PnL, orders and trades."
+    : walletLiveOk === false ? "Positions as of the bot's last check (Hyperliquid didn't answer this page)." : "";
+  const names = Object.fromEntries(wallets.map(w => [w.addr, walletName(w)]));
+  const moves = walletMoves.slice(0, 40);
+  $("w-moves-sub").textContent = moves.length ? `last ${moves.length}` : "";
+  $("w-moves").innerHTML = moves.map(m => {
+    const cls = m.liquidated ? "short" : m.what === "close" || m.what === "trim" ? "exit" : m.side;
+    const label = m.liquidated ? "liquidated" : m.spot ? (m.what === "open" || m.what === "add" ? "bought" : "sold") : {open: "opened", close: "closed", add: "added", trim: "trimmed"}[m.what];
+    const pnl = (m.what === "close" || m.what === "trim") && !m.spot ? `<span class="${m.pnl >= 0 ? "move-up" : "move-down"}">${m.pnl >= 0 ? "+" : ""}${usd(m.pnl)}</span><br>` : "";
+    return `<a class="item-row" href="#w/${esc(m.wallet)}" data-wallet="${esc(m.wallet)}">
+      <div class="grow"><div class="line1"><span class="badge ${esc(cls)}">${esc(label)}</span>${m.spot ? "" : `<span class="badge ${esc(m.side)}">${esc(m.side)}</span>`}<span class="asset">${esc(m.coin_name || m.coin)}</span></div>
+      <div class="line2 num">${esc([names[m.wallet] || m.label || shortAddr(m.wallet), `${usd(m.value)} at ${pxStr(m.px)}`].join(" · "))}</div></div>
+      <div class="right num">${pnl}${ago(m.time || m.sent_at)}</div>${CHEV}</a>`;
+  }).join("") || `<div class="empty">${wallets.length ? "No moves yet. Every wallet ping shows up here." : "Follow a wallet below to see its trades here."}</div>`;
+  $("w-add").disabled = !token;
+  $("w-addr").disabled = !token;
+  $("w-addr").placeholder = token ? "0x… address or Hyperdash link" : "Needs a token (see Accounts → Editing access)";
+}
+$("w-add").onclick = async () => {
+  const m = $("w-addr").value.match(/0x[0-9a-fA-F]{40}/);
+  if (!m) return showMsg($("w-msg"), "That doesn't look like a wallet address (0x followed by 40 characters).", "err");
+  const addr = m[0].toLowerCase(), label = $("w-label").value.replace(/[#\n]/g, " ").trim();
+  if (wallets.some(w => w.addr === addr)) return showMsg($("w-msg"), "You already follow that wallet.", "err");
+  $("w-add").disabled = true;
+  try {
+    const next = await editFile("wallets.txt", text => (text || "# Hyperliquid wallets to follow: address, then a name\n").replace(/\n*$/, "\n") + `${addr}${label ? " " + label : ""}\n`,
+      `Follow wallet ${shortAddr(addr)}`);
+    wallets = parseWallets(next);
+    $("w-addr").value = ""; $("w-label").value = "";
+    showMsg($("w-msg"), "", "");
+    toast(`Following ${label || shortAddr(addr)}`);
+    renderWallets();
+    loadWalletsLive(true);
+  } catch (e) { showMsg($("w-msg"), e.message, "err"); }
+  $("w-add").disabled = !getToken();
+};
+$("w-list").onclick = async e => {
+  const b = e.target.closest("button[data-wremove]");
+  if (!b) return;
+  const addr = b.dataset.wremove, w = wallets.find(x => x.addr === addr);
+  if (!confirm(`Stop following ${w ? walletName(w) : shortAddr(addr)}?`)) return;
+  b.disabled = true;
+  try {
+    const next = await editFile("wallets.txt", text => (text || "").split("\n").filter(l => !low(l.split("#")[0]).includes(addr)).join("\n"),
+      `Stop following wallet ${shortAddr(addr)}`);
+    wallets = parseWallets(next);
+    toast("Stopped following");
+    renderWallets();
+  } catch (err) { showMsg($("w-msg"), err.message, "err"); b.disabled = false; }
+};
+
+// ---- one wallet's page (#w/0x…): PnL over time, positions, orders and recent trades, live from Hyperliquid ----
+let walletView = "", walletRange = "ytd", hlDexes = null;
+const walletData = {};  // address -> {portfolio, state, orders, fills, at, error}
+const HL_INFO = body => fetch("https://api.hyperliquid.xyz/info", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)})
+  .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); });
+async function loadWalletPage(addr, force = false) {
+  const d = walletData[addr];
+  if (d && !force && Date.now() - d.at < 30000) return;
+  walletData[addr] = {...(d || {}), at: Date.now(), loading: true};
+  try {
+    // Builder dexes (xyz for stocks and indices) keep positions and orders apart, so ask each one.
+    hlDexes = hlDexes || await HL_INFO({type: "perpDexs"}).then(l => [""].concat(l.filter(Boolean).map(x => x.name))).catch(() => [""]);
+    const [portfolio, states, orders, fills] = await Promise.all([
+      HL_INFO({type: "portfolio", user: addr}),
+      Promise.all(hlDexes.map(dex => HL_INFO({type: "clearinghouseState", user: addr, ...(dex ? {dex} : {})}).catch(() => null))),
+      Promise.all(hlDexes.map(dex => HL_INFO({type: "frontendOpenOrders", user: addr, ...(dex ? {dex} : {})}).catch(() => []))),
+      HL_INFO({type: "userFills", user: addr, aggregateByTime: true}).catch(() => [])]);
+    if (!states[0]) throw new Error("no account data");
+    const st = {marginSummary: {accountValue: states.reduce((t, x) => t + Number(((x || {}).marginSummary || {}).accountValue || 0), 0)},
+      assetPositions: states.flatMap(x => (x || {}).assetPositions || [])};
+    walletData[addr] = {portfolio: Object.fromEntries(portfolio || []), state: st, orders: orders.flat(), fills: fills || [], at: Date.now()};
+  } catch (e) { walletData[addr] = {...(d || {}), at: Date.now(), error: e.message}; }
+  if (walletView === addr) renderWalletPage();
+}
+const W_RANGES = {"24h": ["perpDay", "24H"], "7d": ["perpWeek", "7D"], "30d": ["perpMonth", "30D"], ytd: ["perpAllTime", "YTD"], all: ["perpAllTime", "All"]};
+function pnlSeries(d, range) {
+  const pf = (d && d.portfolio) || {};
+  let pts = ((pf[W_RANGES[range][0]] || {}).pnlHistory || []).map(([t, v]) => [Number(t), Number(v)]);
+  if (range === "ytd" && pts.length) {
+    const jan1 = new Date(new Date().getFullYear(), 0, 1).getTime();
+    const before = pts.filter(p => p[0] <= jan1).pop();
+    const base = before ? before[1] : 0;
+    pts = (before ? [[jan1, base]] : []).concat(pts.filter(p => p[0] > jan1)).map(([t, v]) => [t, v - base]);
+  } else if (pts.length) {
+    const base = pts[0][1];
+    pts = pts.map(([t, v]) => [t, v - base]);
+  }
+  return pts;
+}
+function pnlChart(pts, range, W = 600) {
+  if (pts.length < 2) return `<div class="empty">No PnL history for this range.</div>`;
+  const H = 170, padR = 56, padB = 18, w = W - padR, h = H - padB;
+  const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
+  const x0 = xs[0], x1 = xs[xs.length - 1], lo = Math.min(0, ...ys), hi = Math.max(0, ...ys), span = hi - lo || 1;
+  const X = t => (t - x0) / (x1 - x0 || 1) * w, Y = v => 4 + (hi - v) / span * (h - 8);
+  const line = pts.map((p, i) => `${i ? "L" : "M"}${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join("");
+  const zero = Y(0).toFixed(1);
+  const area = `${line}L${X(x1).toFixed(1)},${zero}L0,${zero}Z`;
+  const fmtT = t => range === "24h" ? new Date(t).toLocaleTimeString([], {hour: "numeric"})
+    : range === "all" || range === "ytd" ? new Date(t).toLocaleDateString([], {month: "short", year: "2-digit"}) : new Date(t).toLocaleDateString([], {month: "short", day: "numeric"});
+  const ticks = [lo, (lo + hi) / 2, hi].map(v => `<text class="axis num" x="${w + 6}" y="${(Y(v) + 3).toFixed(1)}">${esc(usd(v))}</text>`).join("");
+  const xt = [0, .5, 1].map(f => `<text class="axis" x="${(f * w).toFixed(1)}" y="${H - 3}" text-anchor="${f === 0 ? "start" : f === 1 ? "end" : "middle"}">${esc(fmtT(x0 + f * (x1 - x0)))}</text>`).join("");
+  return `<svg viewBox="0 0 ${W} ${H}" aria-label="PnL over time">
+    <defs><clipPath id="pnl-up"><rect x="0" y="0" width="${w}" height="${zero}"/></clipPath><clipPath id="pnl-down"><rect x="0" y="${zero}" width="${w}" height="${h - zero}"/></clipPath></defs>
+    <line x1="0" x2="${w}" y1="${zero}" y2="${zero}" stroke="var(--line)" stroke-dasharray="3 3" vector-effect="non-scaling-stroke"/>
+    <path d="${area}" fill="var(--up-soft)" clip-path="url(#pnl-up)"/><path d="${area}" fill="var(--down-soft)" clip-path="url(#pnl-down)"/>
+    <path d="${line}" fill="none" stroke="var(--up)" stroke-width="2" vector-effect="non-scaling-stroke" clip-path="url(#pnl-up)"/>
+    <path d="${line}" fill="none" stroke="var(--down)" stroke-width="2" vector-effect="non-scaling-stroke" clip-path="url(#pnl-down)"/>
+    <line id="pnl-cross" x1="0" x2="0" y1="0" y2="${h}" stroke="var(--rule)" vector-effect="non-scaling-stroke" style="display:none"/>
+    ${ticks}${xt}</svg><div class="pnl-tip" id="pnl-tip"></div>`;
+}
+function hookPnlHover(pts) {
+  const box = document.querySelector("#tab-wallet .pnl-chart");
+  if (!box || pts.length < 2 || !box.clientWidth) return;
+  const W = box.clientWidth, w = W - 56;
+  box.innerHTML = pnlChart(pts, walletRange, W);  // drawn at the real width so the labels aren't stretched
+  const tip = $("pnl-tip"), cross = $("pnl-cross"), x0 = pts[0][0], x1 = pts[pts.length - 1][0];
+  const show = e => {
+    const r = box.getBoundingClientRect(), fx = Math.min(Math.max((e.clientX - r.left) / r.width * W, 0), w);
+    const t = x0 + fx / w * (x1 - x0);
+    let best = pts[0];
+    for (const p of pts) if (Math.abs(p[0] - t) < Math.abs(best[0] - t)) best = p;
+    const bx = (best[0] - x0) / (x1 - x0 || 1) * w;
+    cross.setAttribute("x1", bx); cross.setAttribute("x2", bx); cross.style.display = "";
+    tip.innerHTML = `<b class="num ${best[1] >= 0 ? "move-up" : "move-down"}">${best[1] >= 0 ? "+" : ""}${esc(usd(best[1]))}</b>${esc(new Date(best[0]).toLocaleString([], {month: "short", day: "numeric", hour: "numeric", minute: "2-digit"}))}`;
+    tip.style.display = "block";
+    tip.style.left = `${Math.min(Math.max(bx / W * r.width, 50), r.width - 50)}px`;
+  };
+  const hide = () => { tip.style.display = "none"; cross.style.display = "none"; };
+  box.addEventListener("pointermove", show);
+  box.addEventListener("pointerdown", show);
+  box.addEventListener("pointerleave", hide);
+}
+function renderWalletPage() {
+  const addr = walletView;
+  if (!addr) return;
+  const w = wallets.find(x => x.addr === addr) || {addr, label: ""};
+  const saved = (state.wallets || {})[addr] || {}, d = walletData[addr] || {};
+  const st = d.state;
+  const positions = st ? (st.assetPositions || []).map(ap => ap.position || {}).filter(p => Number(p.szi)).map(p => ({
+      coin: p.coin, size: Number(p.szi), side: Number(p.szi) > 0 ? "long" : "short", entry: Number(p.entryPx), value: Math.abs(Number(p.positionValue || 0)),
+      upnl: Number(p.unrealizedPnl || 0), roe: Number(p.returnOnEquity || 0), lev: (p.leverage || {}).value, margin: (p.leverage || {}).type,
+      liq: p.liquidationPx ? Number(p.liquidationPx) : null}))
+    : Object.entries(saved.positions || {}).map(([coin, p]) => ({coin, ...p}));
+  positions.sort((a, b) => b.value - a.value);
+  const value = st ? Number((st.marginSummary || {}).accountValue || 0) : saved.account_value;
+  const upnl = positions.reduce((t, p) => t + (p.upnl || 0), 0);
+  const pts = pnlSeries(d, walletRange);
+  const total = pts.length ? pts[pts.length - 1][1] : null;
+  const opened = c => ((saved.positions || {})[c] || {}).opened;
+  const posRows = positions.map(p => {
+    const bits = [usd(p.value || Math.abs(p.size * p.entry)), p.entry ? `entry ${pxStr(p.entry)}` : "", p.liq ? `liq ${pxStr(p.liq)}` : "",
+      opened(p.coin) ? `in ${ago(opened(p.coin)).replace(" ago", "")}` : ""].filter(Boolean).join(" · ");
+    const roe = p.roe ? `<br><span class="${p.roe >= 0 ? "move-up" : "move-down"}">${p.roe >= 0 ? "+" : ""}${(p.roe * 100).toFixed(1)}%</span>` : "";
+    return `<a class="item-row" href="https://app.hyperliquid.xyz/trade/${esc(p.coin)}" target="_blank" rel="noopener">
+      <div class="grow"><div class="line1"><span class="badge ${esc(p.side)}">${esc(p.side)}${p.lev ? ` ${esc(p.lev)}x` : ""}</span><span class="asset">${esc(p.coin)}</span></div>
+      <div class="line2 num">${esc(bits)}</div></div>
+      <div class="right num"><span class="${(p.upnl || 0) >= 0 ? "move-up" : "move-down"}">${(p.upnl || 0) >= 0 ? "+" : ""}${esc(usd(p.upnl || 0))}</span>${roe}</div></a>`;
+  }).join("");
+  const orders = (d.orders || []).slice().sort((a, b) => b.timestamp - a.timestamp).slice(0, 20).map(o => {
+    const buy = o.side === "B", px = Number(o.isTrigger ? o.triggerPx : o.limitPx), sz = Number(o.sz || o.origSz || 0);
+    const kind = o.isTrigger ? (o.orderType || "Trigger") : o.reduceOnly ? "Limit · reduce" : "Limit";
+    return `<div class="item-row"><div class="grow"><div class="line1"><span class="badge ${buy ? "long" : "short"}">${buy ? "buy" : "sell"}</span><span class="asset">${esc(o.coin)}</span></div>
+      <div class="line2 num">${esc([kind, sz ? usd(sz * px) : "", `at ${pxStr(px)}`].filter(Boolean).join(" · "))}</div></div><div class="right">${ago(new Date(o.timestamp).toISOString())}</div></div>`;
+  }).join("");
+  const spotName = c => c.startsWith("@") ? `${c} (spot)` : c;
+  // Big traders fill in dozens of small pieces; one row per run of same-coin, same-direction fills (gaps under 15 min).
+  const trades = [];
+  for (const f of (d.fills || []).slice().sort((a, b) => b.time - a.time)) {
+    const dir = f.dir || (f.side === "B" ? "Buy" : "Sell"), sz = Number(f.sz), px = Number(f.px), g = trades[trades.length - 1];
+    if (g && g.coin === f.coin && g.dir === dir && g.first - f.time < 900000) {
+      g.sz += sz; g.notional += sz * px; g.pnl += Number(f.closedPnl || 0); g.first = f.time; g.n++; g.liq = g.liq || !!f.liquidation;
+    } else trades.push({coin: f.coin, dir, sz, notional: sz * px, pnl: Number(f.closedPnl || 0), last: f.time, first: f.time, n: 1, liq: !!f.liquidation});
+  }
+  const fills = trades.slice(0, 30).map(t => {
+    const cls = /Close|Sell|>/.test(t.dir) && t.pnl ? "exit" : /Short|Sell/.test(t.dir) ? "short" : "long";
+    const bits = [`${usd(t.notional)} at ${pxStr(t.notional / t.sz)}`, t.n > 1 ? `${t.n} fills` : "", t.liq ? "liquidation" : ""].filter(Boolean).join(" · ");
+    return `<div class="item-row"><div class="grow"><div class="line1"><span class="badge ${cls}">${esc(t.dir)}</span><span class="asset">${esc(spotName(t.coin))}</span></div>
+      <div class="line2 num">${esc(bits)}</div></div>
+      <div class="right num">${t.pnl ? `<span class="${t.pnl >= 0 ? "move-up" : "move-down"}">${t.pnl >= 0 ? "+" : ""}${esc(usd(t.pnl))}</span><br>` : ""}${ago(new Date(t.last).toISOString())}</div></div>`;
+  }).join("");
+  const section = (title, sub, body) => `<div class="section-title"><h2>${title}</h2>${sub ? `<span>${sub}</span>` : ""}</div>${body}`;
+  const live = st ? `Live · ${ago(new Date(d.at).toISOString())}` : d.error ? `Hyperliquid didn't answer (${esc(d.error)}), showing the bot's last check` : "Loading from Hyperliquid…";
+  $("tab-wallet").innerHTML = `
+    <button class="back-btn" id="wallet-back"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>Back</button>
+    <div class="card pad profile-card">
+      <div class="profile-head"><div class="grow"><h2>${esc(walletName(w))}</h2>
+        <button class="w-addr-btn num" id="wallet-copy" title="Copy address">${esc(shortAddr(addr))} ⧉</button></div></div>
+      <div class="profile-actions"><a class="btn small" href="${esc(hyperdash(addr))}" target="_blank" rel="noopener">Hyperdash ↗</a>
+        <a class="btn small" href="https://app.hyperliquid.xyz/explorer/address/${esc(addr)}" target="_blank" rel="noopener">Explorer ↗</a></div>
+      <p class="hint">${live}</p>
+    </div>
+    <div class="stats">
+      <div class="card stat"><b class="num">${value != null ? esc(usd(value)) : "–"}</b><span>account value</span></div>
+      <div class="card stat"><b class="num ${upnl >= 0 ? "move-up" : "move-down"}">${positions.length ? `${upnl >= 0 ? "+" : ""}${esc(usd(upnl))}` : "–"}</b><span>open PnL</span></div>
+      <div class="card stat"><b class="num">${positions.length}</b><span>open ${positions.length === 1 ? "position" : "positions"}</span></div>
+    </div>
+    <div class="card pad" style="margin-top:12px">
+      <div class="pnl-head"><div><div class="hero-label">${W_RANGES[walletRange][1]} perps PnL</div>
+        <div class="pnl-big num ${total == null ? "" : total >= 0 ? "up" : "down"}">${total == null ? "–" : `${total >= 0 ? "+" : ""}$${Math.abs(total).toLocaleString("en-US", {maximumFractionDigits: 0})}`}</div></div>
+        <div class="seg w-seg" id="w-range">${Object.entries(W_RANGES).map(([k, v]) => `<button data-range="${k}" class="${k === walletRange ? "on" : ""}">${v[1]}</button>`).join("")}</div></div>
+      <div class="pnl-chart">${d.portfolio ? pnlChart(pts, walletRange) : `<div class="empty">${d.error ? "No PnL history (Hyperliquid didn't answer)." : "Loading…"}</div>`}</div>
+    </div>
+    ${section("Positions", positions.length ? `${positions.length}` : "", `<div class="card list">${posRows || `<div class="empty">No open positions.</div>`}</div>`)}
+    ${orders ? section("Open orders", `${(d.orders || []).length}`, `<div class="card list">${orders}</div>`) : ""}
+    ${section("Recent trades", fills ? "newest first" : "", `<div class="card list">${fills || `<div class="empty">${st ? "No trades yet." : "Trades load from Hyperliquid."}</div>`}</div>`)}`;
+  $("wallet-back").onclick = () => { if (profileFromApp) return history.back(); history.replaceState(null, "", location.pathname + location.search); applyRoute(); };
+  $("wallet-copy").onclick = () => { navigator.clipboard?.writeText(addr).then(() => toast("Address copied"), () => toast(addr, 5000)); };
+  $("w-range").onclick = e => { const b = e.target.closest("button[data-range]"); if (b) { walletRange = b.dataset.range; renderWalletPage(); } };
+  hookPnlHover(pts);
+}
+document.addEventListener("click", e => {
+  const el = e.target.closest("[data-wallet], a, button");
+  const addr = el && el.dataset.wallet;
+  if (!addr) return;
+  e.preventDefault();
+  if (!profile && !walletView) tabScroll = window.scrollY;
+  profileFromApp = true;
+  location.hash = "w/" + addr;
+});
+
 try { const saved = localStorage.getItem("xtb-tab"); if (saved) showTab(saved); } catch {}
-if (profileFromHash()) applyRoute();
+if (profileFromHash() || walletFromHash()) applyRoute();
 renderAccounts();
 load();
 setInterval(() => { if (!document.hidden && !document.querySelector("textarea:focus") && !$("sheet").classList.contains("show")) load(); }, 60000);

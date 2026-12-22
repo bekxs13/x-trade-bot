@@ -8,6 +8,8 @@ Run once per schedule tick (GitHub Actions cron). State lives in state.json, sen
        [--reply "their own reply"] [--handle based16z] [--image URL]
   python bot.py --test-cases         run tests/cases.json against the model and show misses
   python bot.py --test-notify        send a sample TRADE and VIEW ping to your notifiers
+
+Also follows Hyperliquid wallets listed in wallets.txt and pings when one opens or closes a position.
 """
 
 import argparse
@@ -1026,6 +1028,406 @@ def log_alert(kind, handle, unit, part, prices, **extra):
                             "post": unit_post_text(unit), "prices": prices, **part, **extra}) + "\n")
 
 
+# ---------- Hyperliquid wallets ----------
+# wallets.txt lists Hyperliquid wallets to follow (the dashboard's Wallets tab edits it). Each run reads
+# their fills since the last run from Hyperliquid's public info API (no key needed) and pings when one
+# opens, closes or flips a position, or gets liquidated. Big adds and trims ping too (HL_SIZE_CHANGE).
+# Fills say what the position was before each one (startPosition), so a position opened and closed
+# between two runs still pings both ways, and perps on builder dexes (xyz:TSLA) and spot buys are covered.
+
+HL_API = "https://api.hyperliquid.xyz/info"
+WALLETS_PATH = ROOT / "wallets.txt"  # the page writes it: "0xaddress  label"
+WALLET_EVENTS_PATH = ROOT / "wallets.jsonl"  # the bot writes it: every wallet ping, for the dashboard
+HL_MIN_USD = float(os.environ.get("HL_MIN_USD") or 0)  # skip positions smaller than this (USD), 0 = all
+HL_SIZE_CHANGE = float(os.environ.get("HL_SIZE_CHANGE") or 0.5)  # adds/trims this big (0.5 = 50%) ping too; 0 = never
+HL_DUST_USD = 1.0  # a position worth less than this counts as flat
+KEEP_WALLET_CLOSED = 30
+
+
+def load_wallets():
+    """[(address lowercase, label)] from wallets.txt. Lines are "0xaddress label", # starts a comment."""
+    out, seen = [], set()
+    if not WALLETS_PATH.exists():
+        return out
+    for line in WALLETS_PATH.read_text().splitlines():
+        line = line.split("#", 1)[0].strip()
+        m = re.match(r"(0x[0-9a-fA-F]{40})\b\s*(.*)", line)
+        if m and m.group(1).lower() not in seen:
+            seen.add(m.group(1).lower())
+            out.append((m.group(1).lower(), m.group(2).strip()))
+    return out
+
+
+def short_addr(addr):
+    return f"{addr[:6]}…{addr[-4:]}"
+
+
+def wallet_name(addr, label):
+    return label or short_addr(addr)
+
+
+def hyperdash_url(addr):
+    return f"https://hyperdash.com/trader/{addr}"
+
+
+def hl_trade_url(coin):
+    return f"https://app.hyperliquid.xyz/trade/{requests.utils.quote(coin, safe=':')}"
+
+
+def hl_info(body, retries=2):
+    for attempt in range(retries + 1):
+        r = requests.post(HL_API, json=body, timeout=20)
+        if r.status_code == 429 and attempt < retries:
+            time.sleep(2 + attempt * 3)
+            continue
+        r.raise_for_status()
+        return r.json()
+
+
+_SPOT_NAMES = None
+
+
+def spot_names():
+    """Spot fills name the pair by index ("@107"); map those to the token's name (HYPE)."""
+    global _SPOT_NAMES
+    if _SPOT_NAMES is None:
+        _SPOT_NAMES = {}
+        try:
+            meta = hl_info({"type": "spotMeta"})
+            tokens = {t["index"]: t["name"] for t in meta.get("tokens", [])}
+            for pair in meta.get("universe", []):
+                base = tokens.get((pair.get("tokens") or [None])[0])
+                if base:
+                    _SPOT_NAMES[pair["name"]] = base
+                    _SPOT_NAMES[f"@{pair.get('index')}"] = base
+        except (requests.RequestException, ValueError, KeyError, TypeError) as e:
+            print(f"hyperliquid: spot names unavailable: {e}", file=sys.stderr)
+    return _SPOT_NAMES
+
+
+def is_spot(coin):
+    return coin.startswith("@") or "/" in coin
+
+
+def coin_name(coin):
+    """How a coin reads in a ping: BTC, xyz:TSLA, or HYPE (spot)."""
+    if is_spot(coin):
+        return spot_names().get(coin) or coin.split("/")[0]
+    return coin
+
+
+_PERP_DEXES = None
+
+
+def perp_dexes():
+    """"" (the main dex) plus every builder dex, such as xyz for stocks."""
+    global _PERP_DEXES
+    if _PERP_DEXES is None:
+        try:
+            _PERP_DEXES = [""] + [d["name"] for d in hl_info({"type": "perpDexs"}) if d and d.get("name")]
+        except (requests.RequestException, ValueError, KeyError, TypeError) as e:
+            print(f"hyperliquid: dex list unavailable, main dex only: {e}", file=sys.stderr)
+            return [""]
+    return _PERP_DEXES
+
+
+def wallet_fills(addr, since_ms):
+    """Fills since since_ms, oldest first. Partial fills of one order in the same moment come merged."""
+    fills, start, seen = [], since_ms, set()
+    for _ in range(5):  # 2000 fills a page; more than that in one run is a market maker, not a trader
+        page = hl_info({"type": "userFillsByTime", "user": addr, "startTime": start, "aggregateByTime": True})
+        new = [f for f in page if (f.get("tid"), f.get("hash"), f.get("oid"), f.get("time")) not in seen]
+        for f in new:
+            seen.add((f.get("tid"), f.get("hash"), f.get("oid"), f.get("time")))
+        fills += new
+        if len(page) < 2000 or not new:
+            break
+        start = max(f["time"] for f in page)
+    return sorted(fills, key=lambda f: f["time"])
+
+
+def wallet_positions(addr, dexes=("",)):
+    """Open perp positions now: {coin: {...}} plus account value, from clearinghouseState (one call per dex)."""
+    out, value = {}, 0.0
+    for dex in dexes:
+        body = {"type": "clearinghouseState", "user": addr}
+        if dex:
+            body["dex"] = dex
+        st = hl_info(body) or {}
+        value += float((st.get("marginSummary") or {}).get("accountValue") or 0)
+        for ap in st.get("assetPositions", []):
+            p = ap.get("position") or {}
+            szi = float(p.get("szi") or 0)
+            if not szi:
+                continue
+            lev = p.get("leverage") or {}
+            out[p["coin"]] = {
+                "size": szi, "side": "long" if szi > 0 else "short",
+                "entry": float(p.get("entryPx") or 0), "value": abs(float(p.get("positionValue") or 0)),
+                "upnl": float(p.get("unrealizedPnl") or 0),
+                "lev": lev.get("value"), "margin": lev.get("type", ""),
+                "liq": float(p["liquidationPx"]) if p.get("liquidationPx") else None,
+            }
+    return out, value
+
+
+def fill_signed(f):
+    return float(f["sz"]) * (1 if f.get("side") == "B" else -1)
+
+
+def avg_px(fills):
+    size = sum(float(f["sz"]) for f in fills)
+    return sum(float(f["px"]) * float(f["sz"]) for f in fills) / size if size else 0.0
+
+
+def wallet_events(fills):
+    """Turn one run's fills into position changes, per coin in the order they happened.
+
+    Each event: {coin, what: open|close|add|trim, side, size, value, px, pnl, liquidated, time, start, end}.
+    A flip is a close then an open. A position opened and closed between two runs gives both."""
+    events, by_coin = [], {}
+    for f in fills:
+        by_coin.setdefault(f["coin"], []).append(f)
+    for coin, cf in by_coin.items():
+        spot = is_spot(coin)
+        px_now = float(cf[-1]["px"])
+        flat = lambda size: abs(size) * px_now < HL_DUST_USD
+        pos = float(cf[0].get("startPosition") or 0)
+        leg, fresh, leg_start = [], flat(pos), pos  # fills since this position opened (or since the run began)
+
+        def emit(what, start, end, used, extra=0.0):
+            side = "long" if (start or end) > 0 else "short"
+            size = sum(float(x["sz"]) for x in used) - extra if used else abs(end - start)
+            size = abs(end - start) if what in ("open", "add") else size
+            px = avg_px(used) or px_now
+            events.append({
+                "coin": coin, "what": what, "side": side, "size": size, "value": size * px, "px": px,
+                "pnl": sum(float(x.get("closedPnl") or 0) for x in used) if what in ("close", "trim") else 0.0,
+                "liquidated": any(x.get("liquidation") for x in used) and what in ("close", "trim"),
+                "time": (used or cf)[-1]["time"], "start": start, "end": end, "spot": spot})
+
+        def same_way(x, sign):
+            return (fill_signed(x) > 0) == (sign > 0)
+
+        for f in cf:
+            before = pos
+            after = pos + fill_signed(f)
+            if spot:
+                after = max(after, 0.0)
+            if flat(before) and not flat(after):  # opened from flat
+                leg, fresh = [f], True
+            elif not flat(before) and (flat(after) or (before > 0) != (after > 0)):  # closed, or flipped
+                if fresh:
+                    emit("open", 0.0, before, [x for x in leg if same_way(x, before)])
+                closing = [x for x in leg if not same_way(x, before)] + [f]
+                flipped = not flat(after)
+                # On a flip the last fill both closes and opens; only the closing part counts here.
+                emit("close", leg_start if not fresh else before, 0.0, closing,
+                     extra=abs(after) if flipped else 0.0)
+                leg, fresh, leg_start = ([f], True, 0.0) if flipped else ([], True, 0.0)
+            else:
+                leg.append(f)
+            pos = after
+        if leg and not flat(pos):  # still in: a fresh open, or an add/trim to one held before the run
+            if fresh:
+                emit("open", 0.0, pos, [x for x in leg if same_way(x, pos)])
+            elif abs(pos) > abs(leg_start):
+                emit("add", leg_start, pos, [x for x in leg if same_way(x, pos)])
+            elif abs(pos) < abs(leg_start):
+                emit("trim", leg_start, pos, [x for x in leg if not same_way(x, pos)])
+    return sorted(events, key=lambda e: e["time"])
+
+
+def usd(v):
+    a = abs(v)
+    s = f"${a / 1e6:.2f}M" if a >= 1e6 else f"${a / 1e3:.1f}k" if a >= 1e4 else f"${a:,.0f}"
+    return ("-" if v < 0 else "") + s
+
+
+def px_str(p):
+    return f"${p:,.2f}" if p >= 1 else f"${p:.4g}"
+
+
+def wallet_ping_text(name, e, live=None, held=""):
+    """Title and body for one event. live: the position now (leverage, liq) when it's still open."""
+    coin, side = coin_name(e["coin"]), e["side"]
+    if e["spot"]:
+        verb = {"open": "bought", "add": "bought more", "trim": "sold some", "close": "sold all"}[e["what"]]
+        title = f"{name} {verb} {coin} (spot)"
+    elif e["liquidated"] and e["what"] in ("close", "trim"):
+        title = f"{name} LIQUIDATED {side} {coin}"
+    else:
+        verb = {"open": "opened", "add": "added to", "trim": "trimmed", "close": "closed"}[e["what"]]
+        title = f"{name} {verb} {side.upper()} {coin}"
+    lines = []
+    if e["what"] == "open":
+        bits = [f"{usd(e['value'])} at {px_str(e['px'])}"]
+        if live and live.get("lev"):
+            bits.append(f"{live['lev']}x {live.get('margin') or ''}".strip())
+        if live and live.get("liq"):
+            bits.append(f"liq {px_str(live['liq'])}")
+        lines.append(" · ".join(bits))
+    elif e["what"] == "add":
+        pct = abs(e["end"] - e["start"]) / abs(e["start"]) * 100 if e["start"] else 0
+        lines.append(f"+{usd(e['value'])} at {px_str(e['px'])} (+{pct:.0f}%), now {usd(abs(e['end']) * e['px'])}")
+    else:
+        pnl = "" if e["spot"] else f" · PnL {'+' if e['pnl'] >= 0 else ''}{usd(e['pnl'])}"
+        rest = f", {usd(abs(e['end']) * e['px'])} left" if e["what"] == "trim" else ""
+        lines.append(f"{usd(e['value'])} out at {px_str(e['px'])}{pnl}{rest}")
+        if held:
+            lines.append(f"Held {held}")
+    return title, "\n".join(lines)
+
+
+def send_wallet_ping(title, body, addr, coin, up, dry_run=False):
+    """Wallet pings go where trade pings go. Tapping opens the wallet's page in the dashboard (Hyperdash
+    when there's no dashboard), with Hyperdash and the coin on Hyperliquid a button away."""
+    hd = hyperdash_url(addr)
+    url = f"{dashboard_url()}#w/{addr}" if dashboard_url() else hd
+    if dry_run:
+        print(f"{title}\n{body}\n")
+        return
+    env = os.environ
+    devices = push_devices() if env.get("VAPID_PRIVATE_KEY") else []
+    if devices:
+        try:
+            send_push(devices, title, body, url, f"hl-{addr[-6:]}-{coin}")
+        except requests.RequestException as e:
+            print(f"  app push failed: {e}", file=sys.stderr)
+    topic = env.get("NTFY_WALLETS_TOPIC") or env.get("NTFY_TOPIC")
+    if topic and ntfy_on():
+        msg = {"topic": topic, "title": title, "message": body, "click": url, "priority": 4,
+               "tags": ["whale", "chart_with_upwards_trend" if up else "chart_with_downwards_trend"],
+               "actions": [{"action": "view", "label": "Hyperdash", "url": hd, "clear": True},
+                           {"action": "view", "label": "Trade", "url": hl_trade_url(coin)}]}
+        headers = {"Authorization": f"Bearer {env['NTFY_TOKEN']}"} if env.get("NTFY_TOKEN") else {}
+        try:
+            requests.post(env.get("NTFY_SERVER") or "https://ntfy.sh", json=msg, headers=headers, timeout=15).raise_for_status()
+        except requests.RequestException as e:
+            print(f"  ntfy send failed: {e}", file=sys.stderr)
+    if env.get("DISCORD_WEBHOOK_URL"):
+        try:
+            send_discord(env["DISCORD_WEBHOOK_URL"], {"username": "X Trade Bot", "embeds": [
+                {"title": title[:250], "description": body[:4000], "url": hd,
+                 "color": COLORS["long" if up else "short"]}]})
+        except requests.RequestException as e:
+            print(f"  discord send failed: {e}", file=sys.stderr)
+    if env.get("TELEGRAM_BOT_TOKEN") and env.get("TELEGRAM_CHAT_ID"):
+        try:
+            send_telegram(env["TELEGRAM_BOT_TOKEN"], env["TELEGRAM_CHAT_ID"], title, body, hd)
+        except requests.RequestException as e:
+            print(f"  telegram send failed: {e}", file=sys.stderr)
+
+
+def worth_ping(e):
+    if e["what"] in ("add", "trim"):
+        if not HL_SIZE_CHANGE or not e["start"] or abs(e["end"] - e["start"]) / abs(e["start"]) < HL_SIZE_CHANGE:
+            return False
+    if e["what"] == "close" and e["liquidated"]:
+        return True
+    size = e["value"] if e["what"] != "trim" else abs(e["start"]) * e["px"]
+    return size >= HL_MIN_USD
+
+
+def ms_iso(ms):
+    return datetime.fromtimestamp(ms / 1000, timezone.utc).isoformat(timespec="seconds")
+
+
+def check_wallet(addr, label, w, dry_run=False):
+    """One wallet: read new fills, ping, and keep w (its state entry) up to date. Returns pings sent."""
+    now_ms = int(time.time() * 1000)
+    name = wallet_name(addr, label)
+    w["label"] = label
+    if "last_ms" not in w:
+        # First look: record what's open now on every dex, ping nothing.
+        w["positions"], w["account_value"] = wallet_positions(addr, perp_dexes())
+        for p in w["positions"].values():
+            p["opened"] = ""
+        w["last_ms"], w["closed"] = now_ms, w.get("closed", [])
+        w["checked_at"] = ms_iso(now_ms)
+        print(f"wallet {name}: first look, {len(w['positions'])} open position(s), no pings")
+        return 0
+    fills = wallet_fills(addr, w["last_ms"] + 1)
+    if not fills:
+        return 0
+    events = wallet_events(fills)
+    # Builder dexes (xyz:SP500) keep their positions apart: ask each one this wallet trades on.
+    dexes = sorted({""} | {c.split(":")[0] for c in [e["coin"] for e in events if not e["spot"]] + list(w.get("positions", {}))
+                           if ":" in c})
+    try:
+        live, value = wallet_positions(addr, dexes)
+    except (requests.RequestException, ValueError) as ex:
+        print(f"wallet {name}: positions lookup failed, pinging without leverage: {ex}", file=sys.stderr)
+        live, value = None, None
+    positions = w.setdefault("positions", {})
+    sent = 0
+    for e in events:
+        coin = e["coin"]
+        held = ""
+        if e["what"] == "open":
+            positions[coin] = {"side": e["side"], "size": e["end"], "entry": e["px"], "opened": ms_iso(e["time"])}
+        elif e["what"] == "close":
+            was = positions.pop(coin, {})
+            held = held_for(was["opened"], ms_iso(e["time"])) if was.get("opened") else ""
+            e["pnl"] += was.get("realized", 0)  # the whole trade's PnL, trims included
+            if not e["spot"]:
+                w.setdefault("closed", []).append({
+                    "coin": coin, "side": e["side"], "value": round(e["value"], 2), "px": e["px"],
+                    "entry": was.get("entry"), "pnl": round(e["pnl"], 2), "liquidated": e["liquidated"],
+                    "opened": was.get("opened", ""), "closed": ms_iso(e["time"])})
+        elif coin in positions:
+            positions[coin]["size"] = e["end"]
+            if e["what"] == "trim":
+                positions[coin]["realized"] = round(positions[coin].get("realized", 0) + e["pnl"], 2)
+        if e["spot"]:
+            positions.pop(coin, None)  # the board shows perps; spot shows in the pings and log only
+        title, body = wallet_ping_text(name, e, (live or {}).get(coin), held)
+        print(f"wallet {name}: {title}")
+        if not worth_ping(e):
+            continue
+        up = (e["side"] == "long") == (e["what"] in ("open", "add"))
+        send_wallet_ping(title, body, addr, coin_name(coin), up, dry_run)
+        sent += 1
+        if not dry_run:
+            with WALLET_EVENTS_PATH.open("a") as f:
+                f.write(json.dumps({"sent_at": ms_iso(now_ms), "time": ms_iso(e["time"]), "wallet": addr,
+                                    "label": label, "title": title, "body": body,
+                                    **{k: e[k] for k in ("coin", "what", "side", "value", "px", "pnl", "liquidated", "spot")},
+                                    "coin_name": coin_name(coin)}) + "\n")
+    if live is not None:
+        # Trust the exchange for what's open now; keep when each was opened from what we saw.
+        for coin, p in live.items():
+            p["opened"] = (positions.get(coin) or {}).get("opened", "")
+            if (positions.get(coin) or {}).get("realized"):
+                p["realized"] = positions[coin]["realized"]
+        w["positions"] = {c: p for c, p in live.items()}
+        w["account_value"] = value
+    w["closed"] = w.get("closed", [])[-KEEP_WALLET_CLOSED:]
+    w["last_ms"] = max(f["time"] for f in fills)
+    w["checked_at"] = ms_iso(now_ms)
+    return sent
+
+
+def check_wallets(state, dry_run=False):
+    """Every wallet in wallets.txt. Returns how many failed (a failure is retried from the same point)."""
+    wallets = load_wallets()
+    if not wallets and not state.get("wallets"):
+        state.pop("wallets", None)
+        return 0
+    store_ = state.setdefault("wallets", {})
+    for addr in list(store_):
+        if addr not in {a for a, _ in wallets}:
+            del store_[addr]  # removed from the list
+    errors = 0
+    for addr, label in wallets:
+        try:
+            check_wallet(addr, label, store_.setdefault(addr, {}), dry_run)
+        except (requests.RequestException, ValueError, KeyError, TypeError) as e:
+            print(f"wallet {wallet_name(addr, label)}: check failed: {e}", file=sys.stderr)
+            errors += 1
+    return errors
+
+
 # ---------- main loop ----------
 
 def is_self_reply(p, uid):
@@ -1557,15 +1959,20 @@ def backfill(x, handle, acct, posts=None, dry_run=False):
 
 
 def poll(dry_run=False):
+    state = load_state()
+    PUSH_GONE.update(state.get("push_gone", []))
+    # Hyperliquid wallets need no keys, so they're checked even while X or Claude is down.
+    wallet_errors = check_wallets(state, dry_run)
     missing = [k for k in ("X_BEARER_TOKEN", "ANTHROPIC_API_KEY") if not os.environ.get(k)]
     if missing:
         # Keeps the 5-minute schedule from failing (and emailing you) until the secrets are added.
-        print(f"::warning::Skipping this run: {', '.join(missing)} not set yet. "
+        print(f"::warning::Skipping X accounts: {', '.join(missing)} not set yet. "
               "Add them under Settings > Secrets and variables > Actions.")
-        return 0
+        if not dry_run and "wallets" in state:
+            remember_push_gone(state)
+            save_state(state)
+        return wallet_errors
     x = XClient(os.environ["X_BEARER_TOKEN"])
-    state = load_state()
-    PUSH_GONE.update(state.get("push_gone", []))
     accounts = state.setdefault("accounts", {})
     errors = process_feedback(x, state, dry_run)
     if not dry_run:
@@ -1607,7 +2014,7 @@ def poll(dry_run=False):
     if not dry_run:
         remember_push_gone(state)
         save_state(state)
-    return errors
+    return errors + wallet_errors
 
 
 # ---------- manual testing ----------
@@ -1677,7 +2084,7 @@ def run_cases():
     return misses
 
 
-SECRET_ENV = ("X_BEARER_TOKEN", "ANTHROPIC_API_KEY", "NTFY_TOPIC", "NTFY_VIEWS_TOPIC", "NTFY_TOKEN",
+SECRET_ENV = ("X_BEARER_TOKEN", "ANTHROPIC_API_KEY", "NTFY_TOPIC", "NTFY_VIEWS_TOPIC", "NTFY_WALLETS_TOPIC", "NTFY_TOKEN",
               "DISCORD_WEBHOOK_URL", "DISCORD_BIAS_WEBHOOK_URL", "TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID")
 
 

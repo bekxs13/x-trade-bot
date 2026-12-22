@@ -184,6 +184,22 @@ How it tracks things:
 
 **Morning summary:** at the first run after 8am New York time, one ping lists every call from 8pm to 8am (trades, exits, view changes). Nothing is sent after a quiet night, or if the bot doesn't run until after noon. To change the time, add repo variables under **Settings → Secrets and variables → Actions → Variables**: `SUMMARY_TZ` (your time zone, like `Europe/London` or `America/Los_Angeles`) and `SUMMARY_HOUR` (0 to 23).
 
+## Hyperliquid wallets
+
+The bot also follows Hyperliquid wallets listed in `wallets.txt` (one per line: address, then a name). Add and
+remove them in the dashboard's **Wallets** tab. Each run reads the wallet's fills from Hyperliquid's public API
+(no key needed) and pings when it opens, closes or flips a position or gets liquidated, on main perps,
+builder-dex perps (like `xyz:TSLA`) and spot. Adds and trims of 50% or more ping too. The first check of a new
+wallet only notes what's open. Tapping a ping opens the wallet's page in the dashboard: PnL over time
+(24H, 7D, 30D, YTD, All), open positions, open orders and recent trades, read live from Hyperliquid.
+
+Optional settings (Settings → Secrets and variables → Actions):
+- Variable `HL_MIN_USD`: skip positions smaller than this many dollars (default 0, everything).
+- Variable `HL_SIZE_CHANGE`: how big an add or trim must be to ping (default 0.5 = 50%, 0 turns them off).
+- Secret `NTFY_WALLETS_TOPIC`: send wallet pings to their own ntfy topic instead of the trades one.
+
+The wallet list is public like the rest of this repo.
+
 ## Things to know
 
 - **If something breaks:** a run that hits any error (a bad key, an empty credit balance, X being down) shows a red X in the Actions tab and GitHub emails you. Posts it couldn't read are retried on the next run, so nothing is skipped.
