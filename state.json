@@ -1341,7 +1341,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135469522941571484",
+      "last_id": "2135470431817920989",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1379,11 +1379,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-21T02:50:23.000Z",
-          "id": "2134843897507709305",
-          "text": "Tonight's Video: \n\nIt's Christmas! \ud83c\udf84\ud83c\udf85\ud83c\udffb\n\nIs It a Santa Rally or Is The Grinch Coming To Town? Be sure to give Mrs. Claus a nice cup of Milk. \ud83d\ude09\n\nhttps://t.co/D5Y1BhCBLl"
-        },
         {
           "created_at": "2026-12-21T04:32:05.000Z",
           "id": "2134869490643132453",
@@ -1510,10 +1505,14 @@
           "id": "2135457992674005322",
           "reply_to_id": "2135455292548850121",
           "text": "And yes, it involved how I played the Covid, Tariff Crash dates with VIX \n\nI've never been great at the exact price or drawdown %, but that's aside the point of finding the \"market turn\""
+        },
+        {
+          "created_at": "2026-12-22T20:20:00.000Z",
+          "id": "2135470431817920989",
+          "text": "*Opus exploits ZCASH $ZEC*\n\n*Anthropic bull posts*\n\n*Traders pile in*\n\nI've seen this before!"
         }
       ],
       "reads": {
-        "2134843897507709305": "No call",
         "2134869490643132453": "No call",
         "2134945386657923573": "No call",
         "2135012622156329014": "No call",
@@ -1532,7 +1531,8 @@
         "2135427651573895581": "No call",
         "2135446034038112392": "No call",
         "2135455292548850121": "No call",
-        "2135457992674005322": "No call"
+        "2135457992674005322": "No call",
+        "2135470431817920989": "No call: bearish on ZEC (60%, too unsure)"
       },
       "replies": [
         {
@@ -1630,10 +1630,6 @@
         }
       ],
       "threads": {
-        "2132556505346126200": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132581377510154529": {
           "alerted": [],
           "self_replies": 1
@@ -2043,10 +2039,13 @@
         "2135455292548850121": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2135470431817920989": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134843897507709305": true,
         "2134869490643132453": true,
         "2134945386657923573": false,
         "2135012622156329014": false,
@@ -2080,7 +2079,8 @@
         "2135466307261010309": false,
         "2135466786942542027": false,
         "2135468368136372430": false,
-        "2135469522941571484": false
+        "2135469522941571484": false,
+        "2135470431817920989": true
       },
       "user_id": "1841011241877168128"
     },
@@ -6268,7 +6268,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2135467592147951954",
+      "last_id": "2135470327547511026",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6304,11 +6304,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-20T23:13:17.000Z",
-          "id": "2134789263757648196",
-          "text": "the only moat left is reacting to ai doom blog posts"
-        },
         {
           "created_at": "2026-12-21T13:41:20.000Z",
           "id": "2135007714421981360",
@@ -6414,10 +6409,15 @@
           "created_at": "2026-12-22T20:08:43.000Z",
           "id": "2135467592147951954",
           "text": "what were you doing the day anthropic publicly entered war for cryptography on the side of crypto?"
+        },
+        {
+          "created_at": "2026-12-22T20:19:35.000Z",
+          "id": "2135470327547511026",
+          "reply_to_id": "2135466641479655668",
+          "text": "stabled money should unstable to bid this"
         }
       ],
       "reads": {
-        "2134789263757648196": "No call",
         "2135007714421981360": "No call",
         "2135019508989366440": "No call",
         "2135030454201860279": "No call",
@@ -6939,7 +6939,6 @@
         }
       },
       "trading": {
-        "2134789263757648196": false,
         "2135007714421981360": true,
         "2135019508989366440": true,
         "2135030454201860279": true,
@@ -6973,7 +6972,8 @@
         "2135465933791801491": false,
         "2135466641479655668": true,
         "2135467075049242770": true,
-        "2135467592147951954": true
+        "2135467592147951954": true,
+        "2135470327547511026": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8985,5 +8985,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T20:18:27+00:00"
+  "updated_at": "2026-12-22T20:20:35+00:00"
 }
