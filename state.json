@@ -1341,7 +1341,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135457705540354205",
+      "last_id": "2135457992674005322",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1379,15 +1379,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-21T02:06:09.000Z",
-          "id": "2134832765434757181",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/1984023243066572800/img/Tk6QzOXDevZ5rakz.jpg"
-          ],
-          "quoted_text": "Hard truth but important to recognize: most crypto tokens were noise and speculation. That phase is over. What actually works is Bitcoin, digital dollars, 24/7 tokenized stocks, instant DeFi lending, and AI that manages your money. That's the financial system we're building.",
-          "text": "https://t.co/8n7AT8GWNs https://t.co/NvZNnDdzUW"
-        },
         {
           "created_at": "2026-12-21T02:50:23.000Z",
           "id": "2134843897507709305",
@@ -1513,10 +1504,15 @@
           "created_at": "2026-12-22T19:19:51.000Z",
           "id": "2135455292548850121",
           "text": "For $100,000 you can learn the exact dates for tops, volatility events, timings, of the markets forever \n\nCrazy"
+        },
+        {
+          "created_at": "2026-12-22T19:30:35.000Z",
+          "id": "2135457992674005322",
+          "reply_to_id": "2135455292548850121",
+          "text": "And yes, it involved how I played the Covid, Tariff Crash dates with VIX \n\nI've never been great at the exact price or drawdown %, but that's aside the point of finding the \"market turn\""
         }
       ],
       "reads": {
-        "2134832765434757181": "No call",
         "2134843897507709305": "No call",
         "2134869490643132453": "No call",
         "2134945386657923573": "No call",
@@ -1535,7 +1531,8 @@
         "2135423487569449145": "VIEW bearish on NVDA",
         "2135427651573895581": "No call",
         "2135446034038112392": "No call",
-        "2135455292548850121": "No call"
+        "2135455292548850121": "No call",
+        "2135457992674005322": "No call"
       },
       "replies": [
         {
@@ -2045,11 +2042,10 @@
         },
         "2135455292548850121": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2134832765434757181": true,
         "2134843897507709305": true,
         "2134869490643132453": true,
         "2134945386657923573": false,
@@ -2083,7 +2079,8 @@
         "2135456788959162454": false,
         "2135456853945675915": false,
         "2135457635700965426": true,
-        "2135457705540354205": false
+        "2135457705540354205": false,
+        "2135457992674005322": true
       },
       "user_id": "1841011241877168128"
     },
@@ -3834,7 +3831,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2135413399198617871",
+      "last_id": "2135458211625111594",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -4024,12 +4021,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-21T16:48:41.000Z",
-          "id": "2135054863528583628",
-          "reply_to_id": "2135053661608804414",
-          "text": "@hedge815987 @lolknicks okay then keep getting scammed\n\nalso stop not courtesy liking"
-        },
-        {
           "created_at": "2026-12-21T16:53:32.000Z",
           "id": "2135056083534397450",
           "reply_to_id": "2135055448927822208",
@@ -4112,6 +4103,12 @@
           "id": "2135413399198617871",
           "reply_to_id": "2135411694977626483",
           "text": "@notthreadguy finally"
+        },
+        {
+          "created_at": "2026-12-22T19:31:27.000Z",
+          "id": "2135458211625111594",
+          "reply_to_id": "2135304803110506623",
+          "text": "@macrocephalopod I totally agree and rn im at a place where i can even walk up to 2 hours somewhere, but i understand that's not typical"
         }
       ],
       "threads": {
@@ -4532,7 +4529,6 @@
         "2135034748049268740": false,
         "2135036845092446399": true,
         "2135038829388017934": false,
-        "2135054863528583628": false,
         "2135056083534397450": true,
         "2135165989511995847": false,
         "2135175663959355701": false,
@@ -4551,7 +4547,8 @@
         "2135208825749999693": false,
         "2135211214905151665": false,
         "2135403717059096918": false,
-        "2135413399198617871": false
+        "2135413399198617871": false,
+        "2135458211625111594": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8977,5 +8974,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T19:30:27+00:00"
+  "updated_at": "2026-12-22T19:32:29+00:00"
 }
