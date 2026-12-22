@@ -5,12 +5,12 @@
       "biases": {
         "btc": {
           "market": "crypto",
-          "post_id": "2129003422494105878",
-          "reason": "\"probably best is don't play\" and the reply's \"Really no rush to do anything\" plus bull concerns (treasury co unwind, no bull story) move him from bearish to cautious and neutral after the flush.",
+          "post_id": "2135488355001364955",
+          "reason": "Posts IBIT short interest more than doubling and says 'let's fuck up some fund managers EOY', calling for a short squeeze higher into year end.",
           "scope": "btc",
-          "since": "2026-12-05",
-          "stance": "neutral",
-          "updated_at": "2026-12-05T00:02:25.000Z"
+          "since": "2026-12-22",
+          "stance": "bullish",
+          "updated_at": "2026-12-22T21:31:13.000Z"
         },
         "crypto market": {
           "market": "crypto",
@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135482041047384119",
+      "last_id": "2135488355001364955",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,12 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-21T19:58:53.000Z",
-          "id": "2135102730561548734",
-          "quoted_text": "GB300 NVL72 running OpenAI\u2019s stack outperforms the best public Vera Rubin NVL72 implementation in tokens/$ above 300 tok/s/user.\n\nAt 500 tok/s/user, Blackwell delivers 2.14x more tokens/$ than Rubin.\n\nEven after removing the TCO advantage ($2.31 vs $3.61/GPU/hr), Blackwell still delivers 37% MORE throughput per GPU at the same interactivity. (4/5)",
-          "text": "Saaspocalypse (semiconductors edition) https://t.co/j0VlgpLJSN"
-        },
-        {
           "created_at": "2026-12-21T20:57:57.000Z",
           "id": "2135117594235400298",
           "reply_to_id": "2135102730561548734",
@@ -539,10 +533,17 @@
           "created_at": "2026-12-22T21:06:08.000Z",
           "id": "2135482041047384119",
           "text": "Gettin paid on digital Ponzi schemes as usual https://t.co/huqcPw95Of"
+        },
+        {
+          "created_at": "2026-12-22T21:31:13.000Z",
+          "id": "2135488355001364955",
+          "images": [
+            "https://pbs.twimg.com/media/HaLHSvnWgAA-CrJ.jpg"
+          ],
+          "text": "Let\u2019s fuck up some fund managers EOY https://t.co/P0puz0CHdJ"
         }
       ],
       "reads": {
-        "2135102730561548734": "No call: bearish on semis/ai stocks (same view as before)",
         "2135117594235400298": "Read together with the post it replies to",
         "2135285894022324475": "No call: bearish on semis/ai stocks (same view as before)",
         "2135286321467867449": "No call",
@@ -556,7 +557,8 @@
         "2135475947327644055": "TRADE LONG IBIT",
         "2135476581501936013": "No call",
         "2135477599765942631": "No call",
-        "2135482041047384119": "No call"
+        "2135482041047384119": "No call",
+        "2135488355001364955": "VIEW bullish on btc"
       },
       "replies": [
         {
@@ -654,10 +656,6 @@
         }
       ],
       "threads": {
-        "2129482061790712184": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129532203252023632": {
           "alerted": [],
           "self_replies": 0
@@ -1077,10 +1075,15 @@
         "2135482041047384119": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135488355001364955": {
+          "alerted": [
+            "bias:btc:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135102730561548734": true,
         "2135117594235400298": true,
         "2135119696777122032": true,
         "2135141763962839366": false,
@@ -1114,7 +1117,8 @@
         "2135478248972980251": false,
         "2135479225419202611": true,
         "2135481727749697690": true,
-        "2135482041047384119": true
+        "2135482041047384119": true,
+        "2135488355001364955": true
       },
       "user_id": "1446541960181858315"
     },
@@ -1332,7 +1336,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135488038189121733",
+      "last_id": "2135488547239174189",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1540,12 +1544,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-22T19:47:24.000Z",
-          "id": "2135462227440554168",
-          "reply_to_id": "2135462157676687669",
-          "text": "@Stoiiic Let's fuck"
-        },
-        {
           "created_at": "2026-12-22T19:49:00.000Z",
           "id": "2135462629250576767",
           "reply_to_id": "2135462552981086209",
@@ -1637,6 +1635,12 @@
           ],
           "reply_to_id": "2135487732243652862",
           "text": "@intheworldex https://t.co/vJC97CtbC0"
+        },
+        {
+          "created_at": "2026-12-22T21:31:59.000Z",
+          "id": "2135488547239174189",
+          "reply_to_id": "2135488088856023265",
+          "text": "@intheworldex O"
         }
       ],
       "threads": {
@@ -2072,7 +2076,6 @@
         "2135446034038112392": true,
         "2135455292548850121": true,
         "2135457992674005322": true,
-        "2135462227440554168": false,
         "2135462629250576767": true,
         "2135463048962068666": false,
         "2135463146844516712": false,
@@ -2090,7 +2093,8 @@
         "2135477112161386551": false,
         "2135480622814740762": false,
         "2135483263670268050": true,
-        "2135488038189121733": false
+        "2135488038189121733": false,
+        "2135488547239174189": false
       },
       "user_id": "1841011241877168128"
     },
@@ -7077,7 +7081,7 @@
         }
       ],
       "handle": "taikimaeda2",
-      "last_id": "2135476483879841843",
+      "last_id": "2135488325779853461",
       "positions": {
         "ZEC": {
           "asset": "ZEC",
@@ -7277,12 +7281,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-03T15:30:01.000Z",
-          "id": "2128512084052992036",
-          "reply_to_id": "2128511554987426274",
-          "text": "@kelxyz_ @ceterispar1bus @cypherpunk It was late-january as of a few weeks ago, but it might be delayed a little bit\n\nbut no announcement yet"
-        },
-        {
           "created_at": "2026-12-04T11:36:35.000Z",
           "id": "2128815726861693066",
           "reply_to_id": "2128788357664690541",
@@ -7368,6 +7366,12 @@
           "id": "2135476483879841843",
           "reply_to_id": "2135475973424574956",
           "text": "@ThinkingUSD wow flood is long zec?\n\ntimes are changing"
+        },
+        {
+          "created_at": "2026-12-22T21:31:06.000Z",
+          "id": "2135488325779853461",
+          "reply_to_id": "2135487672525173083",
+          "text": "@lbolord happy holidays!"
         }
       ],
       "threads": {
@@ -7555,7 +7559,6 @@
         "2123791105741472011": true,
         "2127838314749481144": true,
         "2128498220481577171": true,
-        "2128512084052992036": false,
         "2128561846777262373": true,
         "2128815726861693066": true,
         "2128818356488962423": true,
@@ -7572,7 +7575,8 @@
         "2131484280316637647": false,
         "2131485004370968793": false,
         "2135476347762045388": true,
-        "2135476483879841843": true
+        "2135476483879841843": true,
+        "2135488325779853461": false
       },
       "user_id": "1064421325186359296"
     },
@@ -9029,5 +9033,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T21:30:31+00:00"
+  "updated_at": "2026-12-22T21:32:30+00:00"
 }
