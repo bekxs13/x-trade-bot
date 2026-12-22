@@ -1342,7 +1342,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135474277252301032",
+      "last_id": "2135476248474521801",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1544,12 +1544,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-22T19:40:39.000Z",
-          "id": "2135460528281768367",
-          "reply_to_id": "2135460088999453129",
-          "text": "@WiL_AI_aM @CikiTrades yes"
-        },
-        {
           "created_at": "2026-12-22T19:46:08.000Z",
           "id": "2135461909893951528",
           "reply_to_id": "2135461743103217934",
@@ -1635,6 +1629,12 @@
           ],
           "reply_to_id": "2135474012415512642",
           "text": "@r3incarnat1on only setup the most bullish 3 drives SFP bullish engulfed LTF ever https://t.co/Iu5ifO6inB"
+        },
+        {
+          "created_at": "2026-12-22T20:43:07.000Z",
+          "id": "2135476248474521801",
+          "reply_to_id": "2135474224022331891",
+          "text": "@xilux23 I am not even in the coin"
         }
       ],
       "threads": {
@@ -2071,7 +2071,6 @@
         "2135446034038112392": true,
         "2135455292548850121": true,
         "2135457992674005322": true,
-        "2135460528281768367": false,
         "2135461909893951528": false,
         "2135461985399828701": false,
         "2135462008061583803": false,
@@ -2088,7 +2087,8 @@
         "2135471472139465068": true,
         "2135471727811645492": false,
         "2135473214981865861": false,
-        "2135474277252301032": true
+        "2135474277252301032": true,
+        "2135476248474521801": true
       },
       "user_id": "1841011241877168128"
     },
@@ -7076,17 +7076,27 @@
         }
       ],
       "handle": "taikimaeda2",
-      "last_id": "2131485004370968793",
-      "positions": {},
+      "last_id": "2135476483879841843",
+      "positions": {
+        "ZEC": {
+          "asset": "ZEC",
+          "chain": "",
+          "confidence": 0.88,
+          "contract_address": "",
+          "direction": "long",
+          "entry": "~724",
+          "horizon": "holidays / multi-week",
+          "last_seen": "2026-12-22T20:43:31.000Z",
+          "market": "crypto",
+          "open_price": null,
+          "post_id": "2135476347762045388",
+          "reason": "\"Time to long $ZEC and log off\" with a ZEC-PERP chart showing a cluster of fresh buy markers around 724 after the spike.",
+          "since": "2026-12-22T20:43:31.000Z",
+          "structure": "perp",
+          "url": "https://x.com/taikimaeda2/status/2135476347762045388"
+        }
+      },
       "posts": [
-        {
-          "created_at": "2026-10-20T21:26:41.000Z",
-          "id": "2112656777418244258",
-          "images": [
-            "https://pbs.twimg.com/media/HVGqJFiWoAANkMs.jpg"
-          ],
-          "text": "Long your longs baby https://t.co/56sQC1MZWV"
-        },
         {
           "created_at": "2026-10-29T15:35:11.000Z",
           "id": "2115829811130020148",
@@ -7234,10 +7244,17 @@
           "id": "2129038607965151670",
           "reply_to_id": "2128498220481577171",
           "text": "Didn't feel right so I just cut these for a small loss. Spot bags will be ZODL'd.\n\nFeels like an unforced error but we shall survive. Felt myself getting emotional from the volatility and there is zero need to be a hero right now."
+        },
+        {
+          "created_at": "2026-12-22T20:43:31.000Z",
+          "id": "2135476347762045388",
+          "images": [
+            "https://pbs.twimg.com/media/HaK76q5aYAA_kQx.jpg"
+          ],
+          "text": "Happy holidays everyone\n\nTime to long $ZEC and log off https://t.co/bRhbKDgqWC"
         }
       ],
       "reads": {
-        "2112656777418244258": "No call",
         "2115829811130020148": "VIEW bearish on btc",
         "2116128746172195070": "VIEW bearish on alts",
         "2117954235698483689": "VIEW bullish on crypto market",
@@ -7254,15 +7271,10 @@
         "2127838314749481144": "No call: bullish on VAR (same view as before)",
         "2128498220481577171": "TRADE LONG ZEC",
         "2128561846777262373": "VIEW bullish on ZECBTC",
-        "2129038607965151670": "TRADE EXIT ZEC"
+        "2129038607965151670": "TRADE EXIT ZEC",
+        "2135476347762045388": "TRADE LONG ZEC"
       },
       "replies": [
-        {
-          "created_at": "2026-12-01T19:35:07.000Z",
-          "id": "2127848992465707163",
-          "reply_to_id": "2127847653182734467",
-          "text": "@degentradingLSD I needed this after my ziquidation"
-        },
         {
           "created_at": "2026-12-03T15:30:01.000Z",
           "id": "2128512084052992036",
@@ -7349,6 +7361,12 @@
           "id": "2131485004370968793",
           "reply_to_id": "2131484765664801221",
           "text": "@zkDragon @robustus @realisekai @CryptoHayes @ebfull @TachyonZcash thanks!"
+        },
+        {
+          "created_at": "2026-12-22T20:44:03.000Z",
+          "id": "2135476483879841843",
+          "reply_to_id": "2135475973424574956",
+          "text": "@ThinkingUSD wow flood is long zec?\n\ntimes are changing"
         }
       ],
       "threads": {
@@ -7510,10 +7528,15 @@
             "bias:zecbtc:bullish"
           ],
           "self_replies": 0
+        },
+        "2135476347762045388": {
+          "alerted": [
+            "trade:ZEC:long"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2112656777418244258": true,
         "2115829811130020148": true,
         "2116128746172195070": true,
         "2117591105042550947": false,
@@ -7530,7 +7553,6 @@
         "2123075929417359723": true,
         "2123791105741472011": true,
         "2127838314749481144": true,
-        "2127848992465707163": true,
         "2128498220481577171": true,
         "2128512084052992036": false,
         "2128561846777262373": true,
@@ -7547,7 +7569,9 @@
         "2131473008279593350": true,
         "2131478388045172922": true,
         "2131484280316637647": false,
-        "2131485004370968793": false
+        "2131485004370968793": false,
+        "2135476347762045388": true,
+        "2135476483879841843": true
       },
       "user_id": "1064421325186359296"
     },
@@ -9004,5 +9028,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T20:42:45+00:00"
+  "updated_at": "2026-12-22T20:44:27+00:00"
 }
