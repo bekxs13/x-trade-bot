@@ -6227,12 +6227,12 @@
         },
         "zec": {
           "market": "crypto",
-          "post_id": "2135467075049242770",
-          "reason": "\"it only trades at $10b?\" after Anthropic's praise implies ZEC is undervalued, which matches the bullish ZEC view already recorded today.",
+          "post_id": "2135467592147951954",
+          "reason": "Part of a run of posts calling the Anthropic news narrative-altering for zcash. This matches the bullish ZEC view already on record.",
           "scope": "ZEC",
           "since": "2026-12-22",
           "stance": "bullish",
-          "updated_at": "2026-12-22T20:06:40.000Z"
+          "updated_at": "2026-12-22T20:08:43.000Z"
         }
       },
       "closed": [
@@ -6268,7 +6268,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2135467075049242770",
+      "last_id": "2135467592147951954",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6304,12 +6304,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-20T22:05:03.000Z",
-          "id": "2134772093611053401",
-          "reply_to_id": "2134771984789831883",
-          "text": "do you understand how fucking ridiculous these posts are \ud83d\ude2d it\u2019s at ath man"
-        },
         {
           "created_at": "2026-12-20T23:13:17.000Z",
           "id": "2134789263757648196",
@@ -6415,10 +6409,14 @@
           "created_at": "2026-12-22T20:06:40.000Z",
           "id": "2135467075049242770",
           "text": "anthropic just declared zcash \u201cthe most sophisticated cryptography ever developed\u201d and it only trades at $10b?"
+        },
+        {
+          "created_at": "2026-12-22T20:08:43.000Z",
+          "id": "2135467592147951954",
+          "text": "what were you doing the day anthropic publicly entered war for cryptography on the side of crypto?"
         }
       ],
       "reads": {
-        "2134772093611053401": "Read together with the post it replies to",
         "2134789263757648196": "No call",
         "2135007714421981360": "No call",
         "2135019508989366440": "No call",
@@ -6435,7 +6433,8 @@
         "2135465304708858105": "No call",
         "2135465933791801491": "No call",
         "2135466641479655668": "VIEW bullish on ZEC",
-        "2135467075049242770": "No call: bullish on ZEC (same view as before)"
+        "2135467075049242770": "No call: bullish on ZEC (same view as before)",
+        "2135467592147951954": "No call: bullish on ZEC (same view as before)"
       },
       "replies": [
         {
@@ -6530,10 +6529,6 @@
         }
       ],
       "threads": {
-        "2130750065094361320": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130751504789164462": {
           "alerted": [],
           "self_replies": 0
@@ -6937,10 +6932,13 @@
         "2135467075049242770": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135467592147951954": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134772093611053401": true,
         "2134789263757648196": false,
         "2135007714421981360": true,
         "2135019508989366440": true,
@@ -6974,7 +6972,8 @@
         "2135465304708858105": true,
         "2135465933791801491": false,
         "2135466641479655668": true,
-        "2135467075049242770": true
+        "2135467075049242770": true,
+        "2135467592147951954": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8216,7 +8215,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2134875065418498087",
+      "last_id": "2135467933367435606",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -8286,11 +8285,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-12T22:19:54.000Z",
-          "id": "2131876724191211764",
-          "text": "Hyperliquid with a record $32.8M in weekly revenue, the highest ever during one of the most challenging weeks for our industry.\n\nPerpetual swap demand up only."
-        },
         {
           "created_at": "2026-12-12T22:43:50.000Z",
           "id": "2131882748944191735",
@@ -8392,10 +8386,15 @@
           "created_at": "2026-12-19T07:32:29.000Z",
           "id": "2134190114377228402",
           "text": "Sometimes a girl you\u2019re seeing does something and you realize my future wife would never do that"
+        },
+        {
+          "created_at": "2026-12-22T20:10:05.000Z",
+          "id": "2135467933367435606",
+          "quoted_text": "*ANTHROPIC PUBLISHES GITHUB REPO FOR NOTES AND WORKING IDEAS FOR CRYPTOGRAPHY RESEARCH\n\n*REPO HAS DISCUSSION ON BITCOIN CRYPTOGRAPHY UPGRADE BASED ON RECENT CORE DEV PROPOSAL\n\n*ANOTHER CALLS ZCASH \"PERHAPS THE MOST SOPHISTICATED CRYPTOGRAPHY EVER DEPLOYED\" AND PROPOSES PQ UPGRADE https://t.co/6dUrrwR70s",
+          "text": "The most insanely bullish news ever https://t.co/X0fO7HzmDd"
         }
       ],
       "reads": {
-        "2131876724191211764": "No call: bullish on HYPE (same view as before)",
         "2131882748944191735": "No call",
         "2132297554855674283": "No call",
         "2132298567796609076": "No call",
@@ -8414,7 +8413,8 @@
         "2133665687998513640": "No call",
         "2133669773170851914": "No call",
         "2133736994060779711": "No call",
-        "2134190114377228402": "No call"
+        "2134190114377228402": "No call",
+        "2135467933367435606": "No call: bullish on btc (60%, too unsure)"
       },
       "replies": [
         {
@@ -8512,10 +8512,6 @@
         }
       ],
       "threads": {
-        "2124578113258762749": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124579997008400431": {
           "alerted": [],
           "self_replies": 0
@@ -8925,6 +8921,10 @@
         "2134190114377228402": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135467933367435606": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8936,7 +8936,6 @@
         "2130808581012521040": true,
         "2130810346755744132": false,
         "2131114638905590040": false,
-        "2131876724191211764": true,
         "2131882748944191735": false,
         "2132297554855674283": true,
         "2132298567796609076": false,
@@ -8962,7 +8961,8 @@
         "2133669773170851914": true,
         "2133736994060779711": false,
         "2134190114377228402": false,
-        "2134875065418498087": false
+        "2134875065418498087": false,
+        "2135467933367435606": true
       },
       "user_id": "809191427645181952"
     }
@@ -8985,5 +8985,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T20:08:21+00:00"
+  "updated_at": "2026-12-22T20:10:54+00:00"
 }
