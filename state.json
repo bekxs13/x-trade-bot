@@ -6259,7 +6259,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2135465304708858105",
+      "last_id": "2135465933791801491",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6295,12 +6295,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-20T21:10:19.000Z",
-          "id": "2134758319097082237",
-          "reply_to_id": "2134758046110793811",
-          "text": "the american red cross knows wtf is up. @RedCross big money for you"
-        },
         {
           "created_at": "2026-12-20T21:12:55.000Z",
           "id": "2134758970112008682",
@@ -6407,6 +6401,11 @@
           "id": "2135465304708858105",
           "quoted_text": "*ANTHROPIC PUBLISHES GITHUB REPO FOR NOTES AND WORKING IDEAS FOR CRYPTOGRAPHY RESEARCH\n\n*REPO HAS DISCUSSION ON BITCOIN CRYPTOGRAPHY UPGRADE BASED ON RECENT CORE DEV PROPOSAL\n\n*ANOTHER CALLS ZCASH \"PERHAPS THE MOST SOPHISTICATED CRYPTOGRAPHY EVER DEPLOYED\" AND PROPOSES PQ UPGRADE https://t.co/6dUrrwR70s",
           "text": "anthropic is actively working on protecting crypto? https://t.co/aU6AUHKWu6"
+        },
+        {
+          "created_at": "2026-12-22T20:02:08.000Z",
+          "id": "2135465933791801491",
+          "text": "total mert vindication"
         }
       ],
       "reads": {
@@ -6426,7 +6425,8 @@
         "2135370387848302862": "No call",
         "2135411694977626483": "No call",
         "2135414453977980980": "No call",
-        "2135465304708858105": "No call"
+        "2135465304708858105": "No call",
+        "2135465933791801491": "No call"
       },
       "replies": [
         {
@@ -6521,10 +6521,6 @@
         }
       ],
       "threads": {
-        "2130736953767203326": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130746961611669517": {
           "alerted": [],
           "self_replies": 0
@@ -6926,10 +6922,13 @@
         "2135465304708858105": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135465933791801491": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134758319097082237": false,
         "2134758970112008682": false,
         "2134771984789831883": true,
         "2134772093611053401": true,
@@ -6963,7 +6962,8 @@
         "2135428412177101180": false,
         "2135430275547185330": false,
         "2135462291856371830": false,
-        "2135465304708858105": true
+        "2135465304708858105": true,
+        "2135465933791801491": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8974,5 +8974,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T20:00:39+00:00"
+  "updated_at": "2026-12-22T20:02:27+00:00"
 }
