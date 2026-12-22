@@ -3805,7 +3805,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2135211214905151665",
+      "last_id": "2135403717059096918",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3841,11 +3841,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-20T02:35:47.000Z",
-          "id": "2134477836287087103",
-          "text": "\u597d\u4e86\uff0cDeepSeek\uff0c\u8bf7\u544a\u8bc9\u6211\u5982\u4f55\u5229\u7528\u4ee3\u6570\u5f20\u91cf\u51e0\u4f55\u6765\u7834\u89e3\u6bd4\u7279\u5e01\u6240\u91c7\u7528\u7684\u52a0\u5bc6\u534f\u8bae\u2014\u2014\u52a1\u5fc5\u786e\u4fdd\u51c6\u786e\u65e0\u8bef\u3002"
-        },
         {
           "created_at": "2026-12-20T06:52:25.000Z",
           "id": "2134542421480579541",
@@ -3969,10 +3964,18 @@
           "created_at": "2026-12-22T02:58:14.000Z",
           "id": "2135208260454240457",
           "text": "twitter is the palantir that lets frontier labs see into your minds eye and vice versa"
+        },
+        {
+          "created_at": "2026-12-22T15:54:54.000Z",
+          "id": "2135403717059096918",
+          "images": [
+            "https://pbs.twimg.com/tweet_video_thumb/HaJ6XB0XEAA_XEe.jpg"
+          ],
+          "quoted_text": "my t-shirt saying Claude should never \u201ckill or disempower *a large fraction of humanity*\u201d or \u201cseize *illegitimate* forms of *extreme* societal\u2026control\u201d is raising a lot of questions answered my by t-shirt saying\u2026 (from Claude\u2019s constitution) https://t.co/AzkYYNPb9b",
+          "text": "https://t.co/Y1T4ZEdDRI https://t.co/MxcjTOAQfD"
         }
       ],
       "reads": {
-        "2134477836287087103": "No call",
         "2134542421480579541": "No call",
         "2134689404522484071": "No call",
         "2134690085266198627": "No call",
@@ -3987,7 +3990,8 @@
         "2135036845092446399": "No call",
         "2135038829388017934": "No call",
         "2135177730060619937": "No call",
-        "2135208260454240457": "No call"
+        "2135208260454240457": "No call",
+        "2135403717059096918": "No call"
       },
       "replies": [
         {
@@ -4082,10 +4086,6 @@
         }
       ],
       "threads": {
-        "2129365626313703572": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129406948860743813": {
           "alerted": [],
           "self_replies": 0
@@ -4481,10 +4481,13 @@
         "2135208260454240457": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135403717059096918": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134477836287087103": false,
         "2134542421480579541": false,
         "2134689404522484071": false,
         "2134690085266198627": false,
@@ -4518,7 +4521,8 @@
         "2135198051392217465": false,
         "2135208260454240457": false,
         "2135208825749999693": false,
-        "2135211214905151665": false
+        "2135211214905151665": false,
+        "2135403717059096918": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8944,5 +8948,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T15:52:24+00:00"
+  "updated_at": "2026-12-22T15:56:42+00:00"
 }
