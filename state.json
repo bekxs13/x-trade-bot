@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135456216637734946",
+      "last_id": "2135465411667718459",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -409,11 +409,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-19T23:04:12.000Z",
-          "id": "2134424588381749721",
-          "text": "Denis Villeneueve\u2019s Vultures 2"
-        },
-        {
           "created_at": "2026-12-20T02:36:17.000Z",
           "id": "2134477961835254231",
           "reply_to_id": "2134161767593111790",
@@ -547,10 +542,14 @@
           "id": "2135456216637734946",
           "quoted_text": "I GOT INTO MIT!!!\n\nNext year I\u2019ll be studying Computer Science and playing college basketball at MIT\n\nMIT \u201931 \u2764\ufe0f\ud83c\udfc0 https://t.co/l1igS7JpMn",
           "text": "We talkin bout class of 31 now it\u2019s over https://t.co/SSPDl0ukJt"
+        },
+        {
+          "created_at": "2026-12-22T20:00:03.000Z",
+          "id": "2135465411667718459",
+          "text": "Anthropic contributing to bitcoin cryptography?"
         }
       ],
       "reads": {
-        "2134424588381749721": "No call",
         "2134477961835254231": "No call",
         "2134820370595086383": "No call",
         "2134845544841515175": "No call",
@@ -564,7 +563,8 @@
         "2135286321467867449": "No call",
         "2135427484615344624": "No call: bearish on stocks/macro (same view as before)",
         "2135430540824375386": "No call: bearish on stocks/macro (60%, too unsure)",
-        "2135456216637734946": "No call"
+        "2135456216637734946": "No call",
+        "2135465411667718459": "No call"
       },
       "replies": [
         {
@@ -665,10 +665,6 @@
         }
       ],
       "threads": {
-        "2129300625087242748": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2129355391167345079": {
           "alerted": [],
           "self_replies": 0
@@ -1086,10 +1082,13 @@
         "2135456216637734946": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135465411667718459": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134424588381749721": false,
         "2134477961835254231": false,
         "2134820370595086383": false,
         "2134845544841515175": false,
@@ -1123,7 +1122,8 @@
         "2135439943417708603": false,
         "2135443101737246778": false,
         "2135446568488874476": false,
-        "2135456216637734946": false
+        "2135456216637734946": false,
+        "2135465411667718459": true
       },
       "user_id": "1446541960181858315"
     },
@@ -6259,7 +6259,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2135462291856371830",
+      "last_id": "2135465304708858105",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6295,12 +6295,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-20T21:09:14.000Z",
-          "id": "2134758046110793811",
-          "reply_to_id": "2134757744720900604",
-          "text": "it\u2019s not my kids fault they\u2019re retarded, blame their mother"
-        },
         {
           "created_at": "2026-12-20T21:10:19.000Z",
           "id": "2134758319097082237",
@@ -6407,10 +6401,15 @@
           "id": "2135430275547185330",
           "reply_to_id": "2135426298168402152",
           "text": "look at the uncs eating this shit up you guys are ridiculous. cooked"
+        },
+        {
+          "created_at": "2026-12-22T19:59:38.000Z",
+          "id": "2135465304708858105",
+          "quoted_text": "*ANTHROPIC PUBLISHES GITHUB REPO FOR NOTES AND WORKING IDEAS FOR CRYPTOGRAPHY RESEARCH\n\n*REPO HAS DISCUSSION ON BITCOIN CRYPTOGRAPHY UPGRADE BASED ON RECENT CORE DEV PROPOSAL\n\n*ANOTHER CALLS ZCASH \"PERHAPS THE MOST SOPHISTICATED CRYPTOGRAPHY EVER DEPLOYED\" AND PROPOSES PQ UPGRADE https://t.co/6dUrrwR70s",
+          "text": "anthropic is actively working on protecting crypto? https://t.co/aU6AUHKWu6"
         }
       ],
       "reads": {
-        "2134758046110793811": "No call",
         "2134758970112008682": "No call",
         "2134771984789831883": "No call",
         "2134772093611053401": "Read together with the post it replies to",
@@ -6426,7 +6425,8 @@
         "2135359706596290658": "No call",
         "2135370387848302862": "No call",
         "2135411694977626483": "No call",
-        "2135414453977980980": "No call"
+        "2135414453977980980": "No call",
+        "2135465304708858105": "No call"
       },
       "replies": [
         {
@@ -6521,10 +6521,6 @@
         }
       ],
       "threads": {
-        "2130731190613311683": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130736953767203326": {
           "alerted": [],
           "self_replies": 0
@@ -6926,10 +6922,13 @@
         "2135411694977626483": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2135465304708858105": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134758046110793811": false,
         "2134758319097082237": false,
         "2134758970112008682": false,
         "2134771984789831883": true,
@@ -6963,7 +6962,8 @@
         "2135428056768463009": false,
         "2135428412177101180": false,
         "2135430275547185330": false,
-        "2135462291856371830": false
+        "2135462291856371830": false,
+        "2135465304708858105": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8974,5 +8974,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T19:52:32+00:00"
+  "updated_at": "2026-12-22T20:00:39+00:00"
 }
