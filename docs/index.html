@@ -1946,10 +1946,11 @@ async function loadWalletsLive(force = false) {
   walletLiveAt = Date.now();
   const res = await Promise.all(wallets.map(async w => {
     try {
-      const r = await fetch("https://api.hyperliquid.xyz/info", {method: "POST", headers: {"Content-Type": "application/json"},
-        body: JSON.stringify({type: "clearinghouseState", user: w.addr})});
-      if (!r.ok) throw new Error(r.status);
-      const st = await r.json(), positions = {};
+      const dexes = [""].concat([...new Set(Object.keys(((state.wallets || {})[w.addr] || {}).positions || {}).filter(c => c.includes(":")).map(c => c.split(":")[0]))]);
+      const sts = await Promise.all(dexes.map(dex => fetch("https://api.hyperliquid.xyz/info", {method: "POST", headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({type: "clearinghouseState", user: w.addr, ...(dex ? {dex} : {})})}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })));
+      const st = {marginSummary: {accountValue: sts.reduce((t, x) => t + Number((x.marginSummary || {}).accountValue || 0), 0)},
+        assetPositions: sts.flatMap(x => x.assetPositions || [])}, positions = {};
       for (const ap of st.assetPositions || []) {
         const p = ap.position || {}, szi = Number(p.szi || 0);
         if (!szi) continue;
@@ -2042,7 +2043,7 @@ $("w-list").onclick = async e => {
 };
 
 // ---- one wallet's page (#w/0x…): PnL over time, positions, orders and recent trades, live from Hyperliquid ----
-let walletView = "", walletRange = "ytd";
+let walletView = "", walletRange = "ytd", hlDexes = null;
 const walletData = {};  // address -> {portfolio, state, orders, fills, at, error}
 const HL_INFO = body => fetch("https://api.hyperliquid.xyz/info", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)})
   .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); });
@@ -2051,10 +2052,17 @@ async function loadWalletPage(addr, force = false) {
   if (d && !force && Date.now() - d.at < 30000) return;
   walletData[addr] = {...(d || {}), at: Date.now(), loading: true};
   try {
-    const [portfolio, st, orders, fills] = await Promise.all([
-      HL_INFO({type: "portfolio", user: addr}), HL_INFO({type: "clearinghouseState", user: addr}),
-      HL_INFO({type: "frontendOpenOrders", user: addr}).catch(() => []), HL_INFO({type: "userFills", user: addr, aggregateByTime: true}).catch(() => [])]);
-    walletData[addr] = {portfolio: Object.fromEntries(portfolio || []), state: st, orders: orders || [], fills: fills || [], at: Date.now()};
+    // Builder dexes (xyz for stocks and indices) keep positions and orders apart, so ask each one.
+    hlDexes = hlDexes || await HL_INFO({type: "perpDexs"}).then(l => [""].concat(l.filter(Boolean).map(x => x.name))).catch(() => [""]);
+    const [portfolio, states, orders, fills] = await Promise.all([
+      HL_INFO({type: "portfolio", user: addr}),
+      Promise.all(hlDexes.map(dex => HL_INFO({type: "clearinghouseState", user: addr, ...(dex ? {dex} : {})}).catch(() => null))),
+      Promise.all(hlDexes.map(dex => HL_INFO({type: "frontendOpenOrders", user: addr, ...(dex ? {dex} : {})}).catch(() => []))),
+      HL_INFO({type: "userFills", user: addr, aggregateByTime: true}).catch(() => [])]);
+    if (!states[0]) throw new Error("no account data");
+    const st = {marginSummary: {accountValue: states.reduce((t, x) => t + Number(((x || {}).marginSummary || {}).accountValue || 0), 0)},
+      assetPositions: states.flatMap(x => (x || {}).assetPositions || [])};
+    walletData[addr] = {portfolio: Object.fromEntries(portfolio || []), state: st, orders: orders.flat(), fills: fills || [], at: Date.now()};
   } catch (e) { walletData[addr] = {...(d || {}), at: Date.now(), error: e.message}; }
   if (walletView === addr) renderWalletPage();
 }
@@ -2150,12 +2158,20 @@ function renderWalletPage() {
       <div class="line2 num">${esc([kind, sz ? usd(sz * px) : "", `at ${pxStr(px)}`].filter(Boolean).join(" · "))}</div></div><div class="right">${ago(new Date(o.timestamp).toISOString())}</div></div>`;
   }).join("");
   const spotName = c => c.startsWith("@") ? `${c} (spot)` : c;
-  const fills = (d.fills || []).slice().sort((a, b) => b.time - a.time).slice(0, 40).map(f => {
-    const dir = f.dir || (f.side === "B" ? "Buy" : "Sell"), pnl = Number(f.closedPnl || 0);
-    const cls = /Close|Sell|>/.test(dir) && pnl ? "exit" : /Short|Sell/.test(dir) ? "short" : "long";
-    return `<div class="item-row"><div class="grow"><div class="line1"><span class="badge ${cls}">${esc(dir)}</span><span class="asset">${esc(spotName(f.coin))}</span></div>
-      <div class="line2 num">${esc(`${usd(Number(f.sz) * Number(f.px))} at ${pxStr(Number(f.px))}`)}${f.liquidation ? " · liquidation" : ""}</div></div>
-      <div class="right num">${pnl ? `<span class="${pnl >= 0 ? "move-up" : "move-down"}">${pnl >= 0 ? "+" : ""}${esc(usd(pnl))}</span><br>` : ""}${ago(new Date(f.time).toISOString())}</div></div>`;
+  // Big traders fill in dozens of small pieces; one row per run of same-coin, same-direction fills (gaps under 15 min).
+  const trades = [];
+  for (const f of (d.fills || []).slice().sort((a, b) => b.time - a.time)) {
+    const dir = f.dir || (f.side === "B" ? "Buy" : "Sell"), sz = Number(f.sz), px = Number(f.px), g = trades[trades.length - 1];
+    if (g && g.coin === f.coin && g.dir === dir && g.first - f.time < 900000) {
+      g.sz += sz; g.notional += sz * px; g.pnl += Number(f.closedPnl || 0); g.first = f.time; g.n++; g.liq = g.liq || !!f.liquidation;
+    } else trades.push({coin: f.coin, dir, sz, notional: sz * px, pnl: Number(f.closedPnl || 0), last: f.time, first: f.time, n: 1, liq: !!f.liquidation});
+  }
+  const fills = trades.slice(0, 30).map(t => {
+    const cls = /Close|Sell|>/.test(t.dir) && t.pnl ? "exit" : /Short|Sell/.test(t.dir) ? "short" : "long";
+    const bits = [`${usd(t.notional)} at ${pxStr(t.notional / t.sz)}`, t.n > 1 ? `${t.n} fills` : "", t.liq ? "liquidation" : ""].filter(Boolean).join(" · ");
+    return `<div class="item-row"><div class="grow"><div class="line1"><span class="badge ${cls}">${esc(t.dir)}</span><span class="asset">${esc(spotName(t.coin))}</span></div>
+      <div class="line2 num">${esc(bits)}</div></div>
+      <div class="right num">${t.pnl ? `<span class="${t.pnl >= 0 ? "move-up" : "move-down"}">${t.pnl >= 0 ? "+" : ""}${esc(usd(t.pnl))}</span><br>` : ""}${ago(new Date(t.last).toISOString())}</div></div>`;
   }).join("");
   const section = (title, sub, body) => `<div class="section-title"><h2>${title}</h2>${sub ? `<span>${sub}</span>` : ""}</div>${body}`;
   const live = st ? `Live · ${ago(new Date(d.at).toISOString())}` : d.error ? `Hyperliquid didn't answer (${esc(d.error)}), showing the bot's last check` : "Loading from Hyperliquid…";

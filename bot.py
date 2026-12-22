@@ -1116,6 +1116,21 @@ def coin_name(coin):
     return coin
 
 
+_PERP_DEXES = None
+
+
+def perp_dexes():
+    """"" (the main dex) plus every builder dex, such as xyz for stocks."""
+    global _PERP_DEXES
+    if _PERP_DEXES is None:
+        try:
+            _PERP_DEXES = [""] + [d["name"] for d in hl_info({"type": "perpDexs"}) if d and d.get("name")]
+        except (requests.RequestException, ValueError, KeyError, TypeError) as e:
+            print(f"hyperliquid: dex list unavailable, main dex only: {e}", file=sys.stderr)
+            return [""]
+    return _PERP_DEXES
+
+
 def wallet_fills(addr, since_ms):
     """Fills since since_ms, oldest first. Partial fills of one order in the same moment come merged."""
     fills, start, seen = [], since_ms, set()
@@ -1324,8 +1339,8 @@ def check_wallet(addr, label, w, dry_run=False):
     name = wallet_name(addr, label)
     w["label"] = label
     if "last_ms" not in w:
-        # First look: record what's open now, ping nothing.
-        w["positions"], w["account_value"] = wallet_positions(addr)
+        # First look: record what's open now on every dex, ping nothing.
+        w["positions"], w["account_value"] = wallet_positions(addr, perp_dexes())
         for p in w["positions"].values():
             p["opened"] = ""
         w["last_ms"], w["closed"] = now_ms, w.get("closed", [])
@@ -1336,7 +1351,9 @@ def check_wallet(addr, label, w, dry_run=False):
     if not fills:
         return 0
     events = wallet_events(fills)
-    dexes = sorted({""} | {e["coin"].split(":")[0] for e in events if ":" in e["coin"] and not e["spot"]})
+    # Builder dexes (xyz:SP500) keep their positions apart: ask each one this wallet trades on.
+    dexes = sorted({""} | {c.split(":")[0] for c in [e["coin"] for e in events if not e["spot"]] + list(w.get("positions", {}))
+                           if ":" in c})
     try:
         live, value = wallet_positions(addr, dexes)
     except (requests.RequestException, ValueError) as ex:
@@ -1352,6 +1369,7 @@ def check_wallet(addr, label, w, dry_run=False):
         elif e["what"] == "close":
             was = positions.pop(coin, {})
             held = held_for(was["opened"], ms_iso(e["time"])) if was.get("opened") else ""
+            e["pnl"] += was.get("realized", 0)  # the whole trade's PnL, trims included
             if not e["spot"]:
                 w.setdefault("closed", []).append({
                     "coin": coin, "side": e["side"], "value": round(e["value"], 2), "px": e["px"],
@@ -1359,6 +1377,8 @@ def check_wallet(addr, label, w, dry_run=False):
                     "opened": was.get("opened", ""), "closed": ms_iso(e["time"])})
         elif coin in positions:
             positions[coin]["size"] = e["end"]
+            if e["what"] == "trim":
+                positions[coin]["realized"] = round(positions[coin].get("realized", 0) + e["pnl"], 2)
         if e["spot"]:
             positions.pop(coin, None)  # the board shows perps; spot shows in the pings and log only
         title, body = wallet_ping_text(name, e, (live or {}).get(coin), held)
@@ -1378,6 +1398,8 @@ def check_wallet(addr, label, w, dry_run=False):
         # Trust the exchange for what's open now; keep when each was opened from what we saw.
         for coin, p in live.items():
             p["opened"] = (positions.get(coin) or {}).get("opened", "")
+            if (positions.get(coin) or {}).get("realized"):
+                p["realized"] = positions[coin]["realized"]
         w["positions"] = {c: p for c, p in live.items()}
         w["account_value"] = value
     w["closed"] = w.get("closed", [])[-KEEP_WALLET_CLOSED:]

@@ -965,6 +965,7 @@ class WalletPollTest(Base):
     def setUp(self):
         super().setUp()
         bot._SPOT_NAMES = None
+        bot._PERP_DEXES = None
         (self.tmp / "wallets.txt").write_text(f"# who\n{ADDR} big whale\nnot an address\n")
         self.fills, self.live, self.bodies = [], {}, []
 
@@ -975,6 +976,8 @@ class WalletPollTest(Base):
         if body["type"] == "clearinghouseState":
             pos = [{"position": p} for c, p in self.live.items() if (body.get("dex", "") == (c.split(":")[0] if ":" in c else ""))]
             return {"marginSummary": {"accountValue": "50000"}, "assetPositions": pos}
+        if body["type"] == "perpDexs":
+            return [None, {"name": "xyz"}]
         if body["type"] == "spotMeta":
             return {"tokens": [{"name": "USDC", "index": 0}, {"name": "HYPE", "index": 150}],
                     "universe": [{"name": "@107", "tokens": [150, 0], "index": 107}]}
@@ -1038,3 +1041,18 @@ class WalletPollTest(Base):
                 mock.patch.dict(os.environ, {"X_BEARER_TOKEN": ""}):
             self.assertEqual(bot.poll(), 1)
         self.assertEqual(self.wallet()["last_ms"], start)
+
+    def test_close_pnl_counts_trims(self):
+        self.poll()
+        start = self.wallet()["last_ms"]
+        self.fills = [fill("BTC", "B", 2, 100, 0, start + 1)]
+        self.live = {"BTC": {"coin": "BTC", "szi": "2", "entryPx": "100", "positionValue": "200", "unrealizedPnl": "0",
+                             "leverage": {"type": "cross", "value": 5}}}
+        self.poll()
+        self.fills.append(fill("BTC", "A", 1, 110, 2, start + 2, pnl="10"))
+        with mock.patch.object(bot, "HL_SIZE_CHANGE", 0.5):
+            self.poll()
+        self.fills.append(fill("BTC", "A", 1, 120, 1, start + 3, pnl="20"))
+        self.poll()
+        log = [json.loads(l) for l in (self.tmp / "wallets.jsonl").read_text().splitlines()]
+        self.assertEqual([(l["what"], l["pnl"]) for l in log], [("open", 0.0), ("trim", 10.0), ("close", 30.0)])
