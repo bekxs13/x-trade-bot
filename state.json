@@ -1335,7 +1335,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135494273999179838",
+      "last_id": "2135495923216334945",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1373,11 +1373,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-21T15:16:27.000Z",
-          "id": "2135031651914928543",
-          "text": "Some alpha today:\n\nDon\u2019t trade the first 30 minutes\n\nThe VIX tells all\n\nSkew is important \n\nOptions by strike not by GEX\n\nOptions are not Gamma \n\nDon\u2019t fight the FED \n\nOil and BTC have a deep correlation \n\nUSDT tells all \n\nBuy fear sell greed \n\nDow Jones\n\nBigTrout Mode"
-        },
         {
           "created_at": "2026-12-21T16:52:42.000Z",
           "id": "2135055874876182695",
@@ -1521,10 +1516,15 @@
           ],
           "reply_to_id": "2135483263670268050",
           "text": "Bro. @sqalef https://t.co/fywFrZAuxR"
+        },
+        {
+          "created_at": "2026-12-22T22:01:18.000Z",
+          "id": "2135495923216334945",
+          "quoted_text": "For $100,000 you can learn the exact dates for tops, volatility events, timings, of the markets forever \n\nCrazy",
+          "text": "\"Market's love to rally into a crisis. And pay attention to when the news & narratives become crowded.\""
         }
       ],
       "reads": {
-        "2135031651914928543": "No call",
         "2135055874876182695": "No call",
         "2135102012882911609": "No call",
         "2135205846472929775": "No call",
@@ -1543,7 +1543,8 @@
         "2135470987810644172": "No call",
         "2135471472139465068": "No call",
         "2135483263670268050": "No call: bearish on btc (60%, too unsure)",
-        "2135494273999179838": "No call"
+        "2135494273999179838": "No call",
+        "2135495923216334945": "No call"
       },
       "replies": [
         {
@@ -1651,12 +1652,6 @@
         }
       ],
       "threads": {
-        "2132583107983474805": {
-          "alerted": [
-            "bias:ant:bearish"
-          ],
-          "self_replies": 0
-        },
         "2132592038998884766": {
           "alerted": [],
           "self_replies": 0
@@ -2064,10 +2059,13 @@
         "2135483263670268050": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2135495923216334945": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135031651914928543": true,
         "2135055874876182695": true,
         "2135102012882911609": true,
         "2135205846472929775": true,
@@ -2101,7 +2099,8 @@
         "2135490842441961609": false,
         "2135491851650211906": true,
         "2135493719847780810": false,
-        "2135494273999179838": false
+        "2135494273999179838": false,
+        "2135495923216334945": true
       },
       "user_id": "1841011241877168128"
     },
@@ -9040,5 +9039,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T21:58:26+00:00"
+  "updated_at": "2026-12-22T22:02:34+00:00"
 }
