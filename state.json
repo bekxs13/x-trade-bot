@@ -8278,7 +8278,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2135475973424574956",
+      "last_id": "2135513907519496242",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -8348,11 +8348,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-14T02:12:07.000Z",
-          "id": "2132297554855674283",
-          "text": "Degeneracy has peaked, we'll revert back to formalism."
-        },
         {
           "created_at": "2026-12-14T02:16:09.000Z",
           "id": "2132298567796609076",
@@ -8455,10 +8450,14 @@
           "created_at": "2026-12-22T20:42:01.000Z",
           "id": "2135475973424574956",
           "text": "You had like 30 minutes to buy as much ZEC and BTC as you possibly could and now you're about to print"
+        },
+        {
+          "created_at": "2026-12-22T23:12:46.000Z",
+          "id": "2135513907519496242",
+          "text": "All I see is larp traders and 20 year thousandaires"
         }
       ],
       "reads": {
-        "2132297554855674283": "No call",
         "2132298567796609076": "No call",
         "2132518003245732193": "No call",
         "2132692195694063772": "No call",
@@ -8477,7 +8476,8 @@
         "2133736994060779711": "No call",
         "2134190114377228402": "No call",
         "2135467933367435606": "No call: bullish on btc (60%, too unsure)",
-        "2135475973424574956": "VIEW bullish on ZEC"
+        "2135475973424574956": "VIEW bullish on ZEC",
+        "2135513907519496242": "No call"
       },
       "replies": [
         {
@@ -8575,10 +8575,6 @@
         }
       ],
       "threads": {
-        "2124667974007116153": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2124695277185507703": {
           "alerted": [],
           "self_replies": 0
@@ -8990,6 +8986,10 @@
             "bias:zec:bullish"
           ],
           "self_replies": 0
+        },
+        "2135513907519496242": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -9001,7 +9001,6 @@
         "2130808581012521040": true,
         "2130810346755744132": false,
         "2131114638905590040": false,
-        "2132297554855674283": true,
         "2132298567796609076": false,
         "2132518003245732193": false,
         "2132523758024012032": false,
@@ -9027,7 +9026,8 @@
         "2134190114377228402": false,
         "2134875065418498087": false,
         "2135467933367435606": true,
-        "2135475973424574956": true
+        "2135475973424574956": true,
+        "2135513907519496242": false
       },
       "user_id": "809191427645181952"
     }
@@ -9050,7 +9050,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T23:00:34+00:00",
+  "updated_at": "2026-12-22T23:14:46+00:00",
   "wallets": {
     "0xbf732ea04197942783e34730ed6e0f6099575d58": {
       "account_value": 869505.76525,
