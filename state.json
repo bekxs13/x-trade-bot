@@ -9050,5 +9050,27 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T22:58:23+00:00"
+  "updated_at": "2026-12-22T23:00:34+00:00",
+  "wallets": {
+    "0xbf732ea04197942783e34730ed6e0f6099575d58": {
+      "account_value": 869505.76525,
+      "checked_at": "2026-12-22T23:00:30+00:00",
+      "closed": [],
+      "label": "solanadoomer",
+      "last_ms": 1797980430448,
+      "positions": {
+        "ZEC": {
+          "entry": 645.4131,
+          "lev": 10,
+          "liq": 550.0783552488,
+          "margin": "cross",
+          "opened": "",
+          "side": "long",
+          "size": 5000.0,
+          "upnl": 798534.079,
+          "value": 4025600.0
+        }
+      }
+    }
+  }
 }
