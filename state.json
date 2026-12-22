@@ -1228,12 +1228,12 @@
         },
         "spx": {
           "market": "stocks",
-          "post_id": "2133978025117298774",
-          "reason": "'Always works' is posted over an SPX bounce off the green CSEO oversold signal, right after they called 7400 SPX. That matches the bullish SPX view already on record.",
+          "post_id": "2135417593922277801",
+          "reason": "Calls it 'very neutral day', notes rejection off 50D EMA and lack of buyers, shifting from the recorded bullish SPX view.",
           "scope": "SPX",
-          "since": "2026-12-17",
-          "stance": "bullish",
-          "updated_at": "2026-12-18T17:29:43.000Z"
+          "since": "2026-12-22",
+          "stance": "neutral",
+          "updated_at": "2026-12-22T16:50:03.000Z"
         },
         "stocks/macro": {
           "market": "stocks",
@@ -1320,7 +1320,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135416310993756628",
+      "last_id": "2135417593922277801",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1358,16 +1358,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-20T05:30:19.000Z",
-          "id": "2134521758162288957",
-          "images": [
-            "https://pbs.twimg.com/media/HZ9X_RAaQAAk_AL.png",
-            "https://pbs.twimg.com/media/HZ9YJn2aUAA_PXr.jpg",
-            "https://pbs.twimg.com/media/HZ9YK2zakAAj783.jpg"
-          ],
-          "text": "It's quite literally, that simple. $BTC https://t.co/pVy5t5FcaR"
-        },
         {
           "created_at": "2026-12-20T18:24:30.000Z",
           "id": "2134716590147199487",
@@ -1484,10 +1474,19 @@
             "https://pbs.twimg.com/media/HaKFcO8bIAAR8j0.jpg"
           ],
           "text": "Rotate up to 47.5? Or blow more horn down to the low 40s? \n\nReal lack of interest here on $BTC.\n\nOnly thing i'll note is the nearby wall lifted, and 50k got a bit more glow. \n\nBut again, no bid.. All the buyers seem to want it lower. \n\nInterested in early Jan for all markets for bigger moves."
+        },
+        {
+          "created_at": "2026-12-22T16:50:03.000Z",
+          "id": "2135417593922277801",
+          "images": [
+            "https://pbs.twimg.com/media/HaKGO5baYAA3FC9.jpg",
+            "https://pbs.twimg.com/media/HaKGXiyaQAA6E6Q.png",
+            "https://pbs.twimg.com/media/HaKGw3QakAAf9A6.jpg"
+          ],
+          "text": "SPX firm rejection off 50D EMA, with breadth mild.\n\nSkew elevated, HYG sorta ticking lower today. Lack of strong buyers of the internals. \n\n7350, 7300 , 7265 big levels in SPX today. Very neutral day to say the least. \n\nIf you're a bull, you WANT buyers to step up longer dated. https://t.co/1vty9427aN"
         }
       ],
       "reads": {
-        "2134521758162288957": "No call: neutral on btc (60%, too unsure)",
         "2134716590147199487": "No call",
         "2134721732057682129": "No call",
         "2134735435662590420": "No call: bullish on XMR (55%, too unsure)",
@@ -1506,7 +1505,8 @@
         "2135371251661275314": "No call",
         "2135385784945688656": "No call: bearish on SPX (60%, too unsure)",
         "2135388008413343781": "No call",
-        "2135416310993756628": "No call: bearish on btc (65%, too unsure)"
+        "2135416310993756628": "No call: bearish on btc (65%, too unsure)",
+        "2135417593922277801": "VIEW neutral on SPX"
       },
       "replies": [
         {
@@ -1607,10 +1607,6 @@
         }
       ],
       "threads": {
-        "2132510415179702549": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2132513164495642647": {
           "alerted": [
             "bias:orcl:bearish"
@@ -2022,10 +2018,15 @@
         "2135416310993756628": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135417593922277801": {
+          "alerted": [
+            "bias:spx:neutral"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134521758162288957": true,
         "2134716590147199487": false,
         "2134721732057682129": true,
         "2134735435662590420": true,
@@ -2059,7 +2060,8 @@
         "2135409444628672847": false,
         "2135413505960657295": true,
         "2135414536853451161": true,
-        "2135416310993756628": true
+        "2135416310993756628": true,
+        "2135417593922277801": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8953,5 +8955,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T16:46:28+00:00"
+  "updated_at": "2026-12-22T16:50:30+00:00"
 }
