@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135427484615344624",
+      "last_id": "2135430686911627456",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -409,12 +409,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-19T05:39:50.000Z",
-          "id": "2134161767593111790",
-          "quoted_text": "Holy shit. Three-Body Problem is PSPACE-hard. So no closed form solution. The universe really does not give up its secrets easily. Incredible to have this result. https://t.co/9pSoc0aEBZ",
-          "text": "So BTC to $1m guaranteed basically? https://t.co/UOOeU0Uwm4"
-        },
-        {
           "created_at": "2026-12-19T10:26:47.000Z",
           "id": "2134233979695882389",
           "text": "Dune 3: Hard Eight / OBAA. Third act movie"
@@ -540,10 +534,17 @@
             "https://pbs.twimg.com/media/HaKP-r9W0AAXSp-.jpg"
           ],
           "text": "https://t.co/T3y4hEMM7Q"
+        },
+        {
+          "created_at": "2026-12-22T17:41:29.000Z",
+          "id": "2135430540824375386",
+          "images": [
+            "https://pbs.twimg.com/media/HaKSwfLXcAAuMvh.jpg"
+          ],
+          "text": "https://t.co/Rl9MeNpu7U"
         }
       ],
       "reads": {
-        "2134161767593111790": "No call",
         "2134233979695882389": "No call",
         "2134268109838315535": "No call",
         "2134424588381749721": "No call",
@@ -558,15 +559,10 @@
         "2135117594235400298": "Read together with the post it replies to",
         "2135285894022324475": "No call: bearish on semis/ai stocks (same view as before)",
         "2135286321467867449": "No call",
-        "2135427484615344624": "No call: bearish on stocks/macro (same view as before)"
+        "2135427484615344624": "No call: bearish on stocks/macro (same view as before)",
+        "2135430540824375386": "No call: bearish on stocks/macro (60%, too unsure)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-20T07:55:27.000Z",
-          "id": "2134558281720901999",
-          "reply_to_id": "2134549020014195163",
-          "text": "@33b345 wen"
-        },
         {
           "created_at": "2026-12-21T01:36:16.000Z",
           "id": "2134825246230519884",
@@ -653,13 +649,15 @@
           "id": "2135298991332151701",
           "reply_to_id": "2135298577710886995",
           "text": "@stoicsavage Lmao I actually traded this one too. Comfier to post about nvda tho"
+        },
+        {
+          "created_at": "2026-12-22T17:42:04.000Z",
+          "id": "2135430686911627456",
+          "reply_to_id": "2135427424951369844",
+          "text": "@Tradermayne More like 40x or whatever accounting for compounding"
         }
       ],
       "threads": {
-        "2129052577341870532": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129132400839979161": {
           "alerted": [],
           "self_replies": 0
@@ -1077,15 +1075,17 @@
         "2135427484615344624": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135430540824375386": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134161767593111790": true,
         "2134233979695882389": false,
         "2134268109838315535": false,
         "2134424588381749721": false,
         "2134477961835254231": false,
-        "2134558281720901999": false,
         "2134820370595086383": false,
         "2134825246230519884": false,
         "2134840520279290179": false,
@@ -1114,7 +1114,9 @@
         "2135296907933347950": true,
         "2135297357512409242": true,
         "2135298991332151701": true,
-        "2135427484615344624": false
+        "2135427484615344624": false,
+        "2135430540824375386": false,
+        "2135430686911627456": true
       },
       "user_id": "1446541960181858315"
     },
@@ -6262,7 +6264,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2135428412177101180",
+      "last_id": "2135430275547185330",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6298,11 +6300,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-20T21:08:02.000Z",
-          "id": "2134757744720900604",
-          "text": "just finished my will and i\u2019m donating all that shit to charity there\u2019s no way all these lunatics are right. i changed my mind. shoutout buffett"
-        },
         {
           "created_at": "2026-12-20T21:09:14.000Z",
           "id": "2134758046110793811",
@@ -6409,10 +6406,15 @@
           "id": "2135426298168402152",
           "reply_to_id": "2135414453977980980",
           "text": "just watched xqc make an AAA video game using his voice in like a week and you\u2019re tryna convince me im running out of time? never doom"
+        },
+        {
+          "created_at": "2026-12-22T17:40:26.000Z",
+          "id": "2135430275547185330",
+          "reply_to_id": "2135426298168402152",
+          "text": "look at the uncs eating this shit up you guys are ridiculous. cooked"
         }
       ],
       "reads": {
-        "2134757744720900604": "No call",
         "2134758046110793811": "No call",
         "2134758970112008682": "No call",
         "2134771984789831883": "No call",
@@ -6932,7 +6934,6 @@
         }
       },
       "trading": {
-        "2134757744720900604": false,
         "2134758046110793811": false,
         "2134758319097082237": false,
         "2134758970112008682": false,
@@ -6966,7 +6967,8 @@
         "2135423938536845580": false,
         "2135426298168402152": false,
         "2135428056768463009": false,
-        "2135428412177101180": false
+        "2135428412177101180": false,
+        "2135430275547185330": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8977,5 +8979,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T17:34:25+00:00"
+  "updated_at": "2026-12-22T17:42:31+00:00"
 }
