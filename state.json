@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135471586291728792",
+      "last_id": "2135472279744020817",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -409,11 +409,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-21T02:56:56.000Z",
-          "id": "2134845544841515175",
-          "text": "He\u2019s a huge Avengers fan"
-        },
-        {
           "created_at": "2026-12-21T05:58:25.000Z",
           "id": "2134891217259466905",
           "images": [
@@ -544,10 +539,15 @@
           "id": "2135471586291728792",
           "reply_to_id": "2135471464078049331",
           "text": "We\u2019re in the can I get a shoutout big bro league now lmao"
+        },
+        {
+          "created_at": "2026-12-22T20:27:21.000Z",
+          "id": "2135472279744020817",
+          "quoted_text": "@based16z Imagine building the most sophisticated AI in human history only to end up doing maintenance on Satoshi\u2019s 2009 side project after completely failing to crack a single key.",
+          "text": "Btc AI loser -&gt; ai winner candle plz https://t.co/5BZVLmqBcX"
         }
       ],
       "reads": {
-        "2134845544841515175": "No call",
         "2134891217259466905": "No call",
         "2135021498188325108": "No call",
         "2135082389974163599": "No call",
@@ -561,15 +561,10 @@
         "2135456216637734946": "No call",
         "2135465411667718459": "No call",
         "2135471464078049331": "No call",
-        "2135471586291728792": "Read together with the post it replies to"
+        "2135471586291728792": "Read together with the post it replies to",
+        "2135472279744020817": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-21T13:37:49.000Z",
-          "id": "2135006829193113786",
-          "reply_to_id": "2134817392106549670",
-          "text": "@deepdivedenny It is kind of saving grace they own slack where u say slack convos here but yeah"
-        },
         {
           "created_at": "2026-12-21T14:46:20.000Z",
           "id": "2135024072631128074",
@@ -659,13 +654,15 @@
           "id": "2135443101737246778",
           "reply_to_id": "2135430943712375026",
           "text": "@_OH_71 Yeah it was crazy higher before iirc. Still p high tho"
+        },
+        {
+          "created_at": "2026-12-22T20:26:16.000Z",
+          "id": "2135472009827991670",
+          "reply_to_id": "2135471771268657351",
+          "text": "@Franny8 I did! On headline drop"
         }
       ],
       "threads": {
-        "2129356096724983930": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129457751839416576": {
           "alerted": [],
           "self_replies": 0
@@ -1083,12 +1080,14 @@
         "2135471464078049331": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2135472279744020817": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134845544841515175": false,
         "2134891217259466905": false,
-        "2135006829193113786": false,
         "2135021498188325108": true,
         "2135024072631128074": true,
         "2135082389974163599": false,
@@ -1120,7 +1119,9 @@
         "2135456216637734946": false,
         "2135465411667718459": true,
         "2135471464078049331": false,
-        "2135471586291728792": false
+        "2135471586291728792": false,
+        "2135472009827991670": true,
+        "2135472279744020817": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8989,5 +8990,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T20:26:31+00:00"
+  "updated_at": "2026-12-22T20:28:27+00:00"
 }
