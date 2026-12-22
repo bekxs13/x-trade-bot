@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135446568488874476",
+      "last_id": "2135456216637734946",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -409,11 +409,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-19T12:42:24.000Z",
-          "id": "2134268109838315535",
-          "text": "First they came for the programmers, and I did not care for I was not a programmer\n\nThen they came for the mathematicians, and I did not care for I was not a mathematician \n\nThen they came for the biologists, and I\u2026 in the future I still won\u2019t care tbh super ambivalent"
-        },
-        {
           "created_at": "2026-12-19T23:04:12.000Z",
           "id": "2134424588381749721",
           "text": "Denis Villeneueve\u2019s Vultures 2"
@@ -546,10 +541,15 @@
           ],
           "reply_to_id": "2135443101737246778",
           "text": "@_OH_71 https://t.co/PZoabyB4hn"
+        },
+        {
+          "created_at": "2026-12-22T19:23:31.000Z",
+          "id": "2135456216637734946",
+          "quoted_text": "I GOT INTO MIT!!!\n\nNext year I\u2019ll be studying Computer Science and playing college basketball at MIT\n\nMIT \u201931 \u2764\ufe0f\ud83c\udfc0 https://t.co/l1igS7JpMn",
+          "text": "We talkin bout class of 31 now it\u2019s over https://t.co/SSPDl0ukJt"
         }
       ],
       "reads": {
-        "2134268109838315535": "No call",
         "2134424588381749721": "No call",
         "2134477961835254231": "No call",
         "2134820370595086383": "No call",
@@ -563,7 +563,8 @@
         "2135285894022324475": "No call: bearish on semis/ai stocks (same view as before)",
         "2135286321467867449": "No call",
         "2135427484615344624": "No call: bearish on stocks/macro (same view as before)",
-        "2135430540824375386": "No call: bearish on stocks/macro (60%, too unsure)"
+        "2135430540824375386": "No call: bearish on stocks/macro (60%, too unsure)",
+        "2135456216637734946": "No call"
       },
       "replies": [
         {
@@ -664,10 +665,6 @@
         }
       ],
       "threads": {
-        "2129132400839979161": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129300625087242748": {
           "alerted": [],
           "self_replies": 1
@@ -1085,10 +1082,13 @@
         "2135430540824375386": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135456216637734946": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134268109838315535": false,
         "2134424588381749721": false,
         "2134477961835254231": false,
         "2134820370595086383": false,
@@ -1122,7 +1122,8 @@
         "2135430686911627456": true,
         "2135439943417708603": false,
         "2135443101737246778": false,
-        "2135446568488874476": false
+        "2135446568488874476": false,
+        "2135456216637734946": false
       },
       "user_id": "1446541960181858315"
     },
@@ -1340,7 +1341,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135455527971033445",
+      "last_id": "2135455954980515905",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1538,12 +1539,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-22T16:17:40.000Z",
-          "id": "2135409444628672847",
-          "reply_to_id": "2135409362503921788",
-          "text": "@logtradez When it\u2019s done :) I\u2019ll lyk"
-        },
-        {
           "created_at": "2026-12-22T16:33:48.000Z",
           "id": "2135413505960657295",
           "images": [
@@ -1632,6 +1627,12 @@
           "id": "2135455527971033445",
           "reply_to_id": "2135455450028220857",
           "text": "@Vi7luck I could"
+        },
+        {
+          "created_at": "2026-12-22T19:22:29.000Z",
+          "id": "2135455954980515905",
+          "reply_to_id": "2135455893219131397",
+          "text": "@Vi7luck LMAO"
         }
       ],
       "threads": {
@@ -2064,7 +2065,6 @@
         "2135371251661275314": true,
         "2135385784945688656": true,
         "2135388008413343781": true,
-        "2135409444628672847": false,
         "2135413505960657295": true,
         "2135414536853451161": true,
         "2135416310993756628": true,
@@ -2085,7 +2085,8 @@
         "2135454228747583675": false,
         "2135455292548850121": true,
         "2135455462099423387": true,
-        "2135455527971033445": false
+        "2135455527971033445": false,
+        "2135455954980515905": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8979,5 +8980,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T19:22:22+00:00"
+  "updated_at": "2026-12-22T19:24:35+00:00"
 }
