@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135472279744020817",
+      "last_id": "2135475947327644055",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -293,18 +293,19 @@
         "IBIT": {
           "asset": "IBIT",
           "chain": "",
-          "confidence": 0.9,
+          "confidence": 0.85,
           "contract_address": "",
           "direction": "long",
-          "entry": "49c at 0.30, 50c at 0.20",
-          "horizon": "Oct 30 expiry",
+          "entry": "",
+          "horizon": "weekly (exp 12/24/26)",
+          "last_seen": "2026-12-22T20:41:55.000Z",
           "market": "stocks",
           "open_price": null,
-          "post_id": "2112546201241366861",
-          "reason": "Post asks who bought $650m of IBIT; his own reply says 'Long 49c at .3 and 50c at .2 oct30', i.e. IBIT call options.",
+          "post_id": "2135475947327644055",
+          "reason": "Image shows IBIT CALL 12/24/26 $27 strike up 245%, and he says 'took initials' on 10 delta weeklies bought on the Anthropic/bitcoin headline. This is a new short-dated weekly entry, separate from his older IBIT calls.",
           "since": "2026-10-20T14:07:18.000Z",
           "structure": "long calls",
-          "url": "https://x.com/based16z/status/2112546201241366861"
+          "url": "https://x.com/based16z/status/2135475947327644055"
         },
         "QQQ": {
           "asset": "QQQ",
@@ -408,14 +409,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-21T05:58:25.000Z",
-          "id": "2134891217259466905",
-          "images": [
-            "https://pbs.twimg.com/media/HaCoNwOXUAAt-AB.jpg"
-          ],
-          "text": "https://t.co/bTThS2GclL"
-        },
         {
           "created_at": "2026-12-21T14:36:06.000Z",
           "id": "2135021498188325108",
@@ -545,10 +538,17 @@
           "id": "2135472279744020817",
           "quoted_text": "@based16z Imagine building the most sophisticated AI in human history only to end up doing maintenance on Satoshi\u2019s 2009 side project after completely failing to crack a single key.",
           "text": "Btc AI loser -&gt; ai winner candle plz https://t.co/5BZVLmqBcX"
+        },
+        {
+          "created_at": "2026-12-22T20:41:55.000Z",
+          "id": "2135475947327644055",
+          "images": [
+            "https://pbs.twimg.com/media/HaK8DoNWIAAX_Wd.jpg"
+          ],
+          "text": "When in doubt buy 10 delta weeklies on headline. Took initials maybe undersized let it ride in case 13ema trend break! https://t.co/IEsRd5GBoj"
         }
       ],
       "reads": {
-        "2134891217259466905": "No call",
         "2135021498188325108": "No call",
         "2135082389974163599": "No call",
         "2135095015441572040": "No call: bearish on semis/ai stocks (same view as before)",
@@ -562,7 +562,8 @@
         "2135465411667718459": "No call",
         "2135471464078049331": "No call",
         "2135471586291728792": "Read together with the post it replies to",
-        "2135472279744020817": "No call"
+        "2135472279744020817": "No call",
+        "2135475947327644055": "TRADE LONG IBIT"
       },
       "replies": [
         {
@@ -663,10 +664,6 @@
         }
       ],
       "threads": {
-        "2129457751839416576": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129467814419517829": {
           "alerted": [],
           "self_replies": 0
@@ -1084,10 +1081,15 @@
         "2135472279744020817": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135475947327644055": {
+          "alerted": [
+            "trade:IBIT:long"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134891217259466905": false,
         "2135021498188325108": true,
         "2135024072631128074": true,
         "2135082389974163599": false,
@@ -1121,7 +1123,8 @@
         "2135471464078049331": false,
         "2135471586291728792": false,
         "2135472009827991670": true,
-        "2135472279744020817": true
+        "2135472279744020817": true,
+        "2135475947327644055": true
       },
       "user_id": "1446541960181858315"
     },
@@ -8170,6 +8173,15 @@
           "since": "2026-11-16",
           "stance": "bearish",
           "updated_at": "2026-11-16T03:01:03.000Z"
+        },
+        "zec": {
+          "market": "crypto",
+          "post_id": "2135475973424574956",
+          "reason": "\"now you're about to print\" is a clear bullish call on ZEC (and BTC) after the bullish news. There is no recorded ZEC view, so it is new.",
+          "scope": "ZEC",
+          "since": "2026-12-22",
+          "stance": "bullish",
+          "updated_at": "2026-12-22T20:42:01.000Z"
         }
       },
       "closed": [
@@ -8220,7 +8232,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2135467933367435606",
+      "last_id": "2135475973424574956",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -8290,11 +8302,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-12T22:43:50.000Z",
-          "id": "2131882748944191735",
-          "text": "Every influencer will eventually dabble in trading, it's inevitable."
-        },
         {
           "created_at": "2026-12-14T02:12:07.000Z",
           "id": "2132297554855674283",
@@ -8397,10 +8404,14 @@
           "id": "2135467933367435606",
           "quoted_text": "*ANTHROPIC PUBLISHES GITHUB REPO FOR NOTES AND WORKING IDEAS FOR CRYPTOGRAPHY RESEARCH\n\n*REPO HAS DISCUSSION ON BITCOIN CRYPTOGRAPHY UPGRADE BASED ON RECENT CORE DEV PROPOSAL\n\n*ANOTHER CALLS ZCASH \"PERHAPS THE MOST SOPHISTICATED CRYPTOGRAPHY EVER DEPLOYED\" AND PROPOSES PQ UPGRADE https://t.co/6dUrrwR70s",
           "text": "The most insanely bullish news ever https://t.co/X0fO7HzmDd"
+        },
+        {
+          "created_at": "2026-12-22T20:42:01.000Z",
+          "id": "2135475973424574956",
+          "text": "You had like 30 minutes to buy as much ZEC and BTC as you possibly could and now you're about to print"
         }
       ],
       "reads": {
-        "2131882748944191735": "No call",
         "2132297554855674283": "No call",
         "2132298567796609076": "No call",
         "2132518003245732193": "No call",
@@ -8419,7 +8430,8 @@
         "2133669773170851914": "No call",
         "2133736994060779711": "No call",
         "2134190114377228402": "No call",
-        "2135467933367435606": "No call: bullish on btc (60%, too unsure)"
+        "2135467933367435606": "No call: bullish on btc (60%, too unsure)",
+        "2135475973424574956": "VIEW bullish on ZEC"
       },
       "replies": [
         {
@@ -8517,10 +8529,6 @@
         }
       ],
       "threads": {
-        "2124579997008400431": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2124667974007116153": {
           "alerted": [],
           "self_replies": 1
@@ -8930,6 +8938,12 @@
         "2135467933367435606": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135475973424574956": {
+          "alerted": [
+            "bias:zec:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8941,7 +8955,6 @@
         "2130808581012521040": true,
         "2130810346755744132": false,
         "2131114638905590040": false,
-        "2131882748944191735": false,
         "2132297554855674283": true,
         "2132298567796609076": false,
         "2132518003245732193": false,
@@ -8967,7 +8980,8 @@
         "2133736994060779711": false,
         "2134190114377228402": false,
         "2134875065418498087": false,
-        "2135467933367435606": true
+        "2135467933367435606": true,
+        "2135475973424574956": true
       },
       "user_id": "809191427645181952"
     }
@@ -8990,5 +9004,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T20:36:25+00:00"
+  "updated_at": "2026-12-22T20:42:45+00:00"
 }
