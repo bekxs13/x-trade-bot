@@ -1332,7 +1332,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135480622814740762",
+      "last_id": "2135483263670268050",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1370,11 +1370,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-21T14:00:50.000Z",
-          "id": "2135012622156329014",
-          "text": "Some of the absolute worst takes with the Satoshi shit &amp; people guessing identities \n\nMy god some of you are insufferable"
-        },
         {
           "created_at": "2026-12-21T14:59:26.000Z",
           "id": "2135027370591686679",
@@ -1508,10 +1503,20 @@
             "https://pbs.twimg.com/media/HaK36OUbUAAW-MM.png"
           ],
           "text": "1 of these I have 60 mutual with btw, the $ZEC ZCASH bots are out! https://t.co/XXHr4khlpP"
+        },
+        {
+          "created_at": "2026-12-22T21:11:00.000Z",
+          "id": "2135483263670268050",
+          "images": [
+            "https://pbs.twimg.com/media/HaLCeRRa8AAeEuB.jpg",
+            "https://pbs.twimg.com/media/HaLCfzBbgAE_1YV.jpg",
+            "https://pbs.twimg.com/media/HaLCk_rbYAAocAv.png",
+            "https://pbs.twimg.com/media/HaLCm0OaEAAyrWX.png"
+          ],
+          "text": "Do we tell them $BTC https://t.co/ercGBSLBVz"
         }
       ],
       "reads": {
-        "2135012622156329014": "No call",
         "2135027370591686679": "No call",
         "2135031651914928543": "No call",
         "2135055874876182695": "No call",
@@ -1530,7 +1535,8 @@
         "2135457992674005322": "No call",
         "2135470431817920989": "No call: bearish on ZEC (60%, too unsure)",
         "2135470987810644172": "No call",
-        "2135471472139465068": "No call"
+        "2135471472139465068": "No call",
+        "2135483263670268050": "No call: bearish on btc (60%, too unsure)"
       },
       "replies": [
         {
@@ -1628,10 +1634,6 @@
         }
       ],
       "threads": {
-        "2132582795503714630": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132583107983474805": {
           "alerted": [
             "bias:ant:bearish"
@@ -2041,10 +2043,13 @@
         "2135471472139465068": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135483263670268050": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135012622156329014": false,
         "2135027370591686679": true,
         "2135031651914928543": true,
         "2135055874876182695": true,
@@ -2078,7 +2083,8 @@
         "2135474277252301032": true,
         "2135476248474521801": true,
         "2135477112161386551": false,
-        "2135480622814740762": false
+        "2135480622814740762": false,
+        "2135483263670268050": true
       },
       "user_id": "1841011241877168128"
     },
@@ -9018,5 +9024,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T21:10:32+00:00"
+  "updated_at": "2026-12-22T21:12:31+00:00"
 }
