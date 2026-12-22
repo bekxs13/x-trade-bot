@@ -1153,12 +1153,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2134414439604687299",
-          "reason": "He allows a volatility burst toward 58k but expects 'sellers & underwater longs to be wanting out' there and stresses an SPX lower high. That reads as a bearish view where any rally gets sold.",
+          "post_id": "2135503165068099786",
+          "reason": "Meme says the pump was perp-driven to hedge a Metaplanet sale, set a lower high, and the 'bullish Anthropic news was actually bearish', matching the recorded bearish BTC view.",
           "scope": "btc",
           "since": "2026-12-16",
           "stance": "bearish",
-          "updated_at": "2026-12-19T22:23:52.000Z"
+          "updated_at": "2026-12-22T22:30:04.000Z"
         },
         "btc forks": {
           "market": "crypto",
@@ -1335,7 +1335,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135501419503644917",
+      "last_id": "2135503165068099786",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1373,15 +1373,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-22T02:48:38.000Z",
-          "id": "2135205846472929775",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135204371847872512/img/rJoCZqpkNGQZHjYR.jpg"
-          ],
-          "quoted_text": "Bitcoin $BTC whales clearly want to absorb, buy in the low 40s &gt; 30s zone. \n\nThe same wall that's been walking down BTC since 84k , has been the same one doing it again in the range. \n\nEven via Perps, there has been a resting order sitting below 39k for weeks. \n\nBut.. the bid? https://t.co/NPrb1V7FB3",
-          "text": ". @TapeSurfApp  &gt; MMT (plus nicer Devs/Owners) \n\nSome whale has a 2.4k+ BTC Limit Long sitting at $27,000 on $BTC Bitcoin lol \n\nThick bids/absorption towards $30,000s that's for sure. https://t.co/5C0dRG14EC https://t.co/A9FKowVrVC"
-        },
         {
           "created_at": "2026-12-22T13:45:54.000Z",
           "id": "2135371251661275314",
@@ -1531,10 +1522,17 @@
           ],
           "reply_to_id": "2135498377412616628",
           "text": "do you notice how sellers could not keep breaking it down and it got slower, and slow, and slower, and relaxed selling pressure over the last few days.. it took 1 news article to get sexual in the charts! https://t.co/p4gMCwdq4J"
+        },
+        {
+          "created_at": "2026-12-22T22:30:04.000Z",
+          "id": "2135503165068099786",
+          "images": [
+            "https://pbs.twimg.com/media/HaLUrtLa8AAzXQL.jpg"
+          ],
+          "text": "Wow! $BTC https://t.co/UMZneK2mCX"
         }
       ],
       "reads": {
-        "2135205846472929775": "No call",
         "2135371251661275314": "No call",
         "2135385784945688656": "No call: bearish on SPX (60%, too unsure)",
         "2135388008413343781": "No call",
@@ -1553,7 +1551,8 @@
         "2135494273999179838": "No call",
         "2135495923216334945": "No call",
         "2135498377412616628": "No call: bullish on btc (65%, too unsure)",
-        "2135498379795087811": "Read together with the post it replies to"
+        "2135498379795087811": "Read together with the post it replies to",
+        "2135503165068099786": "No call: bearish on btc (same view as before)"
       },
       "replies": [
         {
@@ -1664,10 +1663,6 @@
         }
       ],
       "threads": {
-        "2132607066204512695": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132608997681410175": {
           "alerted": [],
           "self_replies": 0
@@ -2075,10 +2070,13 @@
         "2135498377412616628": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2135503165068099786": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135205846472929775": true,
         "2135371251661275314": true,
         "2135385784945688656": true,
         "2135388008413343781": true,
@@ -2112,7 +2110,8 @@
         "2135498379795087811": true,
         "2135499038074282400": false,
         "2135500023416979961": false,
-        "2135501419503644917": false
+        "2135501419503644917": false,
+        "2135503165068099786": true
       },
       "user_id": "1841011241877168128"
     },
@@ -9055,5 +9054,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T22:26:19+00:00"
+  "updated_at": "2026-12-22T22:30:30+00:00"
 }
