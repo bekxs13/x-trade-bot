@@ -6301,7 +6301,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2135502021998584206",
+      "last_id": "2135506591566704699",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6337,11 +6337,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-22T13:42:28.000Z",
-          "id": "2135370387848302862",
-          "text": "LIVE: Trading with Skydive, The SINGULARITY is HERE, Anthropic is BACK https://t.co/N1002sArgo"
-        },
         {
           "created_at": "2026-12-22T16:26:36.000Z",
           "id": "2135411694977626483",
@@ -6448,10 +6443,15 @@
           "id": "2135499739541954993",
           "quoted_text": "so literally everything, in the world, is actively hacked except bitcoin am I understanding this correctly?",
           "text": "it seems i am https://t.co/Ovbb3jtVii"
+        },
+        {
+          "created_at": "2026-12-22T22:43:41.000Z",
+          "id": "2135506591566704699",
+          "reply_to_id": "2135506543835767241",
+          "text": "@usr_bin_roygbiv you be on here yapping man \ud83d\ude2d"
         }
       ],
       "reads": {
-        "2135370387848302862": "No call",
         "2135411694977626483": "No call",
         "2135414453977980980": "No call",
         "2135465304708858105": "No call",
@@ -6470,18 +6470,6 @@
         "2135499739541954993": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-22T16:42:48.000Z",
-          "id": "2135415770800902338",
-          "reply_to_id": "2135415444240495099",
-          "text": "@FilmBook__ \ud83e\udd23\ud83e\udd23"
-        },
-        {
-          "created_at": "2026-12-22T17:07:05.000Z",
-          "id": "2135421883566985527",
-          "reply_to_id": "2135420126912766230",
-          "text": "@judethad @fomo name? name legend? legend can you say your dogs name"
-        },
         {
           "created_at": "2026-12-22T17:09:27.000Z",
           "id": "2135422476557357516",
@@ -6562,6 +6550,18 @@
           ],
           "reply_to_id": "2135501470468608508",
           "text": "@Rhoneus https://t.co/tVjXYzGi5m"
+        },
+        {
+          "created_at": "2026-12-22T22:43:02.000Z",
+          "id": "2135506426114056635",
+          "reply_to_id": "2135506335517016252",
+          "text": "@PromptLLM this lowk is good lmao"
+        },
+        {
+          "created_at": "2026-12-22T22:43:30.000Z",
+          "id": "2135506543835767241",
+          "reply_to_id": "2135506333600530845",
+          "text": "@usr_bin_roygbiv dog this is the 3d with like 5 years of price history what are you talking about"
         }
       ],
       "threads": {
@@ -6975,11 +6975,8 @@
         }
       },
       "trading": {
-        "2135370387848302862": true,
         "2135411694977626483": false,
         "2135414453977980980": false,
-        "2135415770800902338": false,
-        "2135421883566985527": false,
         "2135422476557357516": false,
         "2135423938536845580": false,
         "2135426298168402152": false,
@@ -7009,7 +7006,10 @@
         "2135499739541954993": true,
         "2135499897679888514": false,
         "2135501925332455899": false,
-        "2135502021998584206": false
+        "2135502021998584206": false,
+        "2135506426114056635": false,
+        "2135506543835767241": true,
+        "2135506591566704699": false
       },
       "user_id": "1426732252768182281"
     },
@@ -9056,5 +9056,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T22:42:26+00:00"
+  "updated_at": "2026-12-22T22:44:23+00:00"
 }
