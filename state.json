@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135465411667718459",
+      "last_id": "2135471586291728792",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -409,20 +409,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-20T02:36:17.000Z",
-          "id": "2134477961835254231",
-          "reply_to_id": "2134161767593111790",
-          "text": "1.7k likes \u201csentiment\u201d @lBattleRhino @stoicsavage"
-        },
-        {
-          "created_at": "2026-12-21T01:16:54.000Z",
-          "id": "2134820370595086383",
-          "images": [
-            "https://pbs.twimg.com/media/HaBnzyMWcAEulAN.jpg"
-          ],
-          "text": "https://t.co/RAcMAg9A82"
-        },
-        {
           "created_at": "2026-12-21T02:56:56.000Z",
           "id": "2134845544841515175",
           "text": "He\u2019s a huge Avengers fan"
@@ -547,11 +533,20 @@
           "created_at": "2026-12-22T20:00:03.000Z",
           "id": "2135465411667718459",
           "text": "Anthropic contributing to bitcoin cryptography?"
+        },
+        {
+          "created_at": "2026-12-22T20:24:06.000Z",
+          "id": "2135471464078049331",
+          "text": "BBG: Claude fixing cryptocurrency because Claude wants to use it as money"
+        },
+        {
+          "created_at": "2026-12-22T20:24:35.000Z",
+          "id": "2135471586291728792",
+          "reply_to_id": "2135471464078049331",
+          "text": "We\u2019re in the can I get a shoutout big bro league now lmao"
         }
       ],
       "reads": {
-        "2134477961835254231": "No call",
-        "2134820370595086383": "No call",
         "2134845544841515175": "No call",
         "2134891217259466905": "No call",
         "2135021498188325108": "No call",
@@ -564,7 +559,9 @@
         "2135427484615344624": "No call: bearish on stocks/macro (same view as before)",
         "2135430540824375386": "No call: bearish on stocks/macro (60%, too unsure)",
         "2135456216637734946": "No call",
-        "2135465411667718459": "No call"
+        "2135465411667718459": "No call",
+        "2135471464078049331": "No call",
+        "2135471586291728792": "Read together with the post it replies to"
       },
       "replies": [
         {
@@ -665,10 +662,6 @@
         }
       ],
       "threads": {
-        "2129355391167345079": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129356096724983930": {
           "alerted": [],
           "self_replies": 0
@@ -1086,11 +1079,13 @@
         "2135465411667718459": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135471464078049331": {
+          "alerted": [],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2134477961835254231": false,
-        "2134820370595086383": false,
         "2134845544841515175": false,
         "2134891217259466905": false,
         "2135006829193113786": false,
@@ -1123,7 +1118,9 @@
         "2135443101737246778": false,
         "2135446568488874476": false,
         "2135456216637734946": false,
-        "2135465411667718459": true
+        "2135465411667718459": true,
+        "2135471464078049331": false,
+        "2135471586291728792": false
       },
       "user_id": "1446541960181858315"
     },
@@ -1341,7 +1338,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135470987810644172",
+      "last_id": "2135471727811645492",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1379,11 +1376,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-21T09:33:40.000Z",
-          "id": "2134945386657923573",
-          "text": "Something feels so off\n\nI can\u2019t describe it"
-        },
         {
           "created_at": "2026-12-21T14:00:50.000Z",
           "id": "2135012622156329014",
@@ -1514,10 +1506,17 @@
           ],
           "reply_to_id": "2135470431817920989",
           "text": "LMAOOOOOOOOOOOOOOOOOO https://t.co/uf4TRTP1o3"
+        },
+        {
+          "created_at": "2026-12-22T20:24:08.000Z",
+          "id": "2135471472139465068",
+          "images": [
+            "https://pbs.twimg.com/media/HaK36OUbUAAW-MM.png"
+          ],
+          "text": "1 of these I have 60 mutual with btw, the $ZEC ZCASH bots are out! https://t.co/XXHr4khlpP"
         }
       ],
       "reads": {
-        "2134945386657923573": "No call",
         "2135012622156329014": "No call",
         "2135027370591686679": "No call",
         "2135031651914928543": "No call",
@@ -1536,15 +1535,10 @@
         "2135455292548850121": "No call",
         "2135457992674005322": "No call",
         "2135470431817920989": "No call: bearish on ZEC (60%, too unsure)",
-        "2135470987810644172": "No call"
+        "2135470987810644172": "No call",
+        "2135471472139465068": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-22T19:29:26.000Z",
-          "id": "2135457705540354205",
-          "reply_to_id": "2135457436274467195",
-          "text": "@n0miraclehere : D"
-        },
         {
           "created_at": "2026-12-22T19:34:47.000Z",
           "id": "2135459052943757695",
@@ -1631,13 +1625,15 @@
           "id": "2135469522941571484",
           "reply_to_id": "2135469396046811203",
           "text": "@DineroDom0 You are going to LOVE May of 2028"
+        },
+        {
+          "created_at": "2026-12-22T20:25:09.000Z",
+          "id": "2135471727811645492",
+          "reply_to_id": "2135471470960906390",
+          "text": "@FullStack___ https://t.co/jsIJmRDL70"
         }
       ],
       "threads": {
-        "2132581377510154529": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2132582795503714630": {
           "alerted": [],
           "self_replies": 0
@@ -2047,10 +2043,13 @@
         "2135470431817920989": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2135471472139465068": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134945386657923573": false,
         "2135012622156329014": false,
         "2135027370591686679": true,
         "2135031651914928543": true,
@@ -2067,7 +2066,6 @@
         "2135427651573895581": false,
         "2135446034038112392": true,
         "2135455292548850121": true,
-        "2135457705540354205": false,
         "2135457992674005322": true,
         "2135459052943757695": false,
         "2135460082032984502": false,
@@ -2084,7 +2082,9 @@
         "2135468368136372430": false,
         "2135469522941571484": false,
         "2135470431817920989": true,
-        "2135470987810644172": false
+        "2135470987810644172": false,
+        "2135471472139465068": true,
+        "2135471727811645492": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8989,5 +8989,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T20:22:37+00:00"
+  "updated_at": "2026-12-22T20:26:31+00:00"
 }
