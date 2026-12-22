@@ -46,6 +46,8 @@ jobs:
           # (or Discord channels) when the *_VIEWS_* / *_BIAS_* one is set, otherwise both share one.
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           NTFY_VIEWS_TOPIC: ${{ secrets.NTFY_VIEWS_TOPIC }}
+          # Hyperliquid wallet pings (wallets.txt) go to the trades topic unless this is set.
+          NTFY_WALLETS_TOPIC: ${{ secrets.NTFY_WALLETS_TOPIC }}
           NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           DISCORD_BIAS_WEBHOOK_URL: ${{ secrets.DISCORD_BIAS_WEBHOOK_URL }}
@@ -59,6 +61,9 @@ jobs:
           # Morning summary of overnight calls: your time zone and the hour it's sent.
           SUMMARY_TZ: ${{ vars.SUMMARY_TZ || 'America/New_York' }}
           SUMMARY_HOUR: ${{ vars.SUMMARY_HOUR || '8' }}
+          # Hyperliquid wallets: skip positions under this many USD (0 = all), and ping adds/trims this big (0.5 = 50%).
+          HL_MIN_USD: ${{ vars.HL_MIN_USD || '0' }}
+          HL_SIZE_CHANGE: ${{ vars.HL_SIZE_CHANGE || '0.5' }}
         run: python bot.py ${{ inputs.test_cases && '--test-cases' || inputs.test_notify && '--test-notify' || '' }}
       - name: Save state
         if: always()
@@ -68,6 +73,7 @@ jobs:
           [ -f state.json ] || exit 0
           git add state.json
           if [ -f alerts.jsonl ]; then git add alerts.jsonl; fi
+          if [ -f wallets.jsonl ]; then git add wallets.jsonl; fi
           if [ -d lessons ]; then git add lessons; fi
           git diff --cached --quiet && exit 0
           git commit -m "update state [skip ci]"
