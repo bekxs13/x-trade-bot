@@ -68,12 +68,12 @@
         },
         "stocks/macro": {
           "market": "stocks",
-          "post_id": "2132946683613020564",
-          "reason": "\"S&P negative year 1 of 10 loading\u2026\" expects the S&P to finish the year down, matching his recorded bearish stocks view and SPX puts.",
+          "post_id": "2135427484615344624",
+          "reason": "'Inverse Santa rally' calls for a year-end selloff instead of the usual rally, matching his existing bearish stocks view and puts.",
           "scope": "stocks/macro",
           "since": "2026-11-20",
           "stance": "bearish",
-          "updated_at": "2026-12-15T21:11:32.000Z"
+          "updated_at": "2026-12-22T17:29:21.000Z"
         },
         "strc": {
           "market": "stocks",
@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135298991332151701",
+      "last_id": "2135427484615344624",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -409,11 +409,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-19T04:26:38.000Z",
-          "id": "2134143343051374917",
-          "text": "Intro]\nWait, wait, wait, wow\n\n[Verse]\nBitch, I wake up with my sound (ok is the hardest, I swear to God)\nPull up, let's get high\nAll these hoes like to fuck, huh, I keep it in a tuck (We gon' be okay)\nI say, \"Guns gon' blaze and I make the trap jump\"\nIn the TrapGoth castle, free ZAYGUAP\nLike, pools of the blood, sippin' lean, feel like a treesh, huh (Sippin')\nI don't wanna sleep, I just wanna geek (That's right)\nTwenty, 2024, huh, 2018 (2024, twenty, twenty, twenty)\n2024, swervin' in that fast shit, fuck\nI spilt the pint and now I'm mad, bitch, yeah\nShe gave me dome and now I'm glad, thank you, bitch, uh\nWe flip your crib, no cap, shit\nG63 (Three, fee), I'm poppin' tabs in it, if you pull up\nLike, put a four up, huh, if you pour up, uh\nThis one for my brothers that be pourin' up, mhm\n\n[Refrain]\nP-pull up, uh-huh, uh\nPut a-put a four up\nPut a four up, put a four up\nP-p-put a-put a four up\nPut a four up, put a four up\nLike, put a four up, put a four up\nPut a four up, put a four up\nP-p-put a-put a four up"
-        },
-        {
           "created_at": "2026-12-19T05:39:50.000Z",
           "id": "2134161767593111790",
           "quoted_text": "Holy shit. Three-Body Problem is PSPACE-hard. So no closed form solution. The universe really does not give up its secrets easily. Incredible to have this result. https://t.co/9pSoc0aEBZ",
@@ -537,10 +532,17 @@
           "id": "2135286321467867449",
           "reply_to_id": "2135285894022324475",
           "text": "trading equities and private markets should become fundamentally equivalent to memecoins before I guess AI does all the capital allocation after that"
+        },
+        {
+          "created_at": "2026-12-22T17:29:21.000Z",
+          "id": "2135427484615344624",
+          "images": [
+            "https://pbs.twimg.com/media/HaKP-r9W0AAXSp-.jpg"
+          ],
+          "text": "https://t.co/T3y4hEMM7Q"
         }
       ],
       "reads": {
-        "2134143343051374917": "No call",
         "2134161767593111790": "No call",
         "2134233979695882389": "No call",
         "2134268109838315535": "No call",
@@ -555,7 +557,8 @@
         "2135102730561548734": "No call: bearish on semis/ai stocks (same view as before)",
         "2135117594235400298": "Read together with the post it replies to",
         "2135285894022324475": "No call: bearish on semis/ai stocks (same view as before)",
-        "2135286321467867449": "No call"
+        "2135286321467867449": "No call",
+        "2135427484615344624": "No call: bearish on stocks/macro (same view as before)"
       },
       "replies": [
         {
@@ -653,10 +656,6 @@
         }
       ],
       "threads": {
-        "2129047592256569844": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129052577341870532": {
           "alerted": [],
           "self_replies": 0
@@ -1074,10 +1073,13 @@
         "2135285894022324475": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2135427484615344624": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134143343051374917": false,
         "2134161767593111790": true,
         "2134233979695882389": false,
         "2134268109838315535": false,
@@ -1111,7 +1113,8 @@
         "2135286807679967337": true,
         "2135296907933347950": true,
         "2135297357512409242": true,
-        "2135298991332151701": true
+        "2135298991332151701": true,
+        "2135427484615344624": false
       },
       "user_id": "1446541960181858315"
     },
@@ -1329,7 +1332,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135426084904862041",
+      "last_id": "2135427651573895581",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1367,11 +1370,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-20T19:39:23.000Z",
-          "id": "2134735435662590420",
-          "text": "Guy who is short XMR doesn\u2019t realize a DPRK member accidentally lost access to his full stack into the chart, which created a permanent higher floor  \n\nAs always, fuck zcash"
-        },
         {
           "created_at": "2026-12-20T21:28:29.000Z",
           "id": "2134762888061648920",
@@ -1504,10 +1502,15 @@
           ],
           "quoted_text": "\ud83d\udd34S&amp;P: Nvidia Corp. rating lowered to 'AA-' on elevated M&amp;G risk $NVDA",
           "text": "$NVDA bearish weekly engulfer, rejection 20D EMA, 200w EMA at risk.\n\nLoss of $125 is bad.. Dealer Positions shown for Dec MOPEX &amp; Jan OPEX \n\nhttps://t.co/3Rla9EgaCw https://t.co/TBT7cgfTuQ"
+        },
+        {
+          "created_at": "2026-12-22T17:30:01.000Z",
+          "id": "2135427651573895581",
+          "quoted_text": "Today on MCG, presented by @fomo and @MetaDAOProject:\n\n12:30 - Market Talk w/@BigTrout300\n1:30 - Trader Radio w/ @DineroDom0\n\nFollow us on fomo:\nDom: https://t.co/HEja9hVXjn\n\nWatch on https://t.co/kHGrkUX5Ne\nNotes on https://t.co/NKMULY5bcZ\n[ All links in bio ] https://t.co/AjqtVdXRab",
+          "text": "Hop in here to chat! Come hang on this quiet Tuesday! https://t.co/BtfBHTZc9m"
         }
       ],
       "reads": {
-        "2134735435662590420": "No call: bullish on XMR (55%, too unsure)",
         "2134762888061648920": "No call",
         "2134828918008164637": "No call",
         "2134832765434757181": "No call",
@@ -1526,15 +1529,10 @@
         "2135416310993756628": "No call: bearish on btc (65%, too unsure)",
         "2135417593922277801": "VIEW neutral on SPX",
         "2135418365825216862": "No call",
-        "2135423487569449145": "VIEW bearish on NVDA"
+        "2135423487569449145": "VIEW bearish on NVDA",
+        "2135427651573895581": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-22T15:51:00.000Z",
-          "id": "2135402733301796993",
-          "reply_to_id": "2134473636639613350",
-          "text": "@CallieCuddle What the fuck"
-        },
         {
           "created_at": "2026-12-22T15:51:06.000Z",
           "id": "2135402758715084942",
@@ -1621,15 +1619,18 @@
           "id": "2135426084904862041",
           "reply_to_id": "2135424873774375345",
           "text": "@Evan_ss6 Coupon issuance !"
+        },
+        {
+          "created_at": "2026-12-22T17:30:00.000Z",
+          "id": "2135427649644482700",
+          "images": [
+            "https://pbs.twimg.com/media/HaKQDRsagAAiHmY.jpg"
+          ],
+          "reply_to_id": "2135427241396129982",
+          "text": "@WillBeaumontt yes, prev ATH &amp; ATH VWAP, lower  VWAP from April as well. \n\nSPX Cash ^ https://t.co/J8H0SeSyBq"
         }
       ],
       "threads": {
-        "2132522547434717554": {
-          "alerted": [
-            "bias:aapl:bearish"
-          ],
-          "self_replies": 0
-        },
         "2132528704710738238": {
           "alerted": [
             "bias:btc:bullish"
@@ -2041,10 +2042,13 @@
             "bias:nvda:bearish"
           ],
           "self_replies": 0
+        },
+        "2135427651573895581": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134735435662590420": true,
         "2134762888061648920": true,
         "2134828918008164637": true,
         "2134832765434757181": true,
@@ -2060,7 +2064,6 @@
         "2135371251661275314": true,
         "2135385784945688656": true,
         "2135388008413343781": true,
-        "2135402733301796993": false,
         "2135402758715084942": false,
         "2135406399832334782": false,
         "2135406800925278665": false,
@@ -2078,7 +2081,9 @@
         "2135420044222120091": true,
         "2135421595602854063": false,
         "2135423487569449145": true,
-        "2135426084904862041": true
+        "2135426084904862041": true,
+        "2135427649644482700": true,
+        "2135427651573895581": false
       },
       "user_id": "1841011241877168128"
     },
@@ -8972,5 +8977,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T17:26:20+00:00"
+  "updated_at": "2026-12-22T17:30:35+00:00"
 }
