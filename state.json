@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135489012685009040",
+      "last_id": "2135494992609137014",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,12 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-21T20:57:57.000Z",
-          "id": "2135117594235400298",
-          "reply_to_id": "2135102730561548734",
-          "text": "Kek sick close should\u2019ve stuck to xerox"
-        },
-        {
           "created_at": "2026-12-21T21:06:18.000Z",
           "id": "2135119696777122032",
           "images": [
@@ -541,10 +535,14 @@
             "https://pbs.twimg.com/media/HaLHSvnWgAA-CrJ.jpg"
           ],
           "text": "Let\u2019s fuck up some fund managers EOY https://t.co/P0puz0CHdJ"
+        },
+        {
+          "created_at": "2026-12-22T21:57:36.000Z",
+          "id": "2135494992609137014",
+          "text": "They were giving out 21 coins for 6 figures"
         }
       ],
       "reads": {
-        "2135117594235400298": "Read together with the post it replies to",
         "2135285894022324475": "No call: bearish on semis/ai stocks (same view as before)",
         "2135286321467867449": "No call",
         "2135427484615344624": "No call: bearish on stocks/macro (same view as before)",
@@ -558,7 +556,8 @@
         "2135476581501936013": "No call",
         "2135477599765942631": "No call",
         "2135482041047384119": "No call",
-        "2135488355001364955": "VIEW bullish on btc"
+        "2135488355001364955": "VIEW bullish on btc",
+        "2135494992609137014": "No call"
       },
       "replies": [
         {
@@ -656,10 +655,6 @@
         }
       ],
       "threads": {
-        "2129532203252023632": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129742353921659054": {
           "alerted": [],
           "self_replies": 0
@@ -1081,10 +1076,13 @@
             "bias:btc:bullish"
           ],
           "self_replies": 0
+        },
+        "2135494992609137014": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135117594235400298": true,
         "2135119696777122032": true,
         "2135198612124733754": false,
         "2135246158729806288": true,
@@ -1118,7 +1116,8 @@
         "2135481727749697690": true,
         "2135482041047384119": true,
         "2135488355001364955": true,
-        "2135489012685009040": false
+        "2135489012685009040": false,
+        "2135494992609137014": true
       },
       "user_id": "1446541960181858315"
     },
@@ -9041,5 +9040,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T21:56:29+00:00"
+  "updated_at": "2026-12-22T21:58:26+00:00"
 }
