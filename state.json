@@ -1217,6 +1217,15 @@
           "stance": "bearish",
           "updated_at": "2026-12-19T04:40:51.000Z"
         },
+        "nvda": {
+          "market": "stocks",
+          "post_id": "2135423487569449145",
+          "reason": "\"bearish weekly engulfer, rejection 20D EMA, 200w EMA at risk\" and \"loss of $125 is bad\" on NVDA charts; no prior NVDA view recorded.",
+          "scope": "NVDA",
+          "since": "2026-12-22",
+          "stance": "bearish",
+          "updated_at": "2026-12-22T17:13:28.000Z"
+        },
         "orcl": {
           "market": "stocks",
           "post_id": "2132607066204512695",
@@ -1320,7 +1329,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135421595602854063",
+      "last_id": "2135423487569449145",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1358,12 +1367,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-20T18:44:56.000Z",
-          "id": "2134721732057682129",
-          "quoted_text": "@CobraBitcoin i think he'll move them :) let's see...\n\n(the idea that he's dead, or burned his keys, because lots of old coins didnt move - pure speculation)",
-          "text": "*BigTrout\u2019s \u201cSatoshi comes online\u201d back in 2026 tweet gets brought up* https://t.co/yHmjVS0TVZ"
-        },
         {
           "created_at": "2026-12-20T19:39:23.000Z",
           "id": "2134735435662590420",
@@ -1489,10 +1492,21 @@
           "quoted_text": "Customer owns the Fly today targeting a rotation into SPX 7300 &gt; 7250. \n\nIf 7300 holds thru year end, good for bulls. \n\nIf not..\n\nI think we have some poor lows to go retest! (By that point I think it\u2019s night night.)",
           "reply_to_id": "2135417593922277801",
           "text": "more accurate update of the FLY discussed this AM https://t.co/uaPe6vF236 https://t.co/E76OQa5TZF"
+        },
+        {
+          "created_at": "2026-12-22T17:13:28.000Z",
+          "id": "2135423487569449145",
+          "images": [
+            "https://pbs.twimg.com/media/HaKLP_maAAAFnow.jpg",
+            "https://pbs.twimg.com/media/HaKLTekbIAAYILC.jpg",
+            "https://pbs.twimg.com/media/HaKL4VwagAA2woO.jpg",
+            "https://pbs.twimg.com/media/HaKMMHla4AEq8qU.jpg"
+          ],
+          "quoted_text": "\ud83d\udd34S&amp;P: Nvidia Corp. rating lowered to 'AA-' on elevated M&amp;G risk $NVDA",
+          "text": "$NVDA bearish weekly engulfer, rejection 20D EMA, 200w EMA at risk.\n\nLoss of $125 is bad.. Dealer Positions shown for Dec MOPEX &amp; Jan OPEX \n\nhttps://t.co/3Rla9EgaCw https://t.co/TBT7cgfTuQ"
         }
       ],
       "reads": {
-        "2134721732057682129": "No call",
         "2134735435662590420": "No call: bullish on XMR (55%, too unsure)",
         "2134762888061648920": "No call",
         "2134828918008164637": "No call",
@@ -1511,7 +1525,8 @@
         "2135388008413343781": "No call",
         "2135416310993756628": "No call: bearish on btc (65%, too unsure)",
         "2135417593922277801": "VIEW neutral on SPX",
-        "2135418365825216862": "No call"
+        "2135418365825216862": "No call",
+        "2135423487569449145": "VIEW bearish on NVDA"
       },
       "replies": [
         {
@@ -1612,12 +1627,6 @@
         }
       ],
       "threads": {
-        "2132513164495642647": {
-          "alerted": [
-            "bias:orcl:bearish"
-          ],
-          "self_replies": 0
-        },
         "2132522547434717554": {
           "alerted": [
             "bias:aapl:bearish"
@@ -2029,10 +2038,15 @@
             "bias:spx:neutral"
           ],
           "self_replies": 1
+        },
+        "2135423487569449145": {
+          "alerted": [
+            "bias:nvda:bearish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134721732057682129": true,
         "2134735435662590420": true,
         "2134762888061648920": true,
         "2134828918008164637": true,
@@ -2066,7 +2080,8 @@
         "2135418518351102182": true,
         "2135419801086693824": false,
         "2135420044222120091": true,
-        "2135421595602854063": false
+        "2135421595602854063": false,
+        "2135423487569449145": true
       },
       "user_id": "1841011241877168128"
     },
@@ -8960,5 +8975,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-22T17:10:27+00:00"
+  "updated_at": "2026-12-22T17:14:26+00:00"
 }
