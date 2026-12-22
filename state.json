@@ -50,12 +50,12 @@
         },
         "semis/ai stocks": {
           "market": "stocks",
-          "post_id": "2135095015441572040",
-          "reason": "He replies \"Yeah\" to a quoted post calling something \"incredibly bearish semis/compute\", which matches his recorded bearish view on semis/AI stocks.",
+          "post_id": "2135102730561548734",
+          "reason": "'Saaspocalypse (semiconductors edition)' frames the Blackwell vs Rubin efficiency data as bad for semis, matching his recorded bearish semis/ai view.",
           "scope": "semis/ai stocks",
           "since": "2026-12-17",
           "stance": "bearish",
-          "updated_at": "2026-12-21T19:28:14.000Z"
+          "updated_at": "2026-12-21T19:58:53.000Z"
         },
         "speculative assets": {
           "market": "macro",
@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135095015441572040",
+      "last_id": "2135254369289515069",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -409,40 +409,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-17T23:22:19.000Z",
-          "id": "2133704371619959140",
-          "text": "Fc us500 d 21ema"
-        },
-        {
-          "created_at": "2026-12-18T01:22:52.000Z",
-          "id": "2133734711604437195",
-          "text": "Sponsored by Based16z"
-        },
-        {
-          "created_at": "2026-12-18T13:48:33.000Z",
-          "id": "2133922369601409208",
-          "reply_to_id": "2133733185758671184",
-          "text": "@Evan_ss6 Sold flat here fuck it time for holidays"
-        },
-        {
-          "created_at": "2026-12-18T17:44:58.000Z",
-          "id": "2133981863295516942",
-          "text": "10% credit card meme really taking off or just my feed"
-        },
-        {
-          "created_at": "2026-12-18T19:34:22.000Z",
-          "id": "2134009395680059630",
-          "images": [
-            "https://pbs.twimg.com/media/HZ2GPHaW8AAKeZC.jpg"
-          ],
-          "text": "https://t.co/tlYrcFX6bP"
-        },
-        {
-          "created_at": "2026-12-18T22:03:09.000Z",
-          "id": "2134046839552823523",
-          "text": "Picturingnvdatrumpstakeweekend"
-        },
-        {
           "created_at": "2026-12-19T03:47:30.000Z",
           "id": "2134133496268349925",
           "text": "Howard Lutnick Mode"
@@ -527,14 +493,48 @@
           "id": "2135095015441572040",
           "quoted_text": "FYI this is incredibly bearish semis/compute. https://t.co/JULkNue8qH",
           "text": "Yeah https://t.co/4N28koGvGW"
+        },
+        {
+          "created_at": "2026-12-21T19:58:53.000Z",
+          "id": "2135102730561548734",
+          "quoted_text": "GB300 NVL72 running OpenAI\u2019s stack outperforms the best public Vera Rubin NVL72 implementation in tokens/$ above 300 tok/s/user.\n\nAt 500 tok/s/user, Blackwell delivers 2.14x more tokens/$ than Rubin.\n\nEven after removing the TCO advantage ($2.31 vs $3.61/GPU/hr), Blackwell still delivers 37% MORE throughput per GPU at the same interactivity. (4/5)",
+          "text": "Saaspocalypse (semiconductors edition) https://t.co/j0VlgpLJSN"
+        },
+        {
+          "created_at": "2026-12-21T20:57:57.000Z",
+          "id": "2135117594235400298",
+          "reply_to_id": "2135102730561548734",
+          "text": "Kek sick close should\u2019ve stuck to xerox"
+        },
+        {
+          "created_at": "2026-12-21T21:06:18.000Z",
+          "id": "2135119696777122032",
+          "images": [
+            "https://pbs.twimg.com/media/HaF4BHlW4AEjX7L.jpg"
+          ],
+          "reply_to_id": "2135102730561548734",
+          "text": "Ok it was a promising 45 mins small L to wrap the year https://t.co/C2PgUpbKxe"
+        },
+        {
+          "created_at": "2026-12-22T05:28:49.000Z",
+          "id": "2135246158729806288",
+          "reply_to_id": "2135119696777122032",
+          "text": "Fucked dat up"
+        },
+        {
+          "created_at": "2026-12-22T05:31:03.000Z",
+          "id": "2135246717305917508",
+          "reply_to_id": "2135246158729806288",
+          "text": "Shit\u2019s so obvious too just monkey oversized then freaked out on the close taking off on my flight kek. Nvda smh soxl to zero innit"
+        },
+        {
+          "created_at": "2026-12-22T05:51:49.000Z",
+          "id": "2135251945497780409",
+          "reply_to_id": "2135249622591582525",
+          "text": "@Franny8 Dec28 125p nvda maybe fun"
         }
       ],
       "reads": {
-        "2133704371619959140": "No call",
-        "2133734711604437195": "No call",
-        "2133981863295516942": "No call",
-        "2134009395680059630": "No call",
-        "2134046839552823523": "No call",
         "2134133496268349925": "No call",
         "2134133575502962918": "No call",
         "2134143343051374917": "No call",
@@ -548,48 +548,11 @@
         "2134891217259466905": "No call",
         "2135021498188325108": "No call",
         "2135082389974163599": "No call",
-        "2135095015441572040": "No call: bearish on semis/ai stocks (same view as before)"
+        "2135095015441572040": "No call: bearish on semis/ai stocks (same view as before)",
+        "2135102730561548734": "No call: bearish on semis/ai stocks (same view as before)",
+        "2135117594235400298": "Read together with the post it replies to"
       },
       "replies": [
-        {
-          "created_at": "2026-12-18T01:27:19.000Z",
-          "id": "2133735832301506881",
-          "images": [
-            "https://pbs.twimg.com/media/HZyNawsbQAE9tzw.jpg"
-          ],
-          "reply_to_id": "2133735260437565919",
-          "text": "@Evan_ss6 Tfw my soxl calls only 2.5x\u2019d today cause I was trynna grow up https://t.co/TfsDhd5ByE"
-        },
-        {
-          "created_at": "2026-12-18T01:28:17.000Z",
-          "id": "2133736072165384456",
-          "reply_to_id": "2133734950784696599",
-          "text": "@BigTrout300 Big Trout Mode"
-        },
-        {
-          "created_at": "2026-12-18T18:07:14.000Z",
-          "id": "2133987468344975818",
-          "reply_to_id": "2133986913505747242",
-          "text": "@Bartrader69 Ya ppl apparently already all in this idea kek just arkg twst my watchlist"
-        },
-        {
-          "created_at": "2026-12-18T22:34:30.000Z",
-          "id": "2134054726660665687",
-          "reply_to_id": "2134051962719027443",
-          "text": "@PlutonicXBT Up or down?"
-        },
-        {
-          "created_at": "2026-12-19T05:01:15.000Z",
-          "id": "2134152056055222440",
-          "reply_to_id": "2134088030055235768",
-          "text": "@tkisrage Third option blades black kray chief kief bones"
-        },
-        {
-          "created_at": "2026-12-19T05:53:43.000Z",
-          "id": "2134165258583605423",
-          "reply_to_id": "2134162244397363380",
-          "text": "@Evan_ss6 Yeah"
-        },
         {
           "created_at": "2026-12-19T06:29:22.000Z",
           "id": "2134174229742694570",
@@ -643,13 +606,48 @@
           "id": "2135024072631128074",
           "reply_to_id": "2135022445623189647",
           "text": "@lastpopperian_ Naw just observing on this ticker"
+        },
+        {
+          "created_at": "2026-12-21T20:29:11.000Z",
+          "id": "2135110352031412590",
+          "images": [
+            "https://pbs.twimg.com/media/HaFviBtWQAAjNyY.jpg"
+          ],
+          "reply_to_id": "2135110004860727603",
+          "text": "@Evan_ss6 @0xsmac (Gud post) https://t.co/VGFWXJYrQ8"
+        },
+        {
+          "created_at": "2026-12-21T20:59:49.000Z",
+          "id": "2135118062781374730",
+          "reply_to_id": "2135117821726077236",
+          "text": "@liquidity4yew Ken Griffin with the \u201cfuck semi analysis\u201d close"
+        },
+        {
+          "created_at": "2026-12-21T22:34:00.000Z",
+          "id": "2135141763962839366",
+          "reply_to_id": "2135137817986834766",
+          "text": "@Evan_ss6 Trackhawk"
+        },
+        {
+          "created_at": "2026-12-22T02:19:53.000Z",
+          "id": "2135198612124733754",
+          "reply_to_id": "2135190878448930997",
+          "text": "@martin_casado Ant lobbying innit?"
+        },
+        {
+          "created_at": "2026-12-22T05:42:35.000Z",
+          "id": "2135249622591582525",
+          "reply_to_id": "2135249093697900665",
+          "text": "@Franny8 I may chase back tmw tbh getting more comfy wit the idea"
+        },
+        {
+          "created_at": "2026-12-22T06:01:27.000Z",
+          "id": "2135254369289515069",
+          "reply_to_id": "2135253481816535249",
+          "text": "@TheMoonIsSour @Franny8 Kek, is an interesting spot with semi analysis agro pushing obvious semi nuke narrative but at range highs in a thin mkt. wit soxl aum back to 17b and vix lows. Weird close td tho we see. Is it \u201ctoo obvious\u201d or we just online and early as usual"
         }
       ],
       "threads": {
-        "2129013412562935947": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129039832017965223": {
           "alerted": [],
           "self_replies": 0
@@ -1067,25 +1065,17 @@
         "2135095015441572040": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135102730561548734": {
+          "alerted": [],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2133704371619959140": true,
-        "2133734711604437195": false,
-        "2133735832301506881": true,
-        "2133736072165384456": false,
-        "2133922369601409208": true,
-        "2133981863295516942": false,
-        "2133987468344975818": true,
-        "2134009395680059630": false,
-        "2134046839552823523": true,
-        "2134054726660665687": true,
         "2134133496268349925": false,
         "2134133575502962918": false,
         "2134143343051374917": false,
-        "2134152056055222440": false,
         "2134161767593111790": true,
-        "2134165258583605423": false,
         "2134174229742694570": false,
         "2134233979695882389": false,
         "2134268109838315535": false,
@@ -1104,7 +1094,19 @@
         "2135021498188325108": true,
         "2135024072631128074": true,
         "2135082389974163599": false,
-        "2135095015441572040": true
+        "2135095015441572040": true,
+        "2135102730561548734": true,
+        "2135110352031412590": false,
+        "2135117594235400298": true,
+        "2135118062781374730": true,
+        "2135119696777122032": true,
+        "2135141763962839366": false,
+        "2135198612124733754": false,
+        "2135246158729806288": true,
+        "2135246717305917508": true,
+        "2135249622591582525": true,
+        "2135251945497780409": true,
+        "2135254369289515069": true
       },
       "user_id": "1446541960181858315"
     },
@@ -1313,7 +1315,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135205796208431454",
+      "last_id": "2135273357717406177",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1351,12 +1353,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-19T04:40:51.000Z",
-          "id": "2134146920939680144",
-          "quoted_text": "Remember how I said short $STRC / sell premiums in it?\n\nEvery day.. 80-120k was sitting just making sure it never got to peg. \n\nNever tell WS you are never giving the penny or tapping the ATM.. sure enough, these \u201ccrypto credit\u201d (idk what to call it \ud83e\udd21) stocks are nuking. https://t.co/GiFpdXF1Tq https://t.co/3n9JlPyVw5",
-          "text": "I do want to say 1 thing about Saylor and the Wall Street hunting rumour going around. \n\nIt was extremely odd this kept happening all summer while trying to get $STRC to peg. It was part of my big warnings & unsurity of the market. \n\nSome days, this was 120,000-160,000. But it was why I was selling premiums above cuz it was literally impossible to go above $100. \n\nNot exactly sure how the debt maturity walls are gonna play out in 2027-2028 either. \n\nThe buyback hasn\u2019t worked, there is no interest. Adding options was a mistake, a short sellers dream. Diluting MSTR, issuing too many shares, a now infinite cash drain. \n\nI don\u2019t understand some of these crypto companies long term goals."
-        },
         {
           "created_at": "2026-12-19T22:23:52.000Z",
           "id": "2134414439604687299",
@@ -1474,10 +1470,18 @@
           "quoted_text": "one of the most atrocious customer experiences i've ever had with a crypto CEX is with @Bybit_Official\n\nhere's what happened:\n\non December 18, i attempted to withdraw funds from Bybit to my KuCoin wallet\n\nthe transaction was rejected\n\ni contacted Bybit customer support to understand what happened and was explicitly advised to try the withdrawal again\n\nminutes later, they emailed me that my account had been CLOSED and that the decision was final\n\ni tried appealing the decision, but Bybit insisted",
           "reply_to_id": "2135055874876182695",
           "text": "ByBit employee me stole $30,000 earlier this year. \n\nI\u2019ve seen numerous affiliates not get paid, customer withdrawals not given.\n\nI can\u2019t confirm anything as it\u2019s one exchange I don\u2019t have a contact to; but I will say this. After the hack they started moving very odd, and I am sure losing EU market hasn\u2019t helped + if more Asia entities are being blocked it can\u2019t help. \n\nhttps://t.co/Cnrf8gphv8"
+        },
+        {
+          "created_at": "2026-12-22T02:48:38.000Z",
+          "id": "2135205846472929775",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135204371847872512/img/rJoCZqpkNGQZHjYR.jpg"
+          ],
+          "quoted_text": "Bitcoin $BTC whales clearly want to absorb, buy in the low 40s &gt; 30s zone. \n\nThe same wall that's been walking down BTC since 84k , has been the same one doing it again in the range. \n\nEven via Perps, there has been a resting order sitting below 39k for weeks. \n\nBut.. the bid? https://t.co/NPrb1V7FB3",
+          "text": ". @TapeSurfApp  &gt; MMT (plus nicer Devs/Owners) \n\nSome whale has a 2.4k+ BTC Limit Long sitting at $27,000 on $BTC Bitcoin lol \n\nThick bids/absorption towards $30,000s that's for sure. https://t.co/5C0dRG14EC https://t.co/A9FKowVrVC"
         }
       ],
       "reads": {
-        "2134146920939680144": "No call: bearish on MSTR (same view as before)",
         "2134414439604687299": "No call: bearish on btc (same view as before)",
         "2134419286492151910": "No call: bearish on btc (65%, too unsure)",
         "2134438316682756498": "No call",
@@ -1496,105 +1500,102 @@
         "2135027370591686679": "No call",
         "2135031651914928543": "No call",
         "2135055874876182695": "No call",
-        "2135102012882911609": "No call"
+        "2135102012882911609": "No call",
+        "2135205846472929775": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-21T22:30:24.000Z",
-          "id": "2135140861004693951",
-          "reply_to_id": "2135140696524722567",
-          "text": "@Evan_ss6 Gave it* \n\nDon\u2019t lie!"
-        },
-        {
-          "created_at": "2026-12-21T22:32:07.000Z",
-          "id": "2135141291935813677",
-          "reply_to_id": "2135141107889533117",
-          "text": "@Evan_ss6 Hahaha"
-        },
-        {
-          "created_at": "2026-12-21T22:45:02.000Z",
-          "id": "2135144541216981099",
-          "reply_to_id": "2135144349050835229",
-          "text": "@smol_intern @Evan_ss6 At that point just say you\u2019re gay"
-        },
-        {
-          "created_at": "2026-12-21T23:00:22.000Z",
-          "id": "2135148401855697036",
-          "reply_to_id": "2135147117283074485",
-          "text": "@srtxxxxxxx @Evan_ss6 Apparently that thing  is beautiful sound wise but a horrible drive"
-        },
-        {
-          "created_at": "2026-12-21T23:00:43.000Z",
-          "id": "2135148490678522148",
-          "reply_to_id": "2135148370666922494",
-          "text": "@MomentumKevin LOL"
-        },
-        {
-          "created_at": "2026-12-21T23:01:45.000Z",
-          "id": "2135148749882372375",
-          "reply_to_id": "2135141763962839366",
-          "text": "@based16z @Evan_ss6 Lowkey banger pick"
-        },
-        {
-          "created_at": "2026-12-21T23:11:34.000Z",
-          "id": "2135151220386127992",
-          "reply_to_id": "2135150230085763394",
-          "text": "@AGratefulApe @BowTiedLobster @toiletkingcap Oil is the price &amp; cost of money.\n\nSo all assets are affected. But BTC &amp; Oil do have a very weird connection for sure"
-        },
-        {
-          "created_at": "2026-12-21T23:48:29.000Z",
-          "id": "2135160509708325315",
-          "reply_to_id": "2135155863870427488",
-          "text": "@P4wnnnn @Evan_ss6 yea whyy"
-        },
-        {
-          "created_at": "2026-12-21T23:48:51.000Z",
-          "id": "2135160603304190063",
-          "reply_to_id": "2135153640168210717",
-          "text": "@xxxxxxxxxxbt @Evan_ss6 yup"
-        },
-        {
-          "created_at": "2026-12-21T23:49:04.000Z",
-          "id": "2135160654487253155",
-          "reply_to_id": "2135153539945001340",
-          "text": "@kl100x @Evan_ss6 My Subaru has gapped many of the cars you have just listed"
-        },
-        {
-          "created_at": "2026-12-21T23:56:20.000Z",
-          "id": "2135162485485559888",
-          "reply_to_id": "2135162339481752055",
-          "text": "@smol_intern @Evan_ss6 @fomo Lol if they set this up I am down"
-        },
-        {
-          "created_at": "2026-12-21T23:58:45.000Z",
-          "id": "2135163095106617513",
-          "reply_to_id": "2135162991498641568",
-          "text": "@smol_intern @Evan_ss6 @fomo lmaoooooo"
-        },
-        {
-          "created_at": "2026-12-22T01:19:45.000Z",
-          "id": "2135183477276635230",
-          "reply_to_id": "2135173473005719919",
-          "text": "@BSCNews ah great. Just as I updated my shit today.\n\nNice job as always! @brian_armstrong @coinbase"
-        },
-        {
-          "created_at": "2026-12-22T02:42:36.000Z",
-          "id": "2135204328831074454",
-          "reply_to_id": "2135204150602285392",
-          "text": "@Perpetual_long Check what I am about to tweet"
-        },
         {
           "created_at": "2026-12-22T02:48:26.000Z",
           "id": "2135205796208431454",
           "reply_to_id": "2135205609414983808",
           "text": "@stealth_mode2 @tapesurf ? wat?"
+        },
+        {
+          "created_at": "2026-12-22T02:50:29.000Z",
+          "id": "2135206311310832044",
+          "reply_to_id": "2135206093118677116",
+          "text": "@stealth_mode2 @tapesurf idk but his ego and attitude to people is nuts"
+        },
+        {
+          "created_at": "2026-12-22T02:58:15.000Z",
+          "id": "2135208265156043242",
+          "reply_to_id": "2135208142753681904",
+          "text": "@cryptomoki @TapeSurfApp Anthony or whatever is such a dick lmao"
+        },
+        {
+          "created_at": "2026-12-22T03:20:16.000Z",
+          "id": "2135213804627865966",
+          "reply_to_id": "2135213696284528807",
+          "text": "@buyerofponzi Sorry to hear boss. \ud83e\ude77\u2728"
+        },
+        {
+          "created_at": "2026-12-22T03:20:49.000Z",
+          "id": "2135213945619394942",
+          "reply_to_id": "2135213854007369779",
+          "text": "@CryptoParadyme @TapeSurfApp I\u2019d go absolutely stupid"
+        },
+        {
+          "created_at": "2026-12-22T03:27:03.000Z",
+          "id": "2135215512565297324",
+          "reply_to_id": "2135214724119937464",
+          "text": "@CryptoParadyme @TapeSurfApp Not at desk anymore \n\nDidn\u2019t look tbh"
+        },
+        {
+          "created_at": "2026-12-22T03:38:49.000Z",
+          "id": "2135218476063379843",
+          "reply_to_id": "2135216958408962227",
+          "text": "@sqalef @thxrnhill @TapeSurfApp Yeah, not everything gets filled \n\nI doubt we break 30"
+        },
+        {
+          "created_at": "2026-12-22T03:45:22.000Z",
+          "id": "2135220124043088009",
+          "reply_to_id": "2135219796279009543",
+          "text": "@tact1011 @TapeSurfApp yuo"
+        },
+        {
+          "created_at": "2026-12-22T06:02:21.000Z",
+          "id": "2135254595656114577",
+          "reply_to_id": "2135254218403668082",
+          "text": "@neon___glow hey"
+        },
+        {
+          "created_at": "2026-12-22T06:08:46.000Z",
+          "id": "2135256211897635029",
+          "reply_to_id": "2135256012756038116",
+          "text": "@bull_genius @TapeSurfApp Omg"
+        },
+        {
+          "created_at": "2026-12-22T06:29:24.000Z",
+          "id": "2135261403389088043",
+          "reply_to_id": "2135261300968325153",
+          "text": "@Shishir42069 @bull_genius @TapeSurfApp I learned u could scroll about 20 seconds after that btw"
+        },
+        {
+          "created_at": "2026-12-22T06:36:20.000Z",
+          "id": "2135263148311773577",
+          "reply_to_id": "2135262990324867139",
+          "text": "@0xblackswan_ @pear_protocol Holy shit we are going BigTrout Mode !"
+        },
+        {
+          "created_at": "2026-12-22T06:58:55.000Z",
+          "id": "2135268832457756901",
+          "reply_to_id": "2135268698680410200",
+          "text": "@Sokio8D @sqalef Pussy"
+        },
+        {
+          "created_at": "2026-12-22T07:03:03.000Z",
+          "id": "2135269869943988685",
+          "reply_to_id": "2135269718315372865",
+          "text": "@swordd777 @cspyloc @blu6k @paultooreal Dude get this shit off my TL"
+        },
+        {
+          "created_at": "2026-12-22T07:16:54.000Z",
+          "id": "2135273357717406177",
+          "reply_to_id": "2135273238339150170",
+          "text": "@xbt2027 Till?"
         }
       ],
       "threads": {
-        "2132318910309597524": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132328702193418721": {
           "alerted": [],
           "self_replies": 0
@@ -2006,10 +2007,13 @@
         "2135055874876182695": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2135205846472929775": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134146920939680144": true,
         "2134414439604687299": true,
         "2134419286492151910": true,
         "2134438316682756498": true,
@@ -2028,7 +2032,23 @@
         "2135027370591686679": true,
         "2135031651914928543": true,
         "2135055874876182695": true,
-        "2135102012882911609": true
+        "2135102012882911609": true,
+        "2135205796208431454": false,
+        "2135205846472929775": true,
+        "2135206311310832044": false,
+        "2135208265156043242": false,
+        "2135213804627865966": false,
+        "2135213945619394942": false,
+        "2135215512565297324": false,
+        "2135218476063379843": true,
+        "2135220124043088009": false,
+        "2135254595656114577": false,
+        "2135256211897635029": false,
+        "2135261403389088043": false,
+        "2135263148311773577": false,
+        "2135268832457756901": false,
+        "2135269869943988685": false,
+        "2135273357717406177": false
       },
       "user_id": "1841011241877168128"
     },
@@ -2399,7 +2419,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2135202935189504240",
+      "last_id": "2135215224139694380",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2648,11 +2668,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-17T17:01:03.000Z",
-          "id": "2133608425921855874",
-          "text": "qwerty really came back and max longed the bottom"
-        },
-        {
           "created_at": "2026-12-17T17:01:35.000Z",
           "id": "2133608556536672393",
           "quoted_text": "Actually calling a year for large position trading. Had a solid day today off the NVDA pop (already closed everything) and I think that\u2019s enough for me for the year. It\u2019s been a great year for me and honestly not something I ever expected could happen. When I made $8m last year I thought there was zero chance in hell I would even get close to that number again. Still really don\u2019t feel like I\u2019m a good trader compared to a lot of people I see but we all deal with imposter syndrome. Across all acco",
@@ -2766,10 +2781,15 @@
             "https://pbs.twimg.com/amplify_video_thumb/2134974395827539970/img/IbXa5Jg4TIJCGdlo.jpg"
           ],
           "text": "i think what separates good traders from great ones is how much money they're able to keep over time\n\nmaking money in favorable market conditions is easy. having a repeatable process, preserving capital during bad years and consistently compounding is what matters https://t.co/uO6zfwzT0V"
+        },
+        {
+          "created_at": "2026-12-22T03:25:54.000Z",
+          "id": "2135215224139694380",
+          "quoted_text": "the beginnings of a UBI\n\nthe super wealthy know that as AI produces even more leverage and scale of wealth they are going to have to give most of it away, the question is how and what is the most efficient way to do that\n\nIt's not through giving the government more money to spend https://t.co/eCsccNKkxQ",
+          "text": "yea https://t.co/ujWKrgwafs"
         }
       ],
       "reads": {
-        "2133608425921855874": "No call",
         "2133608556536672393": "No call",
         "2133608703869718648": "No call",
         "2133608779459768719": "VIEW bullish on alts",
@@ -2788,7 +2808,8 @@
         "2134713721759162691": "No call",
         "2134743763058663577": "No call",
         "2134834639684473016": "No call",
-        "2134974524328403172": "No call"
+        "2134974524328403172": "No call",
+        "2135215224139694380": "No call"
       },
       "replies": [
         {
@@ -2886,10 +2907,6 @@
         }
       ],
       "threads": {
-        "2130488059296694391": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130561354230579626": {
           "alerted": [],
           "self_replies": 0
@@ -3317,10 +3334,13 @@
         "2134974524328403172": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135215224139694380": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133608425921855874": true,
         "2133608556536672393": true,
         "2133608703869718648": true,
         "2133608779459768719": true,
@@ -3350,7 +3370,12 @@
         "2134809582442627293": false,
         "2134834639684473016": false,
         "2134941185797988423": true,
-        "2134974524328403172": true
+        "2134974524328403172": true,
+        "2135115574275362817": false,
+        "2135138467684249992": false,
+        "2135167086423060700": false,
+        "2135202935189504240": false,
+        "2135215224139694380": false
       },
       "user_id": "973261472"
     },
@@ -3774,7 +3799,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2135175663959355701",
+      "last_id": "2135211214905151665",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3810,32 +3835,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-20T01:57:08.000Z",
-          "id": "2134468109838794949",
-          "text": "on my deathbed at least i'll have a 45 thousand follower micro niche internet celebrity account to be proud of because clearly my t25 pure math undergraduate degree was literally worthless"
-        },
-        {
-          "created_at": "2026-12-20T02:08:48.000Z",
-          "id": "2134471045193277943",
-          "images": [
-            "https://pbs.twimg.com/media/HZ8pneMXkAAOLF2.jpg"
-          ],
-          "text": "this was the early 2000s equivalent of us army recruitment drives but for suckering small children into educational tracks that culminated in math degrees\n\nlike the army, full of false promises https://t.co/aYsScXKkiZ"
-        },
-        {
-          "created_at": "2026-12-20T02:17:13.000Z",
-          "id": "2134473165678289369",
-          "images": [
-            "https://pbs.twimg.com/media/HZ8sA4mWgAA6wQR.png"
-          ],
-          "text": "https://t.co/fidh9EouHt"
-        },
-        {
-          "created_at": "2026-12-20T02:18:35.000Z",
-          "id": "2134473508553887816",
-          "text": "arithmetic tensor geometry can solve multiple millennium prize problems but it can't help me find a wife"
-        },
         {
           "created_at": "2026-12-20T02:35:47.000Z",
           "id": "2134477836287087103",
@@ -3941,13 +3940,32 @@
             "https://pbs.twimg.com/media/HaEuKfUXkAAmzHT.jpg"
           ],
           "text": "this nasdaq rebalance got me thinking about how my immaturity let our relationship get out of balance. thinking of u and happy holidays - call me back sometime https://t.co/OEr3OmrwPD"
+        },
+        {
+          "created_at": "2026-12-22T00:56:55.000Z",
+          "id": "2135177730060619937",
+          "quoted_text": "the most nyc thing is calling a 25 minute walk in 30 degrees \"not that far\" and then being genuinely offended when someone suggests an uber",
+          "text": "&lt;15 minutes is you're crazy for suggesting anything other than walking\n15-30 minutes is not that far, pretty walkable but understandable if you are rushed or it's bad weather or something\n30-1 hour is kinda walkable but basically only if you have some spare time and it's nice out https://t.co/bqzuB31Cm7"
+        },
+        {
+          "created_at": "2026-12-22T01:11:34.000Z",
+          "id": "2135181416778641460",
+          "reply_to_id": "2135181096820281728",
+          "text": "@willdepue @DKokotajlo you can update separately on his arguments on first principles, and update small on him being correct,  but past performance does not imply future results\n\nThere is a world where people who believed in exponentials were more right than people who didn't, that is sigmoid world"
+        },
+        {
+          "created_at": "2026-12-22T01:11:52.000Z",
+          "id": "2135181492460421341",
+          "reply_to_id": "2135181416778641460",
+          "text": "@willdepue @DKokotajlo tbc - not saying he is wrong or i disagree with him. just arguing epistemics"
+        },
+        {
+          "created_at": "2026-12-22T02:58:14.000Z",
+          "id": "2135208260454240457",
+          "text": "twitter is the palantir that lets frontier labs see into your minds eye and vice versa"
         }
       ],
       "reads": {
-        "2134468109838794949": "No call",
-        "2134471045193277943": "No call",
-        "2134473165678289369": "No call",
-        "2134473508553887816": "No call",
         "2134477836287087103": "No call",
         "2134542421480579541": "No call",
         "2134689404522484071": "No call",
@@ -3961,72 +3979,11 @@
         "2135033508145860902": "No call",
         "2135034748049268740": "No call",
         "2135036845092446399": "No call",
-        "2135038829388017934": "No call"
+        "2135038829388017934": "No call",
+        "2135177730060619937": "No call",
+        "2135208260454240457": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-21T14:47:31.000Z",
-          "id": "2135024370321862718",
-          "reply_to_id": "2135021498188325108",
-          "text": "@based16z calculate the scam amount and compare it to total market caps of coins lmfao"
-        },
-        {
-          "created_at": "2026-12-21T14:56:49.000Z",
-          "id": "2135026712723206364",
-          "reply_to_id": "2135025954376274249",
-          "text": "@MadMaxEcon like what is an ideal index?\n\nit just ipo'd with most stock still locked up. you don't include it in the index. you wait. \n\nlet's see a couple earnings as a public company while we're at it"
-        },
-        {
-          "created_at": "2026-12-21T15:00:27.000Z",
-          "id": "2135027624938176821",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135027592050728960/img/gmAnQH_dPB8_q5Jo.jpg"
-          ],
-          "reply_to_id": "2134806828471251057",
-          "text": "@stealthkits @0xcryptus https://t.co/6eYqHIenxZ"
-        },
-        {
-          "created_at": "2026-12-21T15:03:13.000Z",
-          "id": "2135028323067863428",
-          "reply_to_id": "2135027207588213026",
-          "text": "@MadMaxEcon Nothing wrong with being long ANT in the abstract sense. What's fucked up is having a rule that causes everyone to market buy ANT at the exact same predetermined time"
-        },
-        {
-          "created_at": "2026-12-21T15:17:42.000Z",
-          "id": "2135031966005342457",
-          "reply_to_id": "2135030651019727144",
-          "text": "@lolknicks vgt/ftec is fucking great"
-        },
-        {
-          "created_at": "2026-12-21T15:24:48.000Z",
-          "id": "2135033752929603742",
-          "reply_to_id": "2135031669987942710",
-          "text": "@_X0RAAron this isn't about the market going up or down"
-        },
-        {
-          "created_at": "2026-12-21T15:41:13.000Z",
-          "id": "2135037882951958759",
-          "reply_to_id": "2135036679266463900",
-          "text": "@SGamarad nope, i don't use those. plenty of tech index funds that don't track nasdaq - eg ftec and vgt - that don't have the rebal problem"
-        },
-        {
-          "created_at": "2026-12-21T15:47:23.000Z",
-          "id": "2135039435532337522",
-          "reply_to_id": "2135037670216860071",
-          "text": "@hedge815987 slave mentality"
-        },
-        {
-          "created_at": "2026-12-21T15:57:12.000Z",
-          "id": "2135041906899911162",
-          "reply_to_id": "2135039984977719527",
-          "text": "@baytothebay not 11 figures come on\n\njust do some basic math"
-        },
-        {
-          "created_at": "2026-12-21T16:20:14.000Z",
-          "id": "2135047703868612935",
-          "reply_to_id": "2135036672576229800",
-          "text": "@hedge815987 @lolknicks you know you can just buy single names yourself right \ndon't have to pay expense ratio even\n\nanyway courtesy like or else"
-        },
         {
           "created_at": "2026-12-21T16:40:45.000Z",
           "id": "2135052865240703355",
@@ -4056,17 +4013,69 @@
           "id": "2135175663959355701",
           "reply_to_id": "2135169282778493281",
           "text": "@willdepue you should update on someone for simply being right in the past but the amount you should update is pretty small i think. different of course if there are other circumstances (they are concretely working on that problem in the field, they have plethora correct predictions, etc)"
+        },
+        {
+          "created_at": "2026-12-22T01:10:17.000Z",
+          "id": "2135181096820281728",
+          "reply_to_id": "2135179837304111511",
+          "text": "@willdepue @DKokotajlo I guess what Im saying is that you should not update hard on him simply being correct? for any counterfactual there is someone who got it \"right\". Read the national rock paper scissors contest analogy that warren buffet/ben graham (and maybe malkiel?) wrote about in markets"
+        },
+        {
+          "created_at": "2026-12-22T01:20:06.000Z",
+          "id": "2135183564316578092",
+          "reply_to_id": "2135179439499805020",
+          "text": "@willdepue okay but like\n it really could just be sigmoid \nfor many reasons lol"
+        },
+        {
+          "created_at": "2026-12-22T01:28:37.000Z",
+          "id": "2135185709057401137",
+          "reply_to_id": "2135179302471622952",
+          "text": "@salr_nyc okay boomer"
+        },
+        {
+          "created_at": "2026-12-22T01:29:49.000Z",
+          "id": "2135186011453862113",
+          "reply_to_id": "2135184654944915820",
+          "text": "@sensho @willdepue @DKokotajlo those are more or less equivalent statements so no, i do not think you are correct (epistemically)"
+        },
+        {
+          "created_at": "2026-12-22T01:37:04.000Z",
+          "id": "2135187834667778552",
+          "reply_to_id": "2135186681162506401",
+          "text": "@DCgayLeo bmi?"
+        },
+        {
+          "created_at": "2026-12-22T01:46:05.000Z",
+          "id": "2135190105300025515",
+          "reply_to_id": "2135188824313729134",
+          "text": "@sensho @willdepue @DKokotajlo I agree the average person is very very wrong lol"
+        },
+        {
+          "created_at": "2026-12-22T02:01:21.000Z",
+          "id": "2135193946212970612",
+          "reply_to_id": "2135193470268768719",
+          "text": "@arcanedonovan @DCgayLeo resting heart rate?"
+        },
+        {
+          "created_at": "2026-12-22T02:17:40.000Z",
+          "id": "2135198051392217465",
+          "reply_to_id": "2135197164028518532",
+          "text": "@arcanedonovan @DCgayLeo kind of high tbh"
+        },
+        {
+          "created_at": "2026-12-22T03:00:28.000Z",
+          "id": "2135208825749999693",
+          "reply_to_id": "2135187950308839909",
+          "text": "@mr_sanford_lyl if you're in a rush maybe but 15 mins is pretty normal walking distance"
+        },
+        {
+          "created_at": "2026-12-22T03:09:58.000Z",
+          "id": "2135211214905151665",
+          "reply_to_id": "2135209180109705629",
+          "text": "@BaraStepsApp not that far and usually a walk. this is an ideal biking situation"
         }
       ],
       "threads": {
-        "2129306565693808702": {
-          "alerted": [],
-          "self_replies": 0
-        },
-        "2129363779574259983": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129365626313703572": {
           "alerted": [],
           "self_replies": 0
@@ -4458,13 +4467,17 @@
         "2135038829388017934": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135177730060619937": {
+          "alerted": [],
+          "self_replies": 0
+        },
+        "2135208260454240457": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134468109838794949": false,
-        "2134471045193277943": false,
-        "2134473165678289369": false,
-        "2134473508553887816": false,
         "2134477836287087103": false,
         "2134542421480579541": false,
         "2134689404522484071": false,
@@ -4475,25 +4488,31 @@
         "2135001580466319477": false,
         "2135017243821895887": false,
         "2135022496978030750": true,
-        "2135024370321862718": true,
-        "2135026712723206364": true,
-        "2135027624938176821": false,
         "2135028011606892663": false,
-        "2135028323067863428": true,
         "2135030976833032652": false,
-        "2135031966005342457": true,
         "2135033508145860902": false,
-        "2135033752929603742": false,
         "2135034748049268740": false,
         "2135036845092446399": true,
-        "2135037882951958759": true,
         "2135038829388017934": false,
-        "2135039435532337522": false,
-        "2135041906899911162": false,
-        "2135047703868612935": true,
         "2135052865240703355": false,
         "2135054863528583628": false,
-        "2135056083534397450": true
+        "2135056083534397450": true,
+        "2135165989511995847": false,
+        "2135175663959355701": false,
+        "2135177730060619937": false,
+        "2135181096820281728": false,
+        "2135181416778641460": false,
+        "2135181492460421341": false,
+        "2135183564316578092": false,
+        "2135185709057401137": false,
+        "2135186011453862113": false,
+        "2135187834667778552": false,
+        "2135190105300025515": false,
+        "2135193946212970612": false,
+        "2135198051392217465": false,
+        "2135208260454240457": false,
+        "2135208825749999693": false,
+        "2135211214905151665": false
       },
       "user_id": "1598545553327067137"
     },
@@ -6204,7 +6223,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2135115885472076068",
+      "last_id": "2135208670523003115",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6240,28 +6259,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-20T18:06:19.000Z",
-          "id": "2134712011074211929",
-          "reply_to_id": "2134711409141305477",
-          "text": "i spend every waking second on this app, preparing to run my live stream for three hours a day five days a week and i still hardly know how to figure out what\u2019s actually happening what matters and where we\u2019re at\n\nit\u2019s ridiculous"
-        },
-        {
-          "created_at": "2026-12-20T18:11:20.000Z",
-          "id": "2134713274541432880",
-          "text": "the only way to protest against anthropic is buying VVV on leverage"
-        },
-        {
-          "created_at": "2026-12-20T18:44:39.000Z",
-          "id": "2134721659022316030",
-          "text": "the only moat left is the thing i am uniquely well positioned to benefit from"
-        },
-        {
-          "created_at": "2026-12-20T18:49:03.000Z",
-          "id": "2134722766041403746",
-          "reply_to_id": "2134721659022316030",
-          "text": "the human content creators seem to unanimously agree there will be a huge premium on human content, i tend to agree (as a human content creator) but might be cope. i\u2019m not streaming to position for the singularity or whatever i just want to get skilled and competent and it\u2019s the obvious thing i should probably do when i wake up tmrw morning to accomplish that goal"
-        },
         {
           "created_at": "2026-12-20T18:53:30.000Z",
           "id": "2134723887627923473",
@@ -6350,13 +6347,33 @@
           "created_at": "2026-12-21T16:46:09.000Z",
           "id": "2135054227147993168",
           "text": "alright i tried skydive on stream\nits pretty insane. mostly because i am awful at using a computer and its just so fast"
+        },
+        {
+          "created_at": "2026-12-21T21:05:49.000Z",
+          "id": "2135119571396804690",
+          "quoted_text": "24/7 Personal Intelligence on your desk\nmeans no token limits or usage restrictions\n\nHere\u2019s everything Threadguy asks his Truffle to do before he goes live: https://t.co/GBMJOWtrmj",
+          "text": "Yo truffle! Thank you https://t.co/CLrhiSKEMV"
+        },
+        {
+          "created_at": "2026-12-21T21:08:31.000Z",
+          "id": "2135120250748518458",
+          "reply_to_id": "2135119571396804690",
+          "text": "i think we should not put guardrails on artificial intelligence"
+        },
+        {
+          "created_at": "2026-12-21T21:59:21.000Z",
+          "id": "2135133045124481440",
+          "quoted_text": "FYI, my other theory about the pretraining lockdown. The brain is 1000x more data efficient than LLMs, it learns to talk from so little data. How? I suspect it'll be a pretty simple trick when it's found, then 1 GPU replaces 1000. They won't be able to keep it secret \ud83d\ude01",
+          "text": "insane post wow lol https://t.co/gAzGhxnabc"
+        },
+        {
+          "created_at": "2026-12-21T22:17:53.000Z",
+          "id": "2135137710818099620",
+          "quoted_text": "Reason for Nike dropping Kevin Durant, per sources: Durant's violation of his contract due to his investment and partnership with Futures League, the youth basketball circuit in direct competition with Nike's youth programs, including EYBL. https://t.co/sG8a726Z3w",
+          "text": "genuinely can't name a single nike athlete other than lebron https://t.co/u7JS3fml1E"
         }
       ],
       "reads": {
-        "2134712011074211929": "No call",
-        "2134713274541432880": "No call",
-        "2134721659022316030": "No call",
-        "2134722766041403746": "No call",
         "2134723887627923473": "No call",
         "2134732167385149890": "No call",
         "2134754999754260759": "No call",
@@ -6370,75 +6387,13 @@
         "2135007714421981360": "No call",
         "2135019508989366440": "No call",
         "2135030454201860279": "No call",
-        "2135054227147993168": "No call"
+        "2135054227147993168": "No call",
+        "2135119571396804690": "No call",
+        "2135120250748518458": "Read together with the post it replies to",
+        "2135133045124481440": "No call",
+        "2135137710818099620": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-20T21:55:49.000Z",
-          "id": "2134769770159616097",
-          "reply_to_id": "2134769295271858375",
-          "text": "@frankdegods honestly ty"
-        },
-        {
-          "created_at": "2026-12-20T22:32:12.000Z",
-          "id": "2134778925263843729",
-          "reply_to_id": "2134778721672565201",
-          "text": "@ContrarianCurse you don\u2019t understand xfintwitcryptotwit doesn\u2019t think it\u2019s cool anymore"
-        },
-        {
-          "created_at": "2026-12-20T22:51:29.000Z",
-          "id": "2134783775754088817",
-          "reply_to_id": "2134730866941444203",
-          "text": "@CryptoMikli they don\u2019t want you to know polyamorous women fall in love and get married"
-        },
-        {
-          "created_at": "2026-12-21T13:12:36.000Z",
-          "id": "2135000482200666458",
-          "reply_to_id": "2134794960276963415",
-          "text": "@0xBriann lmfao"
-        },
-        {
-          "created_at": "2026-12-21T15:55:59.000Z",
-          "id": "2135041600153624917",
-          "reply_to_id": "2135041491294699603",
-          "text": "@0xMentalIllness lowkey 3/3 lol"
-        },
-        {
-          "created_at": "2026-12-21T16:44:50.000Z",
-          "id": "2135053892991783422",
-          "reply_to_id": "2135045750585511974",
-          "text": "@TheJackForge wow hi"
-        },
-        {
-          "created_at": "2026-12-21T16:45:43.000Z",
-          "id": "2135054118322577847",
-          "reply_to_id": "2135053425301741610",
-          "text": "@JehovaTrades scary"
-        },
-        {
-          "created_at": "2026-12-21T16:47:25.000Z",
-          "id": "2135054543629197704",
-          "reply_to_id": "2135048300814307793",
-          "text": "@nic_carter lmao"
-        },
-        {
-          "created_at": "2026-12-21T17:31:57.000Z",
-          "id": "2135065752239845562",
-          "reply_to_id": "2135061652659683637",
-          "text": "@chiefofautism movie"
-        },
-        {
-          "created_at": "2026-12-21T17:34:02.000Z",
-          "id": "2135066276532015584",
-          "reply_to_id": "2135063976564383883",
-          "text": "@cyberbraski \ud83d\ude2d\ud83d\ude2d\ud83d\ude2d\ud83d\ude2d @ItsShiftyss"
-        },
-        {
-          "created_at": "2026-12-21T18:56:45.000Z",
-          "id": "2135087092040675381",
-          "reply_to_id": "2135085426327130350",
-          "text": "@ChadMichaelBury go to twitch should be there"
-        },
         {
           "created_at": "2026-12-21T19:11:52.000Z",
           "id": "2135090898593591606",
@@ -6462,21 +6417,75 @@
           "id": "2135115885472076068",
           "reply_to_id": "2134664823241683326",
           "text": "@jlppfeffer wanna call into my stream tomorrow at 1015am est to talk asi vs agi and the potential outcomes?"
+        },
+        {
+          "created_at": "2026-12-21T21:09:31.000Z",
+          "id": "2135120505346601412",
+          "reply_to_id": "2135115518340399193",
+          "text": "@gudmansachs @ThePumponomics appreciate you man"
+        },
+        {
+          "created_at": "2026-12-21T22:11:20.000Z",
+          "id": "2135136061634601283",
+          "reply_to_id": "2135135936354951168",
+          "text": "@fejau_inc bro my skydive tweaking now"
+        },
+        {
+          "created_at": "2026-12-21T22:26:13.000Z",
+          "id": "2135139806342414570",
+          "reply_to_id": "2135139224122991001",
+          "text": "@shill_ivey didn\u2019t even know that"
+        },
+        {
+          "created_at": "2026-12-21T22:45:21.000Z",
+          "id": "2135144621386715511",
+          "reply_to_id": "2135144514562224626",
+          "text": "@0xjune_ lol"
+        },
+        {
+          "created_at": "2026-12-21T22:45:29.000Z",
+          "id": "2135144655570551057",
+          "reply_to_id": "2135144617184240027",
+          "text": "@0xjune_ who"
+        },
+        {
+          "created_at": "2026-12-21T22:52:13.000Z",
+          "id": "2135146349666414750",
+          "reply_to_id": "2135146301717377308",
+          "text": "@BaggerWalmart devin booker"
+        },
+        {
+          "created_at": "2026-12-21T23:00:56.000Z",
+          "id": "2135148541278347351",
+          "reply_to_id": "2135148423221559444",
+          "text": "@iamgingertrash @triaetquattuor terrible news"
+        },
+        {
+          "created_at": "2026-12-22T00:48:31.000Z",
+          "id": "2135175616714719653",
+          "reply_to_id": "2135173971070820624",
+          "text": "@docXBT ok good pull"
+        },
+        {
+          "created_at": "2026-12-22T00:50:15.000Z",
+          "id": "2135176054339707094",
+          "reply_to_id": "2135176002078998798",
+          "text": "@ScvrletFox thank you!"
+        },
+        {
+          "created_at": "2026-12-22T02:23:33.000Z",
+          "id": "2135199533403430973",
+          "reply_to_id": "2135086798489727066",
+          "text": "@Homievulgaris @izebel_eth yo"
+        },
+        {
+          "created_at": "2026-12-22T02:59:51.000Z",
+          "id": "2135208670523003115",
+          "reply_to_id": "2135166332970623114",
+          "text": "@seyong @counterpartytv @dnapway @ThePumponomics thank you \ud83e\udee1"
         }
       ],
       "threads": {
-        "2130460033594925307": {
-          "alerted": [],
-          "self_replies": 0
-        },
-        "2130486828960448825": {
-          "alerted": [],
-          "self_replies": 0
-        },
-        "2130659535652094197": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130683092524216758": {
           "alerted": [],
           "self_replies": 0
@@ -6870,13 +6879,21 @@
         "2135054227147993168": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135119571396804690": {
+          "alerted": [],
+          "self_replies": 1
+        },
+        "2135133045124481440": {
+          "alerted": [],
+          "self_replies": 0
+        },
+        "2135137710818099620": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134712011074211929": false,
-        "2134713274541432880": true,
-        "2134721659022316030": false,
-        "2134722766041403746": false,
         "2134723887627923473": false,
         "2134732167385149890": true,
         "2134754999754260759": false,
@@ -6886,26 +6903,32 @@
         "2134758046110793811": false,
         "2134758319097082237": false,
         "2134758970112008682": false,
-        "2134769770159616097": false,
         "2134771984789831883": true,
         "2134772093611053401": true,
-        "2134778925263843729": false,
-        "2134783775754088817": false,
         "2134789263757648196": false,
-        "2135000482200666458": false,
         "2135007714421981360": true,
         "2135019508989366440": true,
         "2135030454201860279": true,
-        "2135041600153624917": false,
-        "2135053892991783422": false,
-        "2135054118322577847": false,
         "2135054227147993168": false,
-        "2135054543629197704": false,
-        "2135065752239845562": false,
-        "2135066276532015584": false,
-        "2135087092040675381": false,
         "2135090898593591606": false,
-        "2135098083025330405": false
+        "2135098083025330405": false,
+        "2135114822861693013": false,
+        "2135115885472076068": false,
+        "2135119571396804690": false,
+        "2135120250748518458": false,
+        "2135120505346601412": false,
+        "2135133045124481440": false,
+        "2135136061634601283": false,
+        "2135137710818099620": false,
+        "2135139806342414570": false,
+        "2135144621386715511": false,
+        "2135144655570551057": false,
+        "2135146349666414750": false,
+        "2135148541278347351": false,
+        "2135175616714719653": false,
+        "2135176054339707094": false,
+        "2135199533403430973": false,
+        "2135208670523003115": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8916,5 +8939,5 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-21",
-  "updated_at": "2026-12-22T06:50:29+00:00"
+  "updated_at": "2026-12-22T07:26:44+00:00"
 }
