@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135848964029366478",
+      "last_id": "2135878124479062082",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,17 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-22T19:23:31.000Z",
-          "id": "2135456216637734946",
-          "quoted_text": "I GOT INTO MIT!!!\n\nNext year I\u2019ll be studying Computer Science and playing college basketball at MIT\n\nMIT \u201931 \u2764\ufe0f\ud83c\udfc0 https://t.co/l1igS7JpMn",
-          "text": "We talkin bout class of 31 now it\u2019s over https://t.co/SSPDl0ukJt"
-        },
-        {
-          "created_at": "2026-12-22T20:00:03.000Z",
-          "id": "2135465411667718459",
-          "text": "Anthropic contributing to bitcoin cryptography?"
-        },
-        {
           "created_at": "2026-12-22T20:24:06.000Z",
           "id": "2135471464078049331",
           "text": "BBG: Claude fixing cryptocurrency because Claude wants to use it as money"
@@ -529,11 +518,24 @@
           "created_at": "2026-12-23T20:29:30.000Z",
           "id": "2135835208117321749",
           "text": "Ant about 3% of QQQ today is good for 30bps lmao"
+        },
+        {
+          "created_at": "2026-12-23T23:19:32.000Z",
+          "id": "2135878000340082867",
+          "images": [
+            "https://pbs.twimg.com/media/HaQptygXYAAmqqk.jpg"
+          ],
+          "reply_to_id": "2135820307600392602",
+          "text": "like we have this in pure upside and the conversations around the stock are like existential society risk I guess people are just stuck thinking in market caps, natural structured product sellers, or why is the curve priced this way? https://t.co/e9UDrNMIVq"
+        },
+        {
+          "created_at": "2026-12-23T23:20:02.000Z",
+          "id": "2135878124479062082",
+          "reply_to_id": "2135878000340082867",
+          "text": "@KrisAbdelmessih wdyt"
         }
       ],
       "reads": {
-        "2135456216637734946": "No call",
-        "2135465411667718459": "No call",
         "2135471464078049331": "No call",
         "2135471586291728792": "Read together with the post it replies to",
         "2135472279744020817": "No call",
@@ -1077,8 +1079,6 @@
       "trading": {
         "2135439943417708603": false,
         "2135443101737246778": false,
-        "2135456216637734946": false,
-        "2135465411667718459": true,
         "2135471464078049331": false,
         "2135471586291728792": false,
         "2135472009827991670": true,
@@ -1109,7 +1109,9 @@
         "2135835208117321749": true,
         "2135837360394784839": false,
         "2135840231001624968": true,
-        "2135848964029366478": true
+        "2135848964029366478": true,
+        "2135878000340082867": true,
+        "2135878124479062082": false
       },
       "user_id": "1446541960181858315"
     },
@@ -9027,7 +9029,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-23",
-  "updated_at": "2026-12-23T22:56:41+00:00",
+  "updated_at": "2026-12-23T23:20:33+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
