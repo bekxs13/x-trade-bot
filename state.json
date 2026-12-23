@@ -1332,7 +1332,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135564436589162592",
+      "last_id": "2135565928779874741",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1546,12 +1546,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-23T02:03:58.000Z",
-          "id": "2135556991397597295",
-          "reply_to_id": "2135556581035319355",
-          "text": "@DineroDom0 TRUE"
-        },
-        {
           "created_at": "2026-12-23T02:05:10.000Z",
           "id": "2135557294486409513",
           "reply_to_id": "2135557214500966519",
@@ -1634,6 +1628,12 @@
           "id": "2135564436589162592",
           "reply_to_id": "2135563870962164036",
           "text": "@BryptoBelz Whenever a woman wants to makeout \n\nUntil then, that\u2019s on delay till Q1"
+        },
+        {
+          "created_at": "2026-12-23T02:39:28.000Z",
+          "id": "2135565928779874741",
+          "reply_to_id": "2135565586948297133",
+          "text": "@szjcapital FEB 40 calls"
         }
       ],
       "threads": {
@@ -2070,7 +2070,6 @@
         "2135506088229499193": true,
         "2135538123681747283": true,
         "2135556885889855562": true,
-        "2135556991397597295": false,
         "2135557294486409513": true,
         "2135557369807675815": true,
         "2135557691515031727": false,
@@ -2085,7 +2084,8 @@
         "2135564048431505841": true,
         "2135564308922904774": false,
         "2135564345568596434": false,
-        "2135564436589162592": false
+        "2135564436589162592": false,
+        "2135565928779874741": true
       },
       "user_id": "1841011241877168128"
     },
@@ -9030,8 +9030,334 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-23T02:38:30+00:00",
+  "updated_at": "2026-12-23T02:40:30+00:00",
   "wallets": {
+    "0x082e843a431aef031264dc232693dd710aedca88": {
+      "account_value": 16654341.474045,
+      "checked_at": "2026-12-23T02:40:24+00:00",
+      "closed": [],
+      "label": "smartestmoney.hl",
+      "last_ms": 1797993624237,
+      "positions": {
+        "HYPE": {
+          "entry": 38.6755,
+          "lev": 5,
+          "liq": 56.7118582992,
+          "margin": "cross",
+          "opened": "",
+          "side": "long",
+          "size": 1380042.66,
+          "upnl": 37939352.637472,
+          "value": 91313282.68422
+        }
+      }
+    },
+    "0x8607a7d180de23645db594d90621d837749408d5": {
+      "account_value": 2486322.000568,
+      "checked_at": "2026-12-23T02:40:26+00:00",
+      "closed": [],
+      "label": "wanyewest",
+      "last_ms": 1797993626663,
+      "positions": {
+        "AIXBT": {
+          "entry": 0.474231,
+          "lev": 3,
+          "liq": 21.2480475109,
+          "margin": "cross",
+          "opened": "",
+          "side": "short",
+          "size": -220000.0,
+          "upnl": 102071.28875,
+          "value": 2259.62
+        },
+        "AVAX": {
+          "entry": 30.2927,
+          "lev": 10,
+          "liq": 5730.6180145096,
+          "margin": "cross",
+          "opened": "",
+          "side": "short",
+          "size": -855.0,
+          "upnl": 21023.699978,
+          "value": 4876.578
+        },
+        "BERA": {
+          "entry": 3.56581,
+          "lev": 5,
+          "liq": null,
+          "margin": "cross",
+          "opened": "",
+          "side": "long",
+          "size": 131236.3,
+          "upnl": -459637.086887,
+          "value": 8326.943235
+        },
+        "BTC": {
+          "entry": 109632.3,
+          "lev": 29,
+          "liq": null,
+          "margin": "cross",
+          "opened": "",
+          "side": "long",
+          "size": 70.36847,
+          "upnl": -4405514.985124,
+          "value": 3309147.67022
+        },
+        "FARTCOIN": {
+          "entry": 1.08325,
+          "lev": 3,
+          "liq": 27.3946921735,
+          "margin": "cross",
+          "opened": "",
+          "side": "short",
+          "size": -179092.8,
+          "upnl": 182613.665508,
+          "value": 11390.30208
+        },
+        "GRASS": {
+          "entry": 1.70294,
+          "lev": 3,
+          "liq": 37.7337396982,
+          "margin": "cross",
+          "opened": "",
+          "side": "short",
+          "size": -124823.4,
+          "upnl": 174823.941009,
+          "value": 37742.851458
+        },
+        "LTC": {
+          "entry": 102.4777,
+          "lev": 10,
+          "liq": 4025.0229222052,
+          "margin": "cross",
+          "opened": "",
+          "side": "short",
+          "size": -1228.8,
+          "upnl": 74778.318059,
+          "value": 51146.3424
+        },
+        "PENGU": {
+          "entry": 0.033503,
+          "lev": 5,
+          "liq": 0.3303094705,
+          "margin": "cross",
+          "opened": "",
+          "side": "short",
+          "size": -14280400.0,
+          "upnl": 433797.151105,
+          "value": 44640.5304
+        },
+        "PURR": {
+          "entry": 0.14,
+          "lev": 3,
+          "liq": 73.4932363661,
+          "margin": "cross",
+          "opened": "",
+          "side": "short",
+          "size": -60000.0,
+          "upnl": 4127.51486,
+          "value": 4272.54
+        },
+        "RENDER": {
+          "entry": 6.46069,
+          "lev": 5,
+          "liq": 615.4685158506,
+          "margin": "cross",
+          "opened": "",
+          "side": "short",
+          "size": -7603.8,
+          "upnl": 41537.193855,
+          "value": 7588.668438
+        },
+        "RUNE": {
+          "entry": 3.48012,
+          "lev": 5,
+          "liq": 122.8312256101,
+          "margin": "cross",
+          "opened": "",
+          "side": "short",
+          "size": -40000.0,
+          "upnl": 120757.67304,
+          "value": 18447.2
+        },
+        "SEI": {
+          "entry": 0.254627,
+          "lev": 5,
+          "liq": null,
+          "margin": "cross",
+          "opened": "",
+          "side": "long",
+          "size": 345556.0,
+          "upnl": -77523.666574,
+          "value": 10464.472348
+        },
+        "SOL": {
+          "entry": 92.355,
+          "lev": 20,
+          "liq": null,
+          "margin": "cross",
+          "opened": "",
+          "side": "long",
+          "size": 177.28,
+          "upnl": -6004.11904,
+          "value": 10368.57536
+        },
+        "TAO": {
+          "entry": 350.69,
+          "lev": 5,
+          "liq": 52440.9535318101,
+          "margin": "cross",
+          "opened": "",
+          "side": "short",
+          "size": -89.367,
+          "upnl": 17160.32342,
+          "value": 14179.86189
+        },
+        "USUAL": {
+          "entry": 0.32496,
+          "lev": 3,
+          "liq": null,
+          "margin": "cross",
+          "opened": "",
+          "side": "long",
+          "size": 1759594.0,
+          "upnl": -551910.027124,
+          "value": 19901.00814
+        },
+        "VIRTUAL": {
+          "entry": 1.33135,
+          "lev": 5,
+          "liq": null,
+          "margin": "cross",
+          "opened": "",
+          "side": "long",
+          "size": 168157.8,
+          "upnl": -175414.84433,
+          "value": 48463.07796
+        },
+        "XRP": {
+          "entry": 2.484806,
+          "lev": 20,
+          "liq": 86.1575405095,
+          "margin": "cross",
+          "opened": "",
+          "side": "short",
+          "size": -58718.0,
+          "upnl": 101091.659236,
+          "value": 44811.22888
+        },
+        "io:PRL": {
+          "entry": 2.1541,
+          "lev": 2,
+          "liq": 4.2339767524,
+          "margin": "isolated",
+          "opened": "",
+          "side": "short",
+          "size": -68954.8,
+          "upnl": 47448.0214,
+          "value": 101087.7368
+        },
+        "kBONK": {
+          "entry": 0.025346,
+          "lev": 10,
+          "liq": 0.4916445617,
+          "margin": "cross",
+          "opened": "",
+          "side": "short",
+          "size": -9994867.0,
+          "upnl": 234214.261592,
+          "value": 19120.180571
+        },
+        "kNEIRO": {
+          "entry": 0.93627,
+          "lev": 3,
+          "liq": 77.9706246615,
+          "margin": "cross",
+          "opened": "",
+          "side": "short",
+          "size": -59953.2,
+          "upnl": 53855.017091,
+          "value": 2277.622068
+        },
+        "xyz:AMZN": {
+          "entry": 245.77,
+          "lev": 20,
+          "liq": null,
+          "margin": "cross",
+          "opened": "",
+          "side": "long",
+          "size": 75.841,
+          "upnl": 1997.65194,
+          "value": 20637.09451
+        },
+        "xyz:ANT": {
+          "entry": 130.889,
+          "lev": 10,
+          "liq": 836.7074034865,
+          "margin": "cross",
+          "opened": "",
+          "side": "short",
+          "size": -7000.0,
+          "upnl": -45926.744414,
+          "value": 962150.0
+        },
+        "xyz:EWZ": {
+          "entry": 33.6096,
+          "lev": 3,
+          "liq": 19.5308240653,
+          "margin": "isolated",
+          "opened": "",
+          "side": "long",
+          "size": 9353.98,
+          "upnl": -33240.464855,
+          "value": 281143.22288
+        },
+        "xyz:META": {
+          "entry": 661.211,
+          "lev": 20,
+          "liq": null,
+          "margin": "cross",
+          "opened": "",
+          "side": "long",
+          "size": 856.799,
+          "upnl": 60008.511503,
+          "value": 626534.26875
+        },
+        "xyz:MU": {
+          "entry": 879.33,
+          "lev": 3,
+          "liq": null,
+          "margin": "cross",
+          "opened": "",
+          "side": "long",
+          "size": 953.797,
+          "upnl": -109381.471446,
+          "value": 729320.87605
+        },
+        "xyz:SKHX": {
+          "entry": 1000.387,
+          "lev": 2,
+          "liq": 547.8365418176,
+          "margin": "isolated",
+          "opened": "",
+          "side": "long",
+          "size": 1501.704,
+          "upnl": -172076.559712,
+          "value": 1330209.4032
+        },
+        "xyz:SPCX": {
+          "entry": 148.3306,
+          "lev": 2,
+          "liq": 78.366647639,
+          "margin": "isolated",
+          "opened": "",
+          "side": "long",
+          "size": 8350.87,
+          "upnl": 18366.46756,
+          "value": 1257056.4611
+        }
+      }
+    },
     "0xbf732ea04197942783e34730ed6e0f6099575d58": {
       "account_value": 471666.0,
       "checked_at": "2026-12-23T01:18:20+00:00",
