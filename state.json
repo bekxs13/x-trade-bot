@@ -9030,7 +9030,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-23T02:42:24+00:00",
+  "updated_at": "2026-12-23T02:44:25+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
@@ -9358,6 +9358,48 @@
         }
       }
     },
+    "0xadd12adbbd5db87674b38af99b6dd34dd2a45e0d": {
+      "account_value": 305637.445254,
+      "checked_at": "2026-12-23T02:44:19+00:00",
+      "closed": [],
+      "label": "thecryptonexus",
+      "last_ms": 1797993859326,
+      "positions": {
+        "HYPE": {
+          "entry": 64.1268,
+          "lev": 10,
+          "liq": null,
+          "margin": "cross",
+          "opened": "",
+          "side": "long",
+          "size": 2427.72,
+          "upnl": 5081.681176,
+          "value": 160763.6184
+        },
+        "XTEN": {
+          "entry": 0.164543,
+          "lev": 3,
+          "liq": 0.069394217,
+          "margin": "isolated",
+          "opened": "",
+          "side": "long",
+          "size": 1852275.0,
+          "upnl": 11198.823095,
+          "value": 315977.739975
+        },
+        "xyz:SILVER": {
+          "entry": 41.9567,
+          "lev": 25,
+          "liq": 35.6079480357,
+          "margin": "cross",
+          "opened": "",
+          "side": "long",
+          "size": 35715.12,
+          "upnl": -9063.87952,
+          "value": 1489427.64936
+        }
+      }
+    },
     "0xbf732ea04197942783e34730ed6e0f6099575d58": {
       "account_value": 0.0,
       "checked_at": "2026-12-23T02:42:22+00:00",
@@ -9406,6 +9448,26 @@
           "size": -92150.0,
           "upnl": 108006.892611,
           "value": 388449.11
+        }
+      }
+    },
+    "0xda744273f80b22412417f7cfe0503f3d721f987d": {
+      "account_value": 273113.087722,
+      "checked_at": "2026-12-23T02:44:22+00:00",
+      "closed": [],
+      "label": "Flood",
+      "last_ms": 1797993862151,
+      "positions": {
+        "BTC": {
+          "entry": 53087.5,
+          "lev": 20,
+          "liq": null,
+          "margin": "cross",
+          "opened": "",
+          "side": "long",
+          "size": 40.33332,
+          "upnl": -244604.9341,
+          "value": 1896593.70636
         }
       }
     }
