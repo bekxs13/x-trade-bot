@@ -2455,7 +2455,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2135846453931094171",
+      "last_id": "2135849779985059856",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2852,18 +2852,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-23T18:25:32.000Z",
-          "id": "2135804012272492590",
-          "reply_to_id": "2135802203759919392",
-          "text": "@torvaman_ @coinbase fire"
-        },
-        {
-          "created_at": "2026-12-23T18:31:04.000Z",
-          "id": "2135805404349108711",
-          "reply_to_id": "2135804617480942060",
-          "text": "@jacek0x @Tomunderwater ta does not tell you whether the market is going to go up or down, it helps you manage your risk so you make more when youre right and lose less when youre wrong"
-        },
-        {
           "created_at": "2026-12-23T18:34:44.000Z",
           "id": "2135806326294913419",
           "reply_to_id": "2135779456421945796",
@@ -2940,6 +2928,18 @@
           "id": "2135846453931094171",
           "reply_to_id": "2135844824234516865",
           "text": "@socrypt hype's goes down when there's less volatility, pump's stays the same lol"
+        },
+        {
+          "created_at": "2026-12-23T21:26:31.000Z",
+          "id": "2135849559527956899",
+          "reply_to_id": "2135841878721589325",
+          "text": "@sama what if they say stop"
+        },
+        {
+          "created_at": "2026-12-23T21:27:24.000Z",
+          "id": "2135849779985059856",
+          "reply_to_id": "2135847145710465125",
+          "text": "@NotSoEasyMoney @_tolks yea"
         }
       ],
       "threads": {
@@ -3394,8 +3394,6 @@
         "2135755490001125876": true,
         "2135755810613383275": true,
         "2135803807775023415": true,
-        "2135804012272492590": false,
-        "2135805404349108711": true,
         "2135806326294913419": false,
         "2135810493289754761": true,
         "2135811443673141701": false,
@@ -3411,7 +3409,9 @@
         "2135835071982563396": true,
         "2135838115982184878": false,
         "2135839193586979164": false,
-        "2135846453931094171": true
+        "2135846453931094171": true,
+        "2135849559527956899": false,
+        "2135849779985059856": false
       },
       "user_id": "973261472"
     },
@@ -9025,7 +9025,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-23",
-  "updated_at": "2026-12-23T21:24:23+00:00",
+  "updated_at": "2026-12-23T21:28:25+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
