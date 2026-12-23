@@ -6270,7 +6270,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2135829273218809903",
+      "last_id": "2135829675553518010",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6306,17 +6306,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-22T20:19:35.000Z",
-          "id": "2135470327547511026",
-          "reply_to_id": "2135466641479655668",
-          "text": "stabled money should unstable to bid this"
-        },
-        {
-          "created_at": "2026-12-22T20:31:44.000Z",
-          "id": "2135473384993505730",
-          "text": "the only crypto bear case because the ultimate bull case WHAT AM I MISSING"
-        },
         {
           "created_at": "2026-12-22T20:44:40.000Z",
           "id": "2135476637655589306",
@@ -6419,10 +6408,20 @@
           "id": "2135829273218809903",
           "quoted_text": "We assessed whether Anthropic models would try to undermine human control in some situations.\n\nWith close to employee-level access, we scanned &gt;100M transcripts for misalignment, analyzed SL data &amp; RL envs, and used Slack and commit history to track the evolution of training. https://t.co/AtoVmOHJwt",
           "text": "this reads like we\u2019re well beyond any attempt at \u201calignment\u201d and \u201cguardrails.\u201d gonna be a ridiculous end to the decade man wow https://t.co/J7EtllMoVI"
+        },
+        {
+          "created_at": "2026-12-23T20:06:52.000Z",
+          "id": "2135829515154989405",
+          "reply_to_id": "2135829273218809903",
+          "text": "yo @RealChalamet read this shit"
+        },
+        {
+          "created_at": "2026-12-23T20:07:31.000Z",
+          "id": "2135829675553518010",
+          "text": "Timothee Chalamet gonna have a panic attack when he reads the METR anthropic report"
         }
       ],
       "reads": {
-        "2135473384993505730": "No call: bullish on crypto market (same view as before)",
         "2135476637655589306": "No call: bullish on btc (same view as before)",
         "2135477277882286211": "No call: bullish on crypto market (same view as before)",
         "2135477739104669779": "No call",
@@ -6439,7 +6438,9 @@
         "2135787018042876390": "No call",
         "2135802885078462932": "No call",
         "2135804369853661357": "No call",
-        "2135829273218809903": "No call"
+        "2135829273218809903": "No call",
+        "2135829515154989405": "No call",
+        "2135829675553518010": "No call"
       },
       "replies": [
         {
@@ -6534,10 +6535,6 @@
         }
       ],
       "threads": {
-        "2131473308319428833": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2131497011761304011": {
           "alerted": [
             "trade:NET:exit"
@@ -6940,12 +6937,14 @@
         },
         "2135829273218809903": {
           "alerted": [],
+          "self_replies": 1
+        },
+        "2135829675553518010": {
+          "alerted": [],
           "self_replies": 0
         }
       },
       "trading": {
-        "2135470327547511026": true,
-        "2135473384993505730": true,
         "2135476637655589306": true,
         "2135477277882286211": true,
         "2135477739104669779": false,
@@ -6978,7 +6977,9 @@
         "2135811018098143355": false,
         "2135813155531993241": false,
         "2135828254066119070": false,
-        "2135829273218809903": false
+        "2135829273218809903": false,
+        "2135829515154989405": false,
+        "2135829675553518010": false
       },
       "user_id": "1426732252768182281"
     },
@@ -9027,7 +9028,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-23",
-  "updated_at": "2026-12-23T20:06:28+00:00",
+  "updated_at": "2026-12-23T20:08:26+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
