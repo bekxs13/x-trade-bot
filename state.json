@@ -1335,7 +1335,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135801798447583232",
+      "last_id": "2135802912983097555",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1538,12 +1538,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-23T15:14:50.000Z",
-          "id": "2135756019829731621",
-          "reply_to_id": "2135755320186302779",
-          "text": "@MitterFox @WClemente He ain\u2019t wrong"
-        },
-        {
           "created_at": "2026-12-23T15:16:50.000Z",
           "id": "2135756526212251700",
           "reply_to_id": "2135756408356208689",
@@ -1633,6 +1627,12 @@
           "id": "2135801798447583232",
           "reply_to_id": "2135801551700816186",
           "text": "@jeffreywiill \ud83e\udd13"
+        },
+        {
+          "created_at": "2026-12-23T18:21:10.000Z",
+          "id": "2135802912983097555",
+          "reply_to_id": "2135802006069731765",
+          "text": "@BrickyRacks trading IPO is dangerous!  still hasnt gone thru the typical IPO correction either. fak!"
         }
       ],
       "threads": {
@@ -2064,7 +2064,6 @@
         "2135732461284053449": false,
         "2135739060593565936": true,
         "2135749754177155293": true,
-        "2135756019829731621": false,
         "2135756526212251700": false,
         "2135757145060847751": true,
         "2135757312031862807": false,
@@ -2082,7 +2081,8 @@
         "2135798495969964167": true,
         "2135800709471928601": true,
         "2135801226285740536": true,
-        "2135801798447583232": false
+        "2135801798447583232": false,
+        "2135802912983097555": true
       },
       "user_id": "1841011241877168128"
     },
@@ -6274,7 +6274,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2135787018042876390",
+      "last_id": "2135802885078462932",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6310,12 +6310,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-22T20:04:57.000Z",
-          "id": "2135466641479655668",
-          "reply_to_id": "2135465304708858105",
-          "text": "why is zcash not mooning harder is this not a complete narrative altering post"
-        },
         {
           "created_at": "2026-12-22T20:06:40.000Z",
           "id": "2135467075049242770",
@@ -6421,10 +6415,15 @@
           "id": "2135787018042876390",
           "reply_to_id": "2135782300021362704",
           "text": "+70k to grateful i\u2019m not down 70"
+        },
+        {
+          "created_at": "2026-12-23T18:21:03.000Z",
+          "id": "2135802885078462932",
+          "quoted_text": "Lab monkey prices hit record highs in China, and Threadguy goes hunting for the breeder and testing stocks that are up only:\n\n\u201cYou're not digging through the South China Morning Post.\u201d\n\n\u201cAnd so the market is up only for these, and there's a couple tickers.\u201d\n\n\u201cLook at this chart, bro.\u201d",
+          "text": "what did goodalexander know? what did the stream know https://t.co/Vul2AUcY3M"
         }
       ],
       "reads": {
-        "2135466641479655668": "VIEW bullish on ZEC",
         "2135467075049242770": "No call: bullish on ZEC (same view as before)",
         "2135467592147951954": "No call: bullish on ZEC (same view as before)",
         "2135473384993505730": "No call: bullish on crypto market (same view as before)",
@@ -6441,7 +6440,8 @@
         "2135548437504708730": "No call",
         "2135605768724332629": "No call",
         "2135782300021362704": "No call",
-        "2135787018042876390": "No call"
+        "2135787018042876390": "No call",
+        "2135802885078462932": "No call"
       },
       "replies": [
         {
@@ -6539,10 +6539,6 @@
         }
       ],
       "threads": {
-        "2131468453471285255": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2131470694265634867": {
           "alerted": [],
           "self_replies": 1
@@ -6946,10 +6942,13 @@
         "2135782300021362704": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2135802885078462932": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135466641479655668": true,
         "2135467075049242770": true,
         "2135467592147951954": true,
         "2135470327547511026": true,
@@ -6983,7 +6982,8 @@
         "2135755287311138839": false,
         "2135755984656285764": false,
         "2135782300021362704": true,
-        "2135787018042876390": true
+        "2135787018042876390": true,
+        "2135802885078462932": true
       },
       "user_id": "1426732252768182281"
     },
@@ -9033,7 +9033,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-23",
-  "updated_at": "2026-12-23T18:18:24+00:00",
+  "updated_at": "2026-12-23T18:22:30+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
