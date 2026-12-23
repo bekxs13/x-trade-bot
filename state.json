@@ -1335,7 +1335,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135802912983097555",
+      "last_id": "2135804883223925184",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1373,11 +1373,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-22T20:20:00.000Z",
-          "id": "2135470431817920989",
-          "text": "*Opus exploits ZCASH $ZEC*\n\n*Anthropic bull posts*\n\n*Traders pile in*\n\nI've seen this before!"
-        },
         {
           "created_at": "2026-12-22T20:22:13.000Z",
           "id": "2135470987810644172",
@@ -1512,10 +1507,15 @@
             "https://pbs.twimg.com/media/HaPixRnbEAAQ4gO.jpg"
           ],
           "text": "$ANT comical you guys are trading this \n\nstops here or moves to $170 imho\n\nThink some people are going to get killed in this market chop eventually come Jan https://t.co/SOzd4DensN"
+        },
+        {
+          "created_at": "2026-12-23T18:28:44.000Z",
+          "id": "2135804818941944064",
+          "quoted_text": "\ud83c\udfa7 Listen/watch the new @Edge_Pod on Spotify featuring @BigTrout300. https://t.co/ePiR9DXkVr",
+          "text": "Was a fun Pod! Thanks for having me! https://t.co/izvzTmRk2X"
         }
       ],
       "reads": {
-        "2135470431817920989": "No call: bearish on ZEC (60%, too unsure)",
         "2135470987810644172": "No call",
         "2135471472139465068": "No call",
         "2135483263670268050": "No call: bearish on btc (60%, too unsure)",
@@ -1534,15 +1534,10 @@
         "2135757145060847751": "No call",
         "2135758332040499579": "No call",
         "2135779551519314250": "No call",
-        "2135800709471928601": "No call: neutral on ANT (60%, too unsure)"
+        "2135800709471928601": "No call: neutral on ANT (60%, too unsure)",
+        "2135804818941944064": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-23T15:16:50.000Z",
-          "id": "2135756526212251700",
-          "reply_to_id": "2135756408356208689",
-          "text": "@jimmy_sheckles_ Love it"
-        },
         {
           "created_at": "2026-12-23T15:19:58.000Z",
           "id": "2135757312031862807",
@@ -1633,13 +1628,15 @@
           "id": "2135802912983097555",
           "reply_to_id": "2135802006069731765",
           "text": "@BrickyRacks trading IPO is dangerous!  still hasnt gone thru the typical IPO correction either. fak!"
+        },
+        {
+          "created_at": "2026-12-23T18:29:00.000Z",
+          "id": "2135804883223925184",
+          "reply_to_id": "2135804653719658997",
+          "text": "@DeFi_Dad @edge_pod \ud83d\ude04\ud83d\ude04\ud83d\udc4a\ud83c\udffb"
         }
       ],
       "threads": {
-        "2132941082585637267": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2132944069907419312": {
           "alerted": [],
           "self_replies": 0
@@ -2045,10 +2042,13 @@
         "2135800709471928601": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135804818941944064": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135470431817920989": true,
         "2135470987810644172": false,
         "2135471472139465068": true,
         "2135483263670268050": true,
@@ -2064,7 +2064,6 @@
         "2135732461284053449": false,
         "2135739060593565936": true,
         "2135749754177155293": true,
-        "2135756526212251700": false,
         "2135757145060847751": true,
         "2135757312031862807": false,
         "2135758332040499579": true,
@@ -2082,7 +2081,9 @@
         "2135800709471928601": true,
         "2135801226285740536": true,
         "2135801798447583232": false,
-        "2135802912983097555": true
+        "2135802912983097555": true,
+        "2135804818941944064": false,
+        "2135804883223925184": false
       },
       "user_id": "1841011241877168128"
     },
@@ -9035,7 +9036,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-23",
-  "updated_at": "2026-12-23T18:28:28+00:00",
+  "updated_at": "2026-12-23T18:30:45+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
