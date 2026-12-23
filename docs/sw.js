@@ -9,7 +9,7 @@ self.addEventListener("push", e => {
     body: d.body || "",
     tag: d.tag || undefined,
     data: {url: d.url || "./"},
-    icon: "icons/icon-192.png",
+    icon: "icons/icon-192.png?v=2",
     badge: "icons/badge-72.png",
     timestamp: d.ts ? Date.parse(d.ts) : Date.now(),
   }));

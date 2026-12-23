@@ -1250,14 +1250,14 @@ def px_str(p):
 
 def wallet_ping_text(name, e, pos=None, held=""):
     """Title and body for one event, laid out like Hyperdash's alerts:
-        ZEC 10x perp
+        ZEC 10x
         🟢 solanadoomer opened a $3.23M LONG at $645.41
     pos: the position's details (leverage) from the exchange, or from before it closed."""
     coin = coin_name(e["coin"])
     short = coin.split(":", 1)[-1]  # xyz:SP500 reads as SP500
     side = e["side"].upper()
     lev = (pos or {}).get("lev")
-    title = f"{short} spot" if e["spot"] else f"{short} {lev}x perp" if lev else f"{short} perp"
+    title = f"{short} spot" if e["spot"] else f"{short} {lev}x" if lev else short
     dot = "💀" if e["liquidated"] else "🟢" if e["side"] == "long" else "🔴"
     at = f"at {px_str(e['px'])}"
     pnl = f" · PnL {'+' if e['pnl'] >= 0 else '-'}{usd(abs(e['pnl']))}" if e["what"] in ("close", "trim") and not e["spot"] else ""
@@ -2042,7 +2042,7 @@ def send_test_pings():
     wallets = load_wallets()
     if wallets:
         addr, label = wallets[0]
-        sent += send_wallet_ping("BTC 10x perp", f"🟢 TEST PING. {wallet_name(addr, label)} opened a $250.0K LONG at $97,000.00",
+        sent += send_wallet_ping("BTC 10x", f"🟢 TEST PING. {wallet_name(addr, label)} opened a $250.0K LONG at $97,000.00",
                                  addr, "BTC", True)
     print(f"{sent} test ping(s) sent")
     return sent

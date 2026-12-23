@@ -947,20 +947,20 @@ class WalletEventsTest(unittest.TestCase):
     def test_liquidation(self):
         e = bot.wallet_events([fill("HYPE", "A", 10, 20, 10, 1, liquidation={"method": "market"})])[0]
         title, body = bot.wallet_ping_text("whale", e, {"lev": 5})
-        self.assertEqual(title, "HYPE 5x perp")
+        self.assertEqual(title, "HYPE 5x")
         self.assertEqual(body, "💀 whale got liquidated on $200 of their LONG at $20.00 · PnL +$0")
         self.assertTrue(bot.worth_ping(e))
 
     def test_ping_text(self):
         e = bot.wallet_events([fill("BTC", "B", 2, 100000, 0, 1)])[0]
         title, body = bot.wallet_ping_text("whale", e, {"lev": 20, "margin": "cross", "liq": 91000.0})
-        self.assertEqual(title, "BTC 20x perp")
+        self.assertEqual(title, "BTC 20x")
         self.assertEqual(body, "🟢 whale opened a $200.0K LONG at $100,000.00")
         e = bot.wallet_events([fill("xyz:SP500", "A", 34, 7350, -100, 1)])[0]
-        self.assertEqual(bot.wallet_ping_text("whale", e), ("SP500 perp", "🔴 whale added $249.9K to their SHORT at $7,350.00"))
+        self.assertEqual(bot.wallet_ping_text("whale", e), ("SP500", "🔴 whale added $249.9K to their SHORT at $7,350.00"))
         e = bot.wallet_events([fill("BTC", "B", 2, 99000, -2, 1, pnl="2000")])[0]
         title, body = bot.wallet_ping_text("whale", e, held="3h")
-        self.assertEqual(title, "BTC perp")
+        self.assertEqual(title, "BTC")
         self.assertEqual(body, "🔴 whale closed their $198.0K SHORT at $99,000.00 · PnL +$2.0K\nHeld 3h")
 
 
@@ -1011,7 +1011,7 @@ class WalletPollTest(Base):
         self.assertEqual(self.poll(), 0)
         self.sent = [(u, m) for u, m in self.sent if "ntfy" in u]
         titles = [m["title"] for _, m in self.sent]
-        self.assertEqual(titles, ["BTC 20x perp", "ETH 10x perp", "TSLA 5x perp", "HYPE spot"])
+        self.assertEqual(titles, ["BTC 20x", "ETH 10x", "TSLA 5x", "HYPE spot"])
         self.assertEqual([m["message"] for _, m in self.sent], [
             "🟢 big whale opened a $100.0K LONG at $100,000.00",
             "🔴 big whale closed their $14.5K SHORT at $2,900.00 · PnL +$500",
