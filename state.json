@@ -6266,7 +6266,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2135782300021362704",
+      "last_id": "2135787018042876390",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6302,11 +6302,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-22T20:02:08.000Z",
-          "id": "2135465933791801491",
-          "text": "total mert vindication"
-        },
         {
           "created_at": "2026-12-22T20:04:57.000Z",
           "id": "2135466641479655668",
@@ -6412,10 +6407,15 @@
           "id": "2135782300021362704",
           "quoted_text": "gotta tip your cap to the market makers if they actually retrace the full move",
           "text": "well that\u2019s rather unfortunate https://t.co/PzTVuqRWeY"
+        },
+        {
+          "created_at": "2026-12-23T17:18:00.000Z",
+          "id": "2135787018042876390",
+          "reply_to_id": "2135782300021362704",
+          "text": "+70k to grateful i\u2019m not down 70"
         }
       ],
       "reads": {
-        "2135465933791801491": "No call",
         "2135466641479655668": "VIEW bullish on ZEC",
         "2135467075049242770": "No call: bullish on ZEC (same view as before)",
         "2135467592147951954": "No call: bullish on ZEC (same view as before)",
@@ -6432,7 +6432,8 @@
         "2135544541134684525": "No call",
         "2135548437504708730": "No call",
         "2135605768724332629": "No call",
-        "2135782300021362704": "No call"
+        "2135782300021362704": "No call",
+        "2135787018042876390": "No call"
       },
       "replies": [
         {
@@ -6936,11 +6937,10 @@
         },
         "2135782300021362704": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2135465933791801491": false,
         "2135466641479655668": true,
         "2135467075049242770": true,
         "2135467592147951954": true,
@@ -6974,7 +6974,8 @@
         "2135626272629780860": true,
         "2135755287311138839": false,
         "2135755984656285764": false,
-        "2135782300021362704": true
+        "2135782300021362704": true,
+        "2135787018042876390": true
       },
       "user_id": "1426732252768182281"
     },
@@ -9024,7 +9025,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-23",
-  "updated_at": "2026-12-23T17:12:26+00:00",
+  "updated_at": "2026-12-23T17:18:25+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
