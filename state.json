@@ -1332,7 +1332,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135556329603465228",
+      "last_id": "2135556991397597295",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1370,12 +1370,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-22T14:52:29.000Z",
-          "id": "2135388008413343781",
-          "quoted_text": "Great callout from my favorite fish @BigTrout300 on Friday morning telling us to keep an eye on oil.\n\nEnded up finding some $USO 12/31 141c later that afternoon. Couldn't get the cleanest read on them at the time but the fills were at the ask and we saw open interest increase by 641 contracts Monday morning.\n\n$1.83 \u2192 $3.40 (+86%)\n\nShould probably listen to the fish more often lol give my guy @BigTrout300 a follow",
-          "text": "\ud83e\udd42\ud83d\udc1f\u2728\ud83c\udf7b\n\nAlways a pleasure to win with our friends! https://t.co/yEw2TaW1oy"
-        },
         {
           "created_at": "2026-12-22T16:44:57.000Z",
           "id": "2135416310993756628",
@@ -1527,10 +1521,14 @@
           "created_at": "2026-12-23T00:48:59.000Z",
           "id": "2135538123681747283",
           "text": "If they just ran Zec &amp; BTC up this high to not even retest or break thru 50k I am going to become a cam soda streamer \n\nHold me to this"
+        },
+        {
+          "created_at": "2026-12-23T02:03:32.000Z",
+          "id": "2135556885889855562",
+          "text": "Dear Mr Market Maker Man\n\nWill I get 2nd big VIX spike in Q1,\n\n(And why with MMs still buying futures, have systematics, CTAs, not gotten long again..) \n\n\ud83d\udc1f\u2728\u2721\ufe0f"
         }
       ],
       "reads": {
-        "2135388008413343781": "No call",
         "2135416310993756628": "No call: bearish on btc (65%, too unsure)",
         "2135417593922277801": "VIEW neutral on SPX",
         "2135418365825216862": "No call",
@@ -1549,15 +1547,10 @@
         "2135498379795087811": "Read together with the post it replies to",
         "2135503165068099786": "No call: bearish on btc (same view as before)",
         "2135506088229499193": "No call",
-        "2135538123681747283": "No call: bullish on btc (65%, too unsure)"
+        "2135538123681747283": "No call: bullish on btc (65%, too unsure)",
+        "2135556885889855562": "No call: bearish on stocks/macro (60%, too unsure)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-22T22:13:40.000Z",
-          "id": "2135499038074282400",
-          "reply_to_id": "2135499002015568035",
-          "text": "@dyzcrypto ahaha"
-        },
         {
           "created_at": "2026-12-22T22:17:35.000Z",
           "id": "2135500023416979961",
@@ -1646,13 +1639,15 @@
           "id": "2135556329603465228",
           "reply_to_id": "2135556205829321024",
           "text": "@tentaclepapi @FredWick7 Who can I hit up"
+        },
+        {
+          "created_at": "2026-12-23T02:03:58.000Z",
+          "id": "2135556991397597295",
+          "reply_to_id": "2135556581035319355",
+          "text": "@DineroDom0 TRUE"
         }
       ],
       "threads": {
-        "2132656645188800795": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132722781037150403": {
           "alerted": [],
           "self_replies": 0
@@ -2060,10 +2055,13 @@
         "2135538123681747283": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135556885889855562": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135388008413343781": true,
         "2135416310993756628": true,
         "2135417593922277801": true,
         "2135418365825216862": true,
@@ -2080,7 +2078,6 @@
         "2135495923216334945": true,
         "2135498377412616628": true,
         "2135498379795087811": true,
-        "2135499038074282400": false,
         "2135500023416979961": false,
         "2135501419503644917": false,
         "2135503165068099786": true,
@@ -2097,7 +2094,9 @@
         "2135547825765368142": false,
         "2135548196156002547": false,
         "2135555551593656546": true,
-        "2135556329603465228": false
+        "2135556329603465228": false,
+        "2135556885889855562": true,
+        "2135556991397597295": false
       },
       "user_id": "1841011241877168128"
     },
@@ -9043,7 +9042,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-23T02:02:40+00:00",
+  "updated_at": "2026-12-23T02:04:29+00:00",
   "wallets": {
     "0xbf732ea04197942783e34730ed6e0f6099575d58": {
       "account_value": 471666.0,
