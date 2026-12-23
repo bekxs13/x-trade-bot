@@ -6270,7 +6270,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2135828254066119070",
+      "last_id": "2135829273218809903",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6306,11 +6306,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-22T20:08:43.000Z",
-          "id": "2135467592147951954",
-          "text": "what were you doing the day anthropic publicly entered war for cryptography on the side of crypto?"
-        },
         {
           "created_at": "2026-12-22T20:19:35.000Z",
           "id": "2135470327547511026",
@@ -6418,10 +6413,15 @@
           "id": "2135804369853661357",
           "reply_to_id": "2135802885078462932",
           "text": "timestamp"
+        },
+        {
+          "created_at": "2026-12-23T20:05:55.000Z",
+          "id": "2135829273218809903",
+          "quoted_text": "We assessed whether Anthropic models would try to undermine human control in some situations.\n\nWith close to employee-level access, we scanned &gt;100M transcripts for misalignment, analyzed SL data &amp; RL envs, and used Slack and commit history to track the evolution of training. https://t.co/AtoVmOHJwt",
+          "text": "this reads like we\u2019re well beyond any attempt at \u201calignment\u201d and \u201cguardrails.\u201d gonna be a ridiculous end to the decade man wow https://t.co/J7EtllMoVI"
         }
       ],
       "reads": {
-        "2135467592147951954": "No call: bullish on ZEC (same view as before)",
         "2135473384993505730": "No call: bullish on crypto market (same view as before)",
         "2135476637655589306": "No call: bullish on btc (same view as before)",
         "2135477277882286211": "No call: bullish on crypto market (same view as before)",
@@ -6438,7 +6438,8 @@
         "2135782300021362704": "No call",
         "2135787018042876390": "No call",
         "2135802885078462932": "No call",
-        "2135804369853661357": "No call"
+        "2135804369853661357": "No call",
+        "2135829273218809903": "No call"
       },
       "replies": [
         {
@@ -6533,10 +6534,6 @@
         }
       ],
       "threads": {
-        "2131470694265634867": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2131473308319428833": {
           "alerted": [],
           "self_replies": 1
@@ -6940,10 +6937,13 @@
         "2135802885078462932": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2135829273218809903": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135467592147951954": true,
         "2135470327547511026": true,
         "2135473384993505730": true,
         "2135476637655589306": true,
@@ -6977,7 +6977,8 @@
         "2135810470242050056": false,
         "2135811018098143355": false,
         "2135813155531993241": false,
-        "2135828254066119070": false
+        "2135828254066119070": false,
+        "2135829273218809903": false
       },
       "user_id": "1426732252768182281"
     },
@@ -9026,7 +9027,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-23",
-  "updated_at": "2026-12-23T20:04:25+00:00",
+  "updated_at": "2026-12-23T20:06:28+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
