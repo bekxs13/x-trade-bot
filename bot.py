@@ -1286,12 +1286,15 @@ def send_wallet_ping(title, body, addr, coin, up, dry_run=False):
     url = f"{dashboard_url()}#w/{addr}" if dashboard_url() else hd
     if dry_run:
         print(f"{title}\n{body}\n")
-        return
+        return 0
     env = os.environ
+    sent = 0
     devices = push_devices() if env.get("VAPID_PRIVATE_KEY") else []
     if devices:
         try:
             send_push(devices, title, body, url, f"hl-{addr[-6:]}-{coin}")
+            sent += 1
+            print("  sent to app")
         except requests.RequestException as e:
             print(f"  app push failed: {e}", file=sys.stderr)
     topic = env.get("NTFY_WALLETS_TOPIC") or env.get("NTFY_TOPIC")
@@ -1303,6 +1306,8 @@ def send_wallet_ping(title, body, addr, coin, up, dry_run=False):
         headers = {"Authorization": f"Bearer {env['NTFY_TOKEN']}"} if env.get("NTFY_TOKEN") else {}
         try:
             requests.post(env.get("NTFY_SERVER") or "https://ntfy.sh", json=msg, headers=headers, timeout=15).raise_for_status()
+            sent += 1
+            print("  sent to ntfy")
         except requests.RequestException as e:
             print(f"  ntfy send failed: {e}", file=sys.stderr)
     if env.get("DISCORD_WEBHOOK_URL"):
@@ -1317,6 +1322,7 @@ def send_wallet_ping(title, body, addr, coin, up, dry_run=False):
             send_telegram(env["TELEGRAM_BOT_TOKEN"], env["TELEGRAM_CHAT_ID"], title, body, hd)
         except requests.RequestException as e:
             print(f"  telegram send failed: {e}", file=sys.stderr)
+    return sent
 
 
 def worth_ping(e):
@@ -2034,6 +2040,11 @@ def send_test_pings():
     prev = {"stance": "bullish", "since": "2026-10-01"}
     sent = notify("trade", "based16z", unit, trade, None, ["BTC: $84,000.00"], log=False)
     sent += notify("bias", "based16z", unit, view, prev, [], log=False)
+    wallets = load_wallets()
+    if wallets:
+        addr, label = wallets[0]
+        sent += send_wallet_ping(f"TEST PING. {wallet_name(addr, label)} opened LONG BTC",
+                                 "$250.0k at $97,000.00 · 10x cross · liq $88,000.00", addr, "BTC", True)
     print(f"{sent} test ping(s) sent")
     return sent
 
