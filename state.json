@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135827996959477919",
+      "last_id": "2135828822582833494",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -556,12 +556,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-22T08:50:29.000Z",
-          "id": "2135296907933347950",
-          "reply_to_id": "2135296466268950690",
-          "text": "@0xKNL__ Yeah I actually fried myself and took a dumb stop on the close oh well"
-        },
-        {
           "created_at": "2026-12-22T08:52:16.000Z",
           "id": "2135297357512409242",
           "reply_to_id": "2135297061436391549",
@@ -647,6 +641,12 @@
           "id": "2135826012508479790",
           "reply_to_id": "2135821254817124553",
           "text": "@blknoiz06 Low given realized and how otm, imo, ppl def don\u2019t blv in that outcome is what it says to me"
+        },
+        {
+          "created_at": "2026-12-23T20:04:07.000Z",
+          "id": "2135828822582833494",
+          "reply_to_id": "2135787519119897078",
+          "text": "@ducksays Yes but by that time 18.5m would be worth what the 800k is now except likely less because top of K will compound harder than that"
         }
       ],
       "threads": {
@@ -1078,7 +1078,6 @@
         }
       },
       "trading": {
-        "2135296907933347950": true,
         "2135297357512409242": true,
         "2135298991332151701": true,
         "2135430686911627456": true,
@@ -1112,7 +1111,8 @@
         "2135749155280847225": true,
         "2135820307600392602": true,
         "2135826012508479790": true,
-        "2135827996959477919": true
+        "2135827996959477919": true,
+        "2135828822582833494": true
       },
       "user_id": "1446541960181858315"
     },
@@ -9026,7 +9026,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-23",
-  "updated_at": "2026-12-23T20:02:35+00:00",
+  "updated_at": "2026-12-23T20:04:25+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
