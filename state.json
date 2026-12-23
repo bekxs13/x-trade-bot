@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135882968803803576",
+      "last_id": "2135884624756621386",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,11 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-22T20:24:06.000Z",
-          "id": "2135471464078049331",
-          "text": "BBG: Claude fixing cryptocurrency because Claude wants to use it as money"
-        },
-        {
           "created_at": "2026-12-22T20:24:35.000Z",
           "id": "2135471586291728792",
           "reply_to_id": "2135471464078049331",
@@ -533,10 +528,14 @@
           "id": "2135878124479062082",
           "reply_to_id": "2135878000340082867",
           "text": "@KrisAbdelmessih wdyt"
+        },
+        {
+          "created_at": "2026-12-23T23:45:52.000Z",
+          "id": "2135884624756621386",
+          "text": "Babe this 7 leg parlay is hedging our small business"
         }
       ],
       "reads": {
-        "2135471464078049331": "No call",
         "2135471586291728792": "Read together with the post it replies to",
         "2135472279744020817": "No call",
         "2135475947327644055": "TRADE LONG IBIT",
@@ -551,7 +550,8 @@
         "2135749155280847225": "No call",
         "2135820307600392602": "No call",
         "2135827996959477919": "No call",
-        "2135835208117321749": "No call"
+        "2135835208117321749": "No call",
+        "2135884624756621386": "No call"
       },
       "replies": [
         {
@@ -646,10 +646,6 @@
         }
       ],
       "threads": {
-        "2130151201664573929": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130157226329317740": {
           "alerted": [
             "bias:hype:bullish"
@@ -1071,10 +1067,13 @@
         "2135835208117321749": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135884624756621386": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135471464078049331": false,
         "2135471586291728792": false,
         "2135472009827991670": true,
         "2135472279744020817": true,
@@ -1108,7 +1107,8 @@
         "2135878000340082867": true,
         "2135878124479062082": false,
         "2135882274662920574": true,
-        "2135882968803803576": false
+        "2135882968803803576": false,
+        "2135884624756621386": false
       },
       "user_id": "1446541960181858315"
     },
@@ -9032,7 +9032,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-23",
-  "updated_at": "2026-12-23T23:44:29+00:00",
+  "updated_at": "2026-12-23T23:46:31+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
