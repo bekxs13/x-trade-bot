@@ -1335,7 +1335,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135753663746539988",
+      "last_id": "2135754111480107147",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1533,21 +1533,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-23T14:08:19.000Z",
-          "id": "2135739281423618296",
-          "images": [
-            "https://pbs.twimg.com/tweet_video_thumb/HaOrjgOa0AAWEQh.jpg"
-          ],
-          "reply_to_id": "2135738713275846718",
-          "text": "@Shishir42069 https://t.co/MaPvOQkKtL"
-        },
-        {
-          "created_at": "2026-12-23T14:10:23.000Z",
-          "id": "2135739801190175011",
-          "reply_to_id": "2135739363665547530",
-          "text": "@benjii Yup"
-        },
-        {
           "created_at": "2026-12-23T14:14:44.000Z",
           "id": "2135740898042601679",
           "reply_to_id": "2135740744283607460",
@@ -1624,6 +1609,18 @@
           "id": "2135753663746539988",
           "reply_to_id": "2135753510864248983",
           "text": "@TonySeverinoCMT Dude idk I\u2019ve been sleeping like ass\n\nI\u2019ve been trying to walk or like lower my energy before bed so that might be it\n\nBut I keep waking up and not falling back asleep sometimes"
+        },
+        {
+          "created_at": "2026-12-23T15:06:55.000Z",
+          "id": "2135754029619872123",
+          "reply_to_id": "2135753678032351265",
+          "text": "@enwitcrypto Open interest = perps"
+        },
+        {
+          "created_at": "2026-12-23T15:07:15.000Z",
+          "id": "2135754111480107147",
+          "reply_to_id": "2135753865530360120",
+          "text": "@0xhypebae Open interest = Perp driven rally\n\nVery little spot wanted to participate"
         }
       ],
       "threads": {
@@ -2058,8 +2055,6 @@
         "2135562495209464125": false,
         "2135732461284053449": false,
         "2135739060593565936": true,
-        "2135739281423618296": false,
-        "2135739801190175011": false,
         "2135740898042601679": false,
         "2135740998328479878": false,
         "2135741025276895252": false,
@@ -2073,7 +2068,9 @@
         "2135751745569755506": false,
         "2135751967943356925": false,
         "2135753341728940233": true,
-        "2135753663746539988": false
+        "2135753663746539988": false,
+        "2135754029619872123": true,
+        "2135754111480107147": true
       },
       "user_id": "1841011241877168128"
     },
@@ -9013,7 +9010,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-23",
-  "updated_at": "2026-12-23T15:06:21+00:00",
+  "updated_at": "2026-12-23T15:08:24+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
@@ -9395,8 +9392,8 @@
       }
     },
     "0xbf732ea04197942783e34730ed6e0f6099575d58": {
-      "account_value": 386875.0,
-      "checked_at": "2026-12-23T14:34:19+00:00",
+      "account_value": 453192.0,
+      "checked_at": "2026-12-23T15:08:21+00:00",
       "closed": [
         {
           "closed": "2026-12-23T02:41:56+00:00",
@@ -9422,18 +9419,18 @@
         }
       ],
       "label": "solanadoomer",
-      "last_ms": 1798036354595,
+      "last_ms": 1798038406414,
       "positions": {
         "ETH": {
-          "entry": 1506.57,
+          "entry": 1505.33,
           "lev": 25,
-          "liq": 1659.6633614227,
+          "liq": 1627.9026836418,
           "margin": "cross",
           "opened": "2026-12-23T13:34:51+00:00",
           "side": "short",
-          "size": -2500.0,
-          "upnl": 32439.64751,
-          "value": 3734000.0
+          "size": -3000.0,
+          "upnl": 21704.02835,
+          "value": 4494300.0
         }
       }
     },
