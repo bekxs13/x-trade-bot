@@ -1237,12 +1237,12 @@
         },
         "spx": {
           "market": "stocks",
-          "post_id": "2135417593922277801",
-          "reason": "Calls it 'very neutral day', notes rejection off 50D EMA and lack of buyers, shifting from the recorded bullish SPX view.",
+          "post_id": "2135881691235569898",
+          "reason": "After 7400 hit, says 'expecting Charm Up tomorrow' for week completion, a near-term bullish call versus recorded neutral SPX view.",
           "scope": "SPX",
-          "since": "2026-12-22",
-          "stance": "neutral",
-          "updated_at": "2026-12-22T16:50:03.000Z"
+          "since": "2026-12-23",
+          "stance": "bullish",
+          "updated_at": "2026-12-23T23:34:12.000Z"
         },
         "stocks/macro": {
           "market": "stocks",
@@ -1329,7 +1329,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135856346763554885",
+      "last_id": "2135881691235569898",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1367,15 +1367,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-22T20:22:13.000Z",
-          "id": "2135470987810644172",
-          "images": [
-            "https://pbs.twimg.com/media/HaK3imVbkAAuyzh.png"
-          ],
-          "reply_to_id": "2135470431817920989",
-          "text": "LMAOOOOOOOOOOOOOOOOOO https://t.co/uf4TRTP1o3"
-        },
         {
           "created_at": "2026-12-22T20:24:08.000Z",
           "id": "2135471472139465068",
@@ -1507,10 +1498,18 @@
           "id": "2135804818941944064",
           "quoted_text": "\ud83c\udfa7 Listen/watch the new @Edge_Pod on Spotify featuring @BigTrout300. https://t.co/ePiR9DXkVr",
           "text": "Was a fun Pod! Thanks for having me! https://t.co/izvzTmRk2X"
+        },
+        {
+          "created_at": "2026-12-23T23:34:12.000Z",
+          "id": "2135881691235569898",
+          "images": [
+            "https://pbs.twimg.com/media/HaQs-PsaoAA1mVu.jpg"
+          ],
+          "quoted_text": "I am like 90% sure we are going to 7400 SPX (week/EOM thing. Mechanical Bid is too strong end of Quarter, like September.)",
+          "text": "Hit in SPX Cash session in AH, expecting Charm Up tomorrow for shortened trading week completion.\n\nCongrats to anyone who tailed! #Sp500 #Spy https://t.co/qtk3WAw4KW https://t.co/FesroX5jvs"
         }
       ],
       "reads": {
-        "2135470987810644172": "No call",
         "2135471472139465068": "No call",
         "2135483263670268050": "No call: bearish on btc (60%, too unsure)",
         "2135494273999179838": "No call",
@@ -1529,7 +1528,8 @@
         "2135758332040499579": "No call",
         "2135779551519314250": "No call",
         "2135800709471928601": "No call: neutral on ANT (60%, too unsure)",
-        "2135804818941944064": "No call"
+        "2135804818941944064": "No call",
+        "2135881691235569898": "VIEW bullish on SPX"
       },
       "replies": [
         {
@@ -1631,10 +1631,6 @@
         }
       ],
       "threads": {
-        "2132944069907419312": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2133016968391520336": {
           "alerted": [],
           "self_replies": 0
@@ -2040,10 +2036,15 @@
         "2135804818941944064": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135881691235569898": {
+          "alerted": [
+            "bias:spx:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135470987810644172": false,
         "2135471472139465068": true,
         "2135483263670268050": true,
         "2135494273999179838": false,
@@ -2077,7 +2078,8 @@
         "2135807647198879818": false,
         "2135817828125299111": false,
         "2135818804584480841": false,
-        "2135856346763554885": false
+        "2135856346763554885": false,
+        "2135881691235569898": true
       },
       "user_id": "1841011241877168128"
     },
@@ -2457,7 +2459,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2135851033230233644",
+      "last_id": "2135881237893960079",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2854,12 +2856,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-23T18:51:17.000Z",
-          "id": "2135810493289754761",
-          "reply_to_id": "2135793388955869246",
-          "text": "spcx is largely dependent on execution for next year on how much GW they can get deployed & rented out + how efficient they will be w/ starship launches + less so on grok adoption & X adoption imo, but in the case that they execute well on the former and guide aggressively their rev numbers will be much higher than they currently are today + outlook will be very bullish & its consolidated for ~6 months now around the lows\n\nant is dependent on agentic adoption of claude @ enterprise level & how effective they are w/ frontier models on R&D of diff industries, i already attempted shorting this into expectation that unlocks would impact price but it ripped through which is a sign, think the float is still reasonably small compared to how much demand its getting on buyside as the cleanest way to buy exposure to asi happening over next few years, think their FY2026 earnings will dictate a lot of the price action following but until then the supply unlocks are small, & the bullish news flow seems like its going to be pretty aggressive, what im realizing with the labs stocks is that they can continuously put out information about how they are progressing internally that is hard to even verify externally and is very good for bullish sentiment on stock price\n\nmacro i agree is bearish w/ dollar strength + rates + inflation, but i think the market will put more weight on if ai capex is flowing through to revenues than rates, cos if these companies start making a lot more money anyways even in tougher conditions then it wont matter\n\njust dont think its as straightforward as ppl are making it seem i dont have a good read in either direction for 2027"
-        },
-        {
           "created_at": "2026-12-23T18:55:04.000Z",
           "id": "2135811443673141701",
           "reply_to_id": "2135804478389710956",
@@ -2942,6 +2938,12 @@
           "id": "2135851033230233644",
           "reply_to_id": "2135848018729705556",
           "text": "@sterlingcrispin lol"
+        },
+        {
+          "created_at": "2026-12-23T23:32:24.000Z",
+          "id": "2135881237893960079",
+          "reply_to_id": "2135865084350206082",
+          "text": "@flim_flamdegen took me about a few days late to realize this but yea"
         }
       ],
       "threads": {
@@ -3396,7 +3398,6 @@
         "2135755490001125876": true,
         "2135755810613383275": true,
         "2135803807775023415": true,
-        "2135810493289754761": true,
         "2135811443673141701": false,
         "2135811862361169922": false,
         "2135812989794033752": false,
@@ -3413,7 +3414,8 @@
         "2135846453931094171": true,
         "2135849559527956899": false,
         "2135849779985059856": false,
-        "2135851033230233644": false
+        "2135851033230233644": false,
+        "2135881237893960079": false
       },
       "user_id": "973261472"
     },
@@ -9029,7 +9031,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-23",
-  "updated_at": "2026-12-23T23:32:25+00:00",
+  "updated_at": "2026-12-23T23:34:34+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
@@ -9411,8 +9413,8 @@
       }
     },
     "0xbf732ea04197942783e34730ed6e0f6099575d58": {
-      "account_value": 111281.42804,
-      "checked_at": "2026-12-23T23:32:22+00:00",
+      "account_value": 190416.32076,
+      "checked_at": "2026-12-23T23:34:24+00:00",
       "closed": [
         {
           "closed": "2026-12-23T02:41:56+00:00",
@@ -9449,18 +9451,18 @@
         }
       ],
       "label": "solanadoomer",
-      "last_ms": 1798068727337,
+      "last_ms": 1798068858977,
       "positions": {
         "xyz:ANT": {
-          "entry": 155.7819,
+          "entry": 155.6816,
           "lev": 10,
-          "liq": 203.1437263289,
+          "liq": 180.0686597199,
           "margin": "cross",
           "opened": "2026-12-23T23:32:07+00:00",
           "side": "short",
-          "size": -7105.64,
-          "upnl": 368.9822,
-          "value": 1106561.3172
+          "size": -12235.98,
+          "upnl": 2100.119,
+          "value": 1902817.2498
         }
       }
     },
