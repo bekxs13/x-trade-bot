@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135637744621920369",
+      "last_id": "2135638417631559889",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -565,12 +565,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-22T06:01:27.000Z",
-          "id": "2135254369289515069",
-          "reply_to_id": "2135253481816535249",
-          "text": "@TheMoonIsSour @Franny8 Kek, is an interesting spot with semi analysis agro pushing obvious semi nuke narrative but at range highs in a thin mkt. wit soxl aum back to 17b and vix lows. Weird close td tho we see. Is it \u201ctoo obvious\u201d or we just online and early as usual"
-        },
-        {
           "created_at": "2026-12-22T08:10:21.000Z",
           "id": "2135286807679967337",
           "reply_to_id": "2135286309510111552",
@@ -656,6 +650,12 @@
           "id": "2135637639386612069",
           "reply_to_id": "2135635942291681482",
           "text": "@0xKNL__ Idts bad memes"
+        },
+        {
+          "created_at": "2026-12-23T07:27:31.000Z",
+          "id": "2135638417631559889",
+          "reply_to_id": "2135635464115945530",
+          "text": "@BittexXBT Time is moving left to right here ye?"
         }
       ],
       "threads": {
@@ -1087,7 +1087,6 @@
         }
       },
       "trading": {
-        "2135254369289515069": true,
         "2135285894022324475": true,
         "2135286321467867449": true,
         "2135286807679967337": true,
@@ -1121,7 +1120,8 @@
         "2135595043763495219": false,
         "2135631636620308896": true,
         "2135637639386612069": false,
-        "2135637744621920369": true
+        "2135637744621920369": true,
+        "2135638417631559889": true
       },
       "user_id": "1446541960181858315"
     },
@@ -9030,7 +9030,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-23T07:26:27+00:00",
+  "updated_at": "2026-12-23T07:28:23+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
@@ -9401,8 +9401,8 @@
       }
     },
     "0xbf732ea04197942783e34730ed6e0f6099575d58": {
-      "account_value": 375350.0,
-      "checked_at": "2026-12-23T03:30:28+00:00",
+      "account_value": 0.0,
+      "checked_at": "2026-12-23T07:28:18+00:00",
       "closed": [
         {
           "closed": "2026-12-23T02:41:56+00:00",
@@ -9414,23 +9414,22 @@
           "px": 729.43235123334,
           "side": "long",
           "value": 4376594.11
+        },
+        {
+          "closed": "2026-12-23T07:26:42+00:00",
+          "coin": "ETH",
+          "entry": 1514.71,
+          "liquidated": false,
+          "opened": "2026-12-23T03:29:50+00:00",
+          "pnl": -29730.8,
+          "px": 1526.602320616,
+          "side": "short",
+          "value": 3816505.8
         }
       ],
       "label": "solanadoomer",
-      "last_ms": 1797996590557,
-      "positions": {
-        "ETH": {
-          "entry": 1514.71,
-          "lev": 25,
-          "liq": 1680.4963404659,
-          "margin": "cross",
-          "opened": "2026-12-23T03:29:50+00:00",
-          "side": "short",
-          "size": -2500.0,
-          "upnl": -3551.7347,
-          "value": 3790350.0
-        }
-      }
+      "last_ms": 1798010802918,
+      "positions": {}
     },
     "0xd47587702a91731dc1089b5db0932cf820151a91": {
       "account_value": 1682013.766997,
