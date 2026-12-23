@@ -3836,7 +3836,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2135544687733743842",
+      "last_id": "2135565239035060266",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3872,12 +3872,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-20T06:52:25.000Z",
-          "id": "2134542421480579541",
-          "quoted_text": "omg Timoth\u00e9e Chalamet just dropped an F-bomb live on SNL during his \"goodnights\" segment while improvising a plea to the government to create guardrails on AI. here's what he said, and keep an eye on everyone's reaction around him:\n\n\"I wanna say one thing. I'm not trying to dampen the mood, but this is a big platform. I'm no expert on this subject. I've got no moral high ground, but the people that are experts on this artificial intelligence stuff, they're saying we need guardrails. I'm no exper",
-          "text": "based????????!!!!! https://t.co/OLk7Bptdgu"
-        },
         {
           "created_at": "2026-12-20T16:36:29.000Z",
           "id": "2134689404522484071",
@@ -4004,10 +3998,14 @@
           ],
           "quoted_text": "my t-shirt saying Claude should never \u201ckill or disempower *a large fraction of humanity*\u201d or \u201cseize *illegitimate* forms of *extreme* societal\u2026control\u201d is raising a lot of questions answered my by t-shirt saying\u2026 (from Claude\u2019s constitution) https://t.co/AzkYYNPb9b",
           "text": "https://t.co/Y1T4ZEdDRI https://t.co/MxcjTOAQfD"
+        },
+        {
+          "created_at": "2026-12-23T02:36:44.000Z",
+          "id": "2135565239035060266",
+          "text": "my takeaway from watching dune part 3 is that i enjoy bangs"
         }
       ],
       "reads": {
-        "2134542421480579541": "No call",
         "2134689404522484071": "No call",
         "2134690085266198627": "No call",
         "2134746148573262294": "No call",
@@ -4022,7 +4020,8 @@
         "2135038829388017934": "No call",
         "2135177730060619937": "No call",
         "2135208260454240457": "No call",
-        "2135403717059096918": "No call"
+        "2135403717059096918": "No call",
+        "2135565239035060266": "No call"
       },
       "replies": [
         {
@@ -4117,10 +4116,6 @@
         }
       ],
       "threads": {
-        "2129406948860743813": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129625973050282146": {
           "alerted": [],
           "self_replies": 0
@@ -4516,10 +4511,13 @@
         "2135403717059096918": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135565239035060266": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134542421480579541": false,
         "2134689404522484071": false,
         "2134690085266198627": false,
         "2134746148573262294": false,
@@ -4553,7 +4551,8 @@
         "2135403717059096918": false,
         "2135413399198617871": false,
         "2135458211625111594": false,
-        "2135544687733743842": false
+        "2135544687733743842": false,
+        "2135565239035060266": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9031,7 +9030,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-23T02:34:27+00:00",
+  "updated_at": "2026-12-23T02:38:30+00:00",
   "wallets": {
     "0xbf732ea04197942783e34730ed6e0f6099575d58": {
       "account_value": 471666.0,
@@ -9050,6 +9049,37 @@
           "size": 6000.0,
           "upnl": 562441.0423,
           "value": 4544940.0
+        }
+      }
+    },
+    "0xd47587702a91731dc1089b5db0932cf820151a91": {
+      "account_value": 1682013.766997,
+      "checked_at": "2026-12-23T02:38:22+00:00",
+      "closed": [],
+      "label": "0xmoneyprinter",
+      "last_ms": 1797993502920,
+      "positions": {
+        "HYPE": {
+          "entry": 54.6343,
+          "lev": 5,
+          "liq": 90.29233049,
+          "margin": "cross",
+          "opened": "",
+          "side": "short",
+          "size": -101408.33,
+          "upnl": -1172038.182177,
+          "value": 6712420.17936
+        },
+        "UNI": {
+          "entry": 5.38747,
+          "lev": 10,
+          "liq": 30.7370957942,
+          "margin": "cross",
+          "opened": "",
+          "side": "short",
+          "size": -92150.0,
+          "upnl": 108006.892611,
+          "value": 388449.11
         }
       }
     }
