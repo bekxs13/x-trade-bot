@@ -1335,7 +1335,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135536147774525592",
+      "last_id": "2135538123681747283",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1373,11 +1373,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-22T14:43:39.000Z",
-          "id": "2135385784945688656",
-          "text": "Customer owns the Fly today targeting a rotation into SPX 7300 &gt; 7250. \n\nIf 7300 holds thru year end, good for bulls. \n\nIf not..\n\nI think we have some poor lows to go retest! (By that point I think it\u2019s night night.)"
-        },
         {
           "created_at": "2026-12-22T14:52:29.000Z",
           "id": "2135388008413343781",
@@ -1530,10 +1525,14 @@
           "created_at": "2026-12-22T22:41:41.000Z",
           "id": "2135506088229499193",
           "text": "You don't long or short 1 candle, you wait for EXHAUSTION.\n\n(That applies to sellers &amp; buyers)"
+        },
+        {
+          "created_at": "2026-12-23T00:48:59.000Z",
+          "id": "2135538123681747283",
+          "text": "If they just ran Zec &amp; BTC up this high to not even retest or break thru 50k I am going to become a cam soda streamer \n\nHold me to this"
         }
       ],
       "reads": {
-        "2135385784945688656": "No call: bearish on SPX (60%, too unsure)",
         "2135388008413343781": "No call",
         "2135416310993756628": "No call: bearish on btc (65%, too unsure)",
         "2135417593922277801": "VIEW neutral on SPX",
@@ -1552,7 +1551,8 @@
         "2135498377412616628": "No call: bullish on btc (65%, too unsure)",
         "2135498379795087811": "Read together with the post it replies to",
         "2135503165068099786": "No call: bearish on btc (same view as before)",
-        "2135506088229499193": "No call"
+        "2135506088229499193": "No call",
+        "2135538123681747283": "No call: bullish on btc (65%, too unsure)"
       },
       "replies": [
         {
@@ -1659,10 +1659,6 @@
         }
       ],
       "threads": {
-        "2132641969667289130": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132656645188800795": {
           "alerted": [],
           "self_replies": 0
@@ -2070,10 +2066,13 @@
         "2135506088229499193": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135538123681747283": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135385784945688656": true,
         "2135388008413343781": true,
         "2135416310993756628": true,
         "2135417593922277801": true,
@@ -2107,7 +2106,8 @@
         "2135506984384565453": false,
         "2135507033952850168": false,
         "2135507069285621818": true,
-        "2135536147774525592": false
+        "2135536147774525592": false,
+        "2135538123681747283": true
       },
       "user_id": "1841011241877168128"
     },
@@ -9050,7 +9050,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-23T00:42:25+00:00",
+  "updated_at": "2026-12-23T00:50:28+00:00",
   "wallets": {
     "0xbf732ea04197942783e34730ed6e0f6099575d58": {
       "account_value": 869505.76525,
