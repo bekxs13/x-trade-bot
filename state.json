@@ -9030,7 +9030,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-23T02:40:30+00:00",
+  "updated_at": "2026-12-23T02:42:24+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
@@ -9359,24 +9359,24 @@
       }
     },
     "0xbf732ea04197942783e34730ed6e0f6099575d58": {
-      "account_value": 471666.0,
-      "checked_at": "2026-12-23T01:18:20+00:00",
-      "closed": [],
-      "label": "solanadoomer",
-      "last_ms": 1797988600242,
-      "positions": {
-        "ZEC": {
+      "account_value": 0.0,
+      "checked_at": "2026-12-23T02:42:22+00:00",
+      "closed": [
+        {
+          "closed": "2026-12-23T02:41:56+00:00",
+          "coin": "ZEC",
           "entry": 663.7498,
-          "lev": 10,
-          "liq": 591.0106375591,
-          "margin": "cross",
+          "liquidated": false,
           "opened": "",
+          "pnl": 394095.31,
+          "px": 729.43235123334,
           "side": "long",
-          "size": 6000.0,
-          "upnl": 562441.0423,
-          "value": 4544940.0
+          "value": 4376594.11
         }
-      }
+      ],
+      "label": "solanadoomer",
+      "last_ms": 1797993716459,
+      "positions": {}
     },
     "0xd47587702a91731dc1089b5db0932cf820151a91": {
       "account_value": 1682013.766997,
