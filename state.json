@@ -9029,7 +9029,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-23",
-  "updated_at": "2026-12-23T23:30:27+00:00",
+  "updated_at": "2026-12-23T23:32:25+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
@@ -9411,8 +9411,8 @@
       }
     },
     "0xbf732ea04197942783e34730ed6e0f6099575d58": {
-      "account_value": 0.0,
-      "checked_at": "2026-12-23T23:30:24+00:00",
+      "account_value": 111281.42804,
+      "checked_at": "2026-12-23T23:32:22+00:00",
       "closed": [
         {
           "closed": "2026-12-23T02:41:56+00:00",
@@ -9449,8 +9449,20 @@
         }
       ],
       "label": "solanadoomer",
-      "last_ms": 1798068610439,
-      "positions": {}
+      "last_ms": 1798068727337,
+      "positions": {
+        "xyz:ANT": {
+          "entry": 155.7819,
+          "lev": 10,
+          "liq": 203.1437263289,
+          "margin": "cross",
+          "opened": "2026-12-23T23:32:07+00:00",
+          "side": "short",
+          "size": -7105.64,
+          "upnl": 368.9822,
+          "value": 1106561.3172
+        }
+      }
     },
     "0xd47587702a91731dc1089b5db0932cf820151a91": {
       "account_value": 1682013.766997,
