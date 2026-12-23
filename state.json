@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135882274662920574",
+      "last_id": "2135882968803803576",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -555,12 +555,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-22T18:31:24.000Z",
-          "id": "2135443101737246778",
-          "reply_to_id": "2135430943712375026",
-          "text": "@_OH_71 Yeah it was crazy higher before iirc. Still p high tho"
-        },
-        {
           "created_at": "2026-12-22T20:26:16.000Z",
           "id": "2135472009827991670",
           "reply_to_id": "2135471771268657351",
@@ -643,6 +637,12 @@
           "id": "2135882274662920574",
           "reply_to_id": "2135882088465539537",
           "text": "@KrisAbdelmessih yeah tried 200c jan15 td lessee interesting ty"
+        },
+        {
+          "created_at": "2026-12-23T23:39:17.000Z",
+          "id": "2135882968803803576",
+          "reply_to_id": "2135882420746633652",
+          "text": "@KrisAbdelmessih ya I think about it similarly"
         }
       ],
       "threads": {
@@ -1074,7 +1074,6 @@
         }
       },
       "trading": {
-        "2135443101737246778": false,
         "2135471464078049331": false,
         "2135471586291728792": false,
         "2135472009827991670": true,
@@ -1108,7 +1107,8 @@
         "2135848964029366478": true,
         "2135878000340082867": true,
         "2135878124479062082": false,
-        "2135882274662920574": true
+        "2135882274662920574": true,
+        "2135882968803803576": false
       },
       "user_id": "1446541960181858315"
     },
@@ -9028,7 +9028,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-23",
-  "updated_at": "2026-12-23T23:38:26+00:00",
+  "updated_at": "2026-12-23T23:40:38+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
