@@ -6275,7 +6275,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2135803867887714404",
+      "last_id": "2135804369853661357",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6311,11 +6311,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-22T20:06:40.000Z",
-          "id": "2135467075049242770",
-          "text": "anthropic just declared zcash \u201cthe most sophisticated cryptography ever developed\u201d and it only trades at $10b?"
-        },
         {
           "created_at": "2026-12-22T20:08:43.000Z",
           "id": "2135467592147951954",
@@ -6422,10 +6417,15 @@
           "id": "2135802885078462932",
           "quoted_text": "Lab monkey prices hit record highs in China, and Threadguy goes hunting for the breeder and testing stocks that are up only:\n\n\u201cYou're not digging through the South China Morning Post.\u201d\n\n\u201cAnd so the market is up only for these, and there's a couple tickers.\u201d\n\n\u201cLook at this chart, bro.\u201d",
           "text": "what did goodalexander know? what did the stream know https://t.co/Vul2AUcY3M"
+        },
+        {
+          "created_at": "2026-12-23T18:26:57.000Z",
+          "id": "2135804369853661357",
+          "reply_to_id": "2135802885078462932",
+          "text": "timestamp"
         }
       ],
       "reads": {
-        "2135467075049242770": "No call: bullish on ZEC (same view as before)",
         "2135467592147951954": "No call: bullish on ZEC (same view as before)",
         "2135473384993505730": "No call: bullish on crypto market (same view as before)",
         "2135476637655589306": "No call: bullish on btc (same view as before)",
@@ -6442,7 +6442,8 @@
         "2135605768724332629": "No call",
         "2135782300021362704": "No call",
         "2135787018042876390": "No call",
-        "2135802885078462932": "No call"
+        "2135802885078462932": "No call",
+        "2135804369853661357": "No call"
       },
       "replies": [
         {
@@ -6946,11 +6947,10 @@
         },
         "2135802885078462932": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2135467075049242770": true,
         "2135467592147951954": true,
         "2135470327547511026": true,
         "2135473384993505730": true,
@@ -6984,7 +6984,8 @@
         "2135782300021362704": true,
         "2135787018042876390": true,
         "2135802885078462932": true,
-        "2135803867887714404": false
+        "2135803867887714404": false,
+        "2135804369853661357": false
       },
       "user_id": "1426732252768182281"
     },
@@ -9034,7 +9035,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-23",
-  "updated_at": "2026-12-23T18:26:30+00:00",
+  "updated_at": "2026-12-23T18:28:28+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
