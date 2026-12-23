@@ -2253,12 +2253,12 @@
         },
         "pump": {
           "market": "crypto",
-          "post_id": "2109734999708831885",
-          "reason": "Says people are not accurately tracking how much money pump makes and gives back, on track for ~$1B/year. That is a bullish fundamental case on PUMP.",
+          "post_id": "2135803807775023415",
+          "reason": "Calls Pump the 'most consistent biz in crypto' while quoting steady revenue despite BTC halving, which matches his recorded bullish PUMP view.",
           "scope": "PUMP",
           "since": "2026-10-12",
           "stance": "bullish",
-          "updated_at": "2026-10-12T19:56:35.000Z"
+          "updated_at": "2026-12-23T18:24:43.000Z"
         },
         "sol": {
           "market": "crypto",
@@ -2462,7 +2462,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2135791632159256648",
+      "last_id": "2135804012272492590",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2711,11 +2711,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-17T17:06:58.000Z",
-          "id": "2133609913096274390",
-          "text": "coolest part of the future will be figuring out how companies price the incremental spend on superintelligence, your ability to efficiently use tokens to generate revenue for your company or yourself will be the new metric for success\n\nyou need to be tokenmaxxing"
-        },
-        {
           "created_at": "2026-12-17T17:30:31.000Z",
           "id": "2133615838309556386",
           "text": "eth +10% btc +5%\n\nive been the loudest eth hater on this app for years now, but believe that during this age of uncertainty with ai & quantum, there is good chance that they have advantage with being a secure settlement layer + post-quantum sov since they are much more organized than btc on the development front\n\nbelieve theyve suffered past few years bc theyve been worse sov than btc & worse execution layer than solana\n\nwill say that is very important for someone to come up with easy to configure multi sig wallet setup such that is it not easily hacked, especially since with improved models hacks of centralized systems are only going to increase, self custody should matter for first time in awhile\n\ndont own any but would like it ethereum do well here"
@@ -2831,10 +2826,15 @@
           "created_at": "2026-12-23T15:14:00.000Z",
           "id": "2135755810613383275",
           "text": "i really think ppl are underappreciating spcx's position in the market atm"
+        },
+        {
+          "created_at": "2026-12-23T18:24:43.000Z",
+          "id": "2135803807775023415",
+          "quoted_text": "Pump's daily revenue is the same today as it was with $90K Bitcoin\n\nAt an average BTC price of $89.6k last December, Pump generated $1.11M in daily revenue\n\nToday, with BTC averaging just $48k, Pump is still generating $1.08M per day https://t.co/4Cs9pDwlwH",
+          "text": "most consistent biz in crypto https://t.co/OShy94Q6Cq"
         }
       ],
       "reads": {
-        "2133609913096274390": "No call",
         "2133615838309556386": "VIEW bullish on eth",
         "2133620265804546271": "VIEW bullish on X",
         "2133621118334271796": "No call",
@@ -2853,21 +2853,10 @@
         "2135215224139694380": "No call",
         "2135712624826515811": "No call",
         "2135755490001125876": "No call",
-        "2135755810613383275": "VIEW bullish on SPCX"
+        "2135755810613383275": "VIEW bullish on SPCX",
+        "2135803807775023415": "No call: bullish on PUMP (same view as before)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-21T09:16:58.000Z",
-          "id": "2134941185797988423",
-          "reply_to_id": "2134871915131240765",
-          "text": "@papertrade_xyz can you guys add spcx also"
-        },
-        {
-          "created_at": "2026-12-21T20:49:56.000Z",
-          "id": "2135115574275362817",
-          "reply_to_id": "2135088133603737902",
-          "text": "@dezgoldie a private chef who deeply understands McDonalds hash browns is the most important part"
-        },
         {
           "created_at": "2026-12-21T22:20:54.000Z",
           "id": "2135138467684249992",
@@ -2945,13 +2934,21 @@
           "id": "2135791632159256648",
           "reply_to_id": "2135787434919293093",
           "text": "@_tolks starship launch + double catch is substantial and just happened yesterday fwiw"
+        },
+        {
+          "created_at": "2026-12-23T18:25:07.000Z",
+          "id": "2135803908496699485",
+          "reply_to_id": "2135769489517994319",
+          "text": "@DooneyMichael ?"
+        },
+        {
+          "created_at": "2026-12-23T18:25:32.000Z",
+          "id": "2135804012272492590",
+          "reply_to_id": "2135802203759919392",
+          "text": "@torvaman_ @coinbase fire"
         }
       ],
       "threads": {
-        "2130671651440484721": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130672360265023590": {
           "alerted": [
             "trade:BTC:long"
@@ -3381,10 +3378,13 @@
             "bias:spcx:bullish"
           ],
           "self_replies": 0
+        },
+        "2135803807775023415": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133609913096274390": false,
         "2133615838309556386": true,
         "2133620265804546271": true,
         "2133621118334271796": true,
@@ -3399,9 +3399,7 @@
         "2134713721759162691": false,
         "2134743763058663577": false,
         "2134834639684473016": false,
-        "2134941185797988423": true,
         "2134974524328403172": true,
-        "2135115574275362817": false,
         "2135138467684249992": false,
         "2135167086423060700": false,
         "2135202935189504240": false,
@@ -3418,7 +3416,10 @@
         "2135774903903412305": false,
         "2135775870514323849": false,
         "2135785138315464956": false,
-        "2135791632159256648": false
+        "2135791632159256648": false,
+        "2135803807775023415": true,
+        "2135803908496699485": false,
+        "2135804012272492590": false
       },
       "user_id": "973261472"
     },
@@ -6274,7 +6275,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2135802885078462932",
+      "last_id": "2135803867887714404",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6445,12 +6446,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-22T22:58:05.000Z",
-          "id": "2135510215441420354",
-          "reply_to_id": "2135508645400211530",
-          "text": "@stogolp dog"
-        },
-        {
           "created_at": "2026-12-22T23:47:05.000Z",
           "id": "2135522545923211327",
           "reply_to_id": "2135522400389533778",
@@ -6536,6 +6531,12 @@
           "id": "2135755984656285764",
           "reply_to_id": "2135668888746721286",
           "text": "@iruletrenches \ud83d\ude2d\ud83d\ude2d\ud83d\ude2d"
+        },
+        {
+          "created_at": "2026-12-23T18:24:58.000Z",
+          "id": "2135803867887714404",
+          "reply_to_id": "2135803826506793392",
+          "text": "@kai_xbt lmao"
         }
       ],
       "threads": {
@@ -6962,7 +6963,6 @@
         "2135485051366150295": true,
         "2135499739541954993": true,
         "2135506591566704699": false,
-        "2135510215441420354": false,
         "2135522545923211327": false,
         "2135544131338314132": true,
         "2135544541134684525": true,
@@ -6983,7 +6983,8 @@
         "2135755984656285764": false,
         "2135782300021362704": true,
         "2135787018042876390": true,
-        "2135802885078462932": true
+        "2135802885078462932": true,
+        "2135803867887714404": false
       },
       "user_id": "1426732252768182281"
     },
@@ -9033,7 +9034,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-23",
-  "updated_at": "2026-12-23T18:22:30+00:00",
+  "updated_at": "2026-12-23T18:26:30+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
