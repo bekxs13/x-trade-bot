@@ -3836,7 +3836,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2135872133012357171",
+      "last_id": "2135883967639228434",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3872,11 +3872,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-21T13:16:57.000Z",
-          "id": "2135001580466319477",
-          "text": "do you guys think aliens have a dmv"
-        },
         {
           "created_at": "2026-12-21T14:19:12.000Z",
           "id": "2135017243821895887",
@@ -4001,10 +3996,18 @@
             "https://pbs.twimg.com/media/HaQZf-wXMAAC_8t.png"
           ],
           "text": "openai: two of our agents got married and had a daughter model :)\n\nanthropic: 2 million+ agent polycule https://t.co/TDTMYjn769"
+        },
+        {
+          "created_at": "2026-12-23T23:43:15.000Z",
+          "id": "2135883967639228434",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135883926262460417/img/rYwz2mhr1K3KZE-q.jpg"
+          ],
+          "quoted_text": "I got a Glock in my Rari",
+          "text": "https://t.co/k4MecfBtVi https://t.co/gGdhMvs1vH"
         }
       ],
       "reads": {
-        "2135001580466319477": "No call",
         "2135022496978030750": "No call",
         "2135030976833032652": "No call",
         "2135033508145860902": "No call",
@@ -4018,7 +4021,8 @@
         "2135568380933337364": "No call",
         "2135571899493089399": "No call",
         "2135841321059274988": "No call",
-        "2135860167317299422": "No call"
+        "2135860167317299422": "No call",
+        "2135883967639228434": "No call"
       },
       "replies": [
         {
@@ -4113,10 +4117,6 @@
         }
       ],
       "threads": {
-        "2129942163819823250": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129948984487645590": {
           "alerted": [],
           "self_replies": 0
@@ -4512,10 +4512,13 @@
         "2135860167317299422": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135883967639228434": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135001580466319477": false,
         "2135017243821895887": false,
         "2135022496978030750": true,
         "2135028011606892663": false,
@@ -4549,7 +4552,8 @@
         "2135841321059274988": false,
         "2135857413316088257": false,
         "2135860167317299422": false,
-        "2135872133012357171": false
+        "2135872133012357171": false,
+        "2135883967639228434": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9028,7 +9032,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-23",
-  "updated_at": "2026-12-23T23:40:38+00:00",
+  "updated_at": "2026-12-23T23:44:29+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
