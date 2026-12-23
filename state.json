@@ -2266,6 +2266,15 @@
           "stance": "bullish",
           "updated_at": "2026-11-11T16:40:20.000Z"
         },
+        "spcx": {
+          "market": "stocks",
+          "post_id": "2135755810613383275",
+          "reason": "Says people are 'underappreciating spcx's position in the market', a bullish view on SPCX (likely SpaceX-related ticker); no prior recorded view.",
+          "scope": "SPCX",
+          "since": "2026-12-23",
+          "stance": "bullish",
+          "updated_at": "2026-12-23T15:14:00.000Z"
+        },
         "stocks/macro": {
           "market": "macro",
           "post_id": "2131194252948549639",
@@ -2441,7 +2450,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2135712624826515811",
+      "last_id": "2135755810613383275",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2690,18 +2699,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-17T17:02:10.000Z",
-          "id": "2133608703869718648",
-          "quoted_text": "TPed 100% of tomorrow's calls across $QQQ and $SOXL. Letting the Jan calls ride for now and will revisit next week.\n\nThink there's still room for this bounce given positioning and sentiment. No change to my MT/HTF views, but no need to be married to them on tactical trades. https://t.co/FcOILuVKib https://t.co/0zDqeuWcuP",
-          "text": "noodle bob also bottom ticked this pretty nasty https://t.co/A4vzOWKPdF"
-        },
-        {
-          "created_at": "2026-12-17T17:02:28.000Z",
-          "id": "2133608779459768719",
-          "quoted_text": "Top revenue generating alts like $PUMP and $HYPE will probs be better long term holds than majors imo. \n\nThink the era of revenue generating projects outperforming has only just begun.   \n\nThe big question a lot of coins have right now is who will be the marginal buyer?  \n\nFor Bitcoin over the last 2 years it\u2019s been the DATs and the ETFs, but now who is going to step in? \n\nFor both $PUMP and $HYPE the answer is clear\n\nYou know there is a perpetual TWAP buying multi 6 figs a day (sometimes 7 figs",
-          "text": "correct https://t.co/pL5tkVDbvS"
-        },
-        {
           "created_at": "2026-12-17T17:06:58.000Z",
           "id": "2133609913096274390",
           "text": "coolest part of the future will be figuring out how companies price the incremental spend on superintelligence, your ability to efficiently use tokens to generate revenue for your company or yourself will be the new metric for success\n\nyou need to be tokenmaxxing"
@@ -2811,11 +2808,20 @@
             "https://pbs.twimg.com/amplify_video_thumb/2135712252003307520/img/lbEllTuIGv8zOBDb.jpg"
           ],
           "text": "some resources i'd recommend for anyone looking to get better at technical analysis\n\n- Technical Analysis of the Financial Markets by John J. Murphy\n- Hsaka Trades and Trader Mayne on YouTube\n- Koning Karel, Cold Blooded Shiller and Beetcoin on X\n- Loma's trading group\n\nultimately, the best way to improve is through actual time spent trading the market"
+        },
+        {
+          "created_at": "2026-12-23T15:12:43.000Z",
+          "id": "2135755490001125876",
+          "quoted_text": "SPACEX SET TO BUY ROUGHLY $250 BILLION OF NVIDIA CHIPS NEXT YEAR, ABOUT A THIRD OF NVIDIA'S PROJECTED $700 BILLION IN SALES",
+          "text": "four horsemen! https://t.co/IU5AmVHGeY"
+        },
+        {
+          "created_at": "2026-12-23T15:14:00.000Z",
+          "id": "2135755810613383275",
+          "text": "i really think ppl are underappreciating spcx's position in the market atm"
         }
       ],
       "reads": {
-        "2133608703869718648": "No call",
-        "2133608779459768719": "VIEW bullish on alts",
         "2133609913096274390": "No call",
         "2133615838309556386": "VIEW bullish on eth",
         "2133620265804546271": "VIEW bullish on X",
@@ -2833,7 +2839,9 @@
         "2134834639684473016": "No call",
         "2134974524328403172": "No call",
         "2135215224139694380": "No call",
-        "2135712624826515811": "No call"
+        "2135712624826515811": "No call",
+        "2135755490001125876": "No call",
+        "2135755810613383275": "VIEW bullish on SPCX"
       },
       "replies": [
         {
@@ -2928,14 +2936,6 @@
         }
       ],
       "threads": {
-        "2130669520486551660": {
-          "alerted": [],
-          "self_replies": 0
-        },
-        "2130671625947287771": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130671651440484721": {
           "alerted": [],
           "self_replies": 0
@@ -3359,11 +3359,19 @@
         "2135712624826515811": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135755490001125876": {
+          "alerted": [],
+          "self_replies": 0
+        },
+        "2135755810613383275": {
+          "alerted": [
+            "bias:spcx:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2133608703869718648": true,
-        "2133608779459768719": true,
         "2133609913096274390": false,
         "2133615838309556386": true,
         "2133620265804546271": true,
@@ -3396,7 +3404,9 @@
         "2135575222732415235": false,
         "2135575886862651493": true,
         "2135580713382822142": false,
-        "2135712624826515811": true
+        "2135712624826515811": true,
+        "2135755490001125876": true,
+        "2135755810613383275": true
       },
       "user_id": "973261472"
     },
@@ -9010,7 +9020,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-23",
-  "updated_at": "2026-12-23T15:12:29+00:00",
+  "updated_at": "2026-12-23T15:14:41+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
