@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135638417631559889",
+      "last_id": "2135641724018184299",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,15 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-22T08:06:43.000Z",
-          "id": "2135285894022324475",
-          "images": [
-            "https://pbs.twimg.com/media/HaIPAhYWsAAMXh-.jpg",
-            "https://pbs.twimg.com/media/HaIPD8vWAAAD9iN.jpg"
-          ],
-          "text": "3k views -&gt; 100k views, NVDA -5%, this is the new economy https://t.co/HWG7pu6Wg9"
-        },
-        {
           "created_at": "2026-12-22T08:08:25.000Z",
           "id": "2135286321467867449",
           "reply_to_id": "2135285894022324475",
@@ -542,10 +533,15 @@
           ],
           "reply_to_id": "2135637639386612069",
           "text": "@0xKNL__ (They\u2019re less likely to be zec insiders the low level employee being the zec pumper bad sign) https://t.co/Gj3xWofQFG"
+        },
+        {
+          "created_at": "2026-12-23T07:40:39.000Z",
+          "id": "2135641724018184299",
+          "quoted_text": "Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems. It\u2019s been a few months since I\u2019ve seen one of my coworkers reading or writing code. Instead Anthropic employees work by chatting with an agent that goes on to autonomously write code, run experiments, and launch jobs to Anthropic\u2019s clusters, interacting with other agents or humans as needed to gather information and get unblocked. There are more inter-agent messages sent each day than there are daily comm",
+          "text": "I kinda get why they\u2019re geeking if this is the vibe https://t.co/NRBUgsFAMq"
         }
       ],
       "reads": {
-        "2135285894022324475": "No call: bearish on semis/ai stocks (same view as before)",
         "2135286321467867449": "No call",
         "2135427484615344624": "No call: bearish on stocks/macro (same view as before)",
         "2135430540824375386": "No call: bearish on stocks/macro (60%, too unsure)",
@@ -561,7 +557,8 @@
         "2135488355001364955": "VIEW bullish on btc",
         "2135494992609137014": "No call",
         "2135595043763495219": "No call",
-        "2135631636620308896": "No call"
+        "2135631636620308896": "No call",
+        "2135641724018184299": "No call"
       },
       "replies": [
         {
@@ -659,10 +656,6 @@
         }
       ],
       "threads": {
-        "2130112539291983889": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130116197995753885": {
           "alerted": [],
           "self_replies": 0
@@ -1084,10 +1077,13 @@
         "2135595043763495219": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135641724018184299": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135285894022324475": true,
         "2135286321467867449": true,
         "2135286807679967337": true,
         "2135296907933347950": true,
@@ -1121,7 +1117,8 @@
         "2135631636620308896": true,
         "2135637639386612069": false,
         "2135637744621920369": true,
-        "2135638417631559889": true
+        "2135638417631559889": true,
+        "2135641724018184299": false
       },
       "user_id": "1446541960181858315"
     },
@@ -9030,7 +9027,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-23T07:28:23+00:00",
+  "updated_at": "2026-12-23T07:42:24+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
