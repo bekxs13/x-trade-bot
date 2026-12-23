@@ -1240,7 +1240,7 @@ def wallet_events(fills):
 
 def usd(v):
     a = abs(v)
-    s = f"${a / 1e6:.2f}M" if a >= 1e6 else f"${a / 1e3:.1f}k" if a >= 1e4 else f"${a:,.0f}"
+    s = f"${a / 1e6:.2f}M" if a >= 1e6 else f"${a / 1e3:.1f}K" if a >= 1e3 else f"${a:,.0f}"
     return ("-" if v < 0 else "") + s
 
 
@@ -1248,35 +1248,33 @@ def px_str(p):
     return f"${p:,.2f}" if p >= 1 else f"${p:.4g}"
 
 
-def wallet_ping_text(name, e, live=None, held=""):
-    """Title and body for one event. live: the position now (leverage, liq) when it's still open."""
-    coin, side = coin_name(e["coin"]), e["side"]
+def wallet_ping_text(name, e, pos=None, held=""):
+    """Title and body for one event, laid out like Hyperdash's alerts:
+        ZEC 10x
+        🟢 solanadoomer opened a $3.23M LONG at $645.41
+    pos: the position's details (leverage) from the exchange, or from before it closed."""
+    coin = coin_name(e["coin"])
+    short = coin.split(":", 1)[-1]  # xyz:SP500 reads as SP500
+    side = e["side"].upper()
+    lev = (pos or {}).get("lev")
+    title = f"{short} spot" if e["spot"] else f"{short} {lev}x" if lev else short
+    dot = "💀" if e["liquidated"] else "🟢" if e["side"] == "long" else "🔴"
+    at = f"at {px_str(e['px'])}"
+    pnl = f" · PnL {'+' if e['pnl'] >= 0 else '-'}{usd(abs(e['pnl']))}" if e["what"] in ("close", "trim") and not e["spot"] else ""
     if e["spot"]:
-        verb = {"open": "bought", "add": "bought more", "trim": "sold some", "close": "sold all"}[e["what"]]
-        title = f"{name} {verb} {coin} (spot)"
-    elif e["liquidated"] and e["what"] in ("close", "trim"):
-        title = f"{name} LIQUIDATED {side} {coin}"
-    else:
-        verb = {"open": "opened", "add": "added to", "trim": "trimmed", "close": "closed"}[e["what"]]
-        title = f"{name} {verb} {side.upper()} {coin}"
-    lines = []
-    if e["what"] == "open":
-        bits = [f"{usd(e['value'])} at {px_str(e['px'])}"]
-        if live and live.get("lev"):
-            bits.append(f"{live['lev']}x {live.get('margin') or ''}".strip())
-        if live and live.get("liq"):
-            bits.append(f"liq {px_str(live['liq'])}")
-        lines.append(" · ".join(bits))
+        verb = {"open": "bought", "add": "bought", "trim": "sold", "close": "sold all their"}[e["what"]]
+        line = f"{name} {verb} {usd(e['value'])} {at}" if e["what"] != "close" else f"{name} sold all their {short}, {usd(e['value'])} {at}"
+    elif e["liquidated"]:
+        line = f"{name} got liquidated on {usd(e['value'])} of their {side} {at}{pnl}"
+    elif e["what"] == "open":
+        line = f"{name} opened a {usd(e['value'])} {side} {at}"
     elif e["what"] == "add":
-        pct = abs(e["end"] - e["start"]) / abs(e["start"]) * 100 if e["start"] else 0
-        lines.append(f"+{usd(e['value'])} at {px_str(e['px'])} (+{pct:.0f}%), now {usd(abs(e['end']) * e['px'])}")
+        line = f"{name} added {usd(e['value'])} to their {side} {at}"
+    elif e["what"] == "trim":
+        line = f"{name} trimmed {usd(e['value'])} from their {side} {at}{pnl}"
     else:
-        pnl = "" if e["spot"] else f" · PnL {'+' if e['pnl'] >= 0 else ''}{usd(e['pnl'])}"
-        rest = f", {usd(abs(e['end']) * e['px'])} left" if e["what"] == "trim" else ""
-        lines.append(f"{usd(e['value'])} out at {px_str(e['px'])}{pnl}{rest}")
-        if held:
-            lines.append(f"Held {held}")
-    return title, "\n".join(lines)
+        line = f"{name} closed their {usd(e['value'])} {side} {at}{pnl}"
+    return title, f"{dot} {line}" + (f"\nHeld {held}" if held and e["what"] == "close" else "")
 
 
 def send_wallet_ping(title, body, addr, coin, up, dry_run=False):
@@ -1286,12 +1284,15 @@ def send_wallet_ping(title, body, addr, coin, up, dry_run=False):
     url = f"{dashboard_url()}#w/{addr}" if dashboard_url() else hd
     if dry_run:
         print(f"{title}\n{body}\n")
-        return
+        return 0
     env = os.environ
+    sent = 0
     devices = push_devices() if env.get("VAPID_PRIVATE_KEY") else []
     if devices:
         try:
             send_push(devices, title, body, url, f"hl-{addr[-6:]}-{coin}")
+            sent += 1
+            print("  sent to app")
         except requests.RequestException as e:
             print(f"  app push failed: {e}", file=sys.stderr)
     topic = env.get("NTFY_WALLETS_TOPIC") or env.get("NTFY_TOPIC")
@@ -1303,6 +1304,8 @@ def send_wallet_ping(title, body, addr, coin, up, dry_run=False):
         headers = {"Authorization": f"Bearer {env['NTFY_TOKEN']}"} if env.get("NTFY_TOKEN") else {}
         try:
             requests.post(env.get("NTFY_SERVER") or "https://ntfy.sh", json=msg, headers=headers, timeout=15).raise_for_status()
+            sent += 1
+            print("  sent to ntfy")
         except requests.RequestException as e:
             print(f"  ntfy send failed: {e}", file=sys.stderr)
     if env.get("DISCORD_WEBHOOK_URL"):
@@ -1317,6 +1320,7 @@ def send_wallet_ping(title, body, addr, coin, up, dry_run=False):
             send_telegram(env["TELEGRAM_BOT_TOKEN"], env["TELEGRAM_CHAT_ID"], title, body, hd)
         except requests.RequestException as e:
             print(f"  telegram send failed: {e}", file=sys.stderr)
+    return sent
 
 
 def worth_ping(e):
@@ -1364,6 +1368,7 @@ def check_wallet(addr, label, w, dry_run=False):
     for e in events:
         coin = e["coin"]
         held = ""
+        known = dict(positions.get(coin) or {})  # what we knew before this change, e.g. leverage on a close
         if e["what"] == "open":
             positions[coin] = {"side": e["side"], "size": e["end"], "entry": e["px"], "opened": ms_iso(e["time"])}
         elif e["what"] == "close":
@@ -1381,7 +1386,7 @@ def check_wallet(addr, label, w, dry_run=False):
                 positions[coin]["realized"] = round(positions[coin].get("realized", 0) + e["pnl"], 2)
         if e["spot"]:
             positions.pop(coin, None)  # the board shows perps; spot shows in the pings and log only
-        title, body = wallet_ping_text(name, e, (live or {}).get(coin), held)
+        title, body = wallet_ping_text(name, e, (live or {}).get(coin) or known, held)
         print(f"wallet {name}: {title}")
         if not worth_ping(e):
             continue
@@ -2034,6 +2039,11 @@ def send_test_pings():
     prev = {"stance": "bullish", "since": "2026-10-01"}
     sent = notify("trade", "based16z", unit, trade, None, ["BTC: $84,000.00"], log=False)
     sent += notify("bias", "based16z", unit, view, prev, [], log=False)
+    wallets = load_wallets()
+    if wallets:
+        addr, label = wallets[0]
+        sent += send_wallet_ping("BTC 10x", f"🟢 TEST PING. {wallet_name(addr, label)} opened a $250.0K LONG at $97,000.00",
+                                 addr, "BTC", True)
     print(f"{sent} test ping(s) sent")
     return sent
 
