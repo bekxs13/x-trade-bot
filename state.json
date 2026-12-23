@@ -1153,12 +1153,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2135503165068099786",
-          "reason": "Meme says the pump was perp-driven to hedge a Metaplanet sale, set a lower high, and the 'bullish Anthropic news was actually bearish', matching the recorded bearish BTC view.",
+          "post_id": "2135749754177155293",
+          "reason": "Says the BTC rally was 'mostly all OI.. not a real rally' with a 'full give back', which matches the recorded bearish BTC view. 'fuck ZCASH' is the usual running dig.",
           "scope": "btc",
           "since": "2026-12-16",
           "stance": "bearish",
-          "updated_at": "2026-12-22T22:30:04.000Z"
+          "updated_at": "2026-12-23T14:49:56.000Z"
         },
         "btc forks": {
           "market": "crypto",
@@ -1335,7 +1335,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135748019903770755",
+      "last_id": "2135749754177155293",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1373,18 +1373,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-22T17:13:28.000Z",
-          "id": "2135423487569449145",
-          "images": [
-            "https://pbs.twimg.com/media/HaKLP_maAAAFnow.jpg",
-            "https://pbs.twimg.com/media/HaKLTekbIAAYILC.jpg",
-            "https://pbs.twimg.com/media/HaKL4VwagAA2woO.jpg",
-            "https://pbs.twimg.com/media/HaKMMHla4AEq8qU.jpg"
-          ],
-          "quoted_text": "\ud83d\udd34S&amp;P: Nvidia Corp. rating lowered to 'AA-' on elevated M&amp;G risk $NVDA",
-          "text": "$NVDA bearish weekly engulfer, rejection 20D EMA, 200w EMA at risk.\n\nLoss of $125 is bad.. Dealer Positions shown for Dec MOPEX &amp; Jan OPEX \n\nhttps://t.co/3Rla9EgaCw https://t.co/TBT7cgfTuQ"
-        },
         {
           "created_at": "2026-12-22T17:30:01.000Z",
           "id": "2135427651573895581",
@@ -1513,10 +1501,15 @@
           "created_at": "2026-12-23T14:07:26.000Z",
           "id": "2135739060593565936",
           "text": "Where does the monthly close on Bitcoin\n\n(Be open to a flush below 46k, be open to a  reset or sweep of the range higher above 50k btw)"
+        },
+        {
+          "created_at": "2026-12-23T14:49:56.000Z",
+          "id": "2135749754177155293",
+          "quoted_text": "Do we tell them $BTC https://t.co/ercGBSLBVz",
+          "text": "I hope this made sense! \n\n(Hint it was mostly all OI.. not a real rally. Hence the full give back.)\n\nAnd as always, fuck ZCASH https://t.co/mk9i6MSSok"
         }
       ],
       "reads": {
-        "2135423487569449145": "VIEW bearish on NVDA",
         "2135427651573895581": "No call",
         "2135446034038112392": "No call",
         "2135455292548850121": "No call",
@@ -1535,7 +1528,8 @@
         "2135556885889855562": "No call: bearish on stocks/macro (60%, too unsure)",
         "2135562495209464125": "No call",
         "2135732461284053449": "No call",
-        "2135739060593565936": "No call"
+        "2135739060593565936": "No call",
+        "2135749754177155293": "No call: bearish on btc (same view as before)"
       },
       "replies": [
         {
@@ -1633,10 +1627,6 @@
         }
       ],
       "threads": {
-        "2132867272079536135": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132870915298034104": {
           "alerted": [],
           "self_replies": 0
@@ -2042,10 +2032,13 @@
         "2135739060593565936": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135749754177155293": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135423487569449145": true,
         "2135427651573895581": false,
         "2135446034038112392": true,
         "2135455292548850121": true,
@@ -2079,7 +2072,8 @@
         "2135743277488042187": false,
         "2135744481299398933": false,
         "2135747766701994353": true,
-        "2135748019903770755": false
+        "2135748019903770755": false,
+        "2135749754177155293": true
       },
       "user_id": "1841011241877168128"
     },
@@ -9019,7 +9013,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-23",
-  "updated_at": "2026-12-23T14:48:27+00:00",
+  "updated_at": "2026-12-23T14:50:33+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
