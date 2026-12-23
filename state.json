@@ -1335,7 +1335,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135754111480107147",
+      "last_id": "2135754815288615283",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1533,12 +1533,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-23T14:14:44.000Z",
-          "id": "2135740898042601679",
-          "reply_to_id": "2135740744283607460",
-          "text": "@BryptoBelz Really !?"
-        },
-        {
           "created_at": "2026-12-23T14:15:08.000Z",
           "id": "2135740998328479878",
           "reply_to_id": "2135740916895973379",
@@ -1621,6 +1615,12 @@
           "id": "2135754111480107147",
           "reply_to_id": "2135753865530360120",
           "text": "@0xhypebae Open interest = Perp driven rally\n\nVery little spot wanted to participate"
+        },
+        {
+          "created_at": "2026-12-23T15:10:03.000Z",
+          "id": "2135754815288615283",
+          "reply_to_id": "2135754268552704335",
+          "text": "You want spot to move a market if the rally is good\n\nOpen interest can be big squeezing moves (not sustained), false rallies, MMs or firms needing to hedge a big sale or buy, it depends on what\u2019s going on in the market.\n\nIf someone has to OTC buy/sale BTC, that MM might open a big long or short. \n\nYou want spot participants cuz at the end of the day spot moves the market. You want spot and perps to work together to create strong trends."
         }
       ],
       "threads": {
@@ -2055,7 +2055,6 @@
         "2135562495209464125": false,
         "2135732461284053449": false,
         "2135739060593565936": true,
-        "2135740898042601679": false,
         "2135740998328479878": false,
         "2135741025276895252": false,
         "2135742132229128333": false,
@@ -2070,7 +2069,8 @@
         "2135753341728940233": true,
         "2135753663746539988": false,
         "2135754029619872123": true,
-        "2135754111480107147": true
+        "2135754111480107147": true,
+        "2135754815288615283": true
       },
       "user_id": "1841011241877168128"
     },
@@ -9010,7 +9010,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-23",
-  "updated_at": "2026-12-23T15:08:24+00:00",
+  "updated_at": "2026-12-23T15:10:26+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
