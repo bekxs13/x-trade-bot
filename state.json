@@ -1332,7 +1332,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135567808205664377",
+      "last_id": "2135572139982065929",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1546,12 +1546,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-23T02:05:28.000Z",
-          "id": "2135557369807675815",
-          "reply_to_id": "2135557295404646490",
-          "text": "@WISHFUL11111 Pretty aligned sorta area yea , I wanna see if the single prints get filled"
-        },
-        {
           "created_at": "2026-12-23T02:06:45.000Z",
           "id": "2135557691515031727",
           "reply_to_id": "2135557598153973800",
@@ -1634,6 +1628,12 @@
           "id": "2135567808205664377",
           "reply_to_id": "2135567629771505967",
           "text": "@pooop_real @chrisgrx_ Please tell me who that is"
+        },
+        {
+          "created_at": "2026-12-23T03:04:09.000Z",
+          "id": "2135572139982065929",
+          "reply_to_id": "2135571826549891403",
+          "text": "@Zamd87 Yes, but that\u2019s why I want to go\n\nI have beef with some"
         }
       ],
       "threads": {
@@ -2070,7 +2070,6 @@
         "2135506088229499193": true,
         "2135538123681747283": true,
         "2135556885889855562": true,
-        "2135557369807675815": true,
         "2135557691515031727": false,
         "2135558285780762832": true,
         "2135558811599655363": true,
@@ -2085,7 +2084,8 @@
         "2135564345568596434": false,
         "2135564436589162592": false,
         "2135565928779874741": true,
-        "2135567808205664377": false
+        "2135567808205664377": false,
+        "2135572139982065929": false
       },
       "user_id": "1841011241877168128"
     },
@@ -3836,7 +3836,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2135568833750732898",
+      "last_id": "2135571899493089399",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3872,15 +3872,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-20T16:39:11.000Z",
-          "id": "2134690085266198627",
-          "images": [
-            "https://pbs.twimg.com/tweet_video_thumb/HZ_xUJ1W8AEfSMm.jpg"
-          ],
-          "quoted_text": "BREAKING: JPMorgan accuser Chirayu Rana admits in court he has never been married. https://t.co/BoVbNy6nkq",
-          "text": "https://t.co/JtJ5MPVS0d https://t.co/SHfRqA7vhg"
-        },
         {
           "created_at": "2026-12-20T20:21:58.000Z",
           "id": "2134746148573262294",
@@ -4003,10 +3994,17 @@
           "created_at": "2026-12-23T02:49:13.000Z",
           "id": "2135568380933337364",
           "text": "effective altruism cause: opening obnoxiously large short positions with leverage on frontier ai labs"
+        },
+        {
+          "created_at": "2026-12-23T03:03:12.000Z",
+          "id": "2135571899493089399",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2135571840797945857/img/CtRJhyuyulOsjeyf.jpg"
+          ],
+          "text": "my ai2027 prediction is that this is what ai safety discourse on twitter will sound like at some point next year, like it won't be a particularly fringe position either https://t.co/b5myiwnodL"
         }
       ],
       "reads": {
-        "2134690085266198627": "No call",
         "2134746148573262294": "No call",
         "2134803819871756544": "No call",
         "2134873794921849212": "No call",
@@ -4021,7 +4019,8 @@
         "2135208260454240457": "No call",
         "2135403717059096918": "No call",
         "2135565239035060266": "No call",
-        "2135568380933337364": "No call"
+        "2135568380933337364": "No call",
+        "2135571899493089399": "No call"
       },
       "replies": [
         {
@@ -4116,10 +4115,6 @@
         }
       ],
       "threads": {
-        "2129629550241800631": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2129648411829739641": {
           "alerted": [],
           "self_replies": 0
@@ -4515,10 +4510,13 @@
         "2135568380933337364": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135571899493089399": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134690085266198627": false,
         "2134746148573262294": false,
         "2134803819871756544": false,
         "2134873794921849212": false,
@@ -4552,7 +4550,8 @@
         "2135544687733743842": false,
         "2135565239035060266": false,
         "2135568380933337364": true,
-        "2135568833750732898": false
+        "2135568833750732898": false,
+        "2135571899493089399": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9030,7 +9029,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-22",
-  "updated_at": "2026-12-23T02:58:22+00:00",
+  "updated_at": "2026-12-23T03:04:25+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
