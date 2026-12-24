@@ -3812,7 +3812,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2136152467478053153",
+      "last_id": "2136152980265267609",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3848,14 +3848,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-21T15:28:45.000Z",
-          "id": "2135034748049268740",
-          "images": [
-            "https://pbs.twimg.com/media/HaEqva9WAAAF_cQ.jpg"
-          ],
-          "text": "\ud83d\udd01 https://t.co/wExgl7hyuj"
-        },
         {
           "created_at": "2026-12-21T15:37:05.000Z",
           "id": "2135036845092446399",
@@ -3982,10 +3974,15 @@
           "created_at": "2026-12-24T16:53:55.000Z",
           "id": "2136143344099033210",
           "text": "the really funny thing about the openai chinese lesbian agent wedding swarm that i don't think anyone is latching onto is that they wrote poetry in traditional, not simplified, chinese - how people write chinese in taiwan. anthropic's china sentiment rears its head in other labs"
+        },
+        {
+          "created_at": "2026-12-24T17:32:12.000Z",
+          "id": "2136152980265267609",
+          "reply_to_id": "2136152467478053153",
+          "text": "@witchqueendot btw for dates put then before the month eg 29Jan\n\nJan29 means Jan 2029"
         }
       ],
       "reads": {
-        "2135034748049268740": "No call",
         "2135036845092446399": "No call",
         "2135038829388017934": "No call",
         "2135177730060619937": "No call",
@@ -4498,7 +4495,6 @@
         }
       },
       "trading": {
-        "2135034748049268740": false,
         "2135036845092446399": true,
         "2135038829388017934": false,
         "2135177730060619937": false,
@@ -4532,7 +4528,8 @@
         "2135982858669863209": false,
         "2136099504797728806": false,
         "2136143344099033210": false,
-        "2136152467478053153": true
+        "2136152467478053153": true,
+        "2136152980265267609": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9019,7 +9016,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-24",
-  "updated_at": "2026-12-24T17:30:37+00:00",
+  "updated_at": "2026-12-24T17:32:27+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
