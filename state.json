@@ -6253,7 +6253,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2136141372465783171",
+      "last_id": "2136142108293751031",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6289,11 +6289,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-22T20:56:34.000Z",
-          "id": "2135479635244888432",
-          "text": "YEA THE PLANET IS DYING. THE GOV HATES US. THE ANIMALS ARE LEAVING. THE ALIENS AREN\u2019T CONTACTING US. WE MIGHT BE ALONE. IT JUST MIGHT BE YOU AND ME. BUT THAT\u2019S OKAY. BECAUSE DO YOU REALLY NEED ANYONE ELSE!?"
-        },
         {
           "created_at": "2026-12-22T21:08:24.000Z",
           "id": "2135482610688393447",
@@ -6405,10 +6400,15 @@
             "https://pbs.twimg.com/media/HaUYevJWMAAK7H-.jpg"
           ],
           "text": "https://t.co/THUDLlvvPb"
+        },
+        {
+          "created_at": "2026-12-24T16:49:00.000Z",
+          "id": "2136142108293751031",
+          "reply_to_id": "2136140518560055537",
+          "text": "merry christmas and thank you santa for this rally"
         }
       ],
       "reads": {
-        "2135479635244888432": "No call",
         "2135482610688393447": "No call",
         "2135483969294553484": "No call",
         "2135485051366150295": "No call",
@@ -6426,7 +6426,8 @@
         "2135829675553518010": "No call",
         "2135831185628545067": "No call",
         "2136114966877085945": "No call",
-        "2136140518560055537": "No call"
+        "2136140518560055537": "No call",
+        "2136142108293751031": "No call"
       },
       "replies": [
         {
@@ -6932,11 +6933,10 @@
         },
         "2136140518560055537": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2135479635244888432": false,
         "2135482610688393447": false,
         "2135483969294553484": false,
         "2135485051366150295": true,
@@ -6970,7 +6970,8 @@
         "2136140249290228144": false,
         "2136140518560055537": false,
         "2136140870999285953": false,
-        "2136141372465783171": false
+        "2136141372465783171": false,
+        "2136142108293751031": true
       },
       "user_id": "1426732252768182281"
     },
@@ -9019,7 +9020,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-24",
-  "updated_at": "2026-12-24T16:46:23+00:00",
+  "updated_at": "2026-12-24T16:50:39+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
