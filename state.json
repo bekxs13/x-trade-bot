@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135952476063019111",
+      "last_id": "2135968227058700629",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,12 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-22T20:44:26.000Z",
-          "id": "2135476581501936013",
-          "reply_to_id": "2135475947327644055",
-          "text": "Really should\u2019ve sized bigger on some longer dated where getting in and out easier tbh but happy with it, 60k plz"
-        },
-        {
           "created_at": "2026-12-22T20:48:29.000Z",
           "id": "2135477599765942631",
           "text": "@clavicular thoughts on Anthropic\u2019s GitHub repo outlining bitcoin cryptography commentary"
@@ -529,10 +523,15 @@
           "created_at": "2026-12-24T03:54:59.000Z",
           "id": "2135947319908729012",
           "text": "5-10 poker on December 23rd. America\u2019s best"
+        },
+        {
+          "created_at": "2026-12-24T05:18:04.000Z",
+          "id": "2135968227058700629",
+          "quoted_text": "It has come to my attention that I will not be allowed on the board of @GoPro with my current PR\n\nI would like to retract every time I ever said nigga online\n\nAlso i do not endorse cocaine \n\nThank you for your time I hope this clears things up",
+          "text": "Life lately https://t.co/lQQY04Pcnj"
         }
       ],
       "reads": {
-        "2135476581501936013": "No call",
         "2135477599765942631": "No call",
         "2135482041047384119": "No call",
         "2135488355001364955": "VIEW bullish on btc",
@@ -547,7 +546,8 @@
         "2135884624756621386": "No call",
         "2135906826285633644": "No call",
         "2135908312738615471": "No call",
-        "2135947319908729012": "No call"
+        "2135947319908729012": "No call",
+        "2135968227058700629": "No call"
       },
       "replies": [
         {
@@ -642,10 +642,6 @@
         }
       ],
       "threads": {
-        "2130356804844675566": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130432916576706688": {
           "alerted": [],
           "self_replies": 0
@@ -1065,10 +1061,13 @@
         "2135947319908729012": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135968227058700629": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135476581501936013": true,
         "2135477599765942631": false,
         "2135478248972980251": false,
         "2135479225419202611": true,
@@ -1102,7 +1101,8 @@
         "2135906826285633644": true,
         "2135908312738615471": false,
         "2135947319908729012": false,
-        "2135952476063019111": true
+        "2135952476063019111": true,
+        "2135968227058700629": false
       },
       "user_id": "1446541960181858315"
     },
@@ -2443,7 +2443,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2135967525343256794",
+      "last_id": "2135967964373622936",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2840,12 +2840,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-23T19:43:11.000Z",
-          "id": "2135823552104337690",
-          "reply_to_id": "2135822338633683454",
-          "text": "@insomniacxbt damn palantir chart looks sick"
-        },
-        {
           "created_at": "2026-12-23T20:15:40.000Z",
           "id": "2135831727662825911",
           "reply_to_id": "2135830590469571014",
@@ -2928,6 +2922,12 @@
           "id": "2135967525343256794",
           "reply_to_id": "2135967227262456039",
           "text": "@nikitabier hahaha spcx &amp; ant? if so yay"
+        },
+        {
+          "created_at": "2026-12-24T05:17:01.000Z",
+          "id": "2135967964373622936",
+          "reply_to_id": "2135953255079530522",
+          "text": "@0xmidcrv real and true"
         }
       ],
       "threads": {
@@ -3381,7 +3381,6 @@
         "2135803807775023415": true,
         "2135812989794033752": false,
         "2135815583505760339": false,
-        "2135823552104337690": true,
         "2135831727662825911": false,
         "2135833925842784599": true,
         "2135835071982563396": true,
@@ -3397,7 +3396,8 @@
         "2135927913643962452": true,
         "2135940611605745758": false,
         "2135966381569085880": false,
-        "2135967525343256794": true
+        "2135967525343256794": true,
+        "2135967964373622936": false
       },
       "user_id": "973261472"
     },
@@ -9020,7 +9020,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-23",
-  "updated_at": "2026-12-24T05:16:22+00:00",
+  "updated_at": "2026-12-24T05:18:31+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
