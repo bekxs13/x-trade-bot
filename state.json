@@ -1320,7 +1320,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2136115085160693945",
+      "last_id": "2136116261209976844",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1358,15 +1358,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-22T21:54:45.000Z",
-          "id": "2135494273999179838",
-          "images": [
-            "https://pbs.twimg.com/media/HaLMtI7aUAAo0vQ.jpg"
-          ],
-          "reply_to_id": "2135483263670268050",
-          "text": "Bro. @sqalef https://t.co/fywFrZAuxR"
-        },
         {
           "created_at": "2026-12-22T22:01:18.000Z",
           "id": "2135495923216334945",
@@ -1489,10 +1480,15 @@
           "created_at": "2026-12-24T13:24:41.000Z",
           "id": "2136090687544361011",
           "text": "Good morning! \ud83d\udc1f\ud83c\udf50\u2728\ud83d\ude01"
+        },
+        {
+          "created_at": "2026-12-24T15:05:24.000Z",
+          "id": "2136116034541392218",
+          "quoted_text": "HYPERLIQUID STRATEGIES INITIATES UNSTAKING OF $62.6M IN HYPE\n\nHyperliquid Strategies just initiated the unstaking of 903,740 hyperliquid:native ($62.6M) across 5 wallets.\n\nThis includes the 370,000 HYPE ($25.63M) previously undelegated across 2 wallets we tracked yesterday.\n\nThe tokens will be available in its spot wallets in 7 days.",
+          "text": "The fucking Grinch?? https://t.co/6J4tyqCmMp"
         }
       ],
       "reads": {
-        "2135494273999179838": "No call",
         "2135495923216334945": "No call",
         "2135498377412616628": "No call: bullish on btc (65%, too unsure)",
         "2135498379795087811": "Read together with the post it replies to",
@@ -1511,15 +1507,10 @@
         "2135804818941944064": "No call",
         "2135881691235569898": "VIEW bullish on SPX",
         "2135937660862788094": "No call",
-        "2136090687544361011": "No call"
+        "2136090687544361011": "No call",
+        "2136116034541392218": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-24T13:49:51.000Z",
-          "id": "2136097022780538943",
-          "reply_to_id": "2136096409791410509",
-          "text": "@Luckshuryy Gm buddy!"
-        },
         {
           "created_at": "2026-12-24T13:49:57.000Z",
           "id": "2136097046469988537",
@@ -1603,15 +1594,15 @@
           "id": "2136115085160693945",
           "reply_to_id": "2136114966877085945",
           "text": "@notthreadguy LOL"
+        },
+        {
+          "created_at": "2026-12-24T15:06:18.000Z",
+          "id": "2136116261209976844",
+          "reply_to_id": "2136116207455494144",
+          "text": "@rottenAzoth333 Brother it is Christmas"
         }
       ],
       "threads": {
-        "2133043459691053469": {
-          "alerted": [
-            "bias:btc:bearish"
-          ],
-          "self_replies": 0
-        },
         "2133048819936092179": {
           "alerted": [],
           "self_replies": 0
@@ -2017,10 +2008,13 @@
         "2136090687544361011": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2136116034541392218": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135494273999179838": false,
         "2135495923216334945": true,
         "2135498377412616628": true,
         "2135498379795087811": true,
@@ -2040,7 +2034,6 @@
         "2135881691235569898": true,
         "2135937660862788094": false,
         "2136090687544361011": false,
-        "2136097022780538943": false,
         "2136097046469988537": false,
         "2136097334316638578": false,
         "2136097855710601378": false,
@@ -2054,7 +2047,9 @@
         "2136108600024277274": false,
         "2136109976984879594": false,
         "2136113496861659297": false,
-        "2136115085160693945": false
+        "2136115085160693945": false,
+        "2136116034541392218": true,
+        "2136116261209976844": false
       },
       "user_id": "1841011241877168128"
     },
@@ -9012,7 +9007,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-24",
-  "updated_at": "2026-12-24T15:04:25+00:00",
+  "updated_at": "2026-12-24T15:08:30+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
