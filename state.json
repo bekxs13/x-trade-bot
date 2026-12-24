@@ -3812,7 +3812,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2136152980265267609",
+      "last_id": "2136155512169255088",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3848,14 +3848,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-21T15:37:05.000Z",
-          "id": "2135036845092446399",
-          "images": [
-            "https://pbs.twimg.com/media/HaEsmdKXQAAWtsc.jpg"
-          ],
-          "text": "millenium index rebal pm who gets to keep a double digit percentage of his pnl https://t.co/0cJwRceYVq"
-        },
         {
           "created_at": "2026-12-21T15:44:58.000Z",
           "id": "2135038829388017934",
@@ -3980,10 +3972,17 @@
           "id": "2136152980265267609",
           "reply_to_id": "2136152467478053153",
           "text": "@witchqueendot btw for dates put then before the month eg 29Jan\n\nJan29 means Jan 2029"
+        },
+        {
+          "created_at": "2026-12-24T17:42:16.000Z",
+          "id": "2136155512169255088",
+          "images": [
+            "https://pbs.twimg.com/media/HaUlmMoWkAEnVjz.jpg"
+          ],
+          "text": "ANT 22Jan 130/110/90 put flies purchasable for 1.65  seems pretty damn decent - not financial advice/dyor\n\nhat tip to &lt;redacted&gt; for inspiration https://t.co/VcwiEUp2Ao"
         }
       ],
       "reads": {
-        "2135036845092446399": "No call",
         "2135038829388017934": "No call",
         "2135177730060619937": "No call",
         "2135208260454240457": "No call",
@@ -3998,7 +3997,8 @@
         "2135977694932152386": "No call",
         "2135980252987805941": "No call",
         "2136099504797728806": "No call",
-        "2136143344099033210": "No call"
+        "2136143344099033210": "No call",
+        "2136155512169255088": "No call: maybe short ANT (65%, too unsure)"
       },
       "replies": [
         {
@@ -4093,10 +4093,6 @@
         }
       ],
       "threads": {
-        "2130103187373724055": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130314769089675669": {
           "alerted": [],
           "self_replies": 0
@@ -4492,10 +4488,13 @@
         "2136143344099033210": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2136155512169255088": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135036845092446399": true,
         "2135038829388017934": false,
         "2135177730060619937": false,
         "2135181416778641460": false,
@@ -4529,7 +4528,8 @@
         "2136099504797728806": false,
         "2136143344099033210": false,
         "2136152467478053153": true,
-        "2136152980265267609": false
+        "2136152980265267609": false,
+        "2136155512169255088": true
       },
       "user_id": "1598545553327067137"
     },
@@ -9016,7 +9016,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-24",
-  "updated_at": "2026-12-24T17:32:27+00:00",
+  "updated_at": "2026-12-24T17:42:49+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
