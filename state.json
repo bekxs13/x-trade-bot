@@ -1320,7 +1320,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2135966204749812132",
+      "last_id": "2135966736805753025",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1521,18 +1521,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-24T00:06:06.000Z",
-          "id": "2135889719485772078",
-          "reply_to_id": "2135885355618627903",
-          "text": "depends how far this Vanna rally (MM buying back futures of short coverings)  goes. IV is dropping very hard & so is VIX. Cor1M & 3M paint a narrative as well to how \"real\" this is & how much head room we have.\n\nIn my head I view it as if.. If FixedStrike VOL, IV & VIX get to low now.. how sure can we be of more support on the way up. \n\nIf a bid of systematic bid comes online , sure.. but at that point I'd actually argue the market goes up more.\n\nI sorta don't see this happening just yet, as CTAs, VOL Control Funds & whatever else hasn't actually triggered even tho some models say it will into 7475. I kinda feel like this Holiday smoke n mirrors rally will not last into early Jan. \n\nI do kinda like the idea of 7500, I am just unsure if we actually get there."
-        },
-        {
-          "created_at": "2026-12-24T00:33:51.000Z",
-          "id": "2135896700216824144",
-          "reply_to_id": "2135895069479825861",
-          "text": "@thaiji @backquant Idk why people are trying to short a breakout on a fresh ipo ngl"
-        },
-        {
           "created_at": "2026-12-24T01:52:06.000Z",
           "id": "2135916395414307003",
           "reply_to_id": "2135750533705261510",
@@ -1612,6 +1600,18 @@
           "id": "2135966204749812132",
           "reply_to_id": "2135966179135009166",
           "text": "@0xbinx Yeah.."
+        },
+        {
+          "created_at": "2026-12-24T05:11:54.000Z",
+          "id": "2135966675950600285",
+          "reply_to_id": "2135966294620918152",
+          "text": "@0xbinx \ud83d\ude01\ud83d\udc1f\ud83e\ude77"
+        },
+        {
+          "created_at": "2026-12-24T05:12:09.000Z",
+          "id": "2135966736805753025",
+          "reply_to_id": "2135966593632833868",
+          "text": "@MrJDoeX \ud83d\ude0a\u2728\ud83e\ude77\ud83d\udc0b"
         }
       ],
       "threads": {
@@ -2048,8 +2048,6 @@
         "2135800709471928601": true,
         "2135804818941944064": false,
         "2135881691235569898": true,
-        "2135889719485772078": true,
-        "2135896700216824144": true,
         "2135916395414307003": false,
         "2135917932693922269": false,
         "2135919729735094342": false,
@@ -2063,7 +2061,9 @@
         "2135961281610035403": false,
         "2135961319962743269": false,
         "2135965987380101198": false,
-        "2135966204749812132": false
+        "2135966204749812132": false,
+        "2135966675950600285": false,
+        "2135966736805753025": false
       },
       "user_id": "1841011241877168128"
     },
@@ -2443,7 +2443,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2135940611605745758",
+      "last_id": "2135966381569085880",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2840,12 +2840,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-23T19:33:20.000Z",
-          "id": "2135821073249620253",
-          "reply_to_id": "2135817258161295733",
-          "text": "@Jetskigrizzly oh nice"
-        },
-        {
           "created_at": "2026-12-23T19:34:03.000Z",
           "id": "2135821254817124553",
           "reply_to_id": "2135820307600392602",
@@ -2928,6 +2922,12 @@
           "id": "2135927913643962452",
           "reply_to_id": "2135927640968376494",
           "text": "@max_bronstein how is deflation good for btc"
+        },
+        {
+          "created_at": "2026-12-24T05:10:44.000Z",
+          "id": "2135966381569085880",
+          "reply_to_id": "2135965944594022646",
+          "text": "@nikitabier which two?"
         }
       ],
       "threads": {
@@ -3381,7 +3381,6 @@
         "2135803807775023415": true,
         "2135812989794033752": false,
         "2135815583505760339": false,
-        "2135821073249620253": false,
         "2135821254817124553": false,
         "2135823552104337690": true,
         "2135831727662825911": false,
@@ -3397,7 +3396,8 @@
         "2135895037477011726": false,
         "2135924493633683801": false,
         "2135927913643962452": true,
-        "2135940611605745758": false
+        "2135940611605745758": false,
+        "2135966381569085880": false
       },
       "user_id": "973261472"
     },
@@ -9020,7 +9020,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-23",
-  "updated_at": "2026-12-24T05:10:33+00:00",
+  "updated_at": "2026-12-24T05:12:30+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
