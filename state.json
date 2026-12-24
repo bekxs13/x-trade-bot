@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2135884624756621386",
+      "last_id": "2135906826285633644",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,12 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-22T20:24:35.000Z",
-          "id": "2135471586291728792",
-          "reply_to_id": "2135471464078049331",
-          "text": "We\u2019re in the can I get a shoutout big bro league now lmao"
-        },
-        {
           "created_at": "2026-12-22T20:27:21.000Z",
           "id": "2135472279744020817",
           "quoted_text": "@based16z Imagine building the most sophisticated AI in human history only to end up doing maintenance on Satoshi\u2019s 2009 side project after completely failing to crack a single key.",
@@ -533,10 +527,14 @@
           "created_at": "2026-12-23T23:45:52.000Z",
           "id": "2135884624756621386",
           "text": "Babe this 7 leg parlay is hedging our small business"
+        },
+        {
+          "created_at": "2026-12-24T01:14:05.000Z",
+          "id": "2135906826285633644",
+          "text": "My name is Martin, and I'm a real small-business owner in Northwest Alabama.\n\nWhen I first started using Kalshi, I tried predicting sports and cryptocurrency markets. I'll be the first to admit that I wasn't particularly successful.\n\nIt wasn't until Kalshi introduced me to the concept of hedging potential business losses that I began to recognize a different value in prediction markets. Fuel prices, oil, commodities, and weather are things that directly impact my business. These are areas where I have real-world experience and a better understanding of the potential financial consequences."
         }
       ],
       "reads": {
-        "2135471586291728792": "Read together with the post it replies to",
         "2135472279744020817": "No call",
         "2135475947327644055": "TRADE LONG IBIT",
         "2135476581501936013": "No call",
@@ -551,7 +549,8 @@
         "2135820307600392602": "No call",
         "2135827996959477919": "No call",
         "2135835208117321749": "No call",
-        "2135884624756621386": "No call"
+        "2135884624756621386": "No call",
+        "2135906826285633644": "No call"
       },
       "replies": [
         {
@@ -646,12 +645,6 @@
         }
       ],
       "threads": {
-        "2130157226329317740": {
-          "alerted": [
-            "bias:hype:bullish"
-          ],
-          "self_replies": 1
-        },
         "2130219804158210161": {
           "alerted": [],
           "self_replies": 0
@@ -1071,10 +1064,13 @@
         "2135884624756621386": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2135906826285633644": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135471586291728792": false,
         "2135472009827991670": true,
         "2135472279744020817": true,
         "2135475947327644055": true,
@@ -1108,7 +1104,8 @@
         "2135878124479062082": false,
         "2135882274662920574": true,
         "2135882968803803576": false,
-        "2135884624756621386": false
+        "2135884624756621386": false,
+        "2135906826285633644": true
       },
       "user_id": "1446541960181858315"
     },
@@ -9032,7 +9029,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-23",
-  "updated_at": "2026-12-24T00:34:24+00:00",
+  "updated_at": "2026-12-24T01:14:26+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
