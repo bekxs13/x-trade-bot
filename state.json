@@ -3803,7 +3803,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2136312466649084093",
+      "last_id": "2136409421215641629",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3839,12 +3839,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-22T01:11:34.000Z",
-          "id": "2135181416778641460",
-          "reply_to_id": "2135181096820281728",
-          "text": "@willdepue @DKokotajlo you can update separately on his arguments on first principles, and update small on him being correct,  but past performance does not imply future results\n\nThere is a world where people who believed in exponentials were more right than people who didn't, that is sigmoid world"
-        },
         {
           "created_at": "2026-12-22T01:11:52.000Z",
           "id": "2135181492460421341",
@@ -3969,6 +3963,11 @@
           "id": "2136283417750999077",
           "quoted_text": "i can\u2019t think of a single use case for using ai in my personal life and i think that\u2019s why the bubble is ultimately going to burst",
           "text": "there's a new type of person invented in 2026  called communist who tells people to not be worried about capital https://t.co/uxy2nOe3hg"
+        },
+        {
+          "created_at": "2026-12-25T10:31:13.000Z",
+          "id": "2136409421215641629",
+          "text": "merry christmas you filthy animals"
         }
       ],
       "reads": {
@@ -3987,7 +3986,8 @@
         "2136143344099033210": "No call",
         "2136155512169255088": "No call: maybe short ANT (65%, too unsure)",
         "2136164078036885757": "No call",
-        "2136283417750999077": "No call"
+        "2136283417750999077": "No call",
+        "2136409421215641629": "No call"
       },
       "replies": [
         {
@@ -4082,10 +4082,6 @@
         }
       ],
       "threads": {
-        "2130468003682902418": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130482197807157443": {
           "alerted": [],
           "self_replies": 0
@@ -4481,10 +4477,13 @@
         "2136283417750999077": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2136409421215641629": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135181416778641460": false,
         "2135181492460421341": false,
         "2135208260454240457": false,
         "2135403717059096918": false,
@@ -4518,7 +4517,8 @@
         "2136285095124246909": false,
         "2136286405676388799": false,
         "2136303420512358506": false,
-        "2136312466649084093": false
+        "2136312466649084093": false,
+        "2136409421215641629": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9008,7 +9008,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-24",
-  "updated_at": "2026-12-25T10:00:35+00:00",
+  "updated_at": "2026-12-25T10:32:32+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
