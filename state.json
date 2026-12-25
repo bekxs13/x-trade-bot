@@ -6239,7 +6239,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2136501825771798587",
+      "last_id": "2136508088291061868",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6275,12 +6275,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-22T22:16:28.000Z",
-          "id": "2135499739541954993",
-          "quoted_text": "so literally everything, in the world, is actively hacked except bitcoin am I understanding this correctly?",
-          "text": "it seems i am https://t.co/Ovbb3jtVii"
-        },
         {
           "created_at": "2026-12-22T22:43:41.000Z",
           "id": "2135506591566704699",
@@ -6398,10 +6392,14 @@
           ],
           "reply_to_id": "2136498224026243555",
           "text": "https://t.co/ZgRc3mqiZL"
+        },
+        {
+          "created_at": "2026-12-25T17:03:17.000Z",
+          "id": "2136508088291061868",
+          "text": "aggressively yelling \u201cMERRY CHRISTMAS\u201d at the cashier insisting i should be content with happy holidays"
         }
       ],
       "reads": {
-        "2135499739541954993": "No call",
         "2135544131338314132": "No call",
         "2135544541134684525": "No call",
         "2135548437504708730": "No call",
@@ -6419,7 +6417,8 @@
         "2136142108293751031": "No call",
         "2136475839101284831": "No call",
         "2136498224026243555": "No call",
-        "2136499637330518217": "No call"
+        "2136499637330518217": "No call",
+        "2136508088291061868": "No call"
       },
       "replies": [
         {
@@ -6517,10 +6516,6 @@
         }
       ],
       "threads": {
-        "2131869175467348356": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131885463694897254": {
           "alerted": [],
           "self_replies": 1
@@ -6922,10 +6917,13 @@
         "2136498224026243555": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2136508088291061868": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135499739541954993": true,
         "2135506591566704699": false,
         "2135544131338314132": true,
         "2135544541134684525": true,
@@ -6959,7 +6957,8 @@
         "2136498224026243555": true,
         "2136499637330518217": false,
         "2136500060565197165": false,
-        "2136501825771798587": false
+        "2136501825771798587": false,
+        "2136508088291061868": false
       },
       "user_id": "1426732252768182281"
     },
@@ -9008,7 +9007,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-25",
-  "updated_at": "2026-12-25T16:40:26+00:00",
+  "updated_at": "2026-12-25T17:04:25+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
