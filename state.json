@@ -2080,12 +2080,12 @@
         },
         "alts": {
           "market": "crypto",
-          "post_id": "2133608779459768719",
-          "reason": "He replies \"correct\" to a post saying revenue-generating alts like $PUMP and $HYPE will outperform majors long term. That is a bullish view on revenue alts, versus his recorded bearish alts view.",
+          "post_id": "2136534101758980469",
+          "reason": "Says he's optimistic about crypto into 2027 and expects quality altcoins to outperform independently of BTC, which matches his recorded bullish alts view.",
           "scope": "alts",
           "since": "2026-12-17",
           "stance": "bullish",
-          "updated_at": "2026-12-17T17:02:28.000Z"
+          "updated_at": "2026-12-25T18:46:39.000Z"
         },
         "ansem": {
           "market": "crypto",
@@ -2433,7 +2433,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2136401196747461064",
+      "last_id": "2136534101758980469",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2682,12 +2682,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-18T21:55:12.000Z",
-          "id": "2134044836286079136",
-          "quoted_text": "The reason the altcoin market didn\u2019t make new ATH\u2019s for 6 years is entirely ansems fault",
-          "text": "aye lmao https://t.co/aGzgRT3QrP"
-        },
-        {
           "created_at": "2026-12-20T18:13:06.000Z",
           "id": "2134713721759162691",
           "quoted_text": "This is just a matter of game theory. \n\n\u2022 Anthropic have set a Schelling point here at around Opus 5.5 level capabilities (for LLM pretraining and AI R&D), and are happy to absorb some developer hate given how strong their commercials are (and how strong their convictions are).\n\n\u2022 Selling automated AI R&D to rivals at API token prices is commercially silly. The other leading labs (OpenAI, Google) will quietly follow in a few months. Maybe they'll try and steal some developer market share from An",
@@ -2797,10 +2791,17 @@
           "created_at": "2026-12-25T09:58:32.000Z",
           "id": "2136401196747461064",
           "text": "https://t.co/L33q9eqfU9"
+        },
+        {
+          "created_at": "2026-12-25T18:46:39.000Z",
+          "id": "2136534101758980469",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2136533631988535296/img/Nx6Fp-LzmGkPiUAN.jpg"
+          ],
+          "text": "back on Dec 3, i talked about some of the reasons i'm optimistic about crypto heading into 2027\n\nthe growth of equity and commodity perps on Hyperliquid is expanding what people can trade onchain, regardless of how crypto assets are performing\n\nwe're also starting to see quality altcoins outperform independently of BTC\n\ni think 2027 could be a year where individual protocols increasingly trade on their own fundamentals rather than being entirely dependent on Bitcoin"
         }
       ],
       "reads": {
-        "2134044836286079136": "No call",
         "2134713721759162691": "No call",
         "2134743763058663577": "No call",
         "2134834639684473016": "No call",
@@ -2819,7 +2820,8 @@
         "2136365721584341299": "No call",
         "2136393252391829644": "No call",
         "2136397014245986479": "No call",
-        "2136401196747461064": "No call"
+        "2136401196747461064": "No call",
+        "2136534101758980469": "No call: bullish on alts (same view as before)"
       },
       "replies": [
         {
@@ -2917,10 +2919,6 @@
         }
       ],
       "threads": {
-        "2130777338669666475": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130884522455552189": {
           "alerted": [],
           "self_replies": 0
@@ -3342,10 +3340,13 @@
         "2136401196747461064": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2136534101758980469": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134044836286079136": false,
         "2134713721759162691": false,
         "2134743763058663577": false,
         "2134834639684473016": false,
@@ -3379,7 +3380,8 @@
         "2136365721584341299": false,
         "2136393252391829644": false,
         "2136397014245986479": false,
-        "2136401196747461064": false
+        "2136401196747461064": false,
+        "2136534101758980469": true
       },
       "user_id": "973261472"
     },
@@ -9007,7 +9009,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-25",
-  "updated_at": "2026-12-25T18:26:24+00:00",
+  "updated_at": "2026-12-25T18:48:27+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
