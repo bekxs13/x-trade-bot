@@ -6239,7 +6239,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2136498224026243555",
+      "last_id": "2136499637330518217",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6275,11 +6275,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-22T21:18:06.000Z",
-          "id": "2135485051366150295",
-          "text": "EMERGENCY: ANTHROPIC JUST SAVED CRYPTO https://t.co/4JL013eV4n"
-        },
         {
           "created_at": "2026-12-22T22:16:28.000Z",
           "id": "2135499739541954993",
@@ -6394,10 +6389,18 @@
           "created_at": "2026-12-25T16:24:05.000Z",
           "id": "2136498224026243555",
           "text": "@frankdegods it\u2019s christmas bro coinbase will go down on monday morning no more bear posts please \n\n\ud83c\udf85 \ud83c\udf84 \u2764\ufe0f\u270c\ufe0f \ud83d\ude4f"
+        },
+        {
+          "created_at": "2026-12-25T16:29:42.000Z",
+          "id": "2136499637330518217",
+          "images": [
+            "https://pbs.twimg.com/media/HaZfGKLWYAAGaTR.jpg"
+          ],
+          "reply_to_id": "2136498224026243555",
+          "text": "https://t.co/ZgRc3mqiZL"
         }
       ],
       "reads": {
-        "2135485051366150295": "No call",
         "2135499739541954993": "No call",
         "2135544131338314132": "No call",
         "2135544541134684525": "No call",
@@ -6415,7 +6418,8 @@
         "2136140518560055537": "No call",
         "2136142108293751031": "No call",
         "2136475839101284831": "No call",
-        "2136498224026243555": "No call"
+        "2136498224026243555": "No call",
+        "2136499637330518217": "No call"
       },
       "replies": [
         {
@@ -6920,11 +6924,10 @@
         },
         "2136498224026243555": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2135485051366150295": true,
         "2135499739541954993": true,
         "2135506591566704699": false,
         "2135544131338314132": true,
@@ -6958,7 +6961,8 @@
         "2136475839101284831": false,
         "2136476131696279552": false,
         "2136497925324697948": false,
-        "2136498224026243555": true
+        "2136498224026243555": true,
+        "2136499637330518217": false
       },
       "user_id": "1426732252768182281"
     },
@@ -9007,7 +9011,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-25",
-  "updated_at": "2026-12-25T16:24:25+00:00",
+  "updated_at": "2026-12-25T16:30:37+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
