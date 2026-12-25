@@ -3803,7 +3803,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2136431009436483961",
+      "last_id": "2136471355759776036",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3839,17 +3839,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-22T01:11:52.000Z",
-          "id": "2135181492460421341",
-          "reply_to_id": "2135181416778641460",
-          "text": "@willdepue @DKokotajlo tbc - not saying he is wrong or i disagree with him. just arguing epistemics"
-        },
-        {
-          "created_at": "2026-12-22T02:58:14.000Z",
-          "id": "2135208260454240457",
-          "text": "twitter is the palantir that lets frontier labs see into your minds eye and vice versa"
-        },
         {
           "created_at": "2026-12-22T15:54:54.000Z",
           "id": "2135403717059096918",
@@ -3968,10 +3957,20 @@
           "created_at": "2026-12-25T10:31:13.000Z",
           "id": "2136409421215641629",
           "text": "merry christmas you filthy animals"
+        },
+        {
+          "created_at": "2026-12-25T14:37:18.000Z",
+          "id": "2136471349862469843",
+          "text": "on a flight so decided to try out the harry potter hbo series. overall mixed feelings. really hard to capture the magic of the films - everything from the color grading to john williams' score. the adult actors are also not as strong but again the film actors were s tier"
+        },
+        {
+          "created_at": "2026-12-25T14:37:19.000Z",
+          "id": "2136471355759776036",
+          "reply_to_id": "2136471349862469843",
+          "text": "with that said harry's actor does a phenomenal job actually and the longer runtime does allow for some things to be more naturally developed\n\nall in all maybe 7.5/10. i don't think you need to drop everything to watch it but pretty decent if you were a fan of the series"
         }
       ],
       "reads": {
-        "2135208260454240457": "No call",
         "2135403717059096918": "No call",
         "2135565239035060266": "No call",
         "2135568380933337364": "No call",
@@ -3987,7 +3986,9 @@
         "2136155512169255088": "No call: maybe short ANT (65%, too unsure)",
         "2136164078036885757": "No call",
         "2136283417750999077": "No call",
-        "2136409421215641629": "No call"
+        "2136409421215641629": "No call",
+        "2136471349862469843": "No call",
+        "2136471355759776036": "Read together with the post it replies to"
       },
       "replies": [
         {
@@ -4082,10 +4083,6 @@
         }
       ],
       "threads": {
-        "2130482197807157443": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130693207512306130": {
           "alerted": [],
           "self_replies": 0
@@ -4481,11 +4478,13 @@
         "2136409421215641629": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2136471349862469843": {
+          "alerted": [],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2135181492460421341": false,
-        "2135208260454240457": false,
         "2135403717059096918": false,
         "2135565239035060266": false,
         "2135568380933337364": true,
@@ -4518,7 +4517,9 @@
         "2136303420512358506": false,
         "2136312466649084093": false,
         "2136409421215641629": false,
-        "2136431009436483961": false
+        "2136431009436483961": false,
+        "2136471349862469843": false,
+        "2136471355759776036": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9008,7 +9009,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-25",
-  "updated_at": "2026-12-25T14:36:26+00:00",
+  "updated_at": "2026-12-25T14:38:28+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
