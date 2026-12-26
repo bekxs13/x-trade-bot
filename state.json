@@ -2437,7 +2437,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2136911553085473218",
+      "last_id": "2136911676439928949",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2686,12 +2686,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-22T03:25:54.000Z",
-          "id": "2135215224139694380",
-          "quoted_text": "the beginnings of a UBI\n\nthe super wealthy know that as AI produces even more leverage and scale of wealth they are going to have to give most of it away, the question is how and what is the most efficient way to do that\n\nIt's not through giving the government more money to spend https://t.co/eCsccNKkxQ",
-          "text": "yea https://t.co/ujWKrgwafs"
-        },
-        {
           "created_at": "2026-12-23T12:22:24.000Z",
           "id": "2135712624826515811",
           "images": [
@@ -2800,10 +2794,14 @@
           "id": "2136911553085473218",
           "quoted_text": "trade[XYZ] just went from covering a handful of IPOs to a $6.4T market of private companies.\n\nUntil now, it only listed a private company when an IPO was close. Cerebras, SpaceX and Anthropic all came weeks before their listing, so there was a share price to aim for and a clear moment to convert into a normal equity perp.\n\nPrivate Market Perpetuals drop that requirement. You trade the valuation of the whole company, and it doesn't need a filing, a share count or any plan to go public.\n\n\u2192 Already",
           "text": "one of the most important developments that crypto uniquely solves for retail traders\n\neveryone was priced out of anthropic price discovery in private markets\n\nthere will be many other successful companies over the years that get marked up aggressively in private rounds before public markets\n\nbelieve https://t.co/dIdh5d2rkF becoming another venue as a source of truth for this price discovery will help democratize investing in a way that other platforms cannot\n\nwill be interesting to see how anduril does as a company thats somewhat well known but just now getting to the 100b mark soon in private markets"
+        },
+        {
+          "created_at": "2026-12-26T19:47:00.000Z",
+          "id": "2136911676439928949",
+          "text": "what's your favorite science fiction novel"
         }
       ],
       "reads": {
-        "2135215224139694380": "No call",
         "2135712624826515811": "No call",
         "2135755490001125876": "No call",
         "2135755810613383275": "VIEW bullish on SPCX",
@@ -2822,7 +2820,8 @@
         "2136624131688784317": "No call",
         "2136633582567198842": "No call",
         "2136731175419056593": "No call",
-        "2136911553085473218": "No call"
+        "2136911553085473218": "No call",
+        "2136911676439928949": "No call"
       },
       "replies": [
         {
@@ -2917,10 +2916,6 @@
         }
       ],
       "threads": {
-        "2130936873123975468": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130955685559242970": {
           "alerted": [],
           "self_replies": 0
@@ -3340,10 +3335,13 @@
         "2136911553085473218": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2136911676439928949": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135215224139694380": false,
         "2135712624826515811": true,
         "2135755490001125876": true,
         "2135755810613383275": true,
@@ -3377,7 +3375,8 @@
         "2136656322011504669": false,
         "2136707556357587323": false,
         "2136731175419056593": true,
-        "2136911553085473218": true
+        "2136911553085473218": true,
+        "2136911676439928949": false
       },
       "user_id": "973261472"
     },
@@ -9003,7 +9002,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-26",
-  "updated_at": "2026-12-26T19:46:50+00:00",
+  "updated_at": "2026-12-26T19:48:24+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
