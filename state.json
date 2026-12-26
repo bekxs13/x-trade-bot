@@ -1318,7 +1318,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2136950377962745998",
+      "last_id": "2136950839311053092",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1524,12 +1524,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-26T17:28:03.000Z",
-          "id": "2136876707751829903",
-          "reply_to_id": "2136875830789669172",
-          "text": "@nyxquant Sup"
-        },
-        {
           "created_at": "2026-12-26T17:40:11.000Z",
           "id": "2136879765152047446",
           "reply_to_id": "2136879514886287788",
@@ -1612,6 +1606,12 @@
           "id": "2136950377962745998",
           "reply_to_id": "2136950083140640855",
           "text": "@RaizeThatQ @davidyjeong I mean they're late\n\nDerive, Deribit, Derivatives Monkey has all this + the data."
+        },
+        {
+          "created_at": "2026-12-26T22:22:37.000Z",
+          "id": "2136950839311053092",
+          "reply_to_id": "2136950703272964219",
+          "text": "@RaizeThatQ @davidyjeong You could always take the API &amp; make your own"
         }
       ],
       "threads": {
@@ -2043,7 +2043,6 @@
         "2136673929821610041": false,
         "2136680432255324450": true,
         "2136865948745531740": false,
-        "2136876707751829903": false,
         "2136879765152047446": false,
         "2136880524379713693": false,
         "2136889506368532834": true,
@@ -2059,7 +2058,8 @@
         "2136939268790690246": false,
         "2136949532214829122": false,
         "2136949872716853673": false,
-        "2136950377962745998": true
+        "2136950377962745998": true,
+        "2136950839311053092": false
       },
       "user_id": "1841011241877168128"
     },
@@ -9002,7 +9002,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-26",
-  "updated_at": "2026-12-26T22:22:25+00:00",
+  "updated_at": "2026-12-26T22:24:18+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
