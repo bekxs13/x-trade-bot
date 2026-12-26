@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2136876193412739358",
+      "last_id": "2136876976040493235",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -550,12 +550,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-23T07:24:26.000Z",
-          "id": "2135637639386612069",
-          "reply_to_id": "2135635942291681482",
-          "text": "@0xKNL__ Idts bad memes"
-        },
-        {
           "created_at": "2026-12-23T07:27:31.000Z",
           "id": "2135638417631559889",
           "reply_to_id": "2135635464115945530",
@@ -641,6 +635,12 @@
           "id": "2136678196934320323",
           "reply_to_id": "2136676556328054948",
           "text": "@buccocapital Generating more impressions for Anthropic is likely market cap accretive"
+        },
+        {
+          "created_at": "2026-12-26T17:29:06.000Z",
+          "id": "2136876976040493235",
+          "reply_to_id": "2136876810671673600",
+          "text": "@chipskylarp They\u2019re coming for me already nvm"
         }
       ],
       "threads": {
@@ -1066,7 +1066,6 @@
         }
       },
       "trading": {
-        "2135637639386612069": false,
         "2135638417631559889": true,
         "2135641724018184299": false,
         "2135749155280847225": true,
@@ -1100,7 +1099,8 @@
         "2136632519596351811": false,
         "2136669177242866146": false,
         "2136678196934320323": true,
-        "2136876193412739358": false
+        "2136876193412739358": false,
+        "2136876976040493235": false
       },
       "user_id": "1446541960181858315"
     },
@@ -9000,7 +9000,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-26",
-  "updated_at": "2026-12-26T17:28:24+00:00",
+  "updated_at": "2026-12-26T17:30:27+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
