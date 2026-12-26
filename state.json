@@ -1320,7 +1320,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2136719960361824662",
+      "last_id": "2136865948745531740",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1358,12 +1358,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-23T14:49:56.000Z",
-          "id": "2135749754177155293",
-          "quoted_text": "Do we tell them $BTC https://t.co/ercGBSLBVz",
-          "text": "I hope this made sense! \n\n(Hint it was mostly all OI.. not a real rally. Hence the full give back.)\n\nAnd as always, fuck ZCASH https://t.co/mk9i6MSSok"
-        },
         {
           "created_at": "2026-12-23T15:19:18.000Z",
           "id": "2135757145060847751",
@@ -1496,10 +1490,14 @@
             "https://pbs.twimg.com/media/HacC44BbwAAvVKp.jpg"
           ],
           "text": "Open Interest rally hey ! \ud83c\udf85\ud83c\udffb\ud83c\udf84\u2728 $BTC https://t.co/esVNBfugZm"
+        },
+        {
+          "created_at": "2026-12-26T16:45:17.000Z",
+          "id": "2136865948745531740",
+          "text": "Good morning winners \ud83e\udd2d\ud83d\ude0a"
         }
       ],
       "reads": {
-        "2135749754177155293": "No call: bearish on btc (same view as before)",
         "2135757145060847751": "No call",
         "2135758332040499579": "No call",
         "2135779551519314250": "No call",
@@ -1516,15 +1514,10 @@
         "2136467716605460486": "No call",
         "2136666775052050864": "No call",
         "2136673929821610041": "No call",
-        "2136680432255324450": "No call: bearish on btc (60%, too unsure)"
+        "2136680432255324450": "No call: bearish on btc (60%, too unsure)",
+        "2136865948745531740": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-26T02:59:30.000Z",
-          "id": "2136658131065409634",
-          "reply_to_id": "2136657925972365463",
-          "text": "@PlutonicXBT Merry Christmas good sir"
-        },
         {
           "created_at": "2026-12-26T03:37:46.000Z",
           "id": "2136667762273714282",
@@ -1611,13 +1604,15 @@
           "id": "2136719960361824662",
           "reply_to_id": "2136719858113130831",
           "text": "@medonchain @DeriveXYZ LOL"
+        },
+        {
+          "created_at": "2026-12-26T16:44:33.000Z",
+          "id": "2136865760693891394",
+          "reply_to_id": "2136810422585987128",
+          "text": "@akira_noma @pear_protocol \ud83d\ude01\ud83d\ude4f\ud83c\udffb"
         }
       ],
       "threads": {
-        "2133224150781366751": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2133238287926182110": {
           "alerted": [],
           "self_replies": 0
@@ -2021,10 +2016,13 @@
         "2136680432255324450": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2136865948745531740": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135749754177155293": true,
         "2135757145060847751": true,
         "2135758332040499579": true,
         "2135779551519314250": false,
@@ -2041,7 +2039,6 @@
         "2136231967431794954": false,
         "2136239307035930904": true,
         "2136467716605460486": false,
-        "2136658131065409634": false,
         "2136666775052050864": false,
         "2136667762273714282": true,
         "2136668279477551281": false,
@@ -2058,7 +2055,9 @@
         "2136689529029550384": false,
         "2136714711442076095": false,
         "2136719181064400962": true,
-        "2136719960361824662": false
+        "2136719960361824662": false,
+        "2136865760693891394": false,
+        "2136865948745531740": false
       },
       "user_id": "1841011241877168128"
     },
@@ -9006,7 +9005,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-26",
-  "updated_at": "2026-12-26T16:10:28+00:00",
+  "updated_at": "2026-12-26T16:46:26+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
