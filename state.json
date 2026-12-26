@@ -2434,7 +2434,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2136534101758980469",
+      "last_id": "2136624186953265328",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2683,12 +2683,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-20T18:13:06.000Z",
-          "id": "2134713721759162691",
-          "quoted_text": "This is just a matter of game theory. \n\n\u2022 Anthropic have set a Schelling point here at around Opus 5.5 level capabilities (for LLM pretraining and AI R&D), and are happy to absorb some developer hate given how strong their commercials are (and how strong their convictions are).\n\n\u2022 Selling automated AI R&D to rivals at API token prices is commercially silly. The other leading labs (OpenAI, Google) will quietly follow in a few months. Maybe they'll try and steal some developer market share from An",
-          "text": "best take ive seen on this https://t.co/hAmU9VD3hF"
-        },
-        {
           "created_at": "2026-12-20T20:12:29.000Z",
           "id": "2134743763058663577",
           "quoted_text": "So much is happening in AI. Some random musings, many probably wrong https://t.co/gwmKv0RS2r",
@@ -2800,10 +2794,14 @@
             "https://pbs.twimg.com/amplify_video_thumb/2136533631988535296/img/Nx6Fp-LzmGkPiUAN.jpg"
           ],
           "text": "back on Dec 3, i talked about some of the reasons i'm optimistic about crypto heading into 2027\n\nthe growth of equity and commodity perps on Hyperliquid is expanding what people can trade onchain, regardless of how crypto assets are performing\n\nwe're also starting to see quality altcoins outperform independently of BTC\n\ni think 2027 could be a year where individual protocols increasingly trade on their own fundamentals rather than being entirely dependent on Bitcoin"
+        },
+        {
+          "created_at": "2026-12-26T00:44:24.000Z",
+          "id": "2136624131688784317",
+          "text": "wow bills"
         }
       ],
       "reads": {
-        "2134713721759162691": "No call",
         "2134743763058663577": "No call",
         "2134834639684473016": "No call",
         "2134974524328403172": "No call",
@@ -2822,15 +2820,10 @@
         "2136393252391829644": "No call",
         "2136397014245986479": "No call",
         "2136401196747461064": "No call",
-        "2136534101758980469": "No call: bullish on alts (same view as before)"
+        "2136534101758980469": "No call: bullish on alts (same view as before)",
+        "2136624131688784317": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-24T17:50:14.000Z",
-          "id": "2136157514714513655",
-          "reply_to_id": "2136004367782461701",
-          "text": "@KanyeWestJS @g_br_l impossible"
-        },
         {
           "created_at": "2026-12-24T20:21:35.000Z",
           "id": "2136195605416521736",
@@ -2917,13 +2910,15 @@
           "id": "2136310201342902640",
           "reply_to_id": "2136309835960566184",
           "text": "@7ohntitor and reading sci fi"
+        },
+        {
+          "created_at": "2026-12-26T00:44:37.000Z",
+          "id": "2136624186953265328",
+          "reply_to_id": "2136593906825326662",
+          "text": "@frankdegods gtfo of what"
         }
       ],
       "threads": {
-        "2130884522455552189": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130910030534938911": {
           "alerted": [],
           "self_replies": 0
@@ -3345,10 +3340,13 @@
         "2136534101758980469": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2136624131688784317": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134713721759162691": false,
         "2134743763058663577": false,
         "2134834639684473016": false,
         "2134974524328403172": true,
@@ -3361,7 +3359,6 @@
         "2135815583505760339": false,
         "2135833925842784599": true,
         "2135940611605745758": false,
-        "2136157514714513655": false,
         "2136195605416521736": true,
         "2136197627356340388": false,
         "2136204364859486393": true,
@@ -3382,7 +3379,9 @@
         "2136393252391829644": false,
         "2136397014245986479": false,
         "2136401196747461064": false,
-        "2136534101758980469": true
+        "2136534101758980469": true,
+        "2136624131688784317": false,
+        "2136624186953265328": false
       },
       "user_id": "973261472"
     },
@@ -9006,7 +9005,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-25",
-  "updated_at": "2026-12-26T00:14:25+00:00",
+  "updated_at": "2026-12-26T00:46:30+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
