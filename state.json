@@ -2433,7 +2433,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2136628509015462064",
+      "last_id": "2136633582567198842",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2682,12 +2682,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-20T20:12:29.000Z",
-          "id": "2134743763058663577",
-          "quoted_text": "So much is happening in AI. Some random musings, many probably wrong https://t.co/gwmKv0RS2r",
-          "text": "good article https://t.co/dyHMVTablO"
-        },
-        {
           "created_at": "2026-12-21T02:13:36.000Z",
           "id": "2134834639684473016",
           "text": "merry christmas"
@@ -2798,10 +2792,14 @@
           "created_at": "2026-12-26T00:44:24.000Z",
           "id": "2136624131688784317",
           "text": "wow bills"
+        },
+        {
+          "created_at": "2026-12-26T01:21:57.000Z",
+          "id": "2136633582567198842",
+          "text": "first to hit 10T"
         }
       ],
       "reads": {
-        "2134743763058663577": "No call",
         "2134834639684473016": "No call",
         "2134974524328403172": "No call",
         "2135215224139694380": "No call",
@@ -2820,7 +2818,8 @@
         "2136397014245986479": "No call",
         "2136401196747461064": "No call",
         "2136534101758980469": "No call: bullish on alts (same view as before)",
-        "2136624131688784317": "No call"
+        "2136624131688784317": "No call",
+        "2136633582567198842": "No call"
       },
       "replies": [
         {
@@ -2918,10 +2917,6 @@
         }
       ],
       "threads": {
-        "2130910030534938911": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2130910192619438483": {
           "alerted": [
             "trade:ANT:short"
@@ -3343,10 +3338,13 @@
         "2136624131688784317": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2136633582567198842": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134743763058663577": false,
         "2134834639684473016": false,
         "2134974524328403172": true,
         "2135215224139694380": false,
@@ -3380,7 +3378,8 @@
         "2136534101758980469": true,
         "2136624131688784317": false,
         "2136624186953265328": false,
-        "2136628509015462064": false
+        "2136628509015462064": false,
+        "2136633582567198842": true
       },
       "user_id": "973261472"
     },
@@ -9004,7 +9003,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-25",
-  "updated_at": "2026-12-26T01:18:22+00:00",
+  "updated_at": "2026-12-26T01:22:29+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
