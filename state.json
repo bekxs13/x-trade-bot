@@ -1234,13 +1234,13 @@
           "updated_at": "2026-12-23T23:34:12.000Z"
         },
         "stocks/macro": {
-          "market": "stocks",
-          "post_id": "2133985578475753580",
-          "reason": "Says 'Not the reason I am bearish' with only a few days of bull bias as a 'bearmarket rally', matching the recorded bearish stocks/macro view; the short-term SPX bullish view is already recorded.",
+          "market": "macro",
+          "post_id": "2136889506368532834",
+          "reason": "Says AI capex fade charts line up with his thesis of Fed cuts in 2027 H2-2028 and that Spitznagel (crash caller) will eventually be right, implying a longer-term bearish macro view.",
           "scope": "stocks/macro",
           "since": "2026-12-16",
           "stance": "bearish",
-          "updated_at": "2026-12-18T17:59:44.000Z"
+          "updated_at": "2026-12-26T18:18:54.000Z"
         },
         "strc": {
           "market": "stocks",
@@ -1318,7 +1318,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2136880524379713693",
+      "last_id": "2136889506368532834",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1356,11 +1356,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-23T15:19:18.000Z",
-          "id": "2135757145060847751",
-          "text": "December 24 of mid term years"
-        },
         {
           "created_at": "2026-12-23T15:24:01.000Z",
           "id": "2135758332040499579",
@@ -1493,10 +1488,19 @@
           "created_at": "2026-12-26T16:45:17.000Z",
           "id": "2136865948745531740",
           "text": "Good morning winners \ud83e\udd2d\ud83d\ude0a"
+        },
+        {
+          "created_at": "2026-12-26T18:18:54.000Z",
+          "id": "2136889506368532834",
+          "images": [
+            "https://pbs.twimg.com/media/HafBrqGbgAA-9yf.jpg",
+            "https://pbs.twimg.com/media/HafBrqCakAA4O5S.jpg"
+          ],
+          "quoted_text": "Deutsche Bank just mapped out what happens if AI Capex slowdown... GDP growth drops toward 1% and the Fed goes from hiking to as much as 150bps of cuts \ud83e\udd2f\n\nThe whole economy is basically one trade now, are we still buying the dip in AI? https://t.co/48waIp24a4 https://t.co/yA9G4PDdGP",
+          "text": "Lines up with  my \u201cthe FED will start cutting in 2027 H2-2028\u201d thesis \n\nIdk when Spitznagel will be right, but he will be eventually. https://t.co/SV0OSghzYi https://t.co/1FlWeZFoQC"
         }
       ],
       "reads": {
-        "2135757145060847751": "No call",
         "2135758332040499579": "No call",
         "2135779551519314250": "No call",
         "2135800709471928601": "No call: neutral on ANT (60%, too unsure)",
@@ -1513,7 +1517,8 @@
         "2136666775052050864": "No call",
         "2136673929821610041": "No call",
         "2136680432255324450": "No call: bearish on btc (60%, too unsure)",
-        "2136865948745531740": "No call"
+        "2136865948745531740": "No call",
+        "2136889506368532834": "No call: bearish on stocks/macro (same view as before)"
       },
       "replies": [
         {
@@ -1608,10 +1613,6 @@
         }
       ],
       "threads": {
-        "2133238287926182110": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2133298500238721346": {
           "alerted": [],
           "self_replies": 0
@@ -2015,10 +2016,13 @@
         "2136865948745531740": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2136889506368532834": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135757145060847751": true,
         "2135758332040499579": true,
         "2135779551519314250": false,
         "2135800709471928601": true,
@@ -2052,7 +2056,8 @@
         "2136873142610182312": false,
         "2136876707751829903": false,
         "2136879765152047446": false,
-        "2136880524379713693": false
+        "2136880524379713693": false,
+        "2136889506368532834": true
       },
       "user_id": "1841011241877168128"
     },
@@ -9000,7 +9005,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-26",
-  "updated_at": "2026-12-26T18:10:29+00:00",
+  "updated_at": "2026-12-26T18:20:30+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
