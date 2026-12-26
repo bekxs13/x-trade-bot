@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2136678196934320323",
+      "last_id": "2136876193412739358",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,15 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-23T07:24:51.000Z",
-          "id": "2135637744621920369",
-          "images": [
-            "https://pbs.twimg.com/media/HaNPKO7WEAAp0_I.jpg"
-          ],
-          "reply_to_id": "2135637639386612069",
-          "text": "@0xKNL__ (They\u2019re less likely to be zec insiders the low level employee being the zec pumper bad sign) https://t.co/Gj3xWofQFG"
-        },
-        {
           "created_at": "2026-12-23T07:40:39.000Z",
           "id": "2135641724018184299",
           "quoted_text": "Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems. It\u2019s been a few months since I\u2019ve seen one of my coworkers reading or writing code. Instead Anthropic employees work by chatting with an agent that goes on to autonomously write code, run experiments, and launch jobs to Anthropic\u2019s clusters, interacting with other agents or humans as needed to gather information and get unblocked. There are more inter-agent messages sent each day than there are daily comm",
@@ -527,6 +518,14 @@
           "created_at": "2026-12-26T01:11:57.000Z",
           "id": "2136631067578908880",
           "text": "Star spangled banner on a PRS why not"
+        },
+        {
+          "created_at": "2026-12-26T17:26:00.000Z",
+          "id": "2136876193412739358",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2136876132808953856/img/k8eeosCV6JgSASNC.jpg"
+          ],
+          "text": "Nick ripped a 2 year old bit!? https://t.co/Ghaojrfajp"
         }
       ],
       "reads": {
@@ -546,7 +545,8 @@
         "2136519572907774437": "No call",
         "2136541361511825658": "No call",
         "2136577756334858456": "No call",
-        "2136631067578908880": "No call"
+        "2136631067578908880": "No call",
+        "2136876193412739358": "No call"
       },
       "replies": [
         {
@@ -644,12 +644,6 @@
         }
       ],
       "threads": {
-        "2130568480823095634": {
-          "alerted": [
-            "bias:crypto market:bearish"
-          ],
-          "self_replies": 1
-        },
         "2130609483097477603": {
           "alerted": [],
           "self_replies": 0
@@ -1065,11 +1059,14 @@
         "2136631067578908880": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2136876193412739358": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
         "2135637639386612069": false,
-        "2135637744621920369": true,
         "2135638417631559889": true,
         "2135641724018184299": false,
         "2135749155280847225": true,
@@ -1102,7 +1099,8 @@
         "2136631067578908880": false,
         "2136632519596351811": false,
         "2136669177242866146": false,
-        "2136678196934320323": true
+        "2136678196934320323": true,
+        "2136876193412739358": false
       },
       "user_id": "1446541960181858315"
     },
@@ -9005,7 +9003,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-26",
-  "updated_at": "2026-12-26T17:14:25+00:00",
+  "updated_at": "2026-12-26T17:26:25+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
