@@ -2437,7 +2437,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2136911676439928949",
+      "last_id": "2136914438955716754",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2686,14 +2686,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-23T12:22:24.000Z",
-          "id": "2135712624826515811",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2135712252003307520/img/lbEllTuIGv8zOBDb.jpg"
-          ],
-          "text": "some resources i'd recommend for anyone looking to get better at technical analysis\n\n- Technical Analysis of the Financial Markets by John J. Murphy\n- Hsaka Trades and Trader Mayne on YouTube\n- Koning Karel, Cold Blooded Shiller and Beetcoin on X\n- Loma's trading group\n\nultimately, the best way to improve is through actual time spent trading the market"
-        },
-        {
           "created_at": "2026-12-23T15:12:43.000Z",
           "id": "2135755490001125876",
           "quoted_text": "SPACEX SET TO BUY ROUGHLY $250 BILLION OF NVIDIA CHIPS NEXT YEAR, ABOUT A THIRD OF NVIDIA'S PROJECTED $700 BILLION IN SALES",
@@ -2799,10 +2791,15 @@
           "created_at": "2026-12-26T19:47:00.000Z",
           "id": "2136911676439928949",
           "text": "what's your favorite science fiction novel"
+        },
+        {
+          "created_at": "2026-12-26T19:57:58.000Z",
+          "id": "2136914438955716754",
+          "quoted_text": "private market exposure is the next 1000x growth vertical in finance https://t.co/JN5XmTA9R4",
+          "text": "its definitely one of them https://t.co/qwDoD4NslL"
         }
       ],
       "reads": {
-        "2135712624826515811": "No call",
         "2135755490001125876": "No call",
         "2135755810613383275": "VIEW bullish on SPCX",
         "2135803807775023415": "No call: bullish on PUMP (same view as before)",
@@ -2821,15 +2818,10 @@
         "2136633582567198842": "No call",
         "2136731175419056593": "No call",
         "2136911553085473218": "No call",
-        "2136911676439928949": "No call"
+        "2136911676439928949": "No call",
+        "2136914438955716754": "No call: bullish on private market tokenization (60%, too unsure)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-25T02:15:06.000Z",
-          "id": "2136284570396045324",
-          "reply_to_id": "2136284432449319253",
-          "text": "@based16z drugs &amp; blues"
-        },
         {
           "created_at": "2026-12-25T02:16:08.000Z",
           "id": "2136284831428563153",
@@ -2913,13 +2905,15 @@
           "id": "2136707556357587323",
           "reply_to_id": "2136645048858996857",
           "text": "@mert agree"
+        },
+        {
+          "created_at": "2026-12-26T19:57:19.000Z",
+          "id": "2136914272315642110",
+          "reply_to_id": "2136914084708897263",
+          "text": "@Rhoneus @sershokunin"
         }
       ],
       "threads": {
-        "2130955685559242970": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131094091358449781": {
           "alerted": [],
           "self_replies": 0
@@ -3339,10 +3333,13 @@
         "2136911676439928949": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2136914438955716754": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135712624826515811": true,
         "2135755490001125876": true,
         "2135755810613383275": true,
         "2135803807775023415": true,
@@ -3350,7 +3347,6 @@
         "2135815583505760339": false,
         "2135833925842784599": true,
         "2135940611605745758": false,
-        "2136284570396045324": false,
         "2136284831428563153": false,
         "2136284900823310752": false,
         "2136288264470356087": false,
@@ -3376,7 +3372,9 @@
         "2136707556357587323": false,
         "2136731175419056593": true,
         "2136911553085473218": true,
-        "2136911676439928949": false
+        "2136911676439928949": false,
+        "2136914272315642110": false,
+        "2136914438955716754": true
       },
       "user_id": "973261472"
     },
@@ -9002,7 +9000,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-26",
-  "updated_at": "2026-12-26T19:48:24+00:00",
+  "updated_at": "2026-12-26T19:58:37+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
