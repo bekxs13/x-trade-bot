@@ -2438,7 +2438,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2136707556357587323",
+      "last_id": "2136731175419056593",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2687,11 +2687,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-21T02:13:36.000Z",
-          "id": "2134834639684473016",
-          "text": "merry christmas"
-        },
-        {
           "created_at": "2026-12-21T11:29:27.000Z",
           "id": "2134974524328403172",
           "images": [
@@ -2802,10 +2797,15 @@
           "created_at": "2026-12-26T01:21:57.000Z",
           "id": "2136633582567198842",
           "text": "first to hit 10T"
+        },
+        {
+          "created_at": "2026-12-26T07:49:45.000Z",
+          "id": "2136731175419056593",
+          "quoted_text": "Where the AI trade goes next year hinges on SpaceX.\n\nIf SpaceX can sell its massive 10 GW of compute capacity at a premium and sustain that pricing, AI stocks will enter another bull run. The most leveraged play on that upside is SpaceX itself.\n\nOn the other hand, if SpaceX fails to find enough customers and ends up flooding the market with excess compute, the entire AI trade could unravel. Interestingly, the stock most leveraged to the downside in that scenario is also SpaceX.\n\nFor now, at leas",
+          "text": "correct https://t.co/OLhObmEZN2"
         }
       ],
       "reads": {
-        "2134834639684473016": "No call",
         "2134974524328403172": "No call",
         "2135215224139694380": "No call",
         "2135712624826515811": "No call",
@@ -2824,7 +2824,8 @@
         "2136401196747461064": "No call",
         "2136534101758980469": "No call: bullish on alts (same view as before)",
         "2136624131688784317": "No call",
-        "2136633582567198842": "No call"
+        "2136633582567198842": "No call",
+        "2136731175419056593": "No call"
       },
       "replies": [
         {
@@ -2919,12 +2920,6 @@
         }
       ],
       "threads": {
-        "2130910192619438483": {
-          "alerted": [
-            "trade:ANT:short"
-          ],
-          "self_replies": 0
-        },
         "2130914533040693272": {
           "alerted": [],
           "self_replies": 0
@@ -3344,10 +3339,13 @@
         "2136633582567198842": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2136731175419056593": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2134834639684473016": false,
         "2134974524328403172": true,
         "2135215224139694380": false,
         "2135712624826515811": true,
@@ -3381,7 +3379,8 @@
         "2136636762298736882": false,
         "2136638676373569551": false,
         "2136656322011504669": false,
-        "2136707556357587323": false
+        "2136707556357587323": false,
+        "2136731175419056593": true
       },
       "user_id": "973261472"
     },
@@ -9004,7 +9003,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-25",
-  "updated_at": "2026-12-26T07:06:38+00:00",
+  "updated_at": "2026-12-26T07:50:41+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
