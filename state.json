@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2136939821184499972",
+      "last_id": "2136953027185578189",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,12 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-23T07:40:39.000Z",
-          "id": "2135641724018184299",
-          "quoted_text": "Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems. It\u2019s been a few months since I\u2019ve seen one of my coworkers reading or writing code. Instead Anthropic employees work by chatting with an agent that goes on to autonomously write code, run experiments, and launch jobs to Anthropic\u2019s clusters, interacting with other agents or humans as needed to gather information and get unblocked. There are more inter-agent messages sent each day than there are daily comm",
-          "text": "I kinda get why they\u2019re geeking if this is the vibe https://t.co/NRBUgsFAMq"
-        },
-        {
           "created_at": "2026-12-23T14:47:33.000Z",
           "id": "2135749155280847225",
           "text": "That Sto tweet on the round trip &gt;&gt;"
@@ -526,10 +520,15 @@
             "https://pbs.twimg.com/amplify_video_thumb/2136876132808953856/img/k8eeosCV6JgSASNC.jpg"
           ],
           "text": "Nick ripped a 2 year old bit!? https://t.co/Ghaojrfajp"
+        },
+        {
+          "created_at": "2026-12-26T22:31:19.000Z",
+          "id": "2136953027185578189",
+          "reply_to_id": "2136952904619806876",
+          "text": "@fitnessrebornn @taobanker The hotel thing is getting silly too been viral this wk"
         }
       ],
       "reads": {
-        "2135641724018184299": "No call",
         "2135749155280847225": "No call",
         "2135820307600392602": "No call",
         "2135827996959477919": "No call",
@@ -549,12 +548,6 @@
         "2136876193412739358": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-23T19:52:57.000Z",
-          "id": "2135826012508479790",
-          "reply_to_id": "2135821254817124553",
-          "text": "@blknoiz06 Low given realized and how otm, imo, ppl def don\u2019t blv in that outcome is what it says to me"
-        },
         {
           "created_at": "2026-12-23T20:04:07.000Z",
           "id": "2135828822582833494",
@@ -641,6 +634,12 @@
           "id": "2136939821184499972",
           "reply_to_id": "2136939177795326271",
           "text": "@taobanker Yeah"
+        },
+        {
+          "created_at": "2026-12-26T22:30:49.000Z",
+          "id": "2136952904619806876",
+          "reply_to_id": "2136951040717045930",
+          "text": "@fitnessrebornn @taobanker Some st barts drivers are quoting 50k a day this yr for ex my friend got 160k for the week"
         }
       ],
       "threads": {
@@ -1066,10 +1065,8 @@
         }
       },
       "trading": {
-        "2135641724018184299": false,
         "2135749155280847225": true,
         "2135820307600392602": true,
-        "2135826012508479790": true,
         "2135827996959477919": true,
         "2135828822582833494": true,
         "2135835208117321749": true,
@@ -1100,7 +1097,9 @@
         "2136678196934320323": true,
         "2136876193412739358": false,
         "2136876976040493235": false,
-        "2136939821184499972": false
+        "2136939821184499972": false,
+        "2136952904619806876": false,
+        "2136953027185578189": false
       },
       "user_id": "1446541960181858315"
     },
@@ -9002,7 +9001,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-26",
-  "updated_at": "2026-12-26T22:24:18+00:00",
+  "updated_at": "2026-12-26T22:32:24+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
