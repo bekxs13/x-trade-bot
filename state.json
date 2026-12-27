@@ -1319,7 +1319,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2137296968603070509",
+      "last_id": "2137303131751141535",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1357,11 +1357,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-24T13:24:41.000Z",
-          "id": "2136090687544361011",
-          "text": "Good morning! \ud83d\udc1f\ud83c\udf50\u2728\ud83d\ude01"
-        },
         {
           "created_at": "2026-12-24T15:05:24.000Z",
           "id": "2136116034541392218",
@@ -1495,10 +1490,14 @@
           "quoted_text": "@adam3us tell Spoofy to go have fun in the books : )",
           "reply_to_id": "2137281664325914670",
           "text": "Incredible timing btw https://t.co/Bpicdk2Hbv"
+        },
+        {
+          "created_at": "2026-12-27T21:42:30.000Z",
+          "id": "2137303131751141535",
+          "text": "Idk who needs to hear this\n\n1. You guys are overanalyzing this \"50k\" zone too much\n\n2. The whole plan is to blame the Democrats for everything\n\n3. 1929 was a hint before the mid terms, same as to \"great time to buy!\" in April of 2025 \n\nHope this helps!"
         }
       ],
       "reads": {
-        "2136090687544361011": "No call",
         "2136116034541392218": "No call",
         "2136123726429323292": "No call",
         "2136168122113827041": "No call",
@@ -1515,7 +1514,8 @@
         "2137252947683897406": "No call: bearish on btc (same view as before)",
         "2137278492916305971": "No call",
         "2137281664325914670": "No call",
-        "2137296748691464339": "No call"
+        "2137296748691464339": "No call",
+        "2137303131751141535": "No call: bearish on stocks/macro (60%, too unsure)"
       },
       "replies": [
         {
@@ -1610,10 +1610,6 @@
         }
       ],
       "threads": {
-        "2133380098560794955": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2133397676385563060": {
           "alerted": [],
           "self_replies": 0
@@ -2017,10 +2013,13 @@
         "2137281664325914670": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2137303131751141535": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2136090687544361011": false,
         "2136116034541392218": true,
         "2136123726429323292": false,
         "2136168122113827041": false,
@@ -2054,7 +2053,8 @@
         "2137291333564088558": false,
         "2137296596052378038": true,
         "2137296748691464339": true,
-        "2137296968603070509": false
+        "2137296968603070509": false,
+        "2137303131751141535": true
       },
       "user_id": "1841011241877168128"
     },
@@ -9006,7 +9006,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-27",
-  "updated_at": "2026-12-27T21:34:25+00:00",
+  "updated_at": "2026-12-27T21:44:35+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
