@@ -1138,12 +1138,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2135749754177155293",
-          "reason": "Says the BTC rally was 'mostly all OI.. not a real rally' with a 'full give back', which matches the recorded bearish BTC view. 'fuck ZCASH' is the usual running dig.",
+          "post_id": "2137252947683897406",
+          "reason": "Mocks the 'bottom is in, healthy back test 48.5k' bros and sarcastically implies the cycle bottom isn't in, matching the recorded bearish BTC view.",
           "scope": "btc",
           "since": "2026-12-16",
           "stance": "bearish",
-          "updated_at": "2026-12-23T14:49:56.000Z"
+          "updated_at": "2026-12-27T18:23:05.000Z"
         },
         "btc forks": {
           "market": "crypto",
@@ -1320,7 +1320,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2137245140926578738",
+      "last_id": "2137252947683897406",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1358,16 +1358,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-23T18:12:25.000Z",
-          "id": "2135800709471928601",
-          "images": [
-            "https://pbs.twimg.com/media/HaPip8uacAAvmVj.jpg",
-            "https://pbs.twimg.com/media/HaPiuu4bgAAwTY7.jpg",
-            "https://pbs.twimg.com/media/HaPixRnbEAAQ4gO.jpg"
-          ],
-          "text": "$ANT comical you guys are trading this \n\nstops here or moves to $170 imho\n\nThink some people are going to get killed in this market chop eventually come Jan https://t.co/SOzd4DensN"
-        },
         {
           "created_at": "2026-12-23T18:28:44.000Z",
           "id": "2135804818941944064",
@@ -1501,10 +1491,14 @@
           "created_at": "2026-12-27T17:12:19.000Z",
           "id": "2137235138660684124",
           "text": "Had a dream someone from Strategy left\n\nGotta lock in man wtf \ud83d\ude2d"
+        },
+        {
+          "created_at": "2026-12-27T18:23:05.000Z",
+          "id": "2137252947683897406",
+          "text": "Lotta Bitcoin \u201cchase the long, bottom is in\u201d bros talking quite loudly . \u201cHealthy back test 48.5k!\u201d \n\nMan, if only there is a way to understand, the cycle bottom is actually in every time.. \n\nOh wait.. there is."
         }
       ],
       "reads": {
-        "2135800709471928601": "No call: neutral on ANT (60%, too unsure)",
         "2135804818941944064": "No call",
         "2135881691235569898": "VIEW bullish on SPX",
         "2135937660862788094": "No call",
@@ -1521,7 +1515,8 @@
         "2136865948745531740": "No call",
         "2136889506368532834": "No call: bearish on stocks/macro (same view as before)",
         "2136928665049182628": "No call",
-        "2137235138660684124": "No call"
+        "2137235138660684124": "No call",
+        "2137252947683897406": "No call: bearish on btc (same view as before)"
       },
       "replies": [
         {
@@ -1616,10 +1611,6 @@
         }
       ],
       "threads": {
-        "2133325520515580312": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2133348340020732252": {
           "alerted": [],
           "self_replies": 0
@@ -2023,10 +2014,13 @@
         "2137235138660684124": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2137252947683897406": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135800709471928601": true,
         "2135804818941944064": false,
         "2135881691235569898": true,
         "2135937660862788094": false,
@@ -2060,7 +2054,8 @@
         "2137235138660684124": false,
         "2137235359310487568": false,
         "2137241139136942182": false,
-        "2137245140926578738": false
+        "2137245140926578738": false,
+        "2137252947683897406": true
       },
       "user_id": "1841011241877168128"
     },
@@ -9014,7 +9009,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-27",
-  "updated_at": "2026-12-27T18:20:26+00:00",
+  "updated_at": "2026-12-27T18:24:27+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
