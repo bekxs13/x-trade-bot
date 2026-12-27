@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2137035545125757351",
+      "last_id": "2137057025011921296",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,15 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-23T23:19:32.000Z",
-          "id": "2135878000340082867",
-          "images": [
-            "https://pbs.twimg.com/media/HaQptygXYAAmqqk.jpg"
-          ],
-          "reply_to_id": "2135820307600392602",
-          "text": "like we have this in pure upside and the conversations around the stock are like existential society risk I guess people are just stuck thinking in market caps, natural structured product sellers, or why is the curve priced this way? https://t.co/e9UDrNMIVq"
-        },
-        {
           "created_at": "2026-12-23T23:20:02.000Z",
           "id": "2135878124479062082",
           "reply_to_id": "2135878000340082867",
@@ -525,6 +516,14 @@
           "created_at": "2026-12-27T03:56:24.000Z",
           "id": "2137034840721457366",
           "text": "Christmas over we gettin drunk"
+        },
+        {
+          "created_at": "2026-12-27T05:24:34.000Z",
+          "id": "2137057025011921296",
+          "images": [
+            "https://pbs.twimg.com/media/HahaCZzWUAAmLKn.jpg"
+          ],
+          "text": "American Dream https://t.co/nMunbO9NZo"
         }
       ],
       "reads": {
@@ -544,7 +543,8 @@
         "2137027054302564779": "No call",
         "2137033023719706718": "No call",
         "2137034326998950215": "No call",
-        "2137034840721457366": "No call"
+        "2137034840721457366": "No call",
+        "2137057025011921296": "No call"
       },
       "replies": [
         {
@@ -642,12 +642,6 @@
         }
       ],
       "threads": {
-        "2130893189255241945": {
-          "alerted": [
-            "trade:SQQQ:long"
-          ],
-          "self_replies": 1
-        },
         "2131069360177627364": {
           "alerted": [],
           "self_replies": 0
@@ -1061,11 +1055,14 @@
         "2137034840721457366": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2137057025011921296": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
         "2135848964029366478": true,
-        "2135878000340082867": true,
         "2135878124479062082": false,
         "2135882274662920574": true,
         "2135882968803803576": false,
@@ -1098,7 +1095,8 @@
         "2137033023719706718": false,
         "2137034326998950215": false,
         "2137034840721457366": false,
-        "2137035545125757351": false
+        "2137035545125757351": false,
+        "2137057025011921296": false
       },
       "user_id": "1446541960181858315"
     },
@@ -9000,7 +8998,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-26",
-  "updated_at": "2026-12-27T05:02:23+00:00",
+  "updated_at": "2026-12-27T05:26:26+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
