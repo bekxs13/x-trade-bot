@@ -2438,7 +2438,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2136974956923924820",
+      "last_id": "2136987483560919449",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2824,12 +2824,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-25T03:19:57.000Z",
-          "id": "2136300891854496079",
-          "reply_to_id": "2136300663265251673",
-          "text": "@coldcallsniper at least 8"
-        },
-        {
           "created_at": "2026-12-25T03:56:57.000Z",
           "id": "2136310201342902640",
           "reply_to_id": "2136309835960566184",
@@ -2912,6 +2906,12 @@
           "id": "2136974956923924820",
           "reply_to_id": "2136916117041840534",
           "text": "@degennQuant you cant get liquidated on 1x leverage, everyone conflates perps with overleveraged positions when you can very easily overcollaterize positions"
+        },
+        {
+          "created_at": "2026-12-27T00:48:14.000Z",
+          "id": "2136987483560919449",
+          "reply_to_id": "2136936196978966981",
+          "text": "its not necessarily that ai wont take the job of a trader, it is the understanding that when a capitalist society goes through large technological changes the people who allocate capital most efficiently are so far ahead of everyone else, some ppl bought csco in 2000 and some ppl bought amazon, during every major shift certain ppl make generational wealth\n\nai makes this even more important because there are entire industries being disrupted, there are already some stocks that are down -80/90% since chatgpt launched (for ex. chegg down 98%) everyone will have to allocate capital in a society that still uses dollars, & even if everyone is using the best public model and asking it for the same investing advice, being able to allocate earlier or heavier than your average person puts you very far ahead\n\nso saying ai cant take the job of a trader is the wrong framing, its just that capital allocation becomes much more important for everyone"
         }
       ],
       "threads": {
@@ -3347,7 +3347,6 @@
         "2135815583505760339": false,
         "2135833925842784599": true,
         "2135940611605745758": false,
-        "2136300891854496079": false,
         "2136310201342902640": false,
         "2136358603363606698": false,
         "2136362445065097683": false,
@@ -3375,7 +3374,8 @@
         "2136930540687093950": false,
         "2136956801102889026": false,
         "2136959538288889873": false,
-        "2136974956923924820": true
+        "2136974956923924820": true,
+        "2136987483560919449": true
       },
       "user_id": "973261472"
     },
@@ -9001,7 +9001,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-26",
-  "updated_at": "2026-12-27T00:22:22+00:00",
+  "updated_at": "2026-12-27T00:48:32+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
