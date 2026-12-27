@@ -2434,7 +2434,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2137313936622194848",
+      "last_id": "2137315801828900922",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2824,12 +2824,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-26T23:58:27.000Z",
-          "id": "2136974956923924820",
-          "reply_to_id": "2136916117041840534",
-          "text": "@degennQuant you cant get liquidated on 1x leverage, everyone conflates perps with overleveraged positions when you can very easily overcollaterize positions"
-        },
-        {
           "created_at": "2026-12-27T00:48:14.000Z",
           "id": "2136987483560919449",
           "reply_to_id": "2136936196978966981",
@@ -2912,6 +2906,12 @@
           "id": "2137313936622194848",
           "reply_to_id": "2137271871556952393",
           "text": "@knlae_ yea the main ones for sure"
+        },
+        {
+          "created_at": "2026-12-27T22:32:51.000Z",
+          "id": "2137315801828900922",
+          "reply_to_id": "2137314723419041851",
+          "text": "@d_gilz its crazy"
         }
       ],
       "threads": {
@@ -3353,7 +3353,6 @@
         "2136911676439928949": false,
         "2136914438955716754": true,
         "2136956801102889026": false,
-        "2136974956923924820": true,
         "2136987483560919449": true,
         "2136988017009053982": false,
         "2137006960205578662": true,
@@ -3373,7 +3372,8 @@
         "2137311252934455442": false,
         "2137311461844099320": false,
         "2137312680528527551": false,
-        "2137313936622194848": false
+        "2137313936622194848": false,
+        "2137315801828900922": false
       },
       "user_id": "973261472"
     },
@@ -9006,7 +9006,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-27",
-  "updated_at": "2026-12-27T22:26:25+00:00",
+  "updated_at": "2026-12-27T22:34:28+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
