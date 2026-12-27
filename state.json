@@ -2438,7 +2438,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2137085423579205979",
+      "last_id": "2137086066838364647",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2687,12 +2687,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-23T18:24:43.000Z",
-          "id": "2135803807775023415",
-          "quoted_text": "Pump's daily revenue is the same today as it was with $90K Bitcoin\n\nAt an average BTC price of $89.6k last December, Pump generated $1.11M in daily revenue\n\nToday, with BTC averaging just $48k, Pump is still generating $1.08M per day https://t.co/4Cs9pDwlwH",
-          "text": "most consistent biz in crypto https://t.co/OShy94Q6Cq"
-        },
-        {
           "created_at": "2026-12-23T19:01:12.000Z",
           "id": "2135812989794033752",
           "quoted_text": "evergreen https://t.co/Sdd2FIRsF7 https://t.co/3g7s83vyDT",
@@ -2798,10 +2792,15 @@
           "created_at": "2026-12-27T07:17:24.000Z",
           "id": "2137085423579205979",
           "text": "niggas said claude code is like the big bang for robots"
+        },
+        {
+          "created_at": "2026-12-27T07:19:58.000Z",
+          "id": "2137086066838364647",
+          "quoted_text": "what's your favorite science fiction novel",
+          "text": "thanks https://t.co/sWjVp760eK"
         }
       ],
       "reads": {
-        "2135803807775023415": "No call: bullish on PUMP (same view as before)",
         "2135812989794033752": "No call",
         "2135815583505760339": "No call",
         "2135833925842784599": "No call",
@@ -2820,7 +2819,8 @@
         "2136911676439928949": "No call",
         "2136914438955716754": "No call: bullish on private market tokenization (60%, too unsure)",
         "2136956801102889026": "No call",
-        "2137085423579205979": "No call"
+        "2137085423579205979": "No call",
+        "2137086066838364647": "No call"
       },
       "replies": [
         {
@@ -2915,12 +2915,6 @@
         }
       ],
       "threads": {
-        "2131095585667359133": {
-          "alerted": [
-            "trade:BTC:exit"
-          ],
-          "self_replies": 0
-        },
         "2131137145943265566": {
           "alerted": [],
           "self_replies": 0
@@ -3338,10 +3332,13 @@
         "2137085423579205979": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2137086066838364647": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135803807775023415": true,
         "2135812989794033752": false,
         "2135815583505760339": false,
         "2135833925842784599": true,
@@ -3375,7 +3372,8 @@
         "2136987483560919449": true,
         "2136988017009053982": false,
         "2137006960205578662": true,
-        "2137085423579205979": false
+        "2137085423579205979": false,
+        "2137086066838364647": false
       },
       "user_id": "973261472"
     },
@@ -9004,7 +9002,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-26",
-  "updated_at": "2026-12-27T07:18:25+00:00",
+  "updated_at": "2026-12-27T07:20:31+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
