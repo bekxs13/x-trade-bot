@@ -6218,7 +6218,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2137610114630857185",
+      "last_id": "2137622777989419053",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6271,12 +6271,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-23T20:06:52.000Z",
-          "id": "2135829515154989405",
-          "reply_to_id": "2135829273218809903",
-          "text": "yo @RealChalamet read this shit"
-        },
         {
           "created_at": "2026-12-23T20:07:31.000Z",
           "id": "2135829675553518010",
@@ -6400,10 +6394,14 @@
           "id": "2137610114630857185",
           "reply_to_id": "2137602302022226131",
           "text": "my biggest risk with over sizing is these trades take longer than they should to play out. vvv should have ripped 35 at 7pm est last night and i should have never gotten an entry"
+        },
+        {
+          "created_at": "2026-12-28T18:52:40.000Z",
+          "id": "2137622777989419053",
+          "text": "my preferred trading style is buying things that go up in a straight line with zero consolidation or pull backs immediately after i enter"
         }
       ],
       "reads": {
-        "2135829515154989405": "No call",
         "2135829675553518010": "No call",
         "2135831185628545067": "No call",
         "2136114966877085945": "No call",
@@ -6420,7 +6418,8 @@
         "2137565552487117186": "Read together with the post it replies to",
         "2137577125406265368": "No call",
         "2137602302022226131": "No call",
-        "2137610114630857185": "TRADE LONG VVV"
+        "2137610114630857185": "TRADE LONG VVV",
+        "2137622777989419053": "No call"
       },
       "replies": [
         {
@@ -6515,10 +6514,6 @@
         }
       ],
       "threads": {
-        "2132153469939122600": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132163895515127811": {
           "alerted": [],
           "self_replies": 1
@@ -6922,10 +6917,13 @@
             "trade:VVV:long"
           ],
           "self_replies": 1
+        },
+        "2137622777989419053": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135829515154989405": false,
         "2135829675553518010": false,
         "2135831185628545067": false,
         "2136114966877085945": true,
@@ -6959,7 +6957,8 @@
         "2137595630532931914": false,
         "2137602302022226131": true,
         "2137604474457800866": true,
-        "2137610114630857185": true
+        "2137610114630857185": true,
+        "2137622777989419053": true
       },
       "user_id": "1426732252768182281"
     },
@@ -9009,7 +9008,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-28",
-  "updated_at": "2026-12-28T18:28:29+00:00",
+  "updated_at": "2026-12-28T18:54:44+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
