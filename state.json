@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2137291275158360475",
+      "last_id": "2137645950499987479",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,11 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-24T03:54:59.000Z",
-          "id": "2135947319908729012",
-          "text": "5-10 poker on December 23rd. America\u2019s best"
-        },
-        {
           "created_at": "2026-12-24T05:18:04.000Z",
           "id": "2135968227058700629",
           "quoted_text": "It has come to my attention that I will not be allowed on the board of @GoPro with my current PR\n\nI would like to retract every time I ever said nigga online\n\nAlso i do not endorse cocaine \n\nThank you for your time I hope this clears things up",
@@ -528,10 +523,14 @@
           "created_at": "2026-12-27T20:55:23.000Z",
           "id": "2137291275158360475",
           "text": "Excuse me sir what time does the strip club open?"
+        },
+        {
+          "created_at": "2026-12-28T20:24:44.000Z",
+          "id": "2137645950499987479",
+          "text": "Is 10 hoes enough to retire"
         }
       ],
       "reads": {
-        "2135947319908729012": "No call",
         "2135968227058700629": "No call",
         "2136215937116459358": "No call",
         "2136243508864266575": "No call",
@@ -549,7 +548,8 @@
         "2137059131362337074": "No call",
         "2137066333883838678": "No call",
         "2137103493324329092": "No call",
-        "2137291275158360475": "No call"
+        "2137291275158360475": "No call",
+        "2137645950499987479": "No call"
       },
       "replies": [
         {
@@ -647,10 +647,6 @@
         }
       ],
       "threads": {
-        "2131114534371024983": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131115702065193395": {
           "alerted": [],
           "self_replies": 0
@@ -1064,11 +1060,14 @@
         "2137291275158360475": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2137645950499987479": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
         "2135882968803803576": false,
-        "2135947319908729012": false,
         "2135952476063019111": true,
         "2135968227058700629": false,
         "2136204389098344516": true,
@@ -1101,7 +1100,8 @@
         "2137079609607016722": false,
         "2137103493324329092": false,
         "2137199159170281675": false,
-        "2137291275158360475": false
+        "2137291275158360475": false,
+        "2137645950499987479": false
       },
       "user_id": "1446541960181858315"
     },
@@ -1319,7 +1319,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2137639117387395463",
+      "last_id": "2137646087267819906",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1507,12 +1507,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-28T16:08:23.000Z",
-          "id": "2137581438694506643",
-          "reply_to_id": "2137581394578596069",
-          "text": "@DsZahira74778 ^^"
-        },
-        {
           "created_at": "2026-12-28T16:17:11.000Z",
           "id": "2137583651353399396",
           "reply_to_id": "2137498795445465366",
@@ -1595,6 +1589,12 @@
           "id": "2137639117387395463",
           "reply_to_id": "2137636258218123598",
           "text": "@BaggerWalmart Nothing really interesting \n\n100-2000 asks per point up to 100 basically today.\n\nIf you have bookmapper you can view it yourself :P"
+        },
+        {
+          "created_at": "2026-12-28T20:25:17.000Z",
+          "id": "2137646087267819906",
+          "reply_to_id": "2137645950499987479",
+          "text": "@based16z aight dude we get it, you drive a Maybach."
         }
       ],
       "threads": {
@@ -2029,7 +2029,6 @@
         "2137453297774813195": true,
         "2137545153758089694": true,
         "2137578917649326473": false,
-        "2137581438694506643": false,
         "2137583651353399396": false,
         "2137585980983181464": false,
         "2137586969479970845": false,
@@ -2044,7 +2043,8 @@
         "2137634441627607162": false,
         "2137635394070118656": false,
         "2137636104434332137": false,
-        "2137639117387395463": true
+        "2137639117387395463": true,
+        "2137646087267819906": false
       },
       "user_id": "1841011241877168128"
     },
@@ -9007,7 +9007,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-28",
-  "updated_at": "2026-12-28T20:14:24+00:00",
+  "updated_at": "2026-12-28T20:26:46+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
