@@ -1227,12 +1227,12 @@
         },
         "spx": {
           "market": "stocks",
-          "post_id": "2135881691235569898",
-          "reason": "After 7400 hit, says 'expecting Charm Up tomorrow' for week completion, a near-term bullish call versus recorded neutral SPX view.",
+          "post_id": "2137628786841760103",
+          "reason": "SPX chart with oscillator at 0.63, marked against the July 2024 peak before the yen carry unwind; 'most over extended since 2024 Yen carry trade blow up' implies pullback risk, versus his recorded bullish SPX view.",
           "scope": "SPX",
-          "since": "2026-12-23",
-          "stance": "bullish",
-          "updated_at": "2026-12-23T23:34:12.000Z"
+          "since": "2026-12-28",
+          "stance": "bearish",
+          "updated_at": "2026-12-28T19:16:32.000Z"
         },
         "stocks/macro": {
           "market": "macro",
@@ -1319,7 +1319,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2137616316689437179",
+      "last_id": "2137628786841760103",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1357,11 +1357,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-25T14:22:51.000Z",
-          "id": "2136467716605460486",
-          "text": "\ud83c\udf85\ud83c\udffb\ud83c\udf84\ud83d\udc1f\u2728 Merry Troutmas !! \n\nWe are all BigTrout \ud83e\ude77\ud83d\ude01"
-        },
         {
           "created_at": "2026-12-26T03:33:51.000Z",
           "id": "2136666775052050864",
@@ -1478,10 +1473,17 @@
           "created_at": "2026-12-28T15:58:22.000Z",
           "id": "2137578917649326473",
           "text": "Some people are so out of touch with reality.\n\n\"$10m isn't comfortable / enough to retire.\"\n\nThere are people sleeping outside in -20c weather in the year 2026.\n\nGo fuck yourself."
+        },
+        {
+          "created_at": "2026-12-28T19:16:32.000Z",
+          "id": "2137628786841760103",
+          "images": [
+            "https://pbs.twimg.com/media/Haph-t4awAAlT2m.jpg"
+          ],
+          "text": "Most over extended I've seen this since 2024 Yen carry trade blow up .. wow https://t.co/3YhsUUQW6P"
         }
       ],
       "reads": {
-        "2136467716605460486": "No call",
         "2136666775052050864": "No call",
         "2136673929821610041": "No call",
         "2136680432255324450": "No call: bearish on btc (60%, too unsure)",
@@ -1500,7 +1502,8 @@
         "2137447479805444598": "No call",
         "2137453297774813195": "No call",
         "2137545153758089694": "No call",
-        "2137578917649326473": "No call"
+        "2137578917649326473": "No call",
+        "2137628786841760103": "VIEW bearish on SPX"
       },
       "replies": [
         {
@@ -1595,10 +1598,6 @@
         }
       ],
       "threads": {
-        "2133554393215914155": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2133571117520658829": {
           "alerted": [],
           "self_replies": 1
@@ -2002,10 +2001,15 @@
         "2137578917649326473": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2137628786841760103": {
+          "alerted": [
+            "bias:spx:bearish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2136467716605460486": false,
         "2136666775052050864": false,
         "2136673929821610041": false,
         "2136680432255324450": true,
@@ -2039,7 +2043,8 @@
         "2137599533702131909": false,
         "2137600907718295793": false,
         "2137603335457059009": false,
-        "2137616316689437179": false
+        "2137616316689437179": false,
+        "2137628786841760103": true
       },
       "user_id": "1841011241877168128"
     },
@@ -9008,7 +9013,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-28",
-  "updated_at": "2026-12-28T19:08:42+00:00",
+  "updated_at": "2026-12-28T19:18:28+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
