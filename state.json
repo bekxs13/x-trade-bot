@@ -1319,7 +1319,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2137578917649326473",
+      "last_id": "2137581415797760010",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1504,12 +1504,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-28T13:51:16.000Z",
-          "id": "2137546929496285688",
-          "reply_to_id": "2137545400399835351",
-          "text": "@Samzqlr Are you fucking retarded"
-        },
-        {
           "created_at": "2026-12-28T13:51:27.000Z",
           "id": "2137546978309656735",
           "reply_to_id": "2137546313600479715",
@@ -1592,6 +1586,12 @@
           "id": "2137570450800877847",
           "reply_to_id": "2137570336958730370",
           "text": "@stogolp Can you wink your asshole at the camera for KYC please ?"
+        },
+        {
+          "created_at": "2026-12-28T16:08:18.000Z",
+          "id": "2137581415797760010",
+          "reply_to_id": "2137580944294863100",
+          "text": "@shrekt133 if you cannot live comfortably and off of $10m you should not have it in the first place\n\nyou have to literally be a fucking moron"
         }
       ],
       "threads": {
@@ -2024,7 +2024,6 @@
         "2137447479805444598": true,
         "2137453297774813195": true,
         "2137545153758089694": true,
-        "2137546929496285688": false,
         "2137546978309656735": false,
         "2137547611431477753": false,
         "2137548702730666253": false,
@@ -2039,7 +2038,8 @@
         "2137561832135237635": false,
         "2137565584988774447": false,
         "2137570450800877847": false,
-        "2137578917649326473": false
+        "2137578917649326473": false,
+        "2137581415797760010": false
       },
       "user_id": "1841011241877168128"
     },
@@ -3786,7 +3786,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2137580080738226274",
+      "last_id": "2137581319529885980",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3822,14 +3822,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-24T00:04:13.000Z",
-          "id": "2135889244178481405",
-          "images": [
-            "https://pbs.twimg.com/media/HaQz601W8AALwVo.jpg"
-          ],
-          "text": "it's always a jumpscare when i tweet out a shitpost related to ai safety implications of anthropic actions and i get this engagement https://t.co/MTdD6HWoUL"
-        },
         {
           "created_at": "2026-12-24T05:55:41.000Z",
           "id": "2135977694932152386",
@@ -3950,10 +3942,17 @@
           "created_at": "2026-12-27T23:15:07.000Z",
           "id": "2137326438055285221",
           "text": "\u3010\uff54\uff45\uff41\uff4d\u3000\uff48\uff55\uff4d\uff41\uff4e\u3011"
+        },
+        {
+          "created_at": "2026-12-28T16:07:55.000Z",
+          "id": "2137581319529885980",
+          "images": [
+            "https://pbs.twimg.com/media/Hao22iXWIAAk1c0.png"
+          ],
+          "text": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA https://t.co/79zFmKRgNq"
         }
       ],
       "reads": {
-        "2135889244178481405": "No call",
         "2135977694932152386": "No call",
         "2135980252987805941": "No call",
         "2136099504797728806": "No call",
@@ -3971,7 +3970,8 @@
         "2137211522736898475": "No call",
         "2137224057422778836": "No call",
         "2137294518332408035": "No call",
-        "2137326438055285221": "No call"
+        "2137326438055285221": "No call",
+        "2137581319529885980": "No call"
       },
       "replies": [
         {
@@ -4066,10 +4066,6 @@
         }
       ],
       "threads": {
-        "2131072473915335121": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131090302681120943": {
           "alerted": [],
           "self_replies": 0
@@ -4465,10 +4461,13 @@
         "2137326438055285221": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2137581319529885980": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2135889244178481405": false,
         "2135977694932152386": false,
         "2135980252987805941": false,
         "2136099504797728806": false,
@@ -4502,7 +4501,8 @@
         "2137408905399480795": false,
         "2137555514808778814": false,
         "2137558260974600595": false,
-        "2137580080738226274": false
+        "2137580080738226274": false,
+        "2137581319529885980": false
       },
       "user_id": "1598545553327067137"
     },
@@ -8994,7 +8994,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-28",
-  "updated_at": "2026-12-28T16:04:23+00:00",
+  "updated_at": "2026-12-28T16:08:32+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
