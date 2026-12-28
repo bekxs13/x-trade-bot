@@ -6223,7 +6223,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2137626584974840056",
+      "last_id": "2137630697477087647",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6276,11 +6276,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-23T20:07:31.000Z",
-          "id": "2135829675553518010",
-          "text": "Timothee Chalamet gonna have a panic attack when he reads the METR anthropic report"
-        },
         {
           "created_at": "2026-12-23T20:13:31.000Z",
           "id": "2135831185628545067",
@@ -6404,10 +6399,15 @@
           "created_at": "2026-12-28T18:52:40.000Z",
           "id": "2137622777989419053",
           "text": "my preferred trading style is buying things that go up in a straight line with zero consolidation or pull backs immediately after i enter"
+        },
+        {
+          "created_at": "2026-12-28T19:24:08.000Z",
+          "id": "2137630697477087647",
+          "reply_to_id": "2137577125406265368",
+          "text": "thank you based16z"
         }
       ],
       "reads": {
-        "2135829675553518010": "No call",
         "2135831185628545067": "No call",
         "2136114966877085945": "No call",
         "2136140518560055537": "No call",
@@ -6929,7 +6929,6 @@
         }
       },
       "trading": {
-        "2135829675553518010": false,
         "2135831185628545067": false,
         "2136114966877085945": true,
         "2136140518560055537": false,
@@ -6963,7 +6962,8 @@
         "2137610114630857185": true,
         "2137622777989419053": true,
         "2137624535025467690": false,
-        "2137626584974840056": true
+        "2137626584974840056": true,
+        "2137630697477087647": false
       },
       "user_id": "1426732252768182281"
     },
@@ -9013,7 +9013,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-28",
-  "updated_at": "2026-12-28T19:22:21+00:00",
+  "updated_at": "2026-12-28T19:24:28+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
