@@ -3786,7 +3786,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2137671897697665513",
+      "last_id": "2137673944992002151",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3972,12 +3972,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-28T04:42:48.000Z",
-          "id": "2137408905399480795",
-          "reply_to_id": "2137408813938753536",
-          "text": "@hopes_revenge @barbarismcrit it's just an         expression"
-        },
-        {
           "created_at": "2026-12-28T14:25:23.000Z",
           "id": "2137555514808778814",
           "reply_to_id": "2137554877551386654",
@@ -4063,6 +4057,12 @@
           "id": "2137671897697665513",
           "reply_to_id": "2137671335312761169",
           "text": "@GaddipatiHarsha it just fails silently, more stubborn than the other models\n\nalso these are people who have hundreds of thousands of dollars of token budget lol, nobody is using subs"
+        },
+        {
+          "created_at": "2026-12-28T22:15:59.000Z",
+          "id": "2137673944992002151",
+          "reply_to_id": "2137673690414555263",
+          "text": "@sentientETF not my gc guv i'm sorry"
         }
       ],
       "threads": {
@@ -4486,7 +4486,6 @@
         "2137224057422778836": false,
         "2137294518332408035": false,
         "2137326438055285221": false,
-        "2137408905399480795": false,
         "2137555514808778814": false,
         "2137558260974600595": false,
         "2137580080738226274": false,
@@ -4502,7 +4501,8 @@
         "2137670224510136785": false,
         "2137670774555349020": false,
         "2137671460546081036": false,
-        "2137671897697665513": false
+        "2137671897697665513": false,
+        "2137673944992002151": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9006,7 +9006,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-28",
-  "updated_at": "2026-12-28T22:14:19+00:00",
+  "updated_at": "2026-12-28T22:16:29+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
@@ -9399,8 +9399,8 @@
       }
     },
     "0xbf732ea04197942783e34730ed6e0f6099575d58": {
-      "account_value": 208126.620075,
-      "checked_at": "2026-12-28T22:14:16+00:00",
+      "account_value": 241146.46122,
+      "checked_at": "2026-12-28T22:16:25+00:00",
       "closed": [
         {
           "closed": "2026-12-23T02:41:56+00:00",
@@ -9459,18 +9459,18 @@
         }
       ],
       "label": "solanadoomer",
-      "last_ms": 1798496048201,
+      "last_ms": 1798496173087,
       "positions": {
         "xyz:SP500": {
-          "entry": 7409.097,
+          "entry": 7408.673,
           "lev": 20,
-          "liq": 8151.3527852827,
+          "liq": 8038.2687619916,
           "margin": "cross",
           "opened": "2026-12-28T22:02:26+00:00",
           "side": "short",
-          "size": -561.859,
-          "upnl": 1515.7593,
-          "value": 4161352.4976
+          "size": -651.756,
+          "upnl": 1612.2228,
+          "value": 4827035.2872
         }
       }
     },
