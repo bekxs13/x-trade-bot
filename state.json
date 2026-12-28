@@ -6218,7 +6218,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2137604474457800866",
+      "last_id": "2137610114630857185",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6251,15 +6251,26 @@
           "since": "2026-11-12T20:12:16.000Z",
           "structure": "unknown",
           "url": "https://x.com/notthreadguy/status/2120972971703705709"
+        },
+        "VVV": {
+          "asset": "VVV",
+          "chain": "base",
+          "confidence": 0.8,
+          "contract_address": "",
+          "direction": "long",
+          "entry": "",
+          "horizon": "",
+          "last_seen": "2026-12-28T18:02:20.000Z",
+          "market": "crypto",
+          "open_price": null,
+          "post_id": "2137610114630857185",
+          "reason": "The earlier post describes holding a position with a good entry and resisting adding. The reply names it: \"vvv should have ripped 35... i should have never gotten an entry\", so he is long VVV (Venice token, likely on Base).",
+          "since": "2026-12-28T18:02:20.000Z",
+          "structure": "spot",
+          "url": "https://x.com/notthreadguy/status/2137610114630857185"
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-23T20:05:55.000Z",
-          "id": "2135829273218809903",
-          "quoted_text": "We assessed whether Anthropic models would try to undermine human control in some situations.\n\nWith close to employee-level access, we scanned &gt;100M transcripts for misalignment, analyzed SL data &amp; RL envs, and used Slack and commit history to track the evolution of training. https://t.co/AtoVmOHJwt",
-          "text": "this reads like we\u2019re well beyond any attempt at \u201calignment\u201d and \u201cguardrails.\u201d gonna be a ridiculous end to the decade man wow https://t.co/J7EtllMoVI"
-        },
         {
           "created_at": "2026-12-23T20:06:52.000Z",
           "id": "2135829515154989405",
@@ -6383,10 +6394,15 @@
           "created_at": "2026-12-28T17:31:18.000Z",
           "id": "2137602302022226131",
           "text": "i wanna buy more don\u2019t do it threadguy your entry is good you\u2019re at home with your family offline, eating cookies and shit this is a zero heat calm obvious trade you will win on the second you double there\u2019s no un doubling just suffering pain less sleep don\u2019t do it man you are gonna make a clean 5 figs and keep the good vibes flowing bro just keep grooving brother keep living keep moving keep doing don\u2019t do it man it\u2019s not worth it the upside doesn\u2019t increase that much only the misery and pain potential this is a new you in 2027 i know it\u2019s still 2026 but you\u2019re strong man you\u2019re a strong guy don\u2019t pyramid the position bro don\u2019t do it you don\u2019t have to nobody is judging don\u2019t do it man please"
+        },
+        {
+          "created_at": "2026-12-28T18:02:20.000Z",
+          "id": "2137610114630857185",
+          "reply_to_id": "2137602302022226131",
+          "text": "my biggest risk with over sizing is these trades take longer than they should to play out. vvv should have ripped 35 at 7pm est last night and i should have never gotten an entry"
         }
       ],
       "reads": {
-        "2135829273218809903": "No call",
         "2135829515154989405": "No call",
         "2135829675553518010": "No call",
         "2135831185628545067": "No call",
@@ -6403,7 +6419,8 @@
         "2137565524079091926": "No call",
         "2137565552487117186": "Read together with the post it replies to",
         "2137577125406265368": "No call",
-        "2137602302022226131": "No call"
+        "2137602302022226131": "No call",
+        "2137610114630857185": "TRADE LONG VVV"
       },
       "replies": [
         {
@@ -6901,12 +6918,13 @@
           "self_replies": 1
         },
         "2137602302022226131": {
-          "alerted": [],
-          "self_replies": 0
+          "alerted": [
+            "trade:VVV:long"
+          ],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2135829273218809903": false,
         "2135829515154989405": false,
         "2135829675553518010": false,
         "2135831185628545067": false,
@@ -6940,7 +6958,8 @@
         "2137593795042738245": false,
         "2137595630532931914": false,
         "2137602302022226131": true,
-        "2137604474457800866": true
+        "2137604474457800866": true,
+        "2137610114630857185": true
       },
       "user_id": "1426732252768182281"
     },
@@ -8990,7 +9009,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-28",
-  "updated_at": "2026-12-28T17:40:29+00:00",
+  "updated_at": "2026-12-28T18:04:47+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
