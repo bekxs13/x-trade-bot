@@ -1319,7 +1319,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2137448818136526897",
+      "last_id": "2137453432328106341",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1357,18 +1357,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-24T22:46:04.000Z",
-          "id": "2136231965171093738",
-          "images": [
-            "https://pbs.twimg.com/media/HaVplEGbwAA00tL.jpg",
-            "https://pbs.twimg.com/media/HaVpoL1acAAJ31B.png",
-            "https://pbs.twimg.com/media/HaVpsw9bEAAgpef.png",
-            "https://pbs.twimg.com/media/HaVqbFWaIAAC1zg.png"
-          ],
-          "reply_to_id": "2136231962708996488",
-          "text": "https://t.co/bHyW1FOtC0"
-        },
         {
           "created_at": "2026-12-24T22:46:04.000Z",
           "id": "2136231967431794954",
@@ -1493,10 +1481,14 @@
           "created_at": "2026-12-28T07:16:05.000Z",
           "id": "2137447479805444598",
           "text": "Do we short cruise ship stocks?"
+        },
+        {
+          "created_at": "2026-12-28T07:39:12.000Z",
+          "id": "2137453297774813195",
+          "text": "My big document on black swans, how to find exact tops by date, market crashes, corrections , highlights significantly more volatility / bubble type markets in Republican vs Democratic years \n\n(Volatility is up and down.) \n\nKinda funny to just reflect on the last 2 years."
         }
       ],
       "reads": {
-        "2136231965171093738": "Read together with the post it replies to",
         "2136467716605460486": "No call",
         "2136666775052050864": "No call",
         "2136673929821610041": "No call",
@@ -1513,15 +1505,10 @@
         "2137351612855374115": "No call",
         "2137351614692466848": "Read together with the post it replies to",
         "2137419773705335195": "No call",
-        "2137447479805444598": "No call"
+        "2137447479805444598": "No call",
+        "2137453297774813195": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-28T01:14:06.000Z",
-          "id": "2137356380915081316",
-          "reply_to_id": "2137356345087324251",
-          "text": "@Richard__324 gn buddy!"
-        },
         {
           "created_at": "2026-12-28T01:16:40.000Z",
           "id": "2137357030616977904",
@@ -1608,13 +1595,15 @@
           "id": "2137448818136526897",
           "reply_to_id": "2137448212323778979",
           "text": "@rasmr_eth Hell is fuckin hot lmao"
+        },
+        {
+          "created_at": "2026-12-28T07:39:44.000Z",
+          "id": "2137453432328106341",
+          "reply_to_id": "2137452881410199979",
+          "text": "@Anthroslop Inspired a tweet outta me"
         }
       ],
       "threads": {
-        "2133414207811178854": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2133415723771048312": {
           "alerted": [],
           "self_replies": 1
@@ -2018,10 +2007,13 @@
         "2137447479805444598": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2137453297774813195": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2136231965171093738": false,
         "2136231967431794954": false,
         "2136239307035930904": true,
         "2136467716605460486": false,
@@ -2039,7 +2031,6 @@
         "2137303131751141535": true,
         "2137351612855374115": true,
         "2137351614692466848": true,
-        "2137356380915081316": false,
         "2137357030616977904": true,
         "2137415677493543121": false,
         "2137415722364223927": true,
@@ -2055,7 +2046,9 @@
         "2137446491463860548": false,
         "2137447479805444598": true,
         "2137447836430241974": false,
-        "2137448818136526897": false
+        "2137448818136526897": false,
+        "2137453297774813195": true,
+        "2137453432328106341": false
       },
       "user_id": "1841011241877168128"
     },
@@ -9008,7 +9001,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-27",
-  "updated_at": "2026-12-28T07:22:28+00:00",
+  "updated_at": "2026-12-28T07:40:29+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
