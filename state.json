@@ -2434,7 +2434,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2137319762958926141",
+      "last_id": "2137346239960354842",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2825,12 +2825,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-27T02:05:37.000Z",
-          "id": "2137006960205578662",
-          "reply_to_id": "2137004719726043394",
-          "text": "@PajeetDavidson @degennQuant no, with enough volume funding will not be as aggro, also it depends entirely on the asset &amp; what market prices it at, there are some pre ipo perps where longs will get paid and some where shorts will get paid, anthropic for example was and still is negative funding paying longs"
-        },
-        {
           "created_at": "2026-12-27T18:19:03.000Z",
           "id": "2137251932326777035",
           "reply_to_id": "2137249278892663082",
@@ -2913,6 +2907,12 @@
           "id": "2137319762958926141",
           "reply_to_id": "2137305028780036583",
           "text": "@cryptoleon sofar!"
+        },
+        {
+          "created_at": "2026-12-28T00:33:48.000Z",
+          "id": "2137346239960354842",
+          "reply_to_id": "2137268178627797215",
+          "text": "@minhnguyen whos ssi"
         }
       ],
       "threads": {
@@ -3353,7 +3353,6 @@
         "2136911676439928949": false,
         "2136914438955716754": true,
         "2136956801102889026": false,
-        "2137006960205578662": true,
         "2137085423579205979": false,
         "2137086066838364647": false,
         "2137244126361841821": true,
@@ -3374,7 +3373,8 @@
         "2137315801828900922": false,
         "2137317784639971458": false,
         "2137319696974127407": true,
-        "2137319762958926141": false
+        "2137319762958926141": false,
+        "2137346239960354842": false
       },
       "user_id": "973261472"
     },
@@ -9003,7 +9003,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-27",
-  "updated_at": "2026-12-28T00:20:26+00:00",
+  "updated_at": "2026-12-28T00:34:28+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
