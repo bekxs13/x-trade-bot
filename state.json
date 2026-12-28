@@ -8233,7 +8233,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2137228767433232874",
+      "last_id": "2137378343192567935",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -8303,11 +8303,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-17T20:48:36.000Z",
-          "id": "2133665687998513640",
-          "text": "If you had a magic wand, what would you add to your current trading set up that are missing.\n\nMore assets as collateral/portfolio margin? More markets? Better cross chain access?"
-        },
         {
           "created_at": "2026-12-17T21:04:50.000Z",
           "id": "2133669773170851914",
@@ -8412,10 +8407,14 @@
           "created_at": "2026-12-27T16:47:00.000Z",
           "id": "2137228767433232874",
           "text": "HYPERLIQUID"
+        },
+        {
+          "created_at": "2026-12-28T02:41:22.000Z",
+          "id": "2137378343192567935",
+          "text": "Who has a good San Diego real estate agent"
         }
       ],
       "reads": {
-        "2133665687998513640": "No call",
         "2133669773170851914": "No call",
         "2133736994060779711": "No call",
         "2134190114377228402": "No call",
@@ -8434,7 +8433,8 @@
         "2137097015184244845": "No call",
         "2137134103631994926": "No call",
         "2137228000274022759": "No call",
-        "2137228767433232874": "No call"
+        "2137228767433232874": "No call",
+        "2137378343192567935": "No call"
       },
       "replies": [
         {
@@ -8532,10 +8532,6 @@
         }
       ],
       "threads": {
-        "2125765595245207593": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2125961588922290309": {
           "alerted": [],
           "self_replies": 0
@@ -8947,6 +8943,10 @@
         "2137228767433232874": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2137378343192567935": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -8963,7 +8963,6 @@
         "2132697056275829001": true,
         "2132880307447542226": false,
         "2133238051518509264": true,
-        "2133665687998513640": true,
         "2133669773170851914": true,
         "2133736994060779711": false,
         "2134190114377228402": false,
@@ -8984,7 +8983,8 @@
         "2137134103631994926": true,
         "2137228000274022759": true,
         "2137228664626659414": false,
-        "2137228767433232874": true
+        "2137228767433232874": true,
+        "2137378343192567935": false
       },
       "user_id": "809191427645181952"
     }
@@ -9007,7 +9007,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-27",
-  "updated_at": "2026-12-28T02:20:26+00:00",
+  "updated_at": "2026-12-28T02:42:33+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
