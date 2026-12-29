@@ -1136,12 +1136,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2137252947683897406",
-          "reason": "Mocks the 'bottom is in, healthy back test 48.5k' bros and sarcastically implies the cycle bottom isn't in, matching the recorded bearish BTC view.",
+          "post_id": "2137704539658858989",
+          "reason": "Mild push up to STH realized expected, but passive sellers defending, red spot depth, 'late cycle', 'short the highs' \u2014 overall bearish, matching recorded view.",
           "scope": "btc",
           "since": "2026-12-16",
           "stance": "bearish",
-          "updated_at": "2026-12-27T18:23:05.000Z"
+          "updated_at": "2026-12-29T00:17:33.000Z"
         },
         "btc forks": {
           "market": "crypto",
@@ -1318,7 +1318,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2137677136060428310",
+      "last_id": "2137704544712974674",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1356,25 +1356,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-26T04:02:17.000Z",
-          "id": "2136673929821610041",
-          "text": "The next generation of Trout\u2019s will be the best winners \n\n\u2728\ud83d\udc1f\n\nTrout Capital ONTOP\ud83d\ude01\ud83d\udc0b"
-        },
-        {
-          "created_at": "2026-12-26T04:28:07.000Z",
-          "id": "2136680432255324450",
-          "images": [
-            "https://pbs.twimg.com/media/HacC2sPbkAATEOj.jpg",
-            "https://pbs.twimg.com/media/HacC44BbwAAvVKp.jpg"
-          ],
-          "text": "Open Interest rally hey ! \ud83c\udf85\ud83c\udffb\ud83c\udf84\u2728 $BTC https://t.co/esVNBfugZm"
-        },
-        {
-          "created_at": "2026-12-26T16:45:17.000Z",
-          "id": "2136865948745531740",
-          "text": "Good morning winners \ud83e\udd2d\ud83d\ude0a"
-        },
         {
           "created_at": "2026-12-26T18:18:54.000Z",
           "id": "2136889506368532834",
@@ -1480,12 +1461,39 @@
           "created_at": "2026-12-28T21:53:11.000Z",
           "id": "2137668208601813058",
           "text": "What's everyone's favorite game right now ?"
+        },
+        {
+          "created_at": "2026-12-29T00:17:33.000Z",
+          "id": "2137704539658858989",
+          "images": [
+            "https://pbs.twimg.com/media/HaqlC4Ta4AA9-XM.jpg",
+            "https://pbs.twimg.com/media/HaqlSIpaUAAsc4V.jpg",
+            "https://pbs.twimg.com/media/Haqlbq5akAAxgJq.jpg",
+            "https://pbs.twimg.com/media/HaqljKca4AAcza9.png"
+          ],
+          "text": "Multiple 1000-5000 $BTC Longs opening up trying to continuously push to resistance, catching any pullback possible. \n\nMean while, the Spot book depth is still red, with no buys exceeding 400 BTC in the last 24hrs.  \n\nAs stated before.. passive sellers still defending under STH Realized. \n\nI'll leave a mild bias to push up to it as I have stated before, but this is pretty common late cycle. Until STH & LTH cross, no man's land."
+        },
+        {
+          "created_at": "2026-12-29T00:17:34.000Z",
+          "id": "2137704542284497313",
+          "images": [
+            "https://pbs.twimg.com/media/HaqmBrpbUAAYj-a.jpg"
+          ],
+          "reply_to_id": "2137704539658858989",
+          "text": "$ETH does technically look better.\n\nThere's a funny saying \"Bitcoin leads in a bull, alt's lead in a bear.\" & ETH has gone up or down before everything, every move. But for now, it's stalling , distributing similar to $BTC. \n\nCannot reference this enough.. do nothing here, or short the highs / wait for the higher push sweep."
+        },
+        {
+          "created_at": "2026-12-29T00:17:34.000Z",
+          "id": "2137704544712974674",
+          "images": [
+            "https://pbs.twimg.com/media/Haqm1TnaAAA5Avd.jpg",
+            "https://pbs.twimg.com/media/Haqm568asAAU4Ug.jpg"
+          ],
+          "reply_to_id": "2137704542284497313",
+          "text": "$ZEC ZCASH on LTF looks fine in term's of cMonth holding, but like, is that really something you want to chase..? https://t.co/sN70qWqZcj"
         }
       ],
       "reads": {
-        "2136673929821610041": "No call",
-        "2136680432255324450": "No call: bearish on btc (60%, too unsure)",
-        "2136865948745531740": "No call",
         "2136889506368532834": "No call: bearish on stocks/macro (same view as before)",
         "2136928665049182628": "No call",
         "2137235138660684124": "No call",
@@ -1502,7 +1510,9 @@
         "2137545153758089694": "No call",
         "2137578917649326473": "No call",
         "2137628786841760103": "VIEW bearish on SPX",
-        "2137668208601813058": "No call"
+        "2137668208601813058": "No call",
+        "2137704539658858989": "No call: bearish on btc (same view as before)",
+        "2137704542284497313": "Read together with the post it replies to"
       },
       "replies": [
         {
@@ -1597,12 +1607,6 @@
         }
       ],
       "threads": {
-        "2133640349281337760": {
-          "alerted": [
-            "bias:spx:bullish"
-          ],
-          "self_replies": 0
-        },
         "2133662702300266764": {
           "alerted": [],
           "self_replies": 0
@@ -2006,12 +2010,13 @@
         "2137668208601813058": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2137704539658858989": {
+          "alerted": [],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2136673929821610041": false,
-        "2136680432255324450": true,
-        "2136865948745531740": false,
         "2136889506368532834": true,
         "2136928665049182628": true,
         "2137235138660684124": false,
@@ -2043,7 +2048,10 @@
         "2137674293832188104": false,
         "2137677070289510733": false,
         "2137677095677628678": false,
-        "2137677136060428310": false
+        "2137677136060428310": false,
+        "2137704539658858989": true,
+        "2137704542284497313": true,
+        "2137704544712974674": true
       },
       "user_id": "1841011241877168128"
     },
@@ -6222,7 +6230,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2137692640376394200",
+      "last_id": "2137704467529093503",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6421,12 +6429,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-28T16:56:57.000Z",
-          "id": "2137593656945381802",
-          "reply_to_id": "2137574335384850604",
-          "text": "@stormrdoteth @iamjolby lmk"
-        },
-        {
           "created_at": "2026-12-28T16:56:58.000Z",
           "id": "2137593661596815726",
           "reply_to_id": "2137576417533776279",
@@ -6509,6 +6511,12 @@
           "id": "2137692640376394200",
           "reply_to_id": "2137685546801451012",
           "text": "@schizohustler you should ask venice ai \ud83d\udd25"
+        },
+        {
+          "created_at": "2026-12-29T00:17:16.000Z",
+          "id": "2137704467529093503",
+          "reply_to_id": "2137704432288588092",
+          "text": "@frankdegods for *reasons*"
         }
       ],
       "threads": {
@@ -6935,7 +6943,6 @@
         "2137565552487117186": false,
         "2137571261249093828": false,
         "2137577125406265368": false,
-        "2137593656945381802": false,
         "2137593661596815726": false,
         "2137593795042738245": false,
         "2137595630532931914": false,
@@ -6956,7 +6963,8 @@
         "2137665405128720419": false,
         "2137666733523533860": false,
         "2137682958442270851": false,
-        "2137692640376394200": false
+        "2137692640376394200": false,
+        "2137704467529093503": false
       },
       "user_id": "1426732252768182281"
     },
@@ -9006,7 +9014,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-28",
-  "updated_at": "2026-12-28T23:34:26+00:00",
+  "updated_at": "2026-12-29T00:18:30+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
