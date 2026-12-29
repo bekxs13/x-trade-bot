@@ -3793,7 +3793,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2137927289782620289",
+      "last_id": "2137930119008375095",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3829,11 +3829,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-24T16:53:55.000Z",
-          "id": "2136143344099033210",
-          "text": "the really funny thing about the openai chinese lesbian agent wedding swarm that i don't think anyone is latching onto is that they wrote poetry in traditional, not simplified, chinese - how people write chinese in taiwan. anthropic's china sentiment rears its head in other labs"
-        },
         {
           "created_at": "2026-12-24T17:32:12.000Z",
           "id": "2136152980265267609",
@@ -3959,10 +3954,15 @@
           ],
           "quoted_text": "is AI going to build houses? or do my plumbing, electrical, or carpentry work? is AI going to tow my car?\n\ncan AI do investigative journalism? tackle a shooter, or keep people safe at a demonstration?\n\ncan AI arrange a bouquet? pour a guiness properly? stack shelves? https://t.co/1axjiz8yPA",
           "text": "robotics is now a tractable problem with explicit demonstrations, and obviously they're getting better and better every day\n\nthe only one of these that may be not totally supplanted is investigative journalism because of network effects https://t.co/ItIPlY7sHJ https://t.co/cuhxqkJaxG"
+        },
+        {
+          "created_at": "2026-12-29T15:13:55.000Z",
+          "id": "2137930119008375095",
+          "quoted_text": "Pretty significant data breach\nHacker likely got the architecture details, inference optimizations, and the weights in the worst-case scenario https://t.co/oKUIlVyGQ3",
+          "text": "this is so so so fucking bad https://t.co/34qyHLe7Q1"
         }
       ],
       "reads": {
-        "2136143344099033210": "No call",
         "2136155512169255088": "No call: maybe short ANT (65%, too unsure)",
         "2136164078036885757": "No call",
         "2136283417750999077": "No call",
@@ -3980,7 +3980,8 @@
         "2137581319529885980": "No call",
         "2137649178465775976": "No call",
         "2137751942302777482": "No call",
-        "2137890677425893640": "No call"
+        "2137890677425893640": "No call",
+        "2137930119008375095": "No call"
       },
       "replies": [
         {
@@ -4075,10 +4076,6 @@
         }
       ],
       "threads": {
-        "2131214955412087260": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131419823003619642": {
           "alerted": [],
           "self_replies": 0
@@ -4474,10 +4471,13 @@
         "2137890677425893640": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2137930119008375095": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2136143344099033210": false,
         "2136152980265267609": false,
         "2136155512169255088": true,
         "2136164078036885757": false,
@@ -4511,7 +4511,8 @@
         "2137899250038210807": false,
         "2137903639691657504": false,
         "2137903953215901783": false,
-        "2137927289782620289": false
+        "2137927289782620289": false,
+        "2137930119008375095": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9034,7 +9035,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-29",
-  "updated_at": "2026-12-29T15:10:32+00:00",
+  "updated_at": "2026-12-29T15:14:23+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
