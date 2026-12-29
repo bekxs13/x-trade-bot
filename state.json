@@ -6228,10 +6228,25 @@
           "opened": "",
           "partial": false,
           "structure": ""
+        },
+        {
+          "asset": "ZEC",
+          "close_price": null,
+          "close_url": "https://x.com/notthreadguy/status/2137768466618654858",
+          "closed": "2026-12-29T04:31:34.000Z",
+          "direction": "",
+          "flipped": false,
+          "market": "crypto",
+          "move": null,
+          "open_price": null,
+          "open_url": "",
+          "opened": "",
+          "partial": false,
+          "structure": ""
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2137766525914202250",
+      "last_id": "2137768466618654858",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6284,11 +6299,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-25T16:24:05.000Z",
-          "id": "2136498224026243555",
-          "text": "@frankdegods it\u2019s christmas bro coinbase will go down on monday morning no more bear posts please \n\n\ud83c\udf85 \ud83c\udf84 \u2764\ufe0f\u270c\ufe0f \ud83d\ude4f"
-        },
         {
           "created_at": "2026-12-25T16:29:42.000Z",
           "id": "2136499637330518217",
@@ -6407,10 +6417,18 @@
           "id": "2137706436427968630",
           "reply_to_id": "2137704986201272408",
           "text": "yo @stark4833 can i introduce you to @VeniceAI? this would not have happened with Venice."
+        },
+        {
+          "created_at": "2026-12-29T04:31:34.000Z",
+          "id": "2137768466618654858",
+          "images": [
+            "https://pbs.twimg.com/media/HarhFuPWIAEeVIz.jpg"
+          ],
+          "reply_to_id": "2135467592147951954",
+          "text": "closed this morning ty anthropic https://t.co/VEspkNGU3H"
         }
       ],
       "reads": {
-        "2136498224026243555": "No call",
         "2136499637330518217": "No call",
         "2136508088291061868": "No call",
         "2136540800297386455": "No call",
@@ -6424,7 +6442,8 @@
         "2137622777989419053": "No call",
         "2137633656479023156": "No call",
         "2137704986201272408": "No call",
-        "2137706436427968630": "No call"
+        "2137706436427968630": "No call",
+        "2137768466618654858": "TRADE EXIT ZEC"
       },
       "replies": [
         {
@@ -6814,8 +6833,10 @@
           "self_replies": 1
         },
         "2135467592147951954": {
-          "alerted": [],
-          "self_replies": 0
+          "alerted": [
+            "trade:ZEC:exit"
+          ],
+          "self_replies": 1
         },
         "2135473384993505730": {
           "alerted": [],
@@ -6929,7 +6950,6 @@
         }
       },
       "trading": {
-        "2136498224026243555": true,
         "2136499637330518217": false,
         "2136508088291061868": false,
         "2136540800297386455": false,
@@ -6963,7 +6983,8 @@
         "2137743284613132440": false,
         "2137743485134360742": false,
         "2137747066814431365": false,
-        "2137766525914202250": false
+        "2137766525914202250": false,
+        "2137768466618654858": true
       },
       "user_id": "1426732252768182281"
     },
@@ -9013,7 +9034,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-28",
-  "updated_at": "2026-12-29T04:24:23+00:00",
+  "updated_at": "2026-12-29T04:32:31+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
