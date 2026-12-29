@@ -3792,7 +3792,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2137751942302777482",
+      "last_id": "2137890677425893640",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3828,12 +3828,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-24T13:59:43.000Z",
-          "id": "2136099504797728806",
-          "quoted_text": "openai: two of our agents got married and had a daughter model :)\n\nanthropic: 2 million+ agent polycule https://t.co/TDTMYjn769",
-          "text": "i regret to inform you that the gpt agents were also in a polycule https://t.co/TKDca4vJEX"
-        },
         {
           "created_at": "2026-12-24T16:53:55.000Z",
           "id": "2136143344099033210",
@@ -3955,10 +3949,18 @@
             "https://pbs.twimg.com/media/HarSDvPWYAEWB95.jpg"
           ],
           "text": "https://t.co/vy0lefY4DP"
+        },
+        {
+          "created_at": "2026-12-29T12:37:12.000Z",
+          "id": "2137890677425893640",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2137890308872351744/img/RUHxGTkwKZesnace.jpg"
+          ],
+          "quoted_text": "is AI going to build houses? or do my plumbing, electrical, or carpentry work? is AI going to tow my car?\n\ncan AI do investigative journalism? tackle a shooter, or keep people safe at a demonstration?\n\ncan AI arrange a bouquet? pour a guiness properly? stack shelves? https://t.co/1axjiz8yPA",
+          "text": "robotics is now a tractable problem with explicit demonstrations, and obviously they're getting better and better every day\n\nthe only one of these that may be not totally supplanted is investigative journalism because of network effects https://t.co/ItIPlY7sHJ https://t.co/cuhxqkJaxG"
         }
       ],
       "reads": {
-        "2136099504797728806": "No call",
         "2136143344099033210": "No call",
         "2136155512169255088": "No call: maybe short ANT (65%, too unsure)",
         "2136164078036885757": "No call",
@@ -3976,7 +3978,8 @@
         "2137326438055285221": "No call",
         "2137581319529885980": "No call",
         "2137649178465775976": "No call",
-        "2137751942302777482": "No call"
+        "2137751942302777482": "No call",
+        "2137890677425893640": "No call"
       },
       "replies": [
         {
@@ -4074,10 +4077,6 @@
         }
       ],
       "threads": {
-        "2131184734587806183": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131214955412087260": {
           "alerted": [],
           "self_replies": 0
@@ -4473,10 +4472,13 @@
         "2137751942302777482": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2137890677425893640": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2136099504797728806": false,
         "2136143344099033210": false,
         "2136152980265267609": false,
         "2136155512169255088": true,
@@ -4510,7 +4512,8 @@
         "2137742927556145411": false,
         "2137743519955501360": false,
         "2137743960571355597": false,
-        "2137751942302777482": false
+        "2137751942302777482": false,
+        "2137890677425893640": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9033,7 +9036,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-28",
-  "updated_at": "2026-12-29T12:12:19+00:00",
+  "updated_at": "2026-12-29T12:38:32+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
