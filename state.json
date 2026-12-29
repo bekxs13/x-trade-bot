@@ -3793,7 +3793,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2137693441480159691",
+      "last_id": "2137742927556145411",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3979,12 +3979,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-28T16:03:00.000Z",
-          "id": "2137580080738226274",
-          "reply_to_id": "2137564534105587818",
-          "text": "@Merridew__ what do you mean by this"
-        },
-        {
           "created_at": "2026-12-28T16:10:43.000Z",
           "id": "2137582024089370899",
           "reply_to_id": "2137579282943623367",
@@ -4070,6 +4064,12 @@
           "id": "2137693441480159691",
           "reply_to_id": "2137685484998660440",
           "text": "@GrogBogan for work they're using token budgets in the hundreds of thousands"
+        },
+        {
+          "created_at": "2026-12-29T02:50:05.000Z",
+          "id": "2137742927556145411",
+          "reply_to_id": "2137705767700443463",
+          "text": "@AaronBergman18 @_eleanorina i should have clarified i don't mean claude sub in the subscription sense but not purchasing tokens anymore"
         }
       ],
       "threads": {
@@ -4493,7 +4493,6 @@
         "2137224057422778836": false,
         "2137294518332408035": false,
         "2137326438055285221": false,
-        "2137580080738226274": false,
         "2137581319529885980": false,
         "2137582024089370899": false,
         "2137649178465775976": false,
@@ -4509,7 +4508,8 @@
         "2137671897697665513": false,
         "2137673944992002151": false,
         "2137693311083372753": false,
-        "2137693441480159691": false
+        "2137693441480159691": false,
+        "2137742927556145411": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9011,7 +9011,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-28",
-  "updated_at": "2026-12-29T02:48:25+00:00",
+  "updated_at": "2026-12-29T02:50:26+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
