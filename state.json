@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2137783769495204264",
+      "last_id": "2137928870561198490",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,14 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-24T23:31:56.000Z",
-          "id": "2136243508864266575",
-          "images": [
-            "https://pbs.twimg.com/media/HaV2JeYWsAAxwcq.png"
-          ],
-          "text": "https://t.co/DG4TxnkzlW"
-        },
-        {
           "created_at": "2026-12-25T02:14:33.000Z",
           "id": "2136284432449319253",
           "text": "Why do body guards always always fuck with fanny packs"
@@ -527,10 +519,15 @@
           "created_at": "2026-12-29T05:32:23.000Z",
           "id": "2137783769495204264",
           "text": "Imoffaquayitmakemybodytingle"
+        },
+        {
+          "created_at": "2026-12-29T15:08:58.000Z",
+          "id": "2137928870561198490",
+          "quoted_text": "Pretty significant data breach\nHacker likely got the architecture details, inference optimizations, and the weights in the worst-case scenario https://t.co/oKUIlVyGQ3",
+          "text": "Uh oh! https://t.co/80I2JoO9MN"
         }
       ],
       "reads": {
-        "2136243508864266575": "No call",
         "2136284432449319253": "No call",
         "2136519572907774437": "No call",
         "2136541361511825658": "No call",
@@ -548,7 +545,8 @@
         "2137291275158360475": "No call",
         "2137645950499987479": "No call",
         "2137646917551300762": "No call",
-        "2137783769495204264": "No call"
+        "2137783769495204264": "No call",
+        "2137928870561198490": "No call"
       },
       "replies": [
         {
@@ -646,10 +644,6 @@
         }
       ],
       "threads": {
-        "2131120434733293615": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131124083408683228": {
           "alerted": [],
           "self_replies": 0
@@ -1063,12 +1057,15 @@
         "2137783769495204264": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2137928870561198490": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
         "2135952476063019111": true,
         "2136204389098344516": true,
-        "2136243508864266575": false,
         "2136284432449319253": false,
         "2136374857864454619": false,
         "2136519572907774437": false,
@@ -1100,7 +1097,8 @@
         "2137645950499987479": false,
         "2137646917551300762": false,
         "2137650206355357737": false,
-        "2137783769495204264": false
+        "2137783769495204264": false,
+        "2137928870561198490": false
       },
       "user_id": "1446541960181858315"
     },
@@ -9036,7 +9034,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-29",
-  "updated_at": "2026-12-29T15:04:27+00:00",
+  "updated_at": "2026-12-29T15:10:32+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
