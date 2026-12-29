@@ -3802,7 +3802,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2138034452399788201",
+      "last_id": "2138035720589594840",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3838,12 +3838,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-24T18:16:18.000Z",
-          "id": "2136164078036885757",
-          "quoted_text": "Here is Singing Lear for reference https://t.co/1erID53zHq",
-          "text": "unfortunately you are living in an arthouse sci fi movie https://t.co/LhxtnCd6pr"
-        },
         {
           "created_at": "2026-12-25T02:10:31.000Z",
           "id": "2136283417750999077",
@@ -3970,10 +3964,17 @@
           ],
           "reply_to_id": "2138022396091404750",
           "text": "gonna write a manifesto soon istg https://t.co/AUHZSY9x8a"
+        },
+        {
+          "created_at": "2026-12-29T22:13:33.000Z",
+          "id": "2138035720589594840",
+          "images": [
+            "https://pbs.twimg.com/media/HavUJ91WoAE6CME.jpg"
+          ],
+          "text": "https://t.co/D3CrICOOgr"
         }
       ],
       "reads": {
-        "2136164078036885757": "No call",
         "2136283417750999077": "No call",
         "2136409421215641629": "No call",
         "2136471349862469843": "No call",
@@ -3992,7 +3993,8 @@
         "2137890677425893640": "No call",
         "2137930119008375095": "No call",
         "2138022396091404750": "No call",
-        "2138023691762245893": "No call"
+        "2138023691762245893": "No call",
+        "2138035720589594840": "No call"
       },
       "replies": [
         {
@@ -4090,10 +4092,6 @@
         }
       ],
       "threads": {
-        "2131502692467908732": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131508296104513729": {
           "alerted": [],
           "self_replies": 0
@@ -4489,10 +4487,13 @@
         "2138022396091404750": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2138035720589594840": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2136164078036885757": false,
         "2136283417750999077": false,
         "2136409421215641629": false,
         "2136471349862469843": false,
@@ -4526,7 +4527,8 @@
         "2138026422279213495": false,
         "2138027368552051069": false,
         "2138032199995908540": false,
-        "2138034452399788201": false
+        "2138034452399788201": false,
+        "2138035720589594840": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9074,7 +9076,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-29",
-  "updated_at": "2026-12-29T22:10:33+00:00",
+  "updated_at": "2026-12-29T22:14:25+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
