@@ -6247,7 +6247,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2137969181232673043",
+      "last_id": "2137972953241542970",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6317,13 +6317,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-28T01:10:13.000Z",
-          "id": "2137355405089218690",
-          "quoted_text": "You are the AI czar David. You are as \"Washington\" as it gets. How are your hands tied by Anthropic? If their approach is too risky, which I agree I guess, why aren't you doing more to reign them in? Where is the dividing line between Anthropic and OpenAI/Google/etc? https://t.co/IvfBcSBLW5",
-          "reply_to_id": "2134706225795240300",
-          "text": "https://t.co/1EpdIodg3k https://t.co/eyyHkKQTh6"
-        },
         {
           "created_at": "2026-12-28T06:08:30.000Z",
           "id": "2137430469696442770",
@@ -6443,6 +6436,11 @@
           "id": "2137969181232673043",
           "reply_to_id": "2137968705716031916",
           "text": "like genuinely bro what the fuck was that"
+        },
+        {
+          "created_at": "2026-12-29T18:04:08.000Z",
+          "id": "2137972953241542970",
+          "text": "wait until the cftc figures out what \u201cpokemon gacha\u201d is"
         }
       ],
       "reads": {
@@ -6459,7 +6457,8 @@
         "2137768466618654858": "TRADE EXIT ZEC",
         "2137963862246723733": "No call",
         "2137967661304680671": "No call",
-        "2137968705716031916": "TRADE SHORT COIN"
+        "2137968705716031916": "TRADE SHORT COIN",
+        "2137972953241542970": "No call"
       },
       "replies": [
         {
@@ -6554,12 +6553,6 @@
         }
       ],
       "threads": {
-        "2132304073441640820": {
-          "alerted": [
-            "bias:eth:bullish"
-          ],
-          "self_replies": 1
-        },
         "2132456326152233039": {
           "alerted": [],
           "self_replies": 0
@@ -6965,10 +6958,13 @@
             "trade:COIN:short"
           ],
           "self_replies": 1
+        },
+        "2137972953241542970": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2137355405089218690": false,
         "2137430469696442770": false,
         "2137565524079091926": false,
         "2137565552487117186": false,
@@ -7002,7 +6998,8 @@
         "2137964116094713997": false,
         "2137967661304680671": true,
         "2137968705716031916": true,
-        "2137969181232673043": false
+        "2137969181232673043": false,
+        "2137972953241542970": true
       },
       "user_id": "1426732252768182281"
     },
@@ -9061,7 +9058,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-29",
-  "updated_at": "2026-12-29T17:56:25+00:00",
+  "updated_at": "2026-12-29T18:04:30+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
