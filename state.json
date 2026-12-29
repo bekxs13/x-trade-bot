@@ -6253,7 +6253,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2137768466618654858",
+      "last_id": "2137963862246723733",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6306,15 +6306,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-25T16:29:42.000Z",
-          "id": "2136499637330518217",
-          "images": [
-            "https://pbs.twimg.com/media/HaZfGKLWYAAGaTR.jpg"
-          ],
-          "reply_to_id": "2136498224026243555",
-          "text": "https://t.co/ZgRc3mqiZL"
-        },
         {
           "created_at": "2026-12-25T17:03:17.000Z",
           "id": "2136508088291061868",
@@ -6433,10 +6424,18 @@
           ],
           "reply_to_id": "2135467592147951954",
           "text": "closed this morning ty anthropic https://t.co/VEspkNGU3H"
+        },
+        {
+          "created_at": "2026-12-29T17:28:00.000Z",
+          "id": "2137963862246723733",
+          "images": [
+            "https://pbs.twimg.com/media/HauSzNfXAAAJw4l.jpg"
+          ],
+          "quoted_text": "anthropic just declared zcash \u201cthe most sophisticated cryptography ever developed\u201d and it only trades at $10b?",
+          "text": "it appears I closed too early but fun trade and my highest fomo perps pnl (so far) https://t.co/GEcs0cGUEB https://t.co/UZAsttCL4c"
         }
       ],
       "reads": {
-        "2136499637330518217": "No call",
         "2136508088291061868": "No call",
         "2136540800297386455": "No call",
         "2137221949705081333": "No call",
@@ -6450,7 +6449,8 @@
         "2137633656479023156": "No call",
         "2137704986201272408": "No call",
         "2137706436427968630": "No call",
-        "2137768466618654858": "TRADE EXIT ZEC"
+        "2137768466618654858": "TRADE EXIT ZEC",
+        "2137963862246723733": "No call"
       },
       "replies": [
         {
@@ -6545,10 +6545,6 @@
         }
       ],
       "threads": {
-        "2132179599115354535": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132224517879878060": {
           "alerted": [],
           "self_replies": 0
@@ -6954,10 +6950,13 @@
         "2137704986201272408": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2137963862246723733": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2136499637330518217": false,
         "2136508088291061868": false,
         "2136540800297386455": false,
         "2137221949705081333": false,
@@ -6991,7 +6990,8 @@
         "2137743485134360742": false,
         "2137747066814431365": false,
         "2137766525914202250": false,
-        "2137768466618654858": true
+        "2137768466618654858": true,
+        "2137963862246723733": true
       },
       "user_id": "1426732252768182281"
     },
@@ -9050,7 +9050,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-29",
-  "updated_at": "2026-12-29T17:18:25+00:00",
+  "updated_at": "2026-12-29T17:28:27+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
