@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2137945902392475669",
+      "last_id": "2137989599746212113",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,14 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-26T17:26:00.000Z",
-          "id": "2136876193412739358",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2136876132808953856/img/k8eeosCV6JgSASNC.jpg"
-          ],
-          "text": "Nick ripped a 2 year old bit!? https://t.co/Ghaojrfajp"
-        },
-        {
           "created_at": "2026-12-26T22:31:19.000Z",
           "id": "2136953027185578189",
           "reply_to_id": "2136952904619806876",
@@ -530,10 +522,14 @@
           "id": "2137945902392475669",
           "reply_to_id": "2137944008231920027",
           "text": "@Franny8 Ok tg post was pico low took inits free rolling"
+        },
+        {
+          "created_at": "2026-12-29T19:10:17.000Z",
+          "id": "2137989599746212113",
+          "text": "&gt;all value will accrue to model later, Ant etc \n&gt; weights start gettin snagged"
         }
       ],
       "reads": {
-        "2136876193412739358": "No call",
         "2137027054302564779": "No call",
         "2137033023719706718": "No call",
         "2137034326998950215": "No call",
@@ -550,7 +546,8 @@
         "2137930598337695851": "No call",
         "2137940217529303549": "No call",
         "2137943430034506089": "TRADE SHORT GOOGL",
-        "2137945261653815387": "No call"
+        "2137945261653815387": "No call",
+        "2137989599746212113": "No call"
       },
       "replies": [
         {
@@ -648,10 +645,6 @@
         }
       ],
       "threads": {
-        "2131202402577490336": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2131271901892972753": {
           "alerted": [
             "trade:GOOGL:short"
@@ -1067,6 +1060,10 @@
         "2137945261653815387": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2137989599746212113": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -1074,7 +1071,6 @@
         "2136632519596351811": false,
         "2136669177242866146": false,
         "2136678196934320323": true,
-        "2136876193412739358": false,
         "2136876976040493235": false,
         "2136939821184499972": false,
         "2136952904619806876": false,
@@ -1104,7 +1100,8 @@
         "2137944008231920027": true,
         "2137945261653815387": true,
         "2137945686771728889": true,
-        "2137945902392475669": true
+        "2137945902392475669": true,
+        "2137989599746212113": true
       },
       "user_id": "1446541960181858315"
     },
@@ -1322,7 +1319,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2137987999522771048",
+      "last_id": "2137989221818442092",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1522,18 +1519,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-29T17:17:17.000Z",
-          "id": "2137961163552149586",
-          "reply_to_id": "2137960712676766117",
-          "text": "@VolSignals Amazing what the data in VS3D tells you \ud83d\ude01\ud83e\udd1d"
-        },
-        {
-          "created_at": "2026-12-29T17:32:11.000Z",
-          "id": "2137964914157510726",
-          "reply_to_id": "2137964848407343322",
-          "text": "@BudoBudoquant Genius"
-        },
-        {
           "created_at": "2026-12-29T17:32:47.000Z",
           "id": "2137965066104586652",
           "reply_to_id": "2137964476297306264",
@@ -1613,6 +1598,21 @@
           "id": "2137987235442274532",
           "reply_to_id": "2137986163524702683",
           "text": "@alex_hunter20 We are going to circle back to dis one day good sir"
+        },
+        {
+          "created_at": "2026-12-29T19:08:36.000Z",
+          "id": "2137989177287623077",
+          "images": [
+            "https://pbs.twimg.com/media/Haup0K5bYAArDi6.png"
+          ],
+          "reply_to_id": "2137989036157423926",
+          "text": "@swingsonly LOL https://t.co/GXKpczCEJq"
+        },
+        {
+          "created_at": "2026-12-29T19:08:47.000Z",
+          "id": "2137989221818442092",
+          "reply_to_id": "2137989123189129693",
+          "text": "@pinkpilledHQ Do not"
         }
       ],
       "threads": {
@@ -2042,9 +2042,7 @@
         "2137706744424071249": false,
         "2137903046000808370": true,
         "2137922142876610981": true,
-        "2137961163552149586": true,
         "2137964652277686516": true,
-        "2137964914157510726": false,
         "2137965066104586652": false,
         "2137967326163279907": false,
         "2137967383822356981": false,
@@ -2060,7 +2058,9 @@
         "2137985213993296240": false,
         "2137985396575477958": false,
         "2137987235442274532": false,
-        "2137987999522771048": true
+        "2137987999522771048": true,
+        "2137989177287623077": false,
+        "2137989221818442092": false
       },
       "user_id": "1841011241877168128"
     },
@@ -9066,7 +9066,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-29",
-  "updated_at": "2026-12-29T19:04:26+00:00",
+  "updated_at": "2026-12-29T19:10:37+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
