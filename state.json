@@ -6256,7 +6256,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2137983392507404440",
+      "last_id": "2137994164675735715",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6326,11 +6326,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-28T15:05:09.000Z",
-          "id": "2137565524079091926",
-          "text": "my stream will be back next monday Jan 4th. see you soon"
-        },
         {
           "created_at": "2026-12-28T15:05:16.000Z",
           "id": "2137565552487117186",
@@ -6449,10 +6444,18 @@
           "created_at": "2026-12-29T18:45:37.000Z",
           "id": "2137983392507404440",
           "text": "New store in the mall sells hypebeast sneakers and sealed pokemon packs. i felt like you deserve to know that"
+        },
+        {
+          "created_at": "2026-12-29T19:28:25.000Z",
+          "id": "2137994164675735715",
+          "images": [
+            "https://pbs.twimg.com/media/HauuXKzWsAA0h8P.jpg"
+          ],
+          "reply_to_id": "2137972953241542970",
+          "text": "jail https://t.co/KDhJTnX7jy"
         }
       ],
       "reads": {
-        "2137565524079091926": "No call",
         "2137565552487117186": "Read together with the post it replies to",
         "2137577125406265368": "No call",
         "2137602302022226131": "No call",
@@ -6466,7 +6469,8 @@
         "2137967661304680671": "No call",
         "2137968705716031916": "TRADE SHORT COIN",
         "2137972953241542970": "No call",
-        "2137983392507404440": "No call"
+        "2137983392507404440": "No call",
+        "2137994164675735715": "No call"
       },
       "replies": [
         {
@@ -6965,7 +6969,7 @@
         },
         "2137972953241542970": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         },
         "2137983392507404440": {
           "alerted": [],
@@ -6973,7 +6977,6 @@
         }
       },
       "trading": {
-        "2137565524079091926": false,
         "2137565552487117186": false,
         "2137571261249093828": false,
         "2137577125406265368": false,
@@ -7007,7 +7010,8 @@
         "2137968705716031916": true,
         "2137969181232673043": false,
         "2137972953241542970": true,
-        "2137983392507404440": false
+        "2137983392507404440": false,
+        "2137994164675735715": false
       },
       "user_id": "1426732252768182281"
     },
@@ -9066,7 +9070,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-29",
-  "updated_at": "2026-12-29T19:28:21+00:00",
+  "updated_at": "2026-12-29T19:30:36+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
