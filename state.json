@@ -6247,7 +6247,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2137964116094713997",
+      "last_id": "2137967661304680671",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6300,11 +6300,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-25T17:03:17.000Z",
-          "id": "2136508088291061868",
-          "text": "aggressively yelling \u201cMERRY CHRISTMAS\u201d at the cashier insisting i should be content with happy holidays"
-        },
         {
           "created_at": "2026-12-25T19:13:16.000Z",
           "id": "2136540800297386455",
@@ -6427,10 +6422,15 @@
           ],
           "quoted_text": "anthropic just declared zcash \u201cthe most sophisticated cryptography ever developed\u201d and it only trades at $10b?",
           "text": "it appears I closed too early but fun trade and my highest fomo perps pnl (so far) https://t.co/GEcs0cGUEB https://t.co/UZAsttCL4c"
+        },
+        {
+          "created_at": "2026-12-29T17:43:06.000Z",
+          "id": "2137967661304680671",
+          "quoted_text": "[ ZOOMER ]\n\nJUDGE FINDS THAT CFTC LIKELY ACTED UNLAWFULLY IN APPROVING US STOCK PERPETUALS, REQUIRES COMPANIES OFFERING THEM IN THE US TO HALT TRADING: FILING",
+          "text": "? https://t.co/UM0YHVoOlJ"
         }
       ],
       "reads": {
-        "2136508088291061868": "No call",
         "2136540800297386455": "No call",
         "2137221949705081333": "No call",
         "2137430469696442770": "No call",
@@ -6444,7 +6444,8 @@
         "2137704986201272408": "No call",
         "2137706436427968630": "No call",
         "2137768466618654858": "TRADE EXIT ZEC",
-        "2137963862246723733": "No call"
+        "2137963862246723733": "No call",
+        "2137967661304680671": "No call"
       },
       "replies": [
         {
@@ -6539,10 +6540,6 @@
         }
       ],
       "threads": {
-        "2132224517879878060": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132304073441640820": {
           "alerted": [
             "bias:eth:bullish"
@@ -6948,10 +6945,13 @@
         "2137963862246723733": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2137967661304680671": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2136508088291061868": false,
         "2136540800297386455": false,
         "2137221949705081333": false,
         "2137355405089218690": false,
@@ -6985,7 +6985,8 @@
         "2137766525914202250": false,
         "2137768466618654858": true,
         "2137963862246723733": true,
-        "2137964116094713997": false
+        "2137964116094713997": false,
+        "2137967661304680671": true
       },
       "user_id": "1426732252768182281"
     },
@@ -9044,7 +9045,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-29",
-  "updated_at": "2026-12-29T17:42:26+00:00",
+  "updated_at": "2026-12-29T17:44:28+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
