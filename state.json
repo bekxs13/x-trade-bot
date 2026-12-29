@@ -2221,12 +2221,12 @@
         },
         "pump": {
           "market": "crypto",
-          "post_id": "2137244126361841821",
-          "reason": "Says pump has done a great job stimulating activity and calls $PUMP 'still very underrated', which matches the recorded bullish PUMP view.",
+          "post_id": "2137808806403084415",
+          "reason": "\"heading into 2027, i remain bullish on the social trading thesis for Pumpfun\" matches the recorded bullish PUMP view.",
           "scope": "PUMP",
           "since": "2026-10-12",
           "stance": "bullish",
-          "updated_at": "2026-12-27T17:48:02.000Z"
+          "updated_at": "2026-12-29T07:11:52.000Z"
         },
         "sol": {
           "market": "crypto",
@@ -2430,7 +2430,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2137801358237749404",
+      "last_id": "2137808806403084415",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2679,11 +2679,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-25T09:41:55.000Z",
-          "id": "2136397014245986479",
-          "text": "https://t.co/Es76izOa4B"
-        },
-        {
           "created_at": "2026-12-25T09:58:32.000Z",
           "id": "2136401196747461064",
           "text": "https://t.co/L33q9eqfU9"
@@ -2797,10 +2792,17 @@
           "created_at": "2026-12-29T06:42:16.000Z",
           "id": "2137801358237749404",
           "text": "https://t.co/R5XZpABao4"
+        },
+        {
+          "created_at": "2026-12-29T07:11:52.000Z",
+          "id": "2137808806403084415",
+          "images": [
+            "https://pbs.twimg.com/amplify_video_thumb/2137808057522634752/img/yS5BcXBPUXiu36Ul.jpg"
+          ],
+          "text": "back on Dec 3, i highlighted $0.002-$0.0025 as a key support zone for $PUMP, which has since recovered to around $0.0035\n\nheading into 2027, i remain bullish on the social trading thesis for Pumpfun as it continues expanding beyond memecoins into prediction markets and perps https://t.co/NApfdE3XsU"
         }
       ],
       "reads": {
-        "2136397014245986479": "No call",
         "2136401196747461064": "No call",
         "2136534101758980469": "No call: bullish on alts (same view as before)",
         "2136624131688784317": "No call",
@@ -2818,7 +2820,8 @@
         "2137317784639971458": "No call",
         "2137411898727411832": "No call: bearish on btc (same view as before)",
         "2137600698862944389": "No call",
-        "2137801358237749404": "No call"
+        "2137801358237749404": "No call",
+        "2137808806403084415": "No call: bullish on PUMP (same view as before)"
       },
       "replies": [
         {
@@ -2913,12 +2916,6 @@
         }
       ],
       "threads": {
-        "2131188464767123894": {
-          "alerted": [
-            "bias:alts:bearish"
-          ],
-          "self_replies": 0
-        },
         "2131194252948549639": {
           "alerted": [],
           "self_replies": 0
@@ -3330,10 +3327,13 @@
         "2137801358237749404": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2137808806403084415": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2136397014245986479": false,
         "2136401196747461064": false,
         "2136534101758980469": true,
         "2136624131688784317": false,
@@ -3367,7 +3367,8 @@
         "2137439972462616812": true,
         "2137600698862944389": false,
         "2137602426643313134": false,
-        "2137801358237749404": false
+        "2137801358237749404": false,
+        "2137808806403084415": true
       },
       "user_id": "973261472"
     },
@@ -9032,7 +9033,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-28",
-  "updated_at": "2026-12-29T06:44:32+00:00",
+  "updated_at": "2026-12-29T07:12:28+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
