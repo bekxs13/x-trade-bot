@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2137930598337695851",
+      "last_id": "2137940217529303549",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,11 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-25T17:48:55.000Z",
-          "id": "2136519572907774437",
-          "text": "Merry Christmas! \ud83c\udf84\ud83c\udf84\ud83c\udf84\ud83c\udf84\ud83c\udf85\ud83c\udf85\ud83c\udf85\ud83c\udf85\ud83c\udf85\ud83c\udf84\ud83c\udf84\ud83c\udf84\ud83c\udf84\ud83c\udf84\ud83c\udf84\ud83c\udf84\ud83c\udf84\ud83c\udf84\ud83c\udf84"
-        },
-        {
           "created_at": "2026-12-25T19:15:30.000Z",
           "id": "2136541361511825658",
           "images": [
@@ -525,10 +520,14 @@
           "created_at": "2026-12-29T15:15:50.000Z",
           "id": "2137930598337695851",
           "text": "https://t.co/6lNuiYnTCB"
+        },
+        {
+          "created_at": "2026-12-29T15:54:03.000Z",
+          "id": "2137940217529303549",
+          "text": "Google? The open source lab?"
         }
       ],
       "reads": {
-        "2136519572907774437": "No call",
         "2136541361511825658": "No call",
         "2136577756334858456": "No call",
         "2136631067578908880": "No call",
@@ -546,7 +545,8 @@
         "2137646917551300762": "No call",
         "2137783769495204264": "No call",
         "2137928870561198490": "No call",
-        "2137930598337695851": "No call"
+        "2137930598337695851": "No call",
+        "2137940217529303549": "No call"
       },
       "replies": [
         {
@@ -644,10 +644,6 @@
         }
       ],
       "threads": {
-        "2131131915776471171": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131137015534268763": {
           "alerted": [],
           "self_replies": 0
@@ -1061,13 +1057,16 @@
         "2137930598337695851": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2137940217529303549": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
         "2135952476063019111": true,
         "2136204389098344516": true,
         "2136374857864454619": false,
-        "2136519572907774437": false,
         "2136541361511825658": false,
         "2136577756334858456": false,
         "2136631067578908880": false,
@@ -1098,7 +1097,8 @@
         "2137650206355357737": false,
         "2137783769495204264": false,
         "2137928870561198490": false,
-        "2137930598337695851": false
+        "2137930598337695851": false,
+        "2137940217529303549": false
       },
       "user_id": "1446541960181858315"
     },
@@ -7080,7 +7080,7 @@
         }
       ],
       "handle": "taikimaeda2",
-      "last_id": "2135500230061945216",
+      "last_id": "2137940009869308085",
       "positions": {
         "ZEC": {
           "asset": "ZEC",
@@ -7088,25 +7088,19 @@
           "confidence": 0.88,
           "contract_address": "",
           "direction": "long",
-          "entry": "~724",
-          "horizon": "holidays / multi-week",
-          "last_seen": "2026-12-22T20:43:31.000Z",
+          "entry": "~845",
+          "horizon": "",
+          "last_seen": "2026-12-29T15:53:14.000Z",
           "market": "crypto",
           "open_price": null,
-          "post_id": "2135476347762045388",
-          "reason": "\"Time to long $ZEC and log off\" with a ZEC-PERP chart showing a cluster of fresh buy markers around 724 after the spike.",
+          "post_id": "2137940009869308085",
+          "reason": "\"This week, I am hedging my $ZEC longs with more longs\" means adding to the existing ZEC long. The chart shows new buy markers on the ZEC-PERP around 845.",
           "since": "2026-12-22T20:43:31.000Z",
           "structure": "perp",
-          "url": "https://x.com/taikimaeda2/status/2135476347762045388"
+          "url": "https://x.com/taikimaeda2/status/2137940009869308085"
         }
       },
       "posts": [
-        {
-          "created_at": "2026-10-30T11:23:03.000Z",
-          "id": "2116128746172195070",
-          "quoted_text": "Expect a K-shaped recovery for crypto moving forward https://t.co/L6pSebe6V8",
-          "text": "1 year later, the K-shaped recovery in crypto continues.\n\nExpect the leaders to keep leading (HYPE/ZEC) while most alts continue to bleed to their fair value (zero). https://t.co/OQq0bmifFm"
-        },
         {
           "created_at": "2026-11-03T12:13:57.000Z",
           "id": "2117591105042550947",
@@ -7252,10 +7246,18 @@
           "created_at": "2026-12-22T22:18:25.000Z",
           "id": "2135500230061945216",
           "text": "ZEC at $800 last month: \"This is going to zero.\"\n\nZEC at $800 today: \"I think Zcash might cure cancer.\""
+        },
+        {
+          "created_at": "2026-12-29T15:53:14.000Z",
+          "id": "2137940009869308085",
+          "images": [
+            "https://pbs.twimg.com/media/HatrlaTbkAIdOB1.jpg"
+          ],
+          "quoted_text": "Happy holidays everyone\n\nTime to long $ZEC and log off https://t.co/bRhbKDgqWC",
+          "text": "Last week, I hedged my $ZEC longs with more longs\n\nThis week, I am hedging my $ZEC longs with more longs\n\nTexas Hedge https://t.co/oG83KzJFHN https://t.co/HCLhNVPwRL"
         }
       ],
       "reads": {
-        "2116128746172195070": "VIEW bearish on alts",
         "2117954235698483689": "VIEW bullish on crypto market",
         "2118503326082117747": "No call: bullish on ZEC (same view as before)",
         "2118716140021272827": "No call",
@@ -7272,7 +7274,8 @@
         "2128561846777262373": "VIEW bullish on ZECBTC",
         "2129038607965151670": "TRADE EXIT ZEC",
         "2135476347762045388": "TRADE LONG ZEC",
-        "2135500230061945216": "No call"
+        "2135500230061945216": "No call",
+        "2137940009869308085": "TRADE LONG ZEC"
       },
       "replies": [
         {
@@ -7538,10 +7541,15 @@
         "2135500230061945216": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2137940009869308085": {
+          "alerted": [
+            "trade:ZEC:long"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2116128746172195070": true,
         "2117591105042550947": false,
         "2117954235698483689": true,
         "2118503326082117747": true,
@@ -7575,7 +7583,8 @@
         "2135476347762045388": true,
         "2135476483879841843": true,
         "2135488325779853461": false,
-        "2135500230061945216": true
+        "2135500230061945216": true,
+        "2137940009869308085": true
       },
       "user_id": "1064421325186359296"
     },
@@ -9035,7 +9044,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-29",
-  "updated_at": "2026-12-29T15:16:32+00:00",
+  "updated_at": "2026-12-29T15:54:30+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
