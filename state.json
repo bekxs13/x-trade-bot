@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2137940217529303549",
+      "last_id": "2137943430034506089",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -276,19 +276,19 @@
         "GOOGL": {
           "asset": "GOOGL",
           "chain": "",
-          "confidence": 0.85,
+          "confidence": 0.8,
           "contract_address": "",
           "direction": "short",
           "entry": "",
-          "horizon": "days",
-          "last_seen": "2026-12-11T06:16:33.000Z",
+          "horizon": "weeklies",
+          "last_seen": "2026-12-29T16:06:49.000Z",
           "market": "stocks",
           "open_price": null,
-          "post_id": "2131271901892972753",
-          "reason": "\"In googl short but might press puts tmw\" states a GOOGL short via puts, flipping from the recorded long calls; he notes it's at support but may add.",
+          "post_id": "2137943430034506089",
+          "reason": "Chat screenshot: friend suggests 'Googl puts on weight hack', author says 'Weeklies were 30iv I said sure', meaning he bought GOOGL weekly puts. That is a fresh weekly entry, separate from the GOOGL puts on record since 12-11.",
           "since": "2026-12-11T06:16:33.000Z",
           "structure": "long puts",
-          "url": "https://x.com/based16z/status/2131271901892972753"
+          "url": "https://x.com/based16z/status/2137943430034506089"
         },
         "IBIT": {
           "asset": "IBIT",
@@ -410,14 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-25T19:15:30.000Z",
-          "id": "2136541361511825658",
-          "images": [
-            "https://pbs.twimg.com/media/HaaFCgqXUAAeBeA.jpg"
-          ],
-          "text": "20272027202720272027 https://t.co/8ybPzxi7hd"
-        },
-        {
           "created_at": "2026-12-25T21:40:07.000Z",
           "id": "2136577756334858456",
           "text": "Santa took the xans"
@@ -525,10 +517,18 @@
           "created_at": "2026-12-29T15:54:03.000Z",
           "id": "2137940217529303549",
           "text": "Google? The open source lab?"
+        },
+        {
+          "created_at": "2026-12-29T16:06:49.000Z",
+          "id": "2137943430034506089",
+          "images": [
+            "https://pbs.twimg.com/media/HauAN8XWoAAYTh6.jpg",
+            "https://pbs.twimg.com/media/HauAN8MW0AAcMg2.jpg"
+          ],
+          "text": "https://t.co/69sxkoQkaS"
         }
       ],
       "reads": {
-        "2136541361511825658": "No call",
         "2136577756334858456": "No call",
         "2136631067578908880": "No call",
         "2136876193412739358": "No call",
@@ -546,7 +546,8 @@
         "2137783769495204264": "No call",
         "2137928870561198490": "No call",
         "2137930598337695851": "No call",
-        "2137940217529303549": "No call"
+        "2137940217529303549": "No call",
+        "2137943430034506089": "TRADE SHORT GOOGL"
       },
       "replies": [
         {
@@ -644,10 +645,6 @@
         }
       ],
       "threads": {
-        "2131137015534268763": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131190185878569127": {
           "alerted": [],
           "self_replies": 0
@@ -1061,13 +1058,18 @@
         "2137940217529303549": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2137943430034506089": {
+          "alerted": [
+            "trade:GOOGL:short"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
         "2135952476063019111": true,
         "2136204389098344516": true,
         "2136374857864454619": false,
-        "2136541361511825658": false,
         "2136577756334858456": false,
         "2136631067578908880": false,
         "2136632519596351811": false,
@@ -1098,7 +1100,8 @@
         "2137783769495204264": false,
         "2137928870561198490": false,
         "2137930598337695851": false,
-        "2137940217529303549": false
+        "2137940217529303549": false,
+        "2137943430034506089": false
       },
       "user_id": "1446541960181858315"
     },
@@ -9044,7 +9047,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-29",
-  "updated_at": "2026-12-29T15:54:30+00:00",
+  "updated_at": "2026-12-29T16:08:28+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
