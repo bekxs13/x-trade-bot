@@ -3798,7 +3798,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2138349609046946042",
+      "last_id": "2138355623611752626",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3834,11 +3834,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-27T16:28:17.000Z",
-          "id": "2137224057422778836",
-          "text": "if you're not team human, you're more than just not our friend - you are our enemy"
-        },
         {
           "created_at": "2026-12-27T21:08:16.000Z",
           "id": "2137294518332408035",
@@ -3968,10 +3963,17 @@
           "id": "2138346914282106966",
           "reply_to_id": "2138346759562891402",
           "text": "but NYT did get stuff wrong! like implying anthropic only learned about this a month ago"
+        },
+        {
+          "created_at": "2026-12-30T19:24:44.000Z",
+          "id": "2138355623611752626",
+          "images": [
+            "https://pbs.twimg.com/media/Haz3FrsW8AA0PiY.jpg"
+          ],
+          "text": "sf tech egirls were invented in the 1800s https://t.co/n6LDaDtk4b"
         }
       ],
       "reads": {
-        "2137224057422778836": "No call",
         "2137294518332408035": "No call",
         "2137326438055285221": "No call",
         "2137581319529885980": "No call",
@@ -3989,7 +3991,8 @@
         "2138310518800835014": "Read together with the post it replies to",
         "2138339735403655304": "No call",
         "2138346759562891402": "No call",
-        "2138346914282106966": "Read together with the post it replies to"
+        "2138346914282106966": "Read together with the post it replies to",
+        "2138355623611752626": "No call"
       },
       "replies": [
         {
@@ -4084,10 +4087,6 @@
         }
       ],
       "threads": {
-        "2132342721717092487": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132447485885071751": {
           "alerted": [],
           "self_replies": 0
@@ -4483,10 +4482,13 @@
         "2138346759562891402": {
           "alerted": [],
           "self_replies": 1
+        },
+        "2138355623611752626": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2137224057422778836": false,
         "2137294518332408035": false,
         "2137326438055285221": false,
         "2137581319529885980": false,
@@ -4520,7 +4522,8 @@
         "2138346914282106966": false,
         "2138347340281098681": false,
         "2138349253227602258": false,
-        "2138349609046946042": true
+        "2138349609046946042": true,
+        "2138355623611752626": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9073,7 +9076,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-30",
-  "updated_at": "2026-12-30T19:02:20+00:00",
+  "updated_at": "2026-12-30T19:26:29+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
