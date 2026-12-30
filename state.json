@@ -1141,12 +1141,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2138415451717976159",
-          "reason": "'Get them excited' with BTC bouncing below STH realized price fits their run of sarcastic replies ('never a down day again', 'bottoms in, priced in') and 'trending upwards is the problem', a bull-trap read matching their bearish BTC view.",
+          "post_id": "2138417704633835571",
+          "reason": "The chart marks BTC vs USDT dominance lower highs and lows, and the quoted 'Get them excited' frames the bounce as a trap. His nearby reply expects rejection at 50k or a sweep to 52-56k before 'rugging them again'.",
           "scope": "btc",
           "since": "2026-12-16",
           "stance": "bearish",
-          "updated_at": "2026-12-30T23:22:28.000Z"
+          "updated_at": "2026-12-30T23:31:25.000Z"
         },
         "btc forks": {
           "market": "crypto",
@@ -1323,7 +1323,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2138417342354952355",
+      "last_id": "2138417885890728149",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1361,15 +1361,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-29T18:25:14.000Z",
-          "id": "2137978265830597112",
-          "images": [
-            "https://pbs.twimg.com/media/Haufkzga8AAxAtB.jpg",
-            "https://pbs.twimg.com/media/HaufwaHaYAE0aoN.jpg"
-          ],
-          "text": "Over 1.38m $HYPE Longs liquidated at 59.3 if we go there.. just shy of $100m. \n\nSomeone was holding it down this morning before the news broke about US Perps.. did someone know ahead of time?\n\nData by @TapeSurfApp\nCode: bigtrout300 10% off 1st year or month!"
-        },
         {
           "created_at": "2026-12-29T18:51:57.000Z",
           "id": "2137984987026882950",
@@ -1498,10 +1489,18 @@
           "id": "2138417342354952355",
           "reply_to_id": "2138417289691283907",
           "text": "@bronis___ @chiefingza @ssefXBT that I am position less in now btw^"
+        },
+        {
+          "created_at": "2026-12-30T23:31:25.000Z",
+          "id": "2138417704633835571",
+          "images": [
+            "https://pbs.twimg.com/media/Ha0vkDjbQAA-Fbb.png"
+          ],
+          "quoted_text": "Something something.. \"Get them excited.\"\n\n$BTC $GOLD https://t.co/HI25CWlc3D",
+          "text": "The only chart in crypto you need btw https://t.co/YHdvUKbYo9 https://t.co/Net5McFUZH"
         }
       ],
       "reads": {
-        "2137978265830597112": "No call",
         "2137984987026882950": "No call",
         "2137987999522771048": "No call",
         "2138036827970007537": "No call",
@@ -1519,18 +1518,10 @@
         "2138393823441207680": "No call",
         "2138398846413950981": "No call: bullish on btc (50%, too unsure)",
         "2138405801240957035": "No call",
-        "2138415451717976159": "No call: bearish on btc (same view as before)"
+        "2138415451717976159": "No call: bearish on btc (same view as before)",
+        "2138417704633835571": "No call: bearish on btc (same view as before)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-30T21:56:53.000Z",
-          "id": "2138393914226917554",
-          "images": [
-            "https://pbs.twimg.com/tweet_video_thumb/Ha0Z7ftaMAAFy8X.jpg"
-          ],
-          "reply_to_id": "2138393742885200076",
-          "text": "@frankdegods https://t.co/kI3Akv8c7T"
-        },
         {
           "created_at": "2026-12-30T22:17:36.000Z",
           "id": "2138399130833809796",
@@ -1614,13 +1605,18 @@
           "id": "2138417289691283907",
           "reply_to_id": "2138417090554143140",
           "text": "@bronis___ @chiefingza @ssefXBT I dont know why I am being tagged in a coin I have short 3 times with 0 losses &amp; sent the chart down 20% or greater each time"
+        },
+        {
+          "created_at": "2026-12-30T23:32:08.000Z",
+          "id": "2138417885890728149",
+          "images": [
+            "https://pbs.twimg.com/media/Ha0vvAza8AAdbT5.jpg"
+          ],
+          "reply_to_id": "2138417701597184332",
+          "text": "@mambatrades_ @TapeSurfApp Anchored VWAP from OCT high! https://t.co/cBYtsHBhuV"
         }
       ],
       "threads": {
-        "2133985578475753580": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2133987069152362697": {
           "alerted": [],
           "self_replies": 0
@@ -2024,10 +2020,13 @@
         "2138415451717976159": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2138417704633835571": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2137978265830597112": true,
         "2137984987026882950": true,
         "2137987999522771048": true,
         "2138036827970007537": true,
@@ -2043,7 +2042,6 @@
         "2138323473437180157": false,
         "2138332281073029524": false,
         "2138393823441207680": true,
-        "2138393914226917554": false,
         "2138398846413950981": true,
         "2138399130833809796": true,
         "2138399303119012316": true,
@@ -2061,7 +2059,9 @@
         "2138416633257640342": true,
         "2138417139447194053": true,
         "2138417289691283907": true,
-        "2138417342354952355": true
+        "2138417342354952355": true,
+        "2138417704633835571": true,
+        "2138417885890728149": true
       },
       "user_id": "1841011241877168128"
     },
@@ -9103,7 +9103,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-30",
-  "updated_at": "2026-12-30T23:30:30+00:00",
+  "updated_at": "2026-12-30T23:32:33+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
