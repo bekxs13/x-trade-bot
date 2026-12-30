@@ -3809,7 +3809,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2138396095201849723",
+      "last_id": "2138406216543994345",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3845,11 +3845,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-27T23:15:07.000Z",
-          "id": "2137326438055285221",
-          "text": "\u3010\uff54\uff45\uff41\uff4d\u3000\uff48\uff55\uff4d\uff41\uff4e\u3011"
-        },
         {
           "created_at": "2026-12-28T16:07:55.000Z",
           "id": "2137581319529885980",
@@ -3985,10 +3980,17 @@
             "https://pbs.twimg.com/media/Haz5tdFXwAAK5Uf.png"
           ],
           "text": "feeling lost on AI lab news? here's a summary https://t.co/F9NJpHe29E"
+        },
+        {
+          "created_at": "2026-12-30T22:45:46.000Z",
+          "id": "2138406216543994345",
+          "images": [
+            "https://pbs.twimg.com/media/Ha0k048WIAAKdCE.jpg"
+          ],
+          "text": "pretty skies now but storm clouds beyond the horizon https://t.co/vANp7lONKd"
         }
       ],
       "reads": {
-        "2137326438055285221": "No call",
         "2137581319529885980": "No call",
         "2137649178465775976": "No call",
         "2137751942302777482": "No call",
@@ -4006,7 +4008,8 @@
         "2138346759562891402": "No call",
         "2138346914282106966": "Read together with the post it replies to",
         "2138355623611752626": "No call",
-        "2138358499411206644": "No call"
+        "2138358499411206644": "No call",
+        "2138406216543994345": "No call"
       },
       "replies": [
         {
@@ -4101,10 +4104,6 @@
         }
       ],
       "threads": {
-        "2132490157425033614": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132492691317424525": {
           "alerted": [],
           "self_replies": 0
@@ -4500,10 +4499,13 @@
         "2138358499411206644": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2138406216543994345": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2137326438055285221": false,
         "2137581319529885980": false,
         "2137649178465775976": false,
         "2137751942302777482": false,
@@ -4537,7 +4539,8 @@
         "2138365953641734324": false,
         "2138388997722493205": false,
         "2138394105478623360": false,
-        "2138396095201849723": false
+        "2138396095201849723": false,
+        "2138406216543994345": true
       },
       "user_id": "1598545553327067137"
     },
@@ -9097,7 +9100,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-30",
-  "updated_at": "2026-12-30T22:44:27+00:00",
+  "updated_at": "2026-12-30T22:46:30+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
