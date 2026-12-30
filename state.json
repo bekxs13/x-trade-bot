@@ -3790,7 +3790,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2138038669139128365",
+      "last_id": "2138063266823979157",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3826,12 +3826,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-25T02:10:31.000Z",
-          "id": "2136283417750999077",
-          "quoted_text": "i can\u2019t think of a single use case for using ai in my personal life and i think that\u2019s why the bubble is ultimately going to burst",
-          "text": "there's a new type of person invented in 2026  called communist who tells people to not be worried about capital https://t.co/uxy2nOe3hg"
-        },
         {
           "created_at": "2026-12-25T10:31:13.000Z",
           "id": "2136409421215641629",
@@ -3960,10 +3954,17 @@
             "https://pbs.twimg.com/media/HavUJ91WoAE6CME.jpg"
           ],
           "text": "https://t.co/D3CrICOOgr"
+        },
+        {
+          "created_at": "2026-12-30T00:03:00.000Z",
+          "id": "2138063266823979157",
+          "images": [
+            "https://pbs.twimg.com/media/HavtMpObMAA-Ns7.jpg"
+          ],
+          "text": "now this is living https://t.co/AXq49Tt0nF"
         }
       ],
       "reads": {
-        "2136283417750999077": "No call",
         "2136409421215641629": "No call",
         "2136471349862469843": "No call",
         "2136471355759776036": "Read together with the post it replies to",
@@ -3982,15 +3983,10 @@
         "2137930119008375095": "No call",
         "2138022396091404750": "No call",
         "2138023691762245893": "No call",
-        "2138035720589594840": "No call"
+        "2138035720589594840": "No call",
+        "2138063266823979157": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-29T12:43:44.000Z",
-          "id": "2137892322625139124",
-          "reply_to_id": "2137891956835389837",
-          "text": "@DemocraticLuntz yes, to a large extent"
-        },
         {
           "created_at": "2026-12-29T12:44:45.000Z",
           "id": "2137892578963951690",
@@ -4077,13 +4073,15 @@
           "id": "2138038669139128365",
           "reply_to_id": "2138037629790941226",
           "text": "@Jason @carlquintanilla @nytimes well you're retarded for sure"
+        },
+        {
+          "created_at": "2026-12-30T00:02:40.000Z",
+          "id": "2138063181432180823",
+          "reply_to_id": "2138058883122020708",
+          "text": "@therobotjames larp"
         }
       ],
       "threads": {
-        "2131508296104513729": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131811911599849911": {
           "alerted": [],
           "self_replies": 0
@@ -4479,10 +4477,13 @@
         "2138035720589594840": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2138063266823979157": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2136283417750999077": false,
         "2136409421215641629": false,
         "2136471349862469843": false,
         "2136471355759776036": false,
@@ -4498,7 +4499,6 @@
         "2137649178465775976": false,
         "2137751942302777482": false,
         "2137890677425893640": false,
-        "2137892322625139124": false,
         "2137892578963951690": false,
         "2137899250038210807": false,
         "2137903639691657504": false,
@@ -4516,7 +4516,9 @@
         "2138032199995908540": false,
         "2138034452399788201": false,
         "2138035720589594840": false,
-        "2138038669139128365": false
+        "2138038669139128365": false,
+        "2138063181432180823": false,
+        "2138063266823979157": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9061,7 +9063,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-29",
-  "updated_at": "2026-12-29T23:54:28+00:00",
+  "updated_at": "2026-12-30T00:04:26+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
