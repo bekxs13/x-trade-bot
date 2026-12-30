@@ -1164,12 +1164,12 @@
         },
         "dxy": {
           "market": "macro",
-          "post_id": "2133157263988957404",
-          "reason": "Asks CT to stop saying 'the DXY has topped', implying he thinks the dollar keeps going up, which matches his recorded bullish DXY view.",
+          "post_id": "2138267820614127943",
+          "reason": "Quoted post says BigTrout wants CT to stop saying DXY has topped, and he endorses it with a DXY chart at new highs near 107.",
           "scope": "DXY",
           "since": "2026-11-27",
           "stance": "bullish",
-          "updated_at": "2026-12-16T11:08:18.000Z"
+          "updated_at": "2026-12-30T13:35:50.000Z"
         },
         "eth": {
           "market": "crypto",
@@ -1319,7 +1319,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2138266651963629789",
+      "last_id": "2138267820614127943",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1357,14 +1357,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-28T19:16:32.000Z",
-          "id": "2137628786841760103",
-          "images": [
-            "https://pbs.twimg.com/media/Haph-t4awAAlT2m.jpg"
-          ],
-          "text": "Most over extended I've seen this since 2024 Yen carry trade blow up .. wow https://t.co/3YhsUUQW6P"
-        },
         {
           "created_at": "2026-12-28T21:53:11.000Z",
           "id": "2137668208601813058",
@@ -1496,10 +1488,18 @@
           "created_at": "2026-12-30T13:25:50.000Z",
           "id": "2138265304673439791",
           "text": "I would love for the depositor last night to Trout Capital to reach out \ud83d\ude0a\ud83e\ude77\ud83c\udf50\ud83d\udc1f\u2728\n\nYou are a legend!"
+        },
+        {
+          "created_at": "2026-12-30T13:35:50.000Z",
+          "id": "2138267820614127943",
+          "images": [
+            "https://pbs.twimg.com/media/HaynQGtaIAArsoP.jpg"
+          ],
+          "quoted_text": "Bitfinex whale BigTrout would like CT to stop telling their followers the DXY has topped \n\nThank you for your attention to this matter!",
+          "text": "Thank you for your attention to this matter!\n\nBIGTROUT MODE https://t.co/2xJgzFm7DT https://t.co/eivAjbBIiM"
         }
       ],
       "reads": {
-        "2137628786841760103": "VIEW bearish on SPX",
         "2137668208601813058": "No call",
         "2137704539658858989": "No call: bearish on btc (same view as before)",
         "2137704542284497313": "Read together with the post it replies to",
@@ -1514,7 +1514,8 @@
         "2138085913553170478": "No call",
         "2138119539686854908": "No call",
         "2138151281235812563": "No call",
-        "2138265304673439791": "No call"
+        "2138265304673439791": "No call",
+        "2138267820614127943": "No call: bullish on DXY (same view as before)"
       },
       "replies": [
         {
@@ -1609,10 +1610,6 @@
         }
       ],
       "threads": {
-        "2133903455299445085": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2133917899035484210": {
           "alerted": [],
           "self_replies": 0
@@ -2016,10 +2013,13 @@
         "2138265304673439791": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2138267820614127943": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2137628786841760103": true,
         "2137668208601813058": false,
         "2137704539658858989": true,
         "2137704542284497313": true,
@@ -2053,7 +2053,8 @@
         "2138264131706990878": false,
         "2138265304673439791": false,
         "2138265567060746393": false,
-        "2138266651963629789": false
+        "2138266651963629789": false,
+        "2138267820614127943": true
       },
       "user_id": "1841011241877168128"
     },
@@ -9086,7 +9087,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-30",
-  "updated_at": "2026-12-30T13:32:26+00:00",
+  "updated_at": "2026-12-30T13:36:29+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
