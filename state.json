@@ -3798,7 +3798,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2138346367051292777",
+      "last_id": "2138346914282106966",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3834,24 +3834,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-27T15:10:23.000Z",
-          "id": "2137204454705508449",
-          "images": [
-            "https://pbs.twimg.com/media/HajgG-HW0AA_-dA.jpg",
-            "https://pbs.twimg.com/media/HajgG-CW0AAzCld.jpg"
-          ],
-          "quoted_text": "@thebiggwstgiant @Hayes_Inc @teortaxesTex The elite who are in control do not need to be human",
-          "text": "im sorry but there need to be anthropic employees who more forcibly publicly ostracize these sort of viewpoints because otherwise allowing this company to persist in developing agi is simply untenable https://t.co/mimM7kKb7f https://t.co/CuQlAzFs0x"
-        },
-        {
-          "created_at": "2026-12-27T15:38:29.000Z",
-          "id": "2137211522736898475",
-          "images": [
-            "https://pbs.twimg.com/media/HajmhaqXIAAi-S5.jpg"
-          ],
-          "text": "now this is living https://t.co/WT8Zsxno68"
-        },
         {
           "created_at": "2026-12-27T16:28:17.000Z",
           "id": "2137224057422778836",
@@ -3974,11 +3956,21 @@
           "id": "2138341084434518309",
           "reply_to_id": "2138340957397696534",
           "text": "@HillBofPI though obviously some key people are ant hold a lot more power than the modal human being"
+        },
+        {
+          "created_at": "2026-12-30T18:49:30.000Z",
+          "id": "2138346759562891402",
+          "quoted_text": "NY Times is truly the worst piece of shit rag that has ever blighted the face of this Earth. \n\nIt deserves negative credibility.",
+          "text": "xAI 100% distills other models like this is not a question lmao https://t.co/AZOX2olgom"
+        },
+        {
+          "created_at": "2026-12-30T18:50:07.000Z",
+          "id": "2138346914282106966",
+          "reply_to_id": "2138346759562891402",
+          "text": "but NYT did get stuff wrong! like implying anthropic only learned about this a month ago"
         }
       ],
       "reads": {
-        "2137204454705508449": "No call",
-        "2137211522736898475": "No call",
         "2137224057422778836": "No call",
         "2137294518332408035": "No call",
         "2137326438055285221": "No call",
@@ -3995,7 +3987,9 @@
         "2138305654624292937": "No call",
         "2138310515571241056": "No call",
         "2138310518800835014": "Read together with the post it replies to",
-        "2138339735403655304": "No call"
+        "2138339735403655304": "No call",
+        "2138346759562891402": "No call",
+        "2138346914282106966": "Read together with the post it replies to"
       },
       "replies": [
         {
@@ -4090,10 +4084,6 @@
         }
       ],
       "threads": {
-        "2132342487570338163": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132342721717092487": {
           "alerted": [],
           "self_replies": 0
@@ -4489,11 +4479,13 @@
         "2138339735403655304": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2138346759562891402": {
+          "alerted": [],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2137204454705508449": false,
-        "2137211522736898475": false,
         "2137224057422778836": false,
         "2137294518332408035": false,
         "2137326438055285221": false,
@@ -4526,7 +4518,9 @@
         "2138340957397696534": false,
         "2138341084434518309": false,
         "2138342720003576295": false,
-        "2138346367051292777": false
+        "2138346367051292777": false,
+        "2138346759562891402": false,
+        "2138346914282106966": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9079,7 +9073,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-30",
-  "updated_at": "2026-12-30T18:48:24+00:00",
+  "updated_at": "2026-12-30T18:50:33+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
