@@ -7114,35 +7114,27 @@
         }
       ],
       "handle": "taikimaeda2",
-      "last_id": "2138359903328903408",
+      "last_id": "2138391023646830691",
       "positions": {
         "ZEC": {
           "asset": "ZEC",
-          "chain": "solana",
-          "confidence": 0.88,
-          "contract_address": "F6KkTuEQN8XX9ZwdmZBkB96WvDg8YGrNNzLRXqpLJTd6",
+          "chain": "",
+          "confidence": 0.9,
+          "contract_address": "",
           "direction": "long",
-          "entry": "",
-          "horizon": "2027",
-          "last_seen": "2026-12-30T12:16:45.000Z",
+          "entry": "~953",
+          "horizon": "",
+          "last_seen": "2026-12-30T21:45:24.000Z",
           "market": "crypto",
           "open_price": null,
-          "post_id": "2138247919002165620",
-          "reason": "The video title says 'Putting My Networth into Zcash (Again)' and a chapter is 'Fullporting $ZEC (with leverage)'. It quotes his earlier post about capitulating his ZEC perp longs, so this reads as a leveraged re-entry at full size.",
+          "post_id": "2138391023646830691",
+          "reason": "\"Today, I am hedging my $ZEC longs with more longs\" is a joke for adding to the long, and the ZEC-PERP chart shows fresh buy markers today near 953. This is a new add to the existing perp long.",
           "since": "2026-12-22T20:43:31.000Z",
           "structure": "perp",
-          "url": "https://x.com/taikimaeda2/status/2138247919002165620"
+          "url": "https://x.com/taikimaeda2/status/2138391023646830691"
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-04T12:16:54.000Z",
-          "id": "2117954235698483689",
-          "images": [
-            "https://pbs.twimg.com/media/HWR8JukWYAAl0YI.png"
-          ],
-          "text": "Too much whining on this app\n\nStop being a bitch, grab your balls, and go long https://t.co/w9jWCA0GHa"
-        },
         {
           "created_at": "2026-11-06T00:38:47.000Z",
           "id": "2118503326082117747",
@@ -7292,10 +7284,18 @@
           ],
           "quoted_text": "Unfortunately, I had to capitulate my $ZEC perp longs. Spot bags will be ZODL'd. Posting the roundtrip for transparency.\n\nI still expect ZEC to be a huge winner in 2027 with Tachyon addressing Bitcoin's biggest issues. But first we must survive \ud83e\udee1  (bottom signal #ziquidated) https://t.co/XXnIY9e5Wv https://t.co/ACTDdbBoao",
           "text": "I'm Back! Putting My Networth into Zcash (Again)\n\n0:00 State of the Crypto Industry\n5:45 Bitcoin's Headwinds in 2027 are Zcash's Tailwinds\n15:00 Zcash: The Valhalla Setup\n26:40 Fullporting $ZEC (with leverage)\n36:07 Final Thoughts &amp; $VAR Airdrop https://t.co/MUlveKZAk9 https://t.co/L5dZhv7nSE"
+        },
+        {
+          "created_at": "2026-12-30T21:45:24.000Z",
+          "id": "2138391023646830691",
+          "images": [
+            "https://pbs.twimg.com/media/Ha0IBtjWsAAyJy9.jpg"
+          ],
+          "quoted_text": "Last week, I hedged my $ZEC longs with more longs\n\nThis week, I am hedging my $ZEC longs with more longs\n\nTexas Hedge https://t.co/oG83KzJFHN https://t.co/HCLhNVPwRL",
+          "text": "Yesterday, I hedged my $ZEC longs with more longs\n\nToday, I am hedging my $ZEC longs with more longs\n\nTexas Hedge https://t.co/wAfUVCj3ED https://t.co/vNXKk99kHC"
         }
       ],
       "reads": {
-        "2117954235698483689": "VIEW bullish on crypto market",
         "2118503326082117747": "No call: bullish on ZEC (same view as before)",
         "2118716140021272827": "No call",
         "2118716728331129234": "No call",
@@ -7313,7 +7313,8 @@
         "2135476347762045388": "TRADE LONG ZEC",
         "2135500230061945216": "No call",
         "2137940009869308085": "TRADE LONG ZEC",
-        "2138247919002165620": "TRADE LONG ZEC"
+        "2138247919002165620": "TRADE LONG ZEC",
+        "2138391023646830691": "TRADE LONG ZEC"
       },
       "replies": [
         {
@@ -7591,10 +7592,15 @@
             "trade:ZEC:long"
           ],
           "self_replies": 0
+        },
+        "2138391023646830691": {
+          "alerted": [
+            "trade:ZEC:long"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2117954235698483689": true,
         "2118503326082117747": true,
         "2118716140021272827": true,
         "2118716728331129234": true,
@@ -7628,7 +7634,8 @@
         "2137940009869308085": true,
         "2138247919002165620": true,
         "2138250779509105004": false,
-        "2138359903328903408": true
+        "2138359903328903408": true,
+        "2138391023646830691": true
       },
       "user_id": "1064421325186359296"
     },
@@ -9085,7 +9092,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-30",
-  "updated_at": "2026-12-30T21:44:29+00:00",
+  "updated_at": "2026-12-30T21:46:28+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
