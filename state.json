@@ -3807,7 +3807,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2138394105478623360",
+      "last_id": "2138396095201849723",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -4008,12 +4008,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-30T03:57:22.000Z",
-          "id": "2138122245168156763",
-          "reply_to_id": "2138116489844768902",
-          "text": "@paularambles @hopes_revenge tell her to follow me     or else"
-        },
-        {
           "created_at": "2026-12-30T04:42:55.000Z",
           "id": "2138133709710901338",
           "reply_to_id": "2138083206826242273",
@@ -4096,6 +4090,12 @@
           "id": "2138394105478623360",
           "reply_to_id": "2138382750034141190",
           "text": "@CantEverDie he lists his identity on his site so i don't think this is doxxing (will take it down if he messages me otherwise) but i believe he worked for mickey mouse"
+        },
+        {
+          "created_at": "2026-12-30T22:05:33.000Z",
+          "id": "2138396095201849723",
+          "reply_to_id": "2138389596798923119",
+          "text": "@petermerelis lab employees from all the frontier labs were telling me this in august, cope harder you idiot"
         }
       ],
       "threads": {
@@ -4512,7 +4512,6 @@
         "2138035720589594840": false,
         "2138063266823979157": false,
         "2138068222775791943": false,
-        "2138122245168156763": false,
         "2138133709710901338": false,
         "2138241801899426289": false,
         "2138251253977125154": false,
@@ -4535,7 +4534,8 @@
         "2138360321446150419": false,
         "2138365953641734324": false,
         "2138388997722493205": false,
-        "2138394105478623360": false
+        "2138394105478623360": false,
+        "2138396095201849723": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9095,7 +9095,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-30",
-  "updated_at": "2026-12-30T22:04:42+00:00",
+  "updated_at": "2026-12-30T22:06:24+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
@@ -9490,8 +9490,8 @@
       }
     },
     "0xbf732ea04197942783e34730ed6e0f6099575d58": {
-      "account_value": 288737.140404,
-      "checked_at": "2026-12-30T22:04:39+00:00",
+      "account_value": 305429.797797,
+      "checked_at": "2026-12-30T22:06:20+00:00",
       "closed": [
         {
           "closed": "2026-12-23T02:41:56+00:00",
@@ -9550,29 +9550,29 @@
         }
       ],
       "label": "solanadoomer",
-      "last_ms": 1798668258744,
+      "last_ms": 1798668378788,
       "positions": {
         "xyz:BRENTOIL": {
-          "entry": 85.5031,
+          "entry": 85.5047,
           "lev": 20,
-          "liq": 33.1329928168,
+          "liq": 49.9389147271,
           "margin": "cross",
           "opened": "2026-12-30T22:00:00+00:00",
           "side": "long",
-          "size": 8777.01,
-          "upnl": -124.45518,
-          "value": 750337.80789
+          "size": 12677.9,
+          "upnl": -47.75341,
+          "value": 1083973.1279
         },
         "xyz:SP500": {
           "entry": 7408.587,
           "lev": 20,
-          "liq": 7984.8420398165,
+          "liq": 7972.6190539847,
           "margin": "cross",
           "opened": "2026-12-28T22:02:26+00:00",
           "side": "short",
           "size": -674.231,
-          "upnl": 55076.4936,
-          "value": 4940023.1139
+          "upnl": 54941.6474,
+          "value": 4940157.9601
         }
       }
     },
