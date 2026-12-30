@@ -2287,12 +2287,12 @@
         },
         "zec": {
           "market": "crypto",
-          "post_id": "2131183486375731580",
-          "reason": "Says ZEC is vulnerable to broad de-risking and could revisit $400-450 if $750 fails, flipping from the recorded bullish view.",
+          "post_id": "2138158532490862855",
+          "reason": "Says ZEC price action signals that post-quantum readiness means something to large pools of capital. That is bullish, flipping the recorded bearish ZEC view, alongside a broader 'bad news no longer suppressing prices' crypto optimism.",
           "scope": "ZEC",
-          "since": "2026-12-11",
-          "stance": "bearish",
-          "updated_at": "2026-12-11T00:25:13.000Z"
+          "since": "2026-12-30",
+          "stance": "bullish",
+          "updated_at": "2026-12-30T06:21:33.000Z"
         }
       },
       "closed": [
@@ -2433,7 +2433,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2138157204222120149",
+      "last_id": "2138158532490862855",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2682,14 +2682,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-25T18:46:39.000Z",
-          "id": "2136534101758980469",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2136533631988535296/img/Nx6Fp-LzmGkPiUAN.jpg"
-          ],
-          "text": "back on Dec 3, i talked about some of the reasons i'm optimistic about crypto heading into 2027\n\nthe growth of equity and commodity perps on Hyperliquid is expanding what people can trade onchain, regardless of how crypto assets are performing\n\nwe're also starting to see quality altcoins outperform independently of BTC\n\ni think 2027 could be a year where individual protocols increasingly trade on their own fundamentals rather than being entirely dependent on Bitcoin"
-        },
-        {
           "created_at": "2026-12-26T00:44:24.000Z",
           "id": "2136624131688784317",
           "text": "wow bills"
@@ -2803,10 +2795,17 @@
           "created_at": "2026-12-30T06:16:17.000Z",
           "id": "2138157204222120149",
           "text": "gut says onchain heats up again soon"
+        },
+        {
+          "created_at": "2026-12-30T06:21:33.000Z",
+          "id": "2138158532490862855",
+          "images": [
+            "https://pbs.twimg.com/media/HaxDVXjW8AAJ1ri.png"
+          ],
+          "text": "zcash trading like this and timeline mostly sidelined, believe they've castrated us enough the past few months, bad news no longer suppressing prices & believe a lot sitting in cash bc of obvious bearish macro overhang + lack of immediate bullish catalysts\n\ncrypto should be the first systems to update to post-quantum readiness in a world where cybersecurity attacks are a lot more prevalent, $ZEC price action is first low timeframe indication of this meaning something to large pools of capital"
         }
       ],
       "reads": {
-        "2136534101758980469": "No call: bullish on alts (same view as before)",
         "2136624131688784317": "No call",
         "2136633582567198842": "No call",
         "2136731175419056593": "No call",
@@ -2824,7 +2823,8 @@
         "2137600698862944389": "No call",
         "2137801358237749404": "No call",
         "2137808806403084415": "No call: bullish on PUMP (same view as before)",
-        "2138157204222120149": "No call: bullish on crypto market (same view as before)"
+        "2138157204222120149": "No call: bullish on crypto market (same view as before)",
+        "2138158532490862855": "VIEW bullish on ZEC"
       },
       "replies": [
         {
@@ -2919,10 +2919,6 @@
         }
       ],
       "threads": {
-        "2131204513470242920": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131207023089926557": {
           "alerted": [],
           "self_replies": 0
@@ -3334,10 +3330,15 @@
         "2138157204222120149": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2138158532490862855": {
+          "alerted": [
+            "bias:zec:bullish"
+          ],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2136534101758980469": true,
         "2136624131688784317": false,
         "2136633582567198842": true,
         "2136731175419056593": true,
@@ -3371,7 +3372,8 @@
         "2137847343873708223": false,
         "2137848600168374723": false,
         "2138010334602362903": false,
-        "2138157204222120149": true
+        "2138157204222120149": true,
+        "2138158532490862855": true
       },
       "user_id": "973261472"
     },
@@ -9067,7 +9069,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-29",
-  "updated_at": "2026-12-30T06:20:29+00:00",
+  "updated_at": "2026-12-30T06:22:28+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
