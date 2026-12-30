@@ -9095,7 +9095,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-30",
-  "updated_at": "2026-12-30T22:08:26+00:00",
+  "updated_at": "2026-12-30T22:10:25+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
@@ -9490,8 +9490,8 @@
       }
     },
     "0xbf732ea04197942783e34730ed6e0f6099575d58": {
-      "account_value": 322117.484565,
-      "checked_at": "2026-12-30T22:08:23+00:00",
+      "account_value": 338827.856834,
+      "checked_at": "2026-12-30T22:10:23+00:00",
       "closed": [
         {
           "closed": "2026-12-23T02:41:56+00:00",
@@ -9550,23 +9550,23 @@
         }
       ],
       "label": "solanadoomer",
-      "last_ms": 1798668485093,
+      "last_ms": 1798668618719,
       "positions": {
         "xyz:BRENTOIL": {
-          "entry": 85.5112,
+          "entry": 85.5209,
           "lev": 20,
-          "liq": 58.8459174095,
+          "liq": 64.3556266314,
           "margin": "cross",
           "opened": "2026-12-30T22:00:00+00:00",
           "side": "long",
-          "size": 16578.79,
-          "upnl": 78.07839,
-          "value": 1417751.80564
+          "size": 20479.69,
+          "upnl": 451.39848,
+          "value": 1751894.12167
         },
         "xyz:SP500": {
           "entry": 7408.587,
           "lev": 20,
-          "liq": 7960.4699746309,
+          "liq": 7948.6623333813,
           "margin": "cross",
           "opened": "2026-12-28T22:02:26+00:00",
           "side": "short",
