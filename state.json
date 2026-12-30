@@ -1319,7 +1319,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2138303389176070416",
+      "last_id": "2138304353035509935",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1357,11 +1357,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-28T21:53:11.000Z",
-          "id": "2137668208601813058",
-          "text": "What's everyone's favorite game right now ?"
-        },
         {
           "created_at": "2026-12-29T00:17:33.000Z",
           "id": "2137704539658858989",
@@ -1497,10 +1492,14 @@
           ],
           "quoted_text": "Bitfinex whale BigTrout would like CT to stop telling their followers the DXY has topped \n\nThank you for your attention to this matter!",
           "text": "Thank you for your attention to this matter!\n\nBIGTROUT MODE https://t.co/2xJgzFm7DT https://t.co/eivAjbBIiM"
+        },
+        {
+          "created_at": "2026-12-30T16:01:00.000Z",
+          "id": "2138304353035509935",
+          "text": "Guy who doesn't realize consolidation with no break thru isn't bullish"
         }
       ],
       "reads": {
-        "2137668208601813058": "No call",
         "2137704539658858989": "No call: bearish on btc (same view as before)",
         "2137704542284497313": "Read together with the post it replies to",
         "2137903046000808370": "No call",
@@ -1515,7 +1514,8 @@
         "2138119539686854908": "No call",
         "2138151281235812563": "No call",
         "2138265304673439791": "No call",
-        "2138267820614127943": "No call: bullish on DXY (same view as before)"
+        "2138267820614127943": "No call: bullish on DXY (same view as before)",
+        "2138304353035509935": "No call"
       },
       "replies": [
         {
@@ -1616,10 +1616,6 @@
         }
       ],
       "threads": {
-        "2133917899035484210": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2133928593059361118": {
           "alerted": [],
           "self_replies": 0
@@ -2023,10 +2019,13 @@
         "2138267820614127943": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2138304353035509935": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2137668208601813058": false,
         "2137704539658858989": true,
         "2137704542284497313": true,
         "2137704544712974674": true,
@@ -2060,7 +2059,8 @@
         "2138302633878368400": false,
         "2138302753592291448": false,
         "2138303340115308870": true,
-        "2138303389176070416": false
+        "2138303389176070416": false,
+        "2138304353035509935": true
       },
       "user_id": "1841011241877168128"
     },
@@ -9093,7 +9093,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-30",
-  "updated_at": "2026-12-30T15:58:21+00:00",
+  "updated_at": "2026-12-30T16:02:47+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
