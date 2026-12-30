@@ -3798,7 +3798,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2138349253227602258",
+      "last_id": "2138349609046946042",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3993,12 +3993,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-30T00:02:40.000Z",
-          "id": "2138063181432180823",
-          "reply_to_id": "2138058883122020708",
-          "text": "@therobotjames larp"
-        },
-        {
           "created_at": "2026-12-30T00:14:35.000Z",
           "id": "2138066182234419575",
           "reply_to_id": "2138065897571184836",
@@ -4081,6 +4075,12 @@
           "id": "2138349253227602258",
           "reply_to_id": "2138343256878444604",
           "text": "@ShreddedMoney well, i think it's more specific than that:\n\n\"In general most people should at this moment be furiously trying to maximize what fraction of their disposable income they\u2019re spending on AI\""
+        },
+        {
+          "created_at": "2026-12-30T19:00:50.000Z",
+          "id": "2138349609046946042",
+          "reply_to_id": "2138346787727671400",
+          "text": "@grantrobinson66 not obvious that this is a good use of time for most people anymore tbh, since the money is non-recurring as markets get more efficient/adverse. on a professional level of course there is money to be made by integrating AI but that's far from \"most people\""
         }
       ],
       "threads": {
@@ -4497,7 +4497,6 @@
         "2138022396091404750": false,
         "2138023691762245893": false,
         "2138035720589594840": false,
-        "2138063181432180823": false,
         "2138063266823979157": false,
         "2138066182234419575": false,
         "2138067065672171940": false,
@@ -4520,7 +4519,8 @@
         "2138346759562891402": false,
         "2138346914282106966": false,
         "2138347340281098681": false,
-        "2138349253227602258": false
+        "2138349253227602258": false,
+        "2138349609046946042": true
       },
       "user_id": "1598545553327067137"
     },
@@ -9073,7 +9073,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-30",
-  "updated_at": "2026-12-30T19:00:36+00:00",
+  "updated_at": "2026-12-30T19:02:20+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
