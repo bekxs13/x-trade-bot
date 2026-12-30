@@ -3798,7 +3798,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2138339735403655304",
+      "last_id": "2138341084434518309",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3834,11 +3834,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-26T16:57:02.000Z",
-          "id": "2136868902668030326",
-          "text": "the *one* second i turn back to walk to shore a wave comes out of nowhere and knocks my ray bans off\nthis is like the third pair ive lost\n\nangery  \ud83d\ude21\ud83d\ude21\ud83d\ude21"
-        },
         {
           "created_at": "2026-12-27T15:10:23.000Z",
           "id": "2137204454705508449",
@@ -3973,10 +3968,15 @@
             "https://pbs.twimg.com/media/HazonbyXoAAZL0X.jpg"
           ],
           "text": "if only you knew how bad things really are https://t.co/oje8HsaK44"
+        },
+        {
+          "created_at": "2026-12-30T18:26:57.000Z",
+          "id": "2138341084434518309",
+          "reply_to_id": "2138340957397696534",
+          "text": "@HillBofPI though obviously some key people are ant hold a lot more power than the modal human being"
         }
       ],
       "reads": {
-        "2136868902668030326": "No call",
         "2137204454705508449": "No call",
         "2137211522736898475": "No call",
         "2137224057422778836": "No call",
@@ -3998,12 +3998,6 @@
         "2138339735403655304": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-29T21:36:36.000Z",
-          "id": "2138026422279213495",
-          "reply_to_id": "2138026277256729046",
-          "text": "@cqkten https://t.co/hDgCaZ98Uf"
-        },
         {
           "created_at": "2026-12-29T21:40:21.000Z",
           "id": "2138027368552051069",
@@ -4090,6 +4084,12 @@
           "id": "2138327439768269283",
           "reply_to_id": "2138318045051302279",
           "text": "@resetptr this isn't me saying \"don't use ai\" this is me debating @davidshor's point that it is imperative to use as many tokens as possible now\n\nmy counter: not necessarily!"
+        },
+        {
+          "created_at": "2026-12-30T18:26:27.000Z",
+          "id": "2138340957397696534",
+          "reply_to_id": "2138338831766061219",
+          "text": "@HillBofPI i disagree!"
         }
       ],
       "threads": {
@@ -4495,7 +4495,6 @@
         }
       },
       "trading": {
-        "2136868902668030326": false,
         "2137204454705508449": false,
         "2137211522736898475": false,
         "2137224057422778836": false,
@@ -4508,7 +4507,6 @@
         "2137930119008375095": false,
         "2138022396091404750": false,
         "2138023691762245893": false,
-        "2138026422279213495": false,
         "2138027368552051069": false,
         "2138032199995908540": false,
         "2138034452399788201": false,
@@ -4529,7 +4527,9 @@
         "2138310515571241056": false,
         "2138310518800835014": false,
         "2138327439768269283": false,
-        "2138339735403655304": false
+        "2138339735403655304": false,
+        "2138340957397696534": false,
+        "2138341084434518309": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9082,7 +9082,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-30",
-  "updated_at": "2026-12-30T18:22:27+00:00",
+  "updated_at": "2026-12-30T18:28:27+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
