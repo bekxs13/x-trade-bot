@@ -3809,7 +3809,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2138305654624292937",
+      "last_id": "2138310518800835014",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3845,20 +3845,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-25T14:37:19.000Z",
-          "id": "2136471355759776036",
-          "reply_to_id": "2136471349862469843",
-          "text": "with that said harry's actor does a phenomenal job actually and the longer runtime does allow for some things to be more naturally developed\n\nall in all maybe 7.5/10. i don't think you need to drop everything to watch it but pretty decent if you were a fan of the series"
-        },
-        {
-          "created_at": "2026-12-26T03:06:47.000Z",
-          "id": "2136659964416639378",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2136659855112847360/img/GVOdTFDpwKvNAx0c.jpg"
-          ],
-          "text": "it's    That time of  year        again https://t.co/lJJszcC6Rq"
-        },
         {
           "created_at": "2026-12-26T15:41:50.000Z",
           "id": "2136849978257530982",
@@ -3986,11 +3972,21 @@
             "https://pbs.twimg.com/media/HazJihJWQAAKH06.jpg"
           ],
           "text": "some weird looking squirrels i found today https://t.co/LQj0GzU1zH"
+        },
+        {
+          "created_at": "2026-12-30T16:25:29.000Z",
+          "id": "2138310515571241056",
+          "quoted_text": "@neerajadeshp In practice from an expected value perspective you should probably just have multiple subs?\n\nIn general most people should at this moment be furiously trying to maximize what fraction of their disposable income they\u2019re spending on AI.",
+          "text": "i think this is actually an incredibly wrong conclusion for most folks\nover the last few years we have seen ai be able to complete tasks in exponentially shorter timeframes. so anything you build now can be built later in shorter and shorter timeframes, so not especially valuable https://t.co/GDSS3ccfaC"
+        },
+        {
+          "created_at": "2026-12-30T16:25:30.000Z",
+          "id": "2138310518800835014",
+          "reply_to_id": "2138310515571241056",
+          "text": "in contrast, build capital that is agi is not a substitute good for. things like human networks, or proprietary data"
         }
       ],
       "reads": {
-        "2136471355759776036": "Read together with the post it replies to",
-        "2136659964416639378": "No call",
         "2136849978257530982": "No call",
         "2136868902668030326": "No call",
         "2137204454705508449": "No call",
@@ -4008,7 +4004,9 @@
         "2138035720589594840": "No call",
         "2138063266823979157": "No call",
         "2138068222775791943": "No call",
-        "2138305654624292937": "No call"
+        "2138305654624292937": "No call",
+        "2138310515571241056": "No call",
+        "2138310518800835014": "Read together with the post it replies to"
       },
       "replies": [
         {
@@ -4106,10 +4104,6 @@
         }
       ],
       "threads": {
-        "2132302280443470255": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132311403981881799": {
           "alerted": [],
           "self_replies": 0
@@ -4505,11 +4499,13 @@
         "2138305654624292937": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2138310515571241056": {
+          "alerted": [],
+          "self_replies": 1
         }
       },
       "trading": {
-        "2136471355759776036": false,
-        "2136659964416639378": false,
         "2136849978257530982": false,
         "2136868902668030326": false,
         "2137204454705508449": false,
@@ -4542,7 +4538,9 @@
         "2138133709710901338": false,
         "2138241801899426289": false,
         "2138251253977125154": false,
-        "2138305654624292937": false
+        "2138305654624292937": false,
+        "2138310515571241056": false,
+        "2138310518800835014": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9095,7 +9093,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-30",
-  "updated_at": "2026-12-30T16:24:27+00:00",
+  "updated_at": "2026-12-30T16:26:31+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
