@@ -6259,7 +6259,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2138150465518879091",
+      "last_id": "2138157407343944082",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6329,15 +6329,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-28T15:27:57.000Z",
-          "id": "2137571261249093828",
-          "images": [
-            "https://pbs.twimg.com/amplify_video_thumb/2137571200821796864/img/AHfNRIxiGALQxUhq.jpg"
-          ],
-          "reply_to_id": "2137565552487117186",
-          "text": "ripping 70 on the machine i haven\u2019t swung a baseball bat since i was 12 https://t.co/2GYPC1LPcx"
-        },
         {
           "created_at": "2026-12-28T15:51:15.000Z",
           "id": "2137577125406265368",
@@ -6456,6 +6447,12 @@
           "id": "2137997113653178526",
           "reply_to_id": "2137994164675735715",
           "text": "@coverd you are disgusting"
+        },
+        {
+          "created_at": "2026-12-30T06:17:05.000Z",
+          "id": "2138157407343944082",
+          "quoted_text": "it appears I closed too early but fun trade and my highest fomo perps pnl (so far) https://t.co/GEcs0cGUEB https://t.co/UZAsttCL4c",
+          "text": "uhhhhhh https://t.co/5gL7UUmL5z"
         }
       ],
       "reads": {
@@ -6472,7 +6469,8 @@
         "2137968705716031916": "TRADE SHORT COIN",
         "2137972953241542970": "No call",
         "2137983392507404440": "No call",
-        "2137994164675735715": "No call"
+        "2137994164675735715": "No call",
+        "2138157407343944082": "No call"
       },
       "replies": [
         {
@@ -6567,10 +6565,6 @@
         }
       ],
       "threads": {
-        "2132463149488193812": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132465022819332534": {
           "alerted": [],
           "self_replies": 0
@@ -6976,10 +6970,13 @@
         "2137983392507404440": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2138157407343944082": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2137571261249093828": false,
         "2137577125406265368": false,
         "2137602302022226131": true,
         "2137610114630857185": true,
@@ -7013,7 +7010,8 @@
         "2138104156091301925": false,
         "2138131958454780167": false,
         "2138146177791262967": false,
-        "2138150465518879091": false
+        "2138150465518879091": false,
+        "2138157407343944082": true
       },
       "user_id": "1426732252768182281"
     },
@@ -9069,7 +9067,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-29",
-  "updated_at": "2026-12-30T06:16:32+00:00",
+  "updated_at": "2026-12-30T06:18:33+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
