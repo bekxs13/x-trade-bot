@@ -3798,7 +3798,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2138341084434518309",
+      "last_id": "2138342720003576295",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3999,12 +3999,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-29T21:40:21.000Z",
-          "id": "2138027368552051069",
-          "reply_to_id": "2138004440074318228",
-          "text": "@Jadam2122 Google filed a form saying as such today"
-        },
-        {
           "created_at": "2026-12-29T21:59:33.000Z",
           "id": "2138032199995908540",
           "images": [
@@ -4090,6 +4084,12 @@
           "id": "2138340957397696534",
           "reply_to_id": "2138338831766061219",
           "text": "@HillBofPI i disagree!"
+        },
+        {
+          "created_at": "2026-12-30T18:33:27.000Z",
+          "id": "2138342720003576295",
+          "reply_to_id": "2138342218670776364",
+          "text": "@goodalexander even if that were true (and i don't even agree - remember prompt engineering? mostly useless now) - that still doesn't imply you need to spend orders of magnitude more tokens than the counterfactual"
         }
       ],
       "threads": {
@@ -4507,7 +4507,6 @@
         "2137930119008375095": false,
         "2138022396091404750": false,
         "2138023691762245893": false,
-        "2138027368552051069": false,
         "2138032199995908540": false,
         "2138034452399788201": false,
         "2138035720589594840": false,
@@ -4529,7 +4528,8 @@
         "2138327439768269283": false,
         "2138339735403655304": false,
         "2138340957397696534": false,
-        "2138341084434518309": false
+        "2138341084434518309": false,
+        "2138342720003576295": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9082,7 +9082,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-30",
-  "updated_at": "2026-12-30T18:28:27+00:00",
+  "updated_at": "2026-12-30T18:34:24+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
