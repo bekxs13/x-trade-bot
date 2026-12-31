@@ -1146,12 +1146,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2138431962146881594",
-          "reason": "Mocks a guy calling the bottom in and says '56 is my target' for the 52-58k zone, implying BTC hasn't bottomed and could dip there first. This matches his recorded bearish BTC view.",
+          "post_id": "2138704223567294794",
+          "reason": "\"Sellers still in control\" and \"1 candle doesn't change a trend... be mindful\" of upside retests, with charts flagging a 50k retest after rejection at highs. This matches the recorded bearish BTC view.",
           "scope": "btc",
           "since": "2026-12-16",
           "stance": "bearish",
-          "updated_at": "2026-12-31T00:28:04.000Z"
+          "updated_at": "2026-12-31T18:29:56.000Z"
         },
         "btc forks": {
           "market": "crypto",
@@ -1328,7 +1328,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2138702201447236069",
+      "last_id": "2138704223567294794",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1366,12 +1366,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-30T16:06:16.000Z",
-          "id": "2138305681279406541",
-          "quoted_text": "@BigTrout300 Yeah and that\u2019s bc of Smartestmoney\u2019s liq price, right ?",
-          "text": "I am the one being called retarded in this thread btw https://t.co/wwGGRer2sL"
-        },
         {
           "created_at": "2026-12-30T16:58:25.000Z",
           "id": "2138318802358022187",
@@ -1505,10 +1499,20 @@
           "created_at": "2026-12-31T14:18:51.000Z",
           "id": "2138641034762731750",
           "text": "Last trading session of the year \n\nI will be MIA part of the weekend \n\nI pray you guys DONT get siracha hog, be safe &amp; drink responsible! \n\nBigTrout Mode !"
+        },
+        {
+          "created_at": "2026-12-31T18:29:56.000Z",
+          "id": "2138704223567294794",
+          "images": [
+            "https://pbs.twimg.com/media/Ha4znxnaMAALlz_.jpg",
+            "https://pbs.twimg.com/media/Ha4z2pTbcAA9HyK.jpg",
+            "https://pbs.twimg.com/media/Ha4z8uEbgAE0Exg.jpg",
+            "https://pbs.twimg.com/media/Ha4z9ceaUAAv1qJ.jpg"
+          ],
+          "text": "$BTC POV: Perps got absorbed &amp; so did any top blasting Spot\n\nSellers still incontrol, even if it's passively. \n\nAs always.. 1 candle doesn't change a trend, so even if we still get upside retests, be mindful.\n\nHappy New Years! \ud83e\udd42\u2728\ud83c\udf87\ud83d\udc1f https://t.co/TbrghkqS6J"
         }
       ],
       "reads": {
-        "2138305681279406541": "No call",
         "2138318802358022187": "No call",
         "2138323473437180157": "No call",
         "2138332281073029524": "No call",
@@ -1524,7 +1528,8 @@
         "2138470756753535486": "No call",
         "2138482994444959965": "No call",
         "2138630168113770923": "No call",
-        "2138641034762731750": "No call"
+        "2138641034762731750": "No call",
+        "2138704223567294794": "No call: bearish on btc (same view as before)"
       },
       "replies": [
         {
@@ -1622,10 +1627,6 @@
         }
       ],
       "threads": {
-        "2134438316682756498": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2134488697798324629": {
           "alerted": [],
           "self_replies": 0
@@ -2029,10 +2030,13 @@
         "2138641034762731750": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2138704223567294794": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2138305681279406541": false,
         "2138318802358022187": false,
         "2138323473437180157": false,
         "2138332281073029524": false,
@@ -2066,7 +2070,8 @@
         "2138682070457282679": true,
         "2138682504668418486": false,
         "2138702101035544676": false,
-        "2138702201447236069": false
+        "2138702201447236069": false,
+        "2138704223567294794": true
       },
       "user_id": "1841011241877168128"
     },
@@ -9103,7 +9108,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-31",
-  "updated_at": "2026-12-31T18:22:28+00:00",
+  "updated_at": "2026-12-31T18:30:34+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
