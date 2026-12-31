@@ -3814,7 +3814,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2138650334411333902",
+      "last_id": "2138651008079163783",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3850,12 +3850,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-29T15:13:55.000Z",
-          "id": "2137930119008375095",
-          "quoted_text": "Pretty significant data breach\nHacker likely got the architecture details, inference optimizations, and the weights in the worst-case scenario https://t.co/oKUIlVyGQ3",
-          "text": "this is so so so fucking bad https://t.co/34qyHLe7Q1"
-        },
         {
           "created_at": "2026-12-29T21:20:36.000Z",
           "id": "2138022396091404750",
@@ -3995,10 +3989,15 @@
           "id": "2138648915117519005",
           "reply_to_id": "2138648563135746532",
           "text": "@HillBofPI tbc i am not making a claim about ai consciousness. i think it's sensible to make sentences such as \"plants want to align their leaves towards sunlight\" or \"viruses want to be as non fatal as possible to encourage spread\""
+        },
+        {
+          "created_at": "2026-12-31T14:58:29.000Z",
+          "id": "2138651008079163783",
+          "reply_to_id": "2138650334411333902",
+          "text": "@HillBofPI llm development is kind of like dog breeding. we can steer them into having certain characteristics but that also develops vestigial traits that may be undesirable\n\nand unlike dogs they have superhuman intelligence"
         }
       ],
       "reads": {
-        "2137930119008375095": "No call",
         "2138022396091404750": "No call",
         "2138023691762245893": "No call",
         "2138035720589594840": "No call",
@@ -4512,7 +4511,6 @@
         }
       },
       "trading": {
-        "2137930119008375095": false,
         "2138022396091404750": false,
         "2138023691762245893": false,
         "2138035720589594840": false,
@@ -4546,7 +4544,8 @@
         "2138638341302108637": false,
         "2138648563135746532": false,
         "2138648915117519005": false,
-        "2138650334411333902": false
+        "2138650334411333902": false,
+        "2138651008079163783": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9109,7 +9108,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-31",
-  "updated_at": "2026-12-31T14:56:25+00:00",
+  "updated_at": "2026-12-31T15:00:37+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
