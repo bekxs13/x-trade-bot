@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2138436324755386509",
+      "last_id": "2138441407358521630",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -262,16 +262,16 @@
           "confidence": 0.85,
           "contract_address": "",
           "direction": "long",
-          "entry": "47630",
+          "entry": "",
           "horizon": "",
-          "last_seen": "2026-12-09T07:12:33.000Z",
+          "last_seen": "2026-12-31T01:04:18.000Z",
           "market": "crypto",
           "open_price": 45241.5,
-          "post_id": "2130561222290620675",
-          "reason": "Hyperliquid card shows a BTC LONG 40X perp entered at 47,630, and the reply says vol has him 'trying perps over calls again'. BTC long is already on record since 12-05, but this is a new 40x perp at a new entry, so it counts as a fresh entry or add.",
+          "post_id": "2138441079892709740",
+          "reason": "Reply says he 'chased some 55k calls 20 mins ago small' after the 'Wow bitcoin!' headline, which is a new small long via calls with BTC at ~51.4k.",
           "since": "2026-12-05T00:02:25.000Z",
-          "structure": "perp",
-          "url": "https://x.com/based16z/status/2130561222290620675"
+          "structure": "long calls",
+          "url": "https://x.com/based16z/status/2138441079892709740"
         },
         "GOOGL": {
           "asset": "GOOGL",
@@ -410,17 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-29T05:32:23.000Z",
-          "id": "2137783769495204264",
-          "text": "Imoffaquayitmakemybodytingle"
-        },
-        {
-          "created_at": "2026-12-29T15:08:58.000Z",
-          "id": "2137928870561198490",
-          "quoted_text": "Pretty significant data breach\nHacker likely got the architecture details, inference optimizations, and the weights in the worst-case scenario https://t.co/oKUIlVyGQ3",
-          "text": "Uh oh! https://t.co/80I2JoO9MN"
-        },
-        {
           "created_at": "2026-12-29T15:15:50.000Z",
           "id": "2137930598337695851",
           "text": "https://t.co/6lNuiYnTCB"
@@ -534,11 +523,23 @@
             "https://pbs.twimg.com/media/Ha0W5EHbcAAPd0A.jpg"
           ],
           "text": "My Face ID don\u2019t work with sunglasses on https://t.co/C7Jb2fSOkc"
+        },
+        {
+          "created_at": "2026-12-31T01:04:18.000Z",
+          "id": "2138441079892709740",
+          "images": [
+            "https://pbs.twimg.com/media/Ha1E0_0WkAAU31D.jpg"
+          ],
+          "text": "Wow bitcoin! https://t.co/TDUzIpJWMK"
+        },
+        {
+          "created_at": "2026-12-31T01:05:36.000Z",
+          "id": "2138441407358521630",
+          "reply_to_id": "2138441079892709740",
+          "text": "Was this headline super bullish I chased some 55k calls 20 mins ago small just to fomo with the squad"
         }
       ],
       "reads": {
-        "2137783769495204264": "No call",
-        "2137928870561198490": "No call",
         "2137930598337695851": "No call",
         "2137940217529303549": "No call",
         "2137943430034506089": "TRADE SHORT GOOGL",
@@ -555,7 +556,9 @@
         "2138386131146395864": "No call",
         "2138387207706878332": "No call",
         "2138389525818962066": "No call",
-        "2138390578954195049": "No call"
+        "2138390578954195049": "No call",
+        "2138441079892709740": "TRADE LONG BTC",
+        "2138441407358521630": "Read together with the post it replies to"
       },
       "replies": [
         {
@@ -653,10 +656,6 @@
         }
       ],
       "threads": {
-        "2132607286522851738": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132610010811433313": {
           "alerted": [],
           "self_replies": 0
@@ -1068,6 +1067,12 @@
         "2138390578954195049": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2138441079892709740": {
+          "alerted": [
+            "trade:BTC:long"
+          ],
+          "self_replies": 1
         }
       },
       "trading": {
@@ -1079,8 +1084,6 @@
         "2137079609607016722": false,
         "2137199159170281675": false,
         "2137650206355357737": false,
-        "2137783769495204264": false,
-        "2137928870561198490": false,
         "2137930598337695851": false,
         "2137940217529303549": false,
         "2137943430034506089": false,
@@ -1105,7 +1108,9 @@
         "2138390578954195049": false,
         "2138395514110652829": false,
         "2138399064551288963": false,
-        "2138436324755386509": false
+        "2138436324755386509": false,
+        "2138441079892709740": true,
+        "2138441407358521630": true
       },
       "user_id": "1446541960181858315"
     },
@@ -9117,7 +9122,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-30",
-  "updated_at": "2026-12-31T01:00:27+00:00",
+  "updated_at": "2026-12-31T01:06:36+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
