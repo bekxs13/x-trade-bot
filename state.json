@@ -3822,7 +3822,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2138456467011473899",
+      "last_id": "2138478470321643848",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3858,14 +3858,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-29T03:25:55.000Z",
-          "id": "2137751942302777482",
-          "images": [
-            "https://pbs.twimg.com/media/HarSDvPWYAEWB95.jpg"
-          ],
-          "text": "https://t.co/vy0lefY4DP"
-        },
         {
           "created_at": "2026-12-29T12:37:12.000Z",
           "id": "2137890677425893640",
@@ -4005,10 +3997,18 @@
             "https://pbs.twimg.com/media/Ha06KGHXIAAVA8b.png"
           ],
           "text": "tfw you're paul atreides and you're market making on kalshi and you let your business contact there know that you would like to cease trading against a sharp named GUILDNAVIGATOR5 https://t.co/sOHgsQISFo"
+        },
+        {
+          "created_at": "2026-12-31T03:32:52.000Z",
+          "id": "2138478470321643848",
+          "images": [
+            "https://pbs.twimg.com/media/Ha1m1MqXsAEZCb3.png"
+          ],
+          "quoted_text": "I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain (https://t.co/8iKKBwbsxa). \n\nMy Mac\u2019s local cache proves that across hundreds of background requests, Sift was sent my Claude account ID, a detailed hardware fingerprint of my Mac, specific chat URLs, and **the plaintext titles of my private conversations which describe personal health queries and other sensitive topics**.",
+          "text": "https://t.co/SgBBhCrO06 https://t.co/A6XUgJxpMQ"
         }
       ],
       "reads": {
-        "2137751942302777482": "No call",
         "2137890677425893640": "No call",
         "2137930119008375095": "No call",
         "2138022396091404750": "No call",
@@ -4026,7 +4026,8 @@
         "2138358499411206644": "No call",
         "2138406216543994345": "No call",
         "2138427009860874308": "No call",
-        "2138429765727982062": "No call"
+        "2138429765727982062": "No call",
+        "2138478470321643848": "No call"
       },
       "replies": [
         {
@@ -4121,10 +4122,6 @@
         }
       ],
       "threads": {
-        "2132525450463236165": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132526646489923788": {
           "alerted": [],
           "self_replies": 0
@@ -4520,10 +4517,13 @@
         "2138429765727982062": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2138478470321643848": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2137751942302777482": false,
         "2137890677425893640": false,
         "2137930119008375095": false,
         "2138022396091404750": false,
@@ -4557,7 +4557,8 @@
         "2138427009860874308": false,
         "2138429765727982062": true,
         "2138455918295826643": true,
-        "2138456467011473899": false
+        "2138456467011473899": false,
+        "2138478470321643848": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9117,7 +9118,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-30",
-  "updated_at": "2026-12-31T03:18:25+00:00",
+  "updated_at": "2026-12-31T03:34:39+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
