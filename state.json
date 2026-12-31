@@ -3814,7 +3814,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2138651008079163783",
+      "last_id": "2138651539262640352",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -4018,12 +4018,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-30T19:43:24.000Z",
-          "id": "2138360321446150419",
-          "reply_to_id": "2138360132493009188",
-          "text": "@econvalueadded its the behavior pattern described in the screenshot that's more egirl coded"
-        },
-        {
           "created_at": "2026-12-30T20:05:46.000Z",
           "id": "2138365953641734324",
           "reply_to_id": "2138362044403650810",
@@ -4106,6 +4100,12 @@
           "id": "2138650334411333902",
           "reply_to_id": "2138649917555909106",
           "text": "@HillBofPI respectfully i think you should do more reading about llm development\n\nas an example\n&gt;objectives hard coded into them\nsuch a notion doesn't exist"
+        },
+        {
+          "created_at": "2026-12-31T15:00:35.000Z",
+          "id": "2138651539262640352",
+          "reply_to_id": "2138651337831154100",
+          "text": "@HillBofPI i somewhat disagree that it's baked in and in any case it's basically totally irrelevant to the actual crux of the discussion"
         }
       ],
       "threads": {
@@ -4525,7 +4525,6 @@
         "2138346914282106966": false,
         "2138355623611752626": false,
         "2138358499411206644": false,
-        "2138360321446150419": false,
         "2138365953641734324": false,
         "2138388997722493205": false,
         "2138394105478623360": false,
@@ -4545,7 +4544,8 @@
         "2138648563135746532": false,
         "2138648915117519005": false,
         "2138650334411333902": false,
-        "2138651008079163783": false
+        "2138651008079163783": false,
+        "2138651539262640352": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9108,7 +9108,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-31",
-  "updated_at": "2026-12-31T15:00:37+00:00",
+  "updated_at": "2026-12-31T15:02:18+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
