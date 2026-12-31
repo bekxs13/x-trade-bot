@@ -1323,7 +1323,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2138424266286895480",
+      "last_id": "2138424844530356526",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1524,12 +1524,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-30T22:23:35.000Z",
-          "id": "2138400634311422105",
-          "reply_to_id": "2138400094236086611",
-          "text": "@recaptchas Yup"
-        },
-        {
           "created_at": "2026-12-30T22:37:34.000Z",
           "id": "2138404152686621080",
           "reply_to_id": "2138404005038452872",
@@ -1618,6 +1612,12 @@
           ],
           "reply_to_id": "2138423536859681280",
           "text": "@Shishir42069 I guess you can use both but your chart is wrong\n\nit should be crypto:btcusd/usdt.d/usdc.d \n\n(coinbase as a spot chart wont work) https://t.co/P3DWaVyG9Q"
+        },
+        {
+          "created_at": "2026-12-30T23:59:47.000Z",
+          "id": "2138424844530356526",
+          "reply_to_id": "2138424737684717590",
+          "text": "@10millIwill Wow!"
         }
       ],
       "threads": {
@@ -2043,7 +2043,6 @@
         "2138332281073029524": false,
         "2138393823441207680": true,
         "2138398846413950981": true,
-        "2138400634311422105": false,
         "2138404152686621080": false,
         "2138404525602226588": false,
         "2138405801240957035": true,
@@ -2065,7 +2064,8 @@
         "2138423193014825056": false,
         "2138423851654828371": true,
         "2138423951168815127": true,
-        "2138424266286895480": true
+        "2138424266286895480": true,
+        "2138424844530356526": false
       },
       "user_id": "1841011241877168128"
     },
@@ -9107,7 +9107,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-30",
-  "updated_at": "2026-12-30T23:58:24+00:00",
+  "updated_at": "2026-12-31T00:00:27+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
