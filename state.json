@@ -2265,13 +2265,13 @@
           "updated_at": "2026-11-11T16:40:20.000Z"
         },
         "spcx": {
-          "market": "stocks",
-          "post_id": "2135755810613383275",
-          "reason": "Says people are 'underappreciating spcx's position in the market', a bullish view on SPCX (likely SpaceX-related ticker); no prior recorded view.",
+          "market": "crypto",
+          "post_id": "2138741876245307529",
+          "reason": "\"$SPCX longs are free\" quoting Grok 5 benchmark news signals a bullish view, matching his recorded bullish SPCX view.",
           "scope": "SPCX",
           "since": "2026-12-23",
           "stance": "bullish",
-          "updated_at": "2026-12-23T15:14:00.000Z"
+          "updated_at": "2026-12-31T20:59:33.000Z"
         },
         "stocks/macro": {
           "market": "macro",
@@ -2448,7 +2448,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2138740517592580570",
+      "last_id": "2138741876245307529",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2697,11 +2697,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-26T19:47:00.000Z",
-          "id": "2136911676439928949",
-          "text": "what's your favorite science fiction novel"
-        },
-        {
           "created_at": "2026-12-26T19:57:58.000Z",
           "id": "2136914438955716754",
           "quoted_text": "private market exposure is the next 1000x growth vertical in finance https://t.co/JN5XmTA9R4",
@@ -2825,10 +2820,15 @@
           ],
           "quoted_text": "$BTC looks like failed breakout @ range highs to me, might push up to 50-51k one more time early this week but believe we retest low 40ks again soon-ish\n\nanthropic github post is good but dont think it provides us with any new information, & bitcoin still is not fastest horse for risk nor is current macro env amenable to it trending hard",
           "text": "ok, they've ran all stops to upside and trapped a lot of people, if they're going to nuke this it shouldnt go higher than today's high https://t.co/6kEHprH0Wd https://t.co/1Wf3OIWlxN"
+        },
+        {
+          "created_at": "2026-12-31T20:59:33.000Z",
+          "id": "2138741876245307529",
+          "quoted_text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies. https://t.co/bLqXJYMtf9",
+          "text": "$SPCX longs are free https://t.co/oGw6XUWh4F"
         }
       ],
       "reads": {
-        "2136911676439928949": "No call",
         "2136914438955716754": "No call: bullish on private market tokenization (60%, too unsure)",
         "2136956801102889026": "No call",
         "2137085423579205979": "No call",
@@ -2846,15 +2846,10 @@
         "2138161023102152765": "No call",
         "2138164085313441810": "No call: bullish on alts (same view as before)",
         "2138714202806395359": "No call",
-        "2138729656484331877": "No call: bearish on btc (same view as before)"
+        "2138729656484331877": "No call: bearish on btc (same view as before)",
+        "2138741876245307529": "No call: bullish on SPCX (same view as before)"
       },
       "replies": [
-        {
-          "created_at": "2026-12-30T07:17:18.000Z",
-          "id": "2138172562173493691",
-          "reply_to_id": "2138171755521016310",
-          "text": "@Quanterty they are also giving away 100% of all mobile app fees to new users on top of callout rewards, the more ppl that trade on pump the more liquidity there is in the trenches"
-        },
         {
           "created_at": "2026-12-30T08:14:18.000Z",
           "id": "2138186906353451482",
@@ -2942,13 +2937,15 @@
           "id": "2138740517592580570",
           "reply_to_id": "2138645386566988033",
           "text": "@_tolks loll"
+        },
+        {
+          "created_at": "2026-12-31T20:58:23.000Z",
+          "id": "2138741581104517380",
+          "reply_to_id": "2138741367543349385",
+          "text": "@TorusWolf @mikemajlak you're not listening to the advice"
         }
       ],
       "threads": {
-        "2131258185826882033": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131265169254690959": {
           "alerted": [],
           "self_replies": 0
@@ -3360,10 +3357,13 @@
         "2138729656484331877": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2138741876245307529": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2136911676439928949": false,
         "2136914438955716754": true,
         "2136956801102889026": false,
         "2137085423579205979": false,
@@ -3381,7 +3381,6 @@
         "2138158532490862855": true,
         "2138161023102152765": false,
         "2138164085313441810": true,
-        "2138172562173493691": true,
         "2138186906353451482": false,
         "2138187464712077524": false,
         "2138336818449809451": false,
@@ -3397,7 +3396,9 @@
         "2138732417276112944": false,
         "2138740193515700563": false,
         "2138740278638916027": false,
-        "2138740517592580570": false
+        "2138740517592580570": false,
+        "2138741581104517380": false,
+        "2138741876245307529": true
       },
       "user_id": "973261472"
     },
@@ -9107,7 +9108,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-31",
-  "updated_at": "2026-12-31T20:54:22+00:00",
+  "updated_at": "2026-12-31T21:00:33+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
