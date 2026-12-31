@@ -7103,12 +7103,12 @@
         },
         "zecbtc": {
           "market": "crypto",
-          "post_id": "2128561846777262373",
-          "reason": "Explicitly expects 'the ZECBTC ratio to be up only in the next 18 months', with BTC in a 'crisis of confidence'. This is a relative call on ZEC versus BTC, broader than the outright ZEC long.",
+          "post_id": "2138596410220257460",
+          "reason": "\"expecting a swift move to the 3-4% range\" on ZECBTC breaking 2%, matching the recorded bullish view.",
           "scope": "ZECBTC",
           "since": "2026-12-03",
           "stance": "bullish",
-          "updated_at": "2026-12-03T18:47:45.000Z"
+          "updated_at": "2026-12-31T11:21:32.000Z"
         }
       },
       "closed": [
@@ -7144,7 +7144,7 @@
         }
       ],
       "handle": "taikimaeda2",
-      "last_id": "2138391023646830691",
+      "last_id": "2138596410220257460",
       "positions": {
         "ZEC": {
           "asset": "ZEC",
@@ -7165,15 +7165,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-11-06T00:38:47.000Z",
-          "id": "2118503326082117747",
-          "images": [
-            "https://pbs.twimg.com/media/HWZTap3XUAAezXq.jpg"
-          ],
-          "quoted_text": "$ZEC is an extremely misunderstood asset, which is why there's still so much upside left.\n\nZEC started to bottom around April 2025, when @ebfull shared a blog post about Project Tachyon. Tachyon makes Zcash quantum proof and paves the way to scale Zcash to 50k TPS. And you cannot address quantum without addressing scalability since post-quantum cryptographic signatures are going to be an order of magnitude larger.\n\nAt the risk of sounding hyperbolic, the real bull case for Zcash is to fulfill Sa",
-          "text": "I believe $ZEC will soon eclipse 2% the market cap of Bitcoin, which will lead to a series of god candles to new highs beyond $2000 by the end of the year.\n\nBelieve in something. Send it zigher. https://t.co/z6SiPSiASg https://t.co/Tm3nCD68Y0"
-        },
         {
           "created_at": "2026-11-06T14:44:26.000Z",
           "id": "2118716140021272827",
@@ -7323,10 +7314,18 @@
           ],
           "quoted_text": "Last week, I hedged my $ZEC longs with more longs\n\nThis week, I am hedging my $ZEC longs with more longs\n\nTexas Hedge https://t.co/oG83KzJFHN https://t.co/HCLhNVPwRL",
           "text": "Yesterday, I hedged my $ZEC longs with more longs\n\nToday, I am hedging my $ZEC longs with more longs\n\nTexas Hedge https://t.co/wAfUVCj3ED https://t.co/vNXKk99kHC"
+        },
+        {
+          "created_at": "2026-12-31T11:21:32.000Z",
+          "id": "2138596410220257460",
+          "images": [
+            "https://pbs.twimg.com/media/Ha3RYEna8AAmkcv.png"
+          ],
+          "quoted_text": "The $ZEC thesis is playing out in real time\n\nBTC undergoing a crisis of confidence, and the market is viewing Zcash as the escape valve. Didn't necessarily expect it to play out this way, but I'm expecting the ZECBTC ratio to be up only in the next 18 months.\n\nZigher. https://t.co/PEWttYlSv6 https://t.co/AsgOlkVk90",
+          "text": "ZECBTC breaking past 2%\n\nLast time we broke 1%, we doubled to 2% in a few weeks. Therefore, I'm expecting a swift move to the 3-4% range. Most are completely offsides for this move. This is what we love to see.\n\n$ZEC bears are wrong. Ziquidate the zhorts. Zigher. https://t.co/PCQpxwfnUh https://t.co/VkmJnss5mf"
         }
       ],
       "reads": {
-        "2118503326082117747": "No call: bullish on ZEC (same view as before)",
         "2118716140021272827": "No call",
         "2118716728331129234": "No call",
         "2118741768170811600": "No call: bearish on btc (same view as before)",
@@ -7344,7 +7343,8 @@
         "2135500230061945216": "No call",
         "2137940009869308085": "TRADE LONG ZEC",
         "2138247919002165620": "TRADE LONG ZEC",
-        "2138391023646830691": "TRADE LONG ZEC"
+        "2138391023646830691": "TRADE LONG ZEC",
+        "2138596410220257460": "No call: bullish on ZECBTC (same view as before)"
       },
       "replies": [
         {
@@ -7628,10 +7628,13 @@
             "trade:ZEC:long"
           ],
           "self_replies": 0
+        },
+        "2138596410220257460": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2118503326082117747": true,
         "2118716140021272827": true,
         "2118716728331129234": true,
         "2118741768170811600": true,
@@ -7665,7 +7668,8 @@
         "2138247919002165620": true,
         "2138250779509105004": false,
         "2138359903328903408": true,
-        "2138391023646830691": true
+        "2138391023646830691": true,
+        "2138596410220257460": true
       },
       "user_id": "1064421325186359296"
     },
@@ -9122,7 +9126,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-30",
-  "updated_at": "2026-12-31T11:12:24+00:00",
+  "updated_at": "2026-12-31T11:22:27+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
