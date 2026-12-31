@@ -1141,12 +1141,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2138417704633835571",
-          "reason": "The chart marks BTC vs USDT dominance lower highs and lows, and the quoted 'Get them excited' frames the bounce as a trap. His nearby reply expects rejection at 50k or a sweep to 52-56k before 'rugging them again'.",
+          "post_id": "2138431962146881594",
+          "reason": "Mocks a guy calling the bottom in and says '56 is my target' for the 52-58k zone, implying BTC hasn't bottomed and could dip there first. This matches his recorded bearish BTC view.",
           "scope": "btc",
           "since": "2026-12-16",
           "stance": "bearish",
-          "updated_at": "2026-12-30T23:31:25.000Z"
+          "updated_at": "2026-12-31T00:28:04.000Z"
         },
         "btc forks": {
           "market": "crypto",
@@ -1323,7 +1323,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2138430950128406635",
+      "last_id": "2138431962146881594",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1361,11 +1361,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-30T03:46:37.000Z",
-          "id": "2138119539686854908",
-          "text": "Really thankful for all of you.\n\nNever would have ever thought BigTrout would get this Big.. it\u2019s been extremely fun.\n\nWe are all going to make it together 2027+. \n\nBIGTROUT MODE\n\n\ud83d\udc1f\u2728"
-        },
         {
           "created_at": "2026-12-30T05:52:45.000Z",
           "id": "2138151281235812563",
@@ -1501,10 +1496,14 @@
           "created_at": "2026-12-31T00:18:32.000Z",
           "id": "2138429564498186615",
           "text": "@onthepickle why did you just retweet some AI slop on my TL"
+        },
+        {
+          "created_at": "2026-12-31T00:28:04.000Z",
+          "id": "2138431962146881594",
+          "text": "Guy who is tweeting to his followers to chase the Long into 52-58k (56 is my target) thinks bottom is in with less than 30 days of consolidation at the lows \n\nincredible commentary"
         }
       ],
       "reads": {
-        "2138119539686854908": "No call",
         "2138151281235812563": "No call",
         "2138265304673439791": "No call",
         "2138267820614127943": "No call: bullish on DXY (same view as before)",
@@ -1520,7 +1519,8 @@
         "2138417704633835571": "No call: bearish on btc (same view as before)",
         "2138421229593997704": "No call",
         "2138421231515033865": "Read together with the post it replies to",
-        "2138429564498186615": "No call"
+        "2138429564498186615": "No call",
+        "2138431962146881594": "No call: bearish on btc (same view as before)"
       },
       "replies": [
         {
@@ -1624,10 +1624,6 @@
         }
       ],
       "threads": {
-        "2134076975090422086": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2134113306206163322": {
           "alerted": [],
           "self_replies": 0
@@ -2031,10 +2027,13 @@
         "2138429564498186615": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2138431962146881594": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2138119539686854908": false,
         "2138151281235812563": false,
         "2138265304673439791": false,
         "2138267820614127943": true,
@@ -2068,7 +2067,8 @@
         "2138426277849895133": false,
         "2138428534175735909": true,
         "2138429564498186615": false,
-        "2138430950128406635": false
+        "2138430950128406635": false,
+        "2138431962146881594": true
       },
       "user_id": "1841011241877168128"
     },
@@ -9114,7 +9114,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-30",
-  "updated_at": "2026-12-31T00:24:41+00:00",
+  "updated_at": "2026-12-31T00:28:29+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
