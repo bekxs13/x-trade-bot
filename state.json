@@ -2131,12 +2131,12 @@
         },
         "btc": {
           "market": "crypto",
-          "post_id": "2137411898727411832",
-          "reason": "Calls a 'failed breakout @ range highs' and expects a retest of the low 40ks soon-ish, adding that BTC is 'not fastest horse for risk'. This matches his recorded bearish btc view.",
+          "post_id": "2138729656484331877",
+          "reason": "Says stops were run to the upside and trapped people, and BTC shouldn't exceed today's high if it nukes, building on the quoted call for a retest of the low 40ks. This matches the recorded bearish BTC view.",
           "scope": "btc",
           "since": "2026-12-11",
           "stance": "bearish",
-          "updated_at": "2026-12-28T04:54:42.000Z"
+          "updated_at": "2026-12-31T20:11:00.000Z"
         },
         "creator coins": {
           "market": "crypto",
@@ -2448,7 +2448,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2138714202806395359",
+      "last_id": "2138729656484331877",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2697,12 +2697,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-26T19:46:30.000Z",
-          "id": "2136911553085473218",
-          "quoted_text": "trade[XYZ] just went from covering a handful of IPOs to a $6.4T market of private companies.\n\nUntil now, it only listed a private company when an IPO was close. Cerebras, SpaceX and Anthropic all came weeks before their listing, so there was a share price to aim for and a clear moment to convert into a normal equity perp.\n\nPrivate Market Perpetuals drop that requirement. You trade the valuation of the whole company, and it doesn't need a filing, a share count or any plan to go public.\n\n\u2192 Already",
-          "text": "one of the most important developments that crypto uniquely solves for retail traders\n\neveryone was priced out of anthropic price discovery in private markets\n\nthere will be many other successful companies over the years that get marked up aggressively in private rounds before public markets\n\nbelieve https://t.co/dIdh5d2rkF becoming another venue as a source of truth for this price discovery will help democratize investing in a way that other platforms cannot\n\nwill be interesting to see how anduril does as a company thats somewhat well known but just now getting to the 100b mark soon in private markets"
-        },
-        {
           "created_at": "2026-12-26T19:47:00.000Z",
           "id": "2136911676439928949",
           "text": "what's your favorite science fiction novel"
@@ -2822,10 +2816,18 @@
           "id": "2138714202806395359",
           "quoted_text": "You will win in 2027. Take more risk. Risk takers run the world. Decide everything works out in your favor and walk around like it. Enjoy life without apology. Playfulness. Curiosity. Wonder. Ask for what you want and expect it. And remember never to doom. Winning is easy.",
           "text": "happy new year https://t.co/03eBskiHQz"
+        },
+        {
+          "created_at": "2026-12-31T20:11:00.000Z",
+          "id": "2138729656484331877",
+          "images": [
+            "https://pbs.twimg.com/media/Ha5LRBNWMAAVk4R.png"
+          ],
+          "quoted_text": "$BTC looks like failed breakout @ range highs to me, might push up to 50-51k one more time early this week but believe we retest low 40ks again soon-ish\n\nanthropic github post is good but dont think it provides us with any new information, & bitcoin still is not fastest horse for risk nor is current macro env amenable to it trending hard",
+          "text": "ok, they've ran all stops to upside and trapped a lot of people, if they're going to nuke this it shouldnt go higher than today's high https://t.co/6kEHprH0Wd https://t.co/1Wf3OIWlxN"
         }
       ],
       "reads": {
-        "2136911553085473218": "No call",
         "2136911676439928949": "No call",
         "2136914438955716754": "No call: bullish on private market tokenization (60%, too unsure)",
         "2136956801102889026": "No call",
@@ -2843,7 +2845,8 @@
         "2138158532490862855": "VIEW bullish on ZEC",
         "2138161023102152765": "No call",
         "2138164085313441810": "No call: bullish on alts (same view as before)",
-        "2138714202806395359": "No call"
+        "2138714202806395359": "No call",
+        "2138729656484331877": "No call: bearish on btc (same view as before)"
       },
       "replies": [
         {
@@ -2941,10 +2944,6 @@
         }
       ],
       "threads": {
-        "2131250469729415335": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2131258185826882033": {
           "alerted": [],
           "self_replies": 0
@@ -3356,10 +3355,13 @@
         "2138714202806395359": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2138729656484331877": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2136911553085473218": true,
         "2136911676439928949": false,
         "2136914438955716754": true,
         "2136956801102889026": false,
@@ -3393,7 +3395,8 @@
         "2138412739173486741": false,
         "2138428770126074211": false,
         "2138447633500840245": false,
-        "2138714202806395359": false
+        "2138714202806395359": false,
+        "2138729656484331877": true
       },
       "user_id": "973261472"
     },
@@ -9103,7 +9106,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-31",
-  "updated_at": "2026-12-31T19:50:27+00:00",
+  "updated_at": "2026-12-31T20:12:29+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
