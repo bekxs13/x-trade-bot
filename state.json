@@ -3827,7 +3827,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2138429765727982062",
+      "last_id": "2138455918295826643",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -4035,12 +4035,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-30T18:33:27.000Z",
-          "id": "2138342720003576295",
-          "reply_to_id": "2138342218670776364",
-          "text": "@goodalexander even if that were true (and i don't even agree - remember prompt engineering? mostly useless now) - that still doesn't imply you need to spend orders of magnitude more tokens than the counterfactual"
-        },
-        {
           "created_at": "2026-12-30T18:47:57.000Z",
           "id": "2138346367051292777",
           "reply_to_id": "2138229431445471527",
@@ -4123,6 +4117,12 @@
           "id": "2138425388317708318",
           "reply_to_id": "2138415279902482725",
           "text": "@kies4777 @fordoglunk https://t.co/6e1IlsmMZI (though the playerbase comes and goes)"
+        },
+        {
+          "created_at": "2026-12-31T02:03:16.000Z",
+          "id": "2138455918295826643",
+          "reply_to_id": "2138424821268582778",
+          "text": "@jbarro the question is what timelines are like because market caps are a net present value calculation"
         }
       ],
       "threads": {
@@ -4541,7 +4541,6 @@
         "2138310518800835014": false,
         "2138339735403655304": false,
         "2138341084434518309": false,
-        "2138342720003576295": false,
         "2138346367051292777": false,
         "2138346759562891402": false,
         "2138346914282106966": false,
@@ -4562,7 +4561,8 @@
         "2138418845014712343": false,
         "2138425388317708318": false,
         "2138427009860874308": false,
-        "2138429765727982062": true
+        "2138429765727982062": true,
+        "2138455918295826643": true
       },
       "user_id": "1598545553327067137"
     },
@@ -9122,7 +9122,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-30",
-  "updated_at": "2026-12-31T01:30:39+00:00",
+  "updated_at": "2026-12-31T02:04:23+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
