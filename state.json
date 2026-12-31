@@ -1328,7 +1328,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2138480809254469739",
+      "last_id": "2138483064556904586",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1366,11 +1366,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-30T13:25:50.000Z",
-          "id": "2138265304673439791",
-          "text": "I would love for the depositor last night to Trout Capital to reach out \ud83d\ude0a\ud83e\ude77\ud83c\udf50\ud83d\udc1f\u2728\n\nYou are a legend!"
-        },
         {
           "created_at": "2026-12-30T13:35:50.000Z",
           "id": "2138267820614127943",
@@ -1504,10 +1499,19 @@
           "id": "2138470756753535486",
           "quoted_text": "It's quite literally, that simple. $BTC https://t.co/pVy5t5FcaR",
           "text": "Who needs to hear this! https://t.co/S3f35ti6oh"
+        },
+        {
+          "created_at": "2026-12-31T03:50:51.000Z",
+          "id": "2138482994444959965",
+          "images": [
+            "https://pbs.twimg.com/media/Ha1qnZ7bkAAA8BB.jpg",
+            "https://pbs.twimg.com/media/Ha1q07yaYAA2TJj.jpg",
+            "https://pbs.twimg.com/media/Ha1q5QZboAAW_5i.png"
+          ],
+          "text": "\ud83d\udc41\ufe0f$BTC https://t.co/v1Nt58i5mk"
         }
       ],
       "reads": {
-        "2138265304673439791": "No call",
         "2138267820614127943": "No call: bullish on DXY (same view as before)",
         "2138304353035509935": "No call",
         "2138305681279406541": "No call",
@@ -1523,18 +1527,10 @@
         "2138421231515033865": "Read together with the post it replies to",
         "2138429564498186615": "No call",
         "2138431962146881594": "No call: bearish on btc (same view as before)",
-        "2138470756753535486": "No call"
+        "2138470756753535486": "No call",
+        "2138482994444959965": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-30T23:55:50.000Z",
-          "id": "2138423851654828371",
-          "images": [
-            "https://pbs.twimg.com/media/Ha01DOzaYAA4GLC.png"
-          ],
-          "reply_to_id": "2138423536859681280",
-          "text": "@Shishir42069 I guess you can use both but your chart is wrong\n\nit should be crypto:btcusd/usdt.d/usdc.d \n\n(coinbase as a spot chart wont work) https://t.co/P3DWaVyG9Q"
-        },
         {
           "created_at": "2026-12-30T23:59:47.000Z",
           "id": "2138424844530356526",
@@ -1627,13 +1623,15 @@
           ],
           "reply_to_id": "2138480422061318212",
           "text": "@avshushka It just hit a new high today in its trend..? https://t.co/cFlmjCxlhn"
+        },
+        {
+          "created_at": "2026-12-31T03:51:08.000Z",
+          "id": "2138483064556904586",
+          "reply_to_id": "2138482995971428442",
+          "text": "@Warrenbucketz @slawtistt @m1tch37 ??"
         }
       ],
       "threads": {
-        "2134146920939680144": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2134414439604687299": {
           "alerted": [],
           "self_replies": 0
@@ -2037,10 +2035,13 @@
         "2138470756753535486": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2138482994444959965": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2138265304673439791": false,
         "2138267820614127943": true,
         "2138304353035509935": true,
         "2138305681279406541": false,
@@ -2055,7 +2056,6 @@
         "2138417704633835571": true,
         "2138421229593997704": true,
         "2138421231515033865": false,
-        "2138423851654828371": true,
         "2138423951168815127": true,
         "2138424266286895480": true,
         "2138424844530356526": false,
@@ -2074,7 +2074,9 @@
         "2138473105173741780": false,
         "2138474732555280733": true,
         "2138480060231561691": true,
-        "2138480809254469739": true
+        "2138480809254469739": true,
+        "2138482994444959965": true,
+        "2138483064556904586": false
       },
       "user_id": "1841011241877168128"
     },
@@ -9121,7 +9123,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-30",
-  "updated_at": "2026-12-31T03:42:25+00:00",
+  "updated_at": "2026-12-31T03:52:31+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
