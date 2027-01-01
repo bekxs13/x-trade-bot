@@ -9089,7 +9089,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-01",
-  "updated_at": "2027-01-01T13:14:18+00:00",
+  "updated_at": "2027-01-01T13:20:22+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
@@ -9484,8 +9484,8 @@
       }
     },
     "0xbf732ea04197942783e34730ed6e0f6099575d58": {
-      "account_value": 328537.922745,
-      "checked_at": "2027-01-01T13:14:15+00:00",
+      "account_value": 416578.035462,
+      "checked_at": "2027-01-01T13:20:20+00:00",
       "closed": [
         {
           "closed": "2026-12-23T02:41:56+00:00",
@@ -9566,23 +9566,23 @@
         }
       ],
       "label": "solanadoomer",
-      "last_ms": 1798809250850,
+      "last_ms": 1798809574848,
       "positions": {
         "VVV": {
-          "entry": 35.8088,
+          "entry": 36.0532,
           "lev": 3,
           "liq": null,
           "margin": "cross",
           "opened": "2027-01-01T13:10:21+00:00",
           "side": "long",
-          "size": 7020.69,
-          "upnl": 268.10371,
-          "value": 251670.67443
+          "size": 13983.89,
+          "upnl": 2511.875901,
+          "value": 506676.887981
         },
         "xyz:SP500": {
           "entry": 7408.587,
           "lev": 20,
-          "liq": 8107.6400985818,
+          "liq": 8048.3569198417,
           "margin": "cross",
           "opened": "2026-12-28T22:02:26+00:00",
           "side": "short",
