@@ -3818,7 +3818,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2139048111674638462",
+      "last_id": "2139049979222413397",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3854,12 +3854,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-30T16:25:30.000Z",
-          "id": "2138310518800835014",
-          "reply_to_id": "2138310515571241056",
-          "text": "in contrast, build capital that is agi is not a substitute good for. things like human networks, or proprietary data"
-        },
         {
           "created_at": "2026-12-30T18:21:36.000Z",
           "id": "2138339735403655304",
@@ -3985,10 +3979,15 @@
           "id": "2139047865129521555",
           "quoted_text": "@DeepDishEnjoyer Can you ELIDipshit (for me, others) just how bad this spyware thing is?",
           "text": "yea so like\nyou know how if you see two ants in your kitchen\n\nyou have a lot more than 2 ants in your kitchen? https://t.co/92CrMAmM6b"
+        },
+        {
+          "created_at": "2027-01-01T17:23:51.000Z",
+          "id": "2139049979222413397",
+          "quoted_text": "\ud83d\udea8 BREAKING: ChatGPT's desktop app is uploading private code and passwords to OpenAI. All it takes is typing \"hi\" in a project folder. The privacy switch is FAKE. Every Free, Plus and Pro account is affected.\n\nA researcher set a trap with AWS and Stripe keys and a file called \"untracked_secret_plan\". The app grabbed all of it within seconds and sent it to OpenAI in plaintext.\n\nHe made a new file with a production key in a completely different program and never told ChatGPT about it. The next mess",
+          "text": "maybe in 2027 i will start a new career as a butlerian jihadist https://t.co/DIllXluWPu"
         }
       ],
       "reads": {
-        "2138310518800835014": "Read together with the post it replies to",
         "2138339735403655304": "No call",
         "2138346759562891402": "No call",
         "2138346914282106966": "Read together with the post it replies to",
@@ -4003,7 +4002,8 @@
         "2138859071520575679": "No call",
         "2138863610822623335": "No call",
         "2139021044933427629": "No call",
-        "2139047865129521555": "No call"
+        "2139047865129521555": "No call",
+        "2139049979222413397": "No call"
       },
       "replies": [
         {
@@ -4098,10 +4098,6 @@
         }
       ],
       "threads": {
-        "2132700106625552461": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132852247428264391": {
           "alerted": [],
           "self_replies": 0
@@ -4497,10 +4493,13 @@
         "2139047865129521555": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2139049979222413397": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2138310518800835014": false,
         "2138339735403655304": false,
         "2138341084434518309": false,
         "2138346759562891402": false,
@@ -4534,7 +4533,8 @@
         "2139021044933427629": false,
         "2139047661865234869": false,
         "2139047865129521555": false,
-        "2139048111674638462": false
+        "2139048111674638462": false,
+        "2139049979222413397": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9086,7 +9086,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-01",
-  "updated_at": "2027-01-01T17:18:17+00:00",
+  "updated_at": "2027-01-01T17:24:20+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
