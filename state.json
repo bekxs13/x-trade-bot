@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2138847236096393287",
+      "last_id": "2138852584433869086",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,11 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-30T01:23:03.000Z",
-          "id": "2138083411357315163",
-          "text": "You might know me from social media"
-        },
-        {
           "created_at": "2026-12-30T01:41:02.000Z",
           "id": "2138087934729527350",
           "text": "I see Twitter as more of an"
@@ -537,10 +532,18 @@
           "created_at": "2027-01-01T03:57:18.000Z",
           "id": "2138847003148951582",
           "text": "New Years Resolution do the exact same shit again"
+        },
+        {
+          "created_at": "2027-01-01T04:19:28.000Z",
+          "id": "2138852584433869086",
+          "images": [
+            "https://pbs.twimg.com/media/Ha67Fk0W8AAEuer.jpg"
+          ],
+          "quoted_text": "@based16z Do the same shit but be grateful \u270a",
+          "text": "Every time I have a birthday I\u2019m thinking God love me https://t.co/nh8Ht4Ozp2 https://t.co/x7N0Uiu9L4"
         }
       ],
       "reads": {
-        "2138083411357315163": "No call",
         "2138087934729527350": "No call",
         "2138088345217479049": "No call",
         "2138091227153080742": "No call",
@@ -559,7 +562,8 @@
         "2138804750938411250": "No call",
         "2138840290685583601": "No call",
         "2138842878374011170": "No call",
-        "2138847003148951582": "No call"
+        "2138847003148951582": "No call",
+        "2138852584433869086": "No call"
       },
       "replies": [
         {
@@ -657,10 +661,6 @@
         }
       ],
       "threads": {
-        "2133260961171882174": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2133277073297092822": {
           "alerted": [],
           "self_replies": 0
@@ -1072,6 +1072,10 @@
         "2138847003148951582": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2138852584433869086": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -1082,7 +1086,6 @@
         "2137944008231920027": true,
         "2137945686771728889": true,
         "2138069792628355087": false,
-        "2138083411357315163": false,
         "2138087934729527350": false,
         "2138088345217479049": false,
         "2138091227153080742": false,
@@ -1109,7 +1112,8 @@
         "2138841482157305955": false,
         "2138842878374011170": false,
         "2138847003148951582": false,
-        "2138847236096393287": false
+        "2138847236096393287": false,
+        "2138852584433869086": false
       },
       "user_id": "1446541960181858315"
     },
@@ -9099,7 +9103,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-31",
-  "updated_at": "2027-01-01T04:02:22+00:00",
+  "updated_at": "2027-01-01T04:20:27+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
