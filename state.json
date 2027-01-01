@@ -8326,7 +8326,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2138767468390662604",
+      "last_id": "2138843677854507503",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -8396,11 +8396,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-22T23:12:46.000Z",
-          "id": "2135513907519496242",
-          "text": "All I see is larp traders and 20 year thousandaires"
-        },
         {
           "created_at": "2026-12-23T04:52:57.000Z",
           "id": "2135599520490877397",
@@ -8508,10 +8503,14 @@
           "created_at": "2026-12-31T22:41:15.000Z",
           "id": "2138767468390662604",
           "text": "End of year update will be slightly delayed this year due to circumstances but fear not it is coming."
+        },
+        {
+          "created_at": "2027-01-01T03:44:05.000Z",
+          "id": "2138843677854507503",
+          "text": "New York dating is skill based matchmaking"
         }
       ],
       "reads": {
-        "2135513907519496242": "No call",
         "2135599520490877397": "No call",
         "2135814955366842536": "No call",
         "2136129289674543208": "No call",
@@ -8530,15 +8529,10 @@
         "2137585041568137380": "No call",
         "2137585719841632507": "No call",
         "2138767337352528342": "No call",
-        "2138767468390662604": "No call"
+        "2138767468390662604": "No call",
+        "2138843677854507503": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-05T18:14:32.000Z",
-          "id": "2129278262673035340",
-          "reply_to_id": "2129261442452852880",
-          "text": "@clavicular When you start trading as content, remember to use Hyperliquid"
-        },
         {
           "created_at": "2026-12-05T21:56:23.000Z",
           "id": "2129334093313708427",
@@ -8625,13 +8619,15 @@
           "id": "2138687919082643686",
           "reply_to_id": "2138681377453420560",
           "text": "@ShaneStoffer Hyperliquid"
+        },
+        {
+          "created_at": "2027-01-01T03:43:25.000Z",
+          "id": "2138843509696430418",
+          "reply_to_id": "2138842878374011170",
+          "text": "@based16z We smoking big penises fr"
         }
       ],
       "threads": {
-        "2127800574427160732": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2127911309731615052": {
           "alerted": [],
           "self_replies": 0
@@ -9043,10 +9039,13 @@
         "2138767468390662604": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2138843677854507503": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129278262673035340": true,
         "2129334093313708427": false,
         "2130808581012521040": true,
         "2130810346755744132": false,
@@ -9058,7 +9057,6 @@
         "2132880307447542226": false,
         "2133238051518509264": true,
         "2134875065418498087": false,
-        "2135513907519496242": false,
         "2135599520490877397": false,
         "2135814955366842536": false,
         "2136129289674543208": false,
@@ -9080,7 +9078,9 @@
         "2138393711746904507": false,
         "2138687919082643686": true,
         "2138767337352528342": false,
-        "2138767468390662604": false
+        "2138767468390662604": false,
+        "2138843509696430418": false,
+        "2138843677854507503": false
       },
       "user_id": "809191427645181952"
     }
@@ -9103,7 +9103,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-31",
-  "updated_at": "2027-01-01T03:42:24+00:00",
+  "updated_at": "2027-01-01T03:44:22+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
