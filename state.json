@@ -9099,7 +9099,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-31",
-  "updated_at": "2027-01-01T02:22:20+00:00",
+  "updated_at": "2027-01-01T02:40:27+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
@@ -9623,11 +9623,11 @@
       }
     },
     "0xda744273f80b22412417f7cfe0503f3d721f987d": {
-      "account_value": 273113.087722,
-      "checked_at": "2026-12-23T02:44:22+00:00",
+      "account_value": 159260.564908,
+      "checked_at": "2027-01-01T02:40:26+00:00",
       "closed": [],
       "label": "Flood",
-      "last_ms": 1797993862151,
+      "last_ms": 1798771223191,
       "positions": {
         "BTC": {
           "entry": 53087.5,
@@ -9635,10 +9635,11 @@
           "liq": null,
           "margin": "cross",
           "opened": "",
+          "realized": -5906.63,
           "side": "long",
-          "size": 40.33332,
-          "upnl": -244604.9341,
-          "value": 1896593.70636
+          "size": 32.32142,
+          "upnl": -123260.551908,
+          "value": 1592605.64908
         }
       }
     }
