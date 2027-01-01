@@ -6272,7 +6272,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2138828822019817491",
+      "last_id": "2138848193916117435",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6486,18 +6486,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-30T07:53:44.000Z",
-          "id": "2138181728476741882",
-          "reply_to_id": "2138180499763872125",
-          "text": "@some1idklmao this coin is hilarious bc i get tagged non stop when it goes up and down"
-        },
-        {
-          "created_at": "2026-12-30T08:09:49.000Z",
-          "id": "2138185779189108757",
-          "reply_to_id": "2138185228544004498",
-          "text": "@vaulted_ WE?"
-        },
-        {
           "created_at": "2026-12-30T10:00:15.000Z",
           "id": "2138213568210403541",
           "reply_to_id": "2138196776729416142",
@@ -6574,6 +6562,18 @@
           "id": "2138828822019817491",
           "reply_to_id": "2138822028668850281",
           "text": "@gregparra_13 \ud83e\udd1d"
+        },
+        {
+          "created_at": "2027-01-01T04:00:50.000Z",
+          "id": "2138847893364883879",
+          "reply_to_id": "2138847837777465413",
+          "text": "@ThinkingUSD yo"
+        },
+        {
+          "created_at": "2027-01-01T04:02:01.000Z",
+          "id": "2138848193916117435",
+          "reply_to_id": "2138847997182071208",
+          "text": "@ThinkingUSD @jackneel down for a duel. hny thanks for everything"
         }
       ],
       "threads": {
@@ -7008,8 +7008,6 @@
         "2137994164675735715": false,
         "2137997113653178526": false,
         "2138157407343944082": true,
-        "2138181728476741882": true,
-        "2138185779189108757": false,
         "2138213568210403541": false,
         "2138334178966134883": false,
         "2138334232502239291": false,
@@ -7023,7 +7021,9 @@
         "2138778176713310391": false,
         "2138808419981349179": true,
         "2138814615534666120": false,
-        "2138828822019817491": false
+        "2138828822019817491": false,
+        "2138847893364883879": false,
+        "2138848193916117435": false
       },
       "user_id": "1426732252768182281"
     },
@@ -8325,7 +8325,7 @@
         }
       ],
       "handle": "thinkingusd",
-      "last_id": "2138844378772668439",
+      "last_id": "2138847997182071208",
       "positions": {
         "BTC": {
           "asset": "BTC",
@@ -8395,11 +8395,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-23T19:09:01.000Z",
-          "id": "2135814955366842536",
-          "text": "https://t.co/GaMScMYXRn"
-        },
         {
           "created_at": "2026-12-24T15:58:04.000Z",
           "id": "2136129289674543208",
@@ -8504,10 +8499,14 @@
           "created_at": "2027-01-01T03:46:52.000Z",
           "id": "2138844378772668439",
           "text": "Happy new year to all friends and family. I hope every young kid delusional enough to believe they can make it tries. Regardless of the outcome there\u2019s nobility in the struggle."
+        },
+        {
+          "created_at": "2027-01-01T04:00:37.000Z",
+          "id": "2138847837777465413",
+          "text": "2027 we do a doxed interview and tell the story tbh"
         }
       ],
       "reads": {
-        "2135814955366842536": "No call",
         "2136129289674543208": "No call",
         "2136581042614211063": "No call",
         "2136594787541336233": "No call",
@@ -8526,15 +8525,10 @@
         "2138767337352528342": "No call",
         "2138767468390662604": "No call",
         "2138843677854507503": "No call",
-        "2138844378772668439": "No call"
+        "2138844378772668439": "No call",
+        "2138847837777465413": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-05T21:56:23.000Z",
-          "id": "2129334093313708427",
-          "reply_to_id": "2129331750144786613",
-          "text": "@CobraBitcoin Why not increase blocksize? Who cares if they say I told you so."
-        },
         {
           "created_at": "2026-12-09T23:35:28.000Z",
           "id": "2130808581012521040",
@@ -8621,13 +8615,15 @@
           "id": "2138843509696430418",
           "reply_to_id": "2138842878374011170",
           "text": "@based16z We smoking big penises fr"
+        },
+        {
+          "created_at": "2027-01-01T04:01:15.000Z",
+          "id": "2138847997182071208",
+          "reply_to_id": "2138847893364883879",
+          "text": "@notthreadguy Between you and @jackneel"
         }
       ],
       "threads": {
-        "2128289395287466233": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2128289776226713919": {
           "alerted": [],
           "self_replies": 0
@@ -9039,10 +9035,13 @@
         "2138844378772668439": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2138847837777465413": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2129334093313708427": false,
         "2130808581012521040": true,
         "2130810346755744132": false,
         "2131114638905590040": false,
@@ -9053,7 +9052,6 @@
         "2132880307447542226": false,
         "2133238051518509264": true,
         "2134875065418498087": false,
-        "2135814955366842536": false,
         "2136129289674543208": false,
         "2136581042614211063": false,
         "2136594787541336233": false,
@@ -9076,7 +9074,9 @@
         "2138767468390662604": false,
         "2138843509696430418": false,
         "2138843677854507503": false,
-        "2138844378772668439": false
+        "2138844378772668439": false,
+        "2138847837777465413": false,
+        "2138847997182071208": false
       },
       "user_id": "809191427645181952"
     }
@@ -9099,7 +9099,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-31",
-  "updated_at": "2027-01-01T03:58:41+00:00",
+  "updated_at": "2027-01-01T04:02:22+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
