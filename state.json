@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2138802110279856255",
+      "last_id": "2138804750938411250",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,11 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-29T19:10:17.000Z",
-          "id": "2137989599746212113",
-          "text": "&gt;all value will accrue to model later, Ant etc \n&gt; weights start gettin snagged"
-        },
-        {
           "created_at": "2026-12-29T23:00:46.000Z",
           "id": "2138047603237441690",
           "text": "Yeah he\u2019s a gay influencer who\u2019s straight"
@@ -532,10 +527,14 @@
             "https://pbs.twimg.com/media/Ha6NKfDXgAEA9Db.jpg"
           ],
           "text": "Happy New Year https://t.co/eiXYGPzPdx"
+        },
+        {
+          "created_at": "2027-01-01T01:09:24.000Z",
+          "id": "2138804750938411250",
+          "text": "https://t.co/hkeUwwPmIb"
         }
       ],
       "reads": {
-        "2137989599746212113": "No call",
         "2138047603237441690": "No call",
         "2138069743781466426": "No call",
         "2138083405598466248": "No call",
@@ -554,7 +553,8 @@
         "2138793079348031890": "No call",
         "2138793279265145310": "No call",
         "2138797785214238795": "No call",
-        "2138802110279856255": "No call"
+        "2138802110279856255": "No call",
+        "2138804750938411250": "No call"
       },
       "replies": [
         {
@@ -652,10 +652,6 @@
         }
       ],
       "threads": {
-        "2132909829933195604": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132919349908517055": {
           "alerted": [
             "bias:rvi:bullish"
@@ -1069,6 +1065,10 @@
         "2138802110279856255": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2138804750938411250": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -1082,7 +1082,6 @@
         "2137650206355357737": false,
         "2137944008231920027": true,
         "2137945686771728889": true,
-        "2137989599746212113": true,
         "2138047603237441690": false,
         "2138069743781466426": false,
         "2138069792628355087": false,
@@ -1106,7 +1105,8 @@
         "2138793079348031890": false,
         "2138793279265145310": false,
         "2138797785214238795": false,
-        "2138802110279856255": false
+        "2138802110279856255": false,
+        "2138804750938411250": false
       },
       "user_id": "1446541960181858315"
     },
@@ -9099,7 +9099,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-31",
-  "updated_at": "2027-01-01T01:00:58+00:00",
+  "updated_at": "2027-01-01T01:10:40+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
