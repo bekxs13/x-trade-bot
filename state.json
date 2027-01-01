@@ -3818,7 +3818,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2139059531552641191",
+      "last_id": "2139060326872256622",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3854,14 +3854,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-30T18:21:36.000Z",
-          "id": "2138339735403655304",
-          "images": [
-            "https://pbs.twimg.com/media/HazonbyXoAAZL0X.jpg"
-          ],
-          "text": "if only you knew how bad things really are https://t.co/oje8HsaK44"
-        },
         {
           "created_at": "2026-12-30T18:26:57.000Z",
           "id": "2138341084434518309",
@@ -3985,10 +3977,15 @@
           "id": "2139049979222413397",
           "quoted_text": "\ud83d\udea8 BREAKING: ChatGPT's desktop app is uploading private code and passwords to OpenAI. All it takes is typing \"hi\" in a project folder. The privacy switch is FAKE. Every Free, Plus and Pro account is affected.\n\nA researcher set a trap with AWS and Stripe keys and a file called \"untracked_secret_plan\". The app grabbed all of it within seconds and sent it to OpenAI in plaintext.\n\nHe made a new file with a production key in a completely different program and never told ChatGPT about it. The next mess",
           "text": "maybe in 2027 i will start a new career as a butlerian jihadist https://t.co/DIllXluWPu"
+        },
+        {
+          "created_at": "2027-01-01T18:04:58.000Z",
+          "id": "2139060326872256622",
+          "reply_to_id": "2139060215815303573",
+          "text": "@Eric_Erins how many hillbillies are weebs"
         }
       ],
       "reads": {
-        "2138339735403655304": "No call",
         "2138346759562891402": "No call",
         "2138346914282106966": "Read together with the post it replies to",
         "2138355623611752626": "No call",
@@ -4006,12 +4003,6 @@
         "2139049979222413397": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-31T14:48:46.000Z",
-          "id": "2138648563135746532",
-          "reply_to_id": "2138647589511725355",
-          "text": "@HillBofPI no, i disagree with, in a practical sense:\n\n&gt;AI doesn't \"want\" anything. That is not possible"
-        },
         {
           "created_at": "2026-12-31T14:55:48.000Z",
           "id": "2138650334411333902",
@@ -4095,6 +4086,12 @@
           "id": "2139059531552641191",
           "reply_to_id": "2139037774724710895",
           "text": "@Eric_Erins lol strong disagree good bait tho"
+        },
+        {
+          "created_at": "2027-01-01T18:04:31.000Z",
+          "id": "2139060215815303573",
+          "reply_to_id": "2139059915629228373",
+          "text": "@Eric_Erins i agree with that but that's necessary but not sufficient to be labeled hillbilly"
         }
       ],
       "threads": {
@@ -4500,7 +4497,6 @@
         }
       },
       "trading": {
-        "2138339735403655304": false,
         "2138341084434518309": false,
         "2138346759562891402": false,
         "2138346914282106966": false,
@@ -4510,7 +4506,6 @@
         "2138427009860874308": false,
         "2138429765727982062": true,
         "2138478470321643848": false,
-        "2138648563135746532": false,
         "2138648915117519005": false,
         "2138650334411333902": false,
         "2138651008079163783": false,
@@ -4534,7 +4529,9 @@
         "2139049979222413397": false,
         "2139054337313681782": false,
         "2139055970622029894": false,
-        "2139059531552641191": false
+        "2139059531552641191": false,
+        "2139060215815303573": false,
+        "2139060326872256622": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9086,7 +9083,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-01",
-  "updated_at": "2027-01-01T18:02:24+00:00",
+  "updated_at": "2027-01-01T18:06:41+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
