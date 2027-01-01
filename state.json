@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2138441407358521630",
+      "last_id": "2138793279265145310",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,25 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-29T15:15:50.000Z",
-          "id": "2137930598337695851",
-          "text": "https://t.co/6lNuiYnTCB"
-        },
-        {
-          "created_at": "2026-12-29T15:54:03.000Z",
-          "id": "2137940217529303549",
-          "text": "Google? The open source lab?"
-        },
-        {
-          "created_at": "2026-12-29T16:06:49.000Z",
-          "id": "2137943430034506089",
-          "images": [
-            "https://pbs.twimg.com/media/HauAN8XWoAAYTh6.jpg",
-            "https://pbs.twimg.com/media/HauAN8MW0AAcMg2.jpg"
-          ],
-          "text": "https://t.co/69sxkoQkaS"
-        },
-        {
           "created_at": "2026-12-29T16:14:06.000Z",
           "id": "2137945261653815387",
           "images": [
@@ -537,12 +518,24 @@
           "id": "2138441407358521630",
           "reply_to_id": "2138441079892709740",
           "text": "Was this headline super bullish I chased some 55k calls 20 mins ago small just to fomo with the squad"
+        },
+        {
+          "created_at": "2027-01-01T00:22:37.000Z",
+          "id": "2138792980030873739",
+          "text": "Don\u2019t know how to pronounce it but I do have one"
+        },
+        {
+          "created_at": "2027-01-01T00:23:01.000Z",
+          "id": "2138793079348031890",
+          "text": "Putting the hoes on New Order"
+        },
+        {
+          "created_at": "2027-01-01T00:23:49.000Z",
+          "id": "2138793279265145310",
+          "text": "20277777777777777777777777"
         }
       ],
       "reads": {
-        "2137930598337695851": "No call",
-        "2137940217529303549": "No call",
-        "2137943430034506089": "TRADE SHORT GOOGL",
         "2137945261653815387": "No call",
         "2137989599746212113": "No call",
         "2138047603237441690": "No call",
@@ -558,7 +551,10 @@
         "2138389525818962066": "No call",
         "2138390578954195049": "No call",
         "2138441079892709740": "TRADE LONG BTC",
-        "2138441407358521630": "Read together with the post it replies to"
+        "2138441407358521630": "Read together with the post it replies to",
+        "2138792980030873739": "No call",
+        "2138793079348031890": "No call",
+        "2138793279265145310": "No call"
       },
       "replies": [
         {
@@ -656,18 +652,6 @@
         }
       ],
       "threads": {
-        "2132610010811433313": {
-          "alerted": [],
-          "self_replies": 0
-        },
-        "2132647479644754267": {
-          "alerted": [],
-          "self_replies": 1
-        },
-        "2132707958085877964": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132727870174953932": {
           "alerted": [],
           "self_replies": 0
@@ -1073,6 +1057,18 @@
             "trade:BTC:long"
           ],
           "self_replies": 1
+        },
+        "2138792980030873739": {
+          "alerted": [],
+          "self_replies": 0
+        },
+        "2138793079348031890": {
+          "alerted": [],
+          "self_replies": 0
+        },
+        "2138793279265145310": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -1084,9 +1080,6 @@
         "2137079609607016722": false,
         "2137199159170281675": false,
         "2137650206355357737": false,
-        "2137930598337695851": false,
-        "2137940217529303549": false,
-        "2137943430034506089": false,
         "2137944008231920027": true,
         "2137945261653815387": true,
         "2137945686771728889": true,
@@ -1110,7 +1103,10 @@
         "2138399064551288963": false,
         "2138436324755386509": false,
         "2138441079892709740": true,
-        "2138441407358521630": true
+        "2138441407358521630": true,
+        "2138792980030873739": false,
+        "2138793079348031890": false,
+        "2138793279265145310": false
       },
       "user_id": "1446541960181858315"
     },
@@ -9103,7 +9099,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-31",
-  "updated_at": "2027-01-01T00:22:21+00:00",
+  "updated_at": "2027-01-01T00:24:51+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
