@@ -3818,7 +3818,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2138999885789569425",
+      "last_id": "2139021044933427629",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3854,15 +3854,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-30T16:06:10.000Z",
-          "id": "2138305654624292937",
-          "images": [
-            "https://pbs.twimg.com/media/HazJihOWMAAwHUc.jpg",
-            "https://pbs.twimg.com/media/HazJihJWQAAKH06.jpg"
-          ],
-          "text": "some weird looking squirrels i found today https://t.co/LQj0GzU1zH"
-        },
         {
           "created_at": "2026-12-30T16:25:29.000Z",
           "id": "2138310515571241056",
@@ -3988,10 +3979,15 @@
           "created_at": "2027-01-01T05:03:17.000Z",
           "id": "2138863610822623335",
           "text": "happy new year\n and hold on folks"
+        },
+        {
+          "created_at": "2027-01-01T15:28:52.000Z",
+          "id": "2139021044933427629",
+          "quoted_text": "Hi, I am Rahul Patil and I lead engineering here at Anthropic. I\u2019ve been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days. It\u2019s been a tough process, and we\u2019ve found some mistakes. I feel those deeply as the head of engineering, and I want to personally apologize for them.\n\nMy personal mission is for Claude to be the most dependable AI. I want to make sure that when you use our products, you not only get to build the future, but that ",
+          "text": "i can't prove it and maybe it's low-grade psychosis on my part but this smells like it's been written by a model trained to avoid pangram detection https://t.co/gOdw2ORdTE"
         }
       ],
       "reads": {
-        "2138305654624292937": "No call",
         "2138310515571241056": "No call",
         "2138310518800835014": "Read together with the post it replies to",
         "2138339735403655304": "No call",
@@ -4006,7 +4002,8 @@
         "2138653052437430316": "No call",
         "2138659956715127047": "No call",
         "2138859071520575679": "No call",
-        "2138863610822623335": "No call"
+        "2138863610822623335": "No call",
+        "2139021044933427629": "No call"
       },
       "replies": [
         {
@@ -4101,10 +4098,6 @@
         }
       ],
       "threads": {
-        "2132618995291312410": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132680370524963327": {
           "alerted": [],
           "self_replies": 0
@@ -4500,10 +4493,13 @@
         "2138863610822623335": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2139021044933427629": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2138305654624292937": false,
         "2138310515571241056": false,
         "2138310518800835014": false,
         "2138339735403655304": false,
@@ -4537,7 +4533,8 @@
         "2138859071520575679": false,
         "2138859584928551314": false,
         "2138863610822623335": false,
-        "2138999885789569425": false
+        "2138999885789569425": false,
+        "2139021044933427629": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9089,7 +9086,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-01",
-  "updated_at": "2027-01-01T15:06:18+00:00",
+  "updated_at": "2027-01-01T15:30:28+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
