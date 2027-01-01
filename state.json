@@ -3817,7 +3817,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2139084433005387919",
+      "last_id": "2139119109149254129",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3853,12 +3853,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-30T18:26:57.000Z",
-          "id": "2138341084434518309",
-          "reply_to_id": "2138340957397696534",
-          "text": "@HillBofPI though obviously some key people are ant hold a lot more power than the modal human being"
-        },
         {
           "created_at": "2026-12-30T18:49:30.000Z",
           "id": "2138346759562891402",
@@ -3982,6 +3976,15 @@
           "id": "2139060326872256622",
           "reply_to_id": "2139060215815303573",
           "text": "@Eric_Erins how many hillbillies are weebs"
+        },
+        {
+          "created_at": "2027-01-01T21:58:33.000Z",
+          "id": "2139119109149254129",
+          "images": [
+            "https://pbs.twimg.com/media/Ha-te69X0AEYCaQ.png"
+          ],
+          "quoted_text": "Choose your fighter \n\nCt vs fintwit \n\nhttps://t.co/5uQPOprAO3 https://t.co/0BREL5RcXj",
+          "text": "https://t.co/p6TWAxdHVU https://t.co/QBC5tv9LLA"
         }
       ],
       "reads": {
@@ -3999,7 +4002,8 @@
         "2138863610822623335": "No call",
         "2139021044933427629": "No call",
         "2139047865129521555": "No call",
-        "2139049979222413397": "No call"
+        "2139049979222413397": "No call",
+        "2139119109149254129": "No call"
       },
       "replies": [
         {
@@ -4094,10 +4098,6 @@
         }
       ],
       "threads": {
-        "2132852247428264391": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132894134071689550": {
           "alerted": [],
           "self_replies": 0
@@ -4493,10 +4493,13 @@
         "2139049979222413397": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2139119109149254129": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2138341084434518309": false,
         "2138346759562891402": false,
         "2138346914282106966": false,
         "2138355623611752626": false,
@@ -4530,7 +4533,8 @@
         "2139059531552641191": false,
         "2139060215815303573": false,
         "2139060326872256622": false,
-        "2139084433005387919": false
+        "2139084433005387919": false,
+        "2139119109149254129": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9082,7 +9086,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-01",
-  "updated_at": "2027-01-01T21:14:19+00:00",
+  "updated_at": "2027-01-01T22:00:28+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
