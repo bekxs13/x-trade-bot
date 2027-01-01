@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2138842878374011170",
+      "last_id": "2138847236096393287",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,12 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-30T01:23:02.000Z",
-          "id": "2138083405598466248",
-          "quoted_text": "If my net worth suddenly jumped by 10-100x overnight then I'd probably be an asshole for a bit too. https://t.co/iVPUC1juCV",
-          "text": "Me every year https://t.co/L97dNzSvrv"
-        },
-        {
           "created_at": "2026-12-30T01:23:03.000Z",
           "id": "2138083411357315163",
           "text": "You might know me from social media"
@@ -538,10 +532,14 @@
             "https://pbs.twimg.com/media/Ha6yPwRXAAAZ9pu.jpg"
           ],
           "text": "https://t.co/i4tsNe0hGC"
+        },
+        {
+          "created_at": "2027-01-01T03:57:18.000Z",
+          "id": "2138847003148951582",
+          "text": "New Years Resolution do the exact same shit again"
         }
       ],
       "reads": {
-        "2138083405598466248": "No call",
         "2138083411357315163": "No call",
         "2138087934729527350": "No call",
         "2138088345217479049": "No call",
@@ -560,15 +558,10 @@
         "2138802110279856255": "No call",
         "2138804750938411250": "No call",
         "2138840290685583601": "No call",
-        "2138842878374011170": "No call"
+        "2138842878374011170": "No call",
+        "2138847003148951582": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-26T22:54:50.000Z",
-          "id": "2136958946858410467",
-          "reply_to_id": "2136958402370691351",
-          "text": "@willdepue Feed hard to read unbiased these days tbh I made my shit 100% NFL yesterday on accident"
-        },
         {
           "created_at": "2026-12-27T03:59:12.000Z",
           "id": "2137035545125757351",
@@ -655,13 +648,15 @@
           "id": "2138841482157305955",
           "reply_to_id": "2138835155460771958",
           "text": "@reaIityobserver Retweeted before reading will read tmw happy new year brotha"
+        },
+        {
+          "created_at": "2027-01-01T03:58:13.000Z",
+          "id": "2138847236096393287",
+          "reply_to_id": "2138843509696430418",
+          "text": "@ThinkingUSD Exactly"
         }
       ],
       "threads": {
-        "2132958343379792274": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2133260961171882174": {
           "alerted": [],
           "self_replies": 0
@@ -1073,10 +1068,13 @@
         "2138842878374011170": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2138847003148951582": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2136958946858410467": false,
         "2137035545125757351": false,
         "2137079609607016722": false,
         "2137199159170281675": false,
@@ -1084,7 +1082,6 @@
         "2137944008231920027": true,
         "2137945686771728889": true,
         "2138069792628355087": false,
-        "2138083405598466248": false,
         "2138083411357315163": false,
         "2138087934729527350": false,
         "2138088345217479049": false,
@@ -1110,7 +1107,9 @@
         "2138822917425139926": false,
         "2138840290685583601": false,
         "2138841482157305955": false,
-        "2138842878374011170": false
+        "2138842878374011170": false,
+        "2138847003148951582": false,
+        "2138847236096393287": false
       },
       "user_id": "1446541960181858315"
     },
@@ -9100,7 +9099,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2026-12-31",
-  "updated_at": "2027-01-01T03:48:24+00:00",
+  "updated_at": "2027-01-01T03:58:41+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
