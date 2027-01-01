@@ -2448,7 +2448,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2139137461498564867",
+      "last_id": "2139137823227974127",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2847,12 +2847,6 @@
       },
       "replies": [
         {
-          "created_at": "2027-01-01T02:50:34.000Z",
-          "id": "2138830211781370199",
-          "reply_to_id": "2138764623524569493",
-          "text": "@blancmontagnard internal models lead + lock in on enterprise would be my guess"
-        },
-        {
           "created_at": "2027-01-01T16:17:45.000Z",
           "id": "2139033344998293574",
           "reply_to_id": "2138955962262392957",
@@ -2938,6 +2932,12 @@
           "id": "2139136542274695488",
           "reply_to_id": "2139132966429135356",
           "text": "@0xl3th3 they dont have to just disappear tho, you simply reorganize your workforce so that they use agents to do things, and then have more free time to do other things, you dont need to fire everyone"
+        },
+        {
+          "created_at": "2027-01-01T23:12:54.000Z",
+          "id": "2139137823227974127",
+          "reply_to_id": "2139137424232255705",
+          "text": "@0xChurch yea but what if we also reach asi in the same timefram WHAT THEN"
         }
       ],
       "threads": {
@@ -3370,7 +3370,6 @@
         "2138714202806395359": false,
         "2138729656484331877": true,
         "2138741876245307529": true,
-        "2138830211781370199": false,
         "2139033344998293574": true,
         "2139038101565546894": true,
         "2139041988217311730": false,
@@ -3393,7 +3392,8 @@
         "2139136359285596580": false,
         "2139136542274695488": false,
         "2139137262071718047": true,
-        "2139137461498564867": true
+        "2139137461498564867": true,
+        "2139137823227974127": false
       },
       "user_id": "973261472"
     },
@@ -9086,7 +9086,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-01",
-  "updated_at": "2027-01-01T23:12:31+00:00",
+  "updated_at": "2027-01-01T23:14:19+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
