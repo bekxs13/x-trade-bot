@@ -3817,7 +3817,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2139060326872256622",
+      "last_id": "2139084433005387919",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -4003,12 +4003,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-31T14:55:48.000Z",
-          "id": "2138650334411333902",
-          "reply_to_id": "2138649917555909106",
-          "text": "@HillBofPI respectfully i think you should do more reading about llm development\n\nas an example\n&gt;objectives hard coded into them\nsuch a notion doesn't exist"
-        },
-        {
           "created_at": "2026-12-31T15:00:35.000Z",
           "id": "2138651539262640352",
           "reply_to_id": "2138651337831154100",
@@ -4091,6 +4085,12 @@
           "id": "2139060215815303573",
           "reply_to_id": "2139059915629228373",
           "text": "@Eric_Erins i agree with that but that's necessary but not sufficient to be labeled hillbilly"
+        },
+        {
+          "created_at": "2027-01-01T19:40:45.000Z",
+          "id": "2139084433005387919",
+          "reply_to_id": "2139076099065970998",
+          "text": "@max_spero_ why not"
         }
       ],
       "threads": {
@@ -4506,7 +4506,6 @@
         "2138429765727982062": true,
         "2138478470321643848": false,
         "2138648915117519005": false,
-        "2138650334411333902": false,
         "2138651008079163783": false,
         "2138651539262640352": false,
         "2138652569350107295": false,
@@ -4530,7 +4529,8 @@
         "2139055970622029894": false,
         "2139059531552641191": false,
         "2139060215815303573": false,
-        "2139060326872256622": false
+        "2139060326872256622": false,
+        "2139084433005387919": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9082,7 +9082,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-01",
-  "updated_at": "2027-01-01T19:40:22+00:00",
+  "updated_at": "2027-01-01T19:42:16+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
