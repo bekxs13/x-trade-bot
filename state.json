@@ -3818,7 +3818,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2139021044933427629",
+      "last_id": "2139047865129521555",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3854,12 +3854,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-30T16:25:29.000Z",
-          "id": "2138310515571241056",
-          "quoted_text": "@neerajadeshp In practice from an expected value perspective you should probably just have multiple subs?\n\nIn general most people should at this moment be furiously trying to maximize what fraction of their disposable income they\u2019re spending on AI.",
-          "text": "i think this is actually an incredibly wrong conclusion for most folks\nover the last few years we have seen ai be able to complete tasks in exponentially shorter timeframes. so anything you build now can be built later in shorter and shorter timeframes, so not especially valuable https://t.co/GDSS3ccfaC"
-        },
         {
           "created_at": "2026-12-30T16:25:30.000Z",
           "id": "2138310518800835014",
@@ -3985,10 +3979,15 @@
           "id": "2139021044933427629",
           "quoted_text": "Hi, I am Rahul Patil and I lead engineering here at Anthropic. I\u2019ve been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days. It\u2019s been a tough process, and we\u2019ve found some mistakes. I feel those deeply as the head of engineering, and I want to personally apologize for them.\n\nMy personal mission is for Claude to be the most dependable AI. I want to make sure that when you use our products, you not only get to build the future, but that ",
           "text": "i can't prove it and maybe it's low-grade psychosis on my part but this smells like it's been written by a model trained to avoid pangram detection https://t.co/gOdw2ORdTE"
+        },
+        {
+          "created_at": "2027-01-01T17:15:27.000Z",
+          "id": "2139047865129521555",
+          "quoted_text": "@DeepDishEnjoyer Can you ELIDipshit (for me, others) just how bad this spyware thing is?",
+          "text": "yea so like\nyou know how if you see two ants in your kitchen\n\nyou have a lot more than 2 ants in your kitchen? https://t.co/92CrMAmM6b"
         }
       ],
       "reads": {
-        "2138310515571241056": "No call",
         "2138310518800835014": "Read together with the post it replies to",
         "2138339735403655304": "No call",
         "2138346759562891402": "No call",
@@ -4003,15 +4002,10 @@
         "2138659956715127047": "No call",
         "2138859071520575679": "No call",
         "2138863610822623335": "No call",
-        "2139021044933427629": "No call"
+        "2139021044933427629": "No call",
+        "2139047865129521555": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-30T23:35:57.000Z",
-          "id": "2138418845014712343",
-          "reply_to_id": "2138416760500129829",
-          "text": "@0xdoug is this a shitpost"
-        },
         {
           "created_at": "2026-12-31T00:01:57.000Z",
           "id": "2138425388317708318",
@@ -4095,13 +4089,15 @@
           "id": "2138999885789569425",
           "reply_to_id": "2138757712263762182",
           "text": "@alcuintweets waow"
+        },
+        {
+          "created_at": "2027-01-01T17:14:38.000Z",
+          "id": "2139047661865234869",
+          "reply_to_id": "2139036820281184681",
+          "text": "@eatpraydiehard ya it's the cadence/structure that's doing it for me"
         }
       ],
       "threads": {
-        "2132680370524963327": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132700106625552461": {
           "alerted": [],
           "self_replies": 0
@@ -4497,10 +4493,13 @@
         "2139021044933427629": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2139047865129521555": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2138310515571241056": false,
         "2138310518800835014": false,
         "2138339735403655304": false,
         "2138341084434518309": false,
@@ -4509,7 +4508,6 @@
         "2138355623611752626": false,
         "2138358499411206644": false,
         "2138406216543994345": true,
-        "2138418845014712343": false,
         "2138425388317708318": false,
         "2138427009860874308": false,
         "2138429765727982062": true,
@@ -4534,7 +4532,9 @@
         "2138859584928551314": false,
         "2138863610822623335": false,
         "2138999885789569425": false,
-        "2139021044933427629": false
+        "2139021044933427629": false,
+        "2139047661865234869": false,
+        "2139047865129521555": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9086,7 +9086,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-01",
-  "updated_at": "2027-01-01T17:02:43+00:00",
+  "updated_at": "2027-01-01T17:16:18+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
