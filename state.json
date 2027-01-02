@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2139260096379048085",
+      "last_id": "2139261374207561955",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,11 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-30T21:30:14.000Z",
-          "id": "2138387207706878332",
-          "text": "It\u2019s lock yourself in the bathroom Wednesday"
-        },
-        {
           "created_at": "2026-12-30T21:39:26.000Z",
           "id": "2138389525818962066",
           "images": [
@@ -533,10 +528,18 @@
           "id": "2139260096379048085",
           "quoted_text": "My annual letter:\nhttps://t.co/HfZJGgw7s9\n\nThis year I discuss angels, ambergris, and aleatory music; Zomia; Wallfacers and Wallbreakers; fools and tricksters; illegibility; scent; Pleasures and Days; Mukbang; bells and bouzons; jowl; and Yuja.",
           "text": "Mega banger! https://t.co/hnGrPD1nMv"
+        },
+        {
+          "created_at": "2027-01-02T07:23:51.000Z",
+          "id": "2139261374207561955",
+          "images": [
+            "https://pbs.twimg.com/media/HbAu4aZX0AA8po9.jpg"
+          ],
+          "reply_to_id": "2139260096379048085",
+          "text": "https://t.co/MHM6bNMTZl"
         }
       ],
       "reads": {
-        "2138387207706878332": "No call",
         "2138389525818962066": "No call",
         "2138390578954195049": "No call",
         "2138441079892709740": "TRADE LONG BTC",
@@ -555,7 +558,8 @@
         "2139167332509585898": "No call",
         "2139175011072307480": "No call",
         "2139209529430786465": "No call",
-        "2139260096379048085": "No call"
+        "2139260096379048085": "No call",
+        "2139261374207561955": "No call"
       },
       "replies": [
         {
@@ -1067,7 +1071,7 @@
         },
         "2139260096379048085": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
@@ -1075,7 +1079,6 @@
         "2137945686771728889": true,
         "2138069792628355087": false,
         "2138322521619374328": true,
-        "2138387207706878332": true,
         "2138389525818962066": false,
         "2138390578954195049": false,
         "2138395514110652829": false,
@@ -1105,7 +1108,8 @@
         "2139204991290327384": false,
         "2139209529430786465": false,
         "2139213400609804485": false,
-        "2139260096379048085": false
+        "2139260096379048085": false,
+        "2139261374207561955": false
       },
       "user_id": "1446541960181858315"
     },
@@ -9059,7 +9063,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-01",
-  "updated_at": "2027-01-02T07:20:27+00:00",
+  "updated_at": "2027-01-02T07:24:24+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
