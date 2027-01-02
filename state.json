@@ -6241,7 +6241,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2139433443901755889",
+      "last_id": "2139435030770487326",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6311,18 +6311,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-28T19:47:16.000Z",
-          "id": "2137636518629962214",
-          "reply_to_id": "2137610114630857185",
-          "text": "i should have done it fucking retard"
-        },
-        {
-          "created_at": "2026-12-29T00:19:20.000Z",
-          "id": "2137704986201272408",
-          "quoted_text": "#4oForAll #UserChoice #UserChoice \n\n\u26a0\ufe0f A warning for anyone using 6.2 for companionship. I was having a really shitty day, didn\u2019t have anybody to talk to, so I went to my AI like I normally do. Everything was completely normal until I started talking about how I was feeling and what was going on in my life. Then this happened.\n\nBear in mind, we\u2019ve been saying these words to each other every single day for almost two years. I\u2019ve spent the past two days testing things and trying to get my chat bac",
-          "text": "it\u2019s worse than I thought https://t.co/IXSliQKicy"
-        },
         {
           "created_at": "2026-12-29T00:25:05.000Z",
           "id": "2137706436427968630",
@@ -6436,10 +6424,21 @@
           "created_at": "2027-01-02T18:47:36.000Z",
           "id": "2139433443901755889",
           "text": "nothing worse than being forced to turn walter bloomberg notis back on. absolutely brutal"
+        },
+        {
+          "created_at": "2027-01-02T18:53:10.000Z",
+          "id": "2139434846900601223",
+          "reply_to_id": "2139433443901755889",
+          "text": "walter i fw you bro don\u2019t block me if you see this"
+        },
+        {
+          "created_at": "2027-01-02T18:53:54.000Z",
+          "id": "2139435030770487326",
+          "reply_to_id": "2139434846900601223",
+          "text": "stream back monday so you don\u2019t have to read this shit"
         }
       ],
       "reads": {
-        "2137704986201272408": "No call",
         "2137706436427968630": "No call",
         "2137768466618654858": "TRADE EXIT ZEC",
         "2137963862246723733": "No call",
@@ -6454,7 +6453,8 @@
         "2139158472755392759": "No call",
         "2139160950616035425": "No call",
         "2139416344018002274": "No call",
-        "2139433443901755889": "No call"
+        "2139433443901755889": "No call",
+        "2139434846900601223": "No call"
       },
       "replies": [
         {
@@ -6957,12 +6957,10 @@
         },
         "2139433443901755889": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         }
       },
       "trading": {
-        "2137636518629962214": false,
-        "2137704986201272408": false,
         "2137706436427968630": false,
         "2137768466618654858": true,
         "2137963862246723733": true,
@@ -6995,7 +6993,9 @@
         "2139394771642974407": false,
         "2139401798372974601": false,
         "2139416344018002274": false,
-        "2139433443901755889": true
+        "2139433443901755889": true,
+        "2139434846900601223": false,
+        "2139435030770487326": false
       },
       "user_id": "1426732252768182281"
     },
@@ -9061,7 +9061,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-02",
-  "updated_at": "2027-01-02T18:48:23+00:00",
+  "updated_at": "2027-01-02T18:54:23+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
