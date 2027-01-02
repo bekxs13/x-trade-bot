@@ -3793,7 +3793,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2139388243342995619",
+      "last_id": "2139395542505402549",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3829,15 +3829,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-31T03:32:52.000Z",
-          "id": "2138478470321643848",
-          "images": [
-            "https://pbs.twimg.com/media/Ha1m1MqXsAEZCb3.png"
-          ],
-          "quoted_text": "I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain (https://t.co/8iKKBwbsxa). \n\nMy Mac\u2019s local cache proves that across hundreds of background requests, Sift was sent my Claude account ID, a detailed hardware fingerprint of my Mac, specific chat URLs, and **the plaintext titles of my private conversations which describe personal health queries and other sensitive topics**.",
-          "text": "https://t.co/SgBBhCrO06 https://t.co/A6XUgJxpMQ"
-        },
         {
           "created_at": "2026-12-31T14:50:10.000Z",
           "id": "2138648915117519005",
@@ -3953,10 +3944,17 @@
           ],
           "quoted_text": "President Trump: \u201cIn Roman times, if an enemy harmed a single Roman official, they would raise an army, march across the known world, and make sure no one would dare threaten Rome again. That was when Rome was powerful. Then it did a little collapse with a slightly different attitude.\u201d",
           "text": "https://t.co/PrmRKod2ER https://t.co/mu7fwqhk7t"
+        },
+        {
+          "created_at": "2027-01-02T16:17:00.000Z",
+          "id": "2139395542505402549",
+          "images": [
+            "https://pbs.twimg.com/media/HbCo3x9XsAABFwI.jpg"
+          ],
+          "text": "weekend ant SURGING on the idea that maybe everyone will forget that claude is bundled with spyware due to the usa glassing iran over a long new year's weekend https://t.co/UghueEaG22"
         }
       ],
       "reads": {
-        "2138478470321643848": "No call",
         "2138653052437430316": "No call",
         "2138659956715127047": "No call",
         "2138859071520575679": "No call",
@@ -3970,7 +3968,8 @@
         "2139168244514894096": "No call",
         "2139367705916702805": "No call",
         "2139385177675649072": "No call",
-        "2139388243342995619": "No call"
+        "2139388243342995619": "No call",
+        "2139395542505402549": "No call"
       },
       "replies": [
         {
@@ -4065,10 +4064,6 @@
         }
       ],
       "threads": {
-        "2132943699575455753": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132946347506675883": {
           "alerted": [],
           "self_replies": 0
@@ -4464,10 +4459,13 @@
         "2139388243342995619": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2139395542505402549": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2138478470321643848": false,
         "2138648915117519005": false,
         "2138651008079163783": false,
         "2138652633934311583": false,
@@ -4501,7 +4499,8 @@
         "2139367705916702805": true,
         "2139378163528376572": false,
         "2139385177675649072": false,
-        "2139388243342995619": false
+        "2139388243342995619": false,
+        "2139395542505402549": true
       },
       "user_id": "1598545553327067137"
     },
@@ -9056,7 +9055,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-02",
-  "updated_at": "2027-01-02T16:16:20+00:00",
+  "updated_at": "2027-01-02T16:18:24+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
@@ -9473,8 +9472,8 @@
       }
     },
     "0xbf732ea04197942783e34730ed6e0f6099575d58": {
-      "account_value": 537067.136084,
-      "checked_at": "2027-01-02T16:16:17+00:00",
+      "account_value": 536697.07602,
+      "checked_at": "2027-01-02T16:18:17+00:00",
       "closed": [
         {
           "closed": "2026-12-23T02:41:56+00:00",
@@ -9555,29 +9554,29 @@
         }
       ],
       "label": "solanadoomer",
-      "last_ms": 1798906576271,
+      "last_ms": 1798906666876,
       "positions": {
         "VVV": {
           "entry": 36.3101,
           "lev": 3,
-          "liq": 4.4845706981,
+          "liq": 4.2302359645,
           "margin": "cross",
           "opened": "2027-01-01T13:10:21+00:00",
           "side": "long",
           "size": 20795.6,
-          "upnl": -7801.54239,
-          "value": 747289.886
+          "upnl": -13437.14999,
+          "value": 741654.2784
         },
         "xyz:SP500": {
-          "entry": 7368.96,
+          "entry": 7365.225,
           "lev": 20,
-          "liq": 7831.7389854333,
+          "liq": 7813.1066013315,
           "margin": "cross",
           "opened": "2026-12-28T22:02:26+00:00",
           "side": "short",
-          "size": -799.997,
-          "upnl": 169408.132,
-          "value": 5725738.5284
+          "size": -813.972,
+          "upnl": 174780.6049,
+          "value": 5820306.786
         }
       }
     },
