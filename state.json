@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2139167332509585898",
+      "last_id": "2139175011072307480",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,14 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-30T01:54:07.000Z",
-          "id": "2138091227153080742",
-          "images": [
-            "https://pbs.twimg.com/media/HawGo8hXEAAcRNZ.jpg"
-          ],
-          "text": "https://t.co/wAhwRWadv7"
-        },
-        {
           "created_at": "2026-12-30T16:39:57.000Z",
           "id": "2138314157900300763",
           "images": [
@@ -539,10 +531,14 @@
           "id": "2139167332509585898",
           "quoted_text": "Recent reports warn that Iran may resort to fentanyl-based agents and synthetic opioids for incapacitation or mass control, including through drones or dispersal in urban environments",
           "text": "Prescient https://t.co/2uaJcYe7II"
+        },
+        {
+          "created_at": "2027-01-02T01:40:41.000Z",
+          "id": "2139175011072307480",
+          "text": "Crazy how Diet Coke is a 9 out of 10 beverage while Coke Zero is a 2 out of 10 beverage maximum"
         }
       ],
       "reads": {
-        "2138091227153080742": "No call",
         "2138314157900300763": "No call",
         "2138386131146395864": "No call",
         "2138387207706878332": "No call",
@@ -561,7 +557,8 @@
         "2138847003148951582": "No call",
         "2138852584433869086": "No call",
         "2138932340219064627": "No call",
-        "2139167332509585898": "No call"
+        "2139167332509585898": "No call",
+        "2139175011072307480": "No call"
       },
       "replies": [
         {
@@ -663,12 +660,6 @@
         }
       ],
       "threads": {
-        "2133302426665201754": {
-          "alerted": [
-            "bias:speculative assets:bullish"
-          ],
-          "self_replies": 0
-        },
         "2133305294021349724": {
           "alerted": [],
           "self_replies": 0
@@ -1078,6 +1069,10 @@
         "2139167332509585898": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2139175011072307480": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -1087,7 +1082,6 @@
         "2137944008231920027": true,
         "2137945686771728889": true,
         "2138069792628355087": false,
-        "2138091227153080742": false,
         "2138314157900300763": true,
         "2138322521619374328": true,
         "2138386131146395864": false,
@@ -1115,7 +1109,8 @@
         "2138852584433869086": false,
         "2138932340219064627": false,
         "2139126658263318881": false,
-        "2139167332509585898": false
+        "2139167332509585898": false,
+        "2139175011072307480": false
       },
       "user_id": "1446541960181858315"
     },
@@ -9076,7 +9071,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-01",
-  "updated_at": "2027-01-02T01:22:19+00:00",
+  "updated_at": "2027-01-02T01:42:38+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
