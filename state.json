@@ -2440,7 +2440,7 @@
         }
       ],
       "handle": "blknoiz06",
-      "last_id": "2139275926785413152",
+      "last_id": "2139280947870629961",
       "positions": {
         "ANSEM": {
           "asset": "ANSEM",
@@ -2689,12 +2689,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-30T06:31:27.000Z",
-          "id": "2138161023102152765",
-          "quoted_text": "Hot take:\n\nWe live in a world where you should trust Frank's calls over Lomah's.\n\nFrank is a verifiably profitable trader. Lomah isn't (yet).\n\nMost of you will struggle to accept that because you already have preconceived notions about Frank\u2014and about what a profitable trader is supposed to look like.",
-          "text": "this is like saying peja stojakovic cant shoot just because you never watched him hoop https://t.co/K6hNuCTYad"
-        },
-        {
           "created_at": "2026-12-30T06:43:37.000Z",
           "id": "2138164085313441810",
           "images": [
@@ -2807,10 +2801,14 @@
           "created_at": "2027-01-02T05:31:46.000Z",
           "id": "2139233166204551248",
           "text": "aerosolized fentanyl sounds like a gta add on"
+        },
+        {
+          "created_at": "2027-01-02T08:41:38.000Z",
+          "id": "2139280947870629961",
+          "text": "https://t.co/CuZw3UErpL"
         }
       ],
       "reads": {
-        "2138161023102152765": "No call",
         "2138164085313441810": "No call: bullish on alts (same view as before)",
         "2138714202806395359": "No call",
         "2138729656484331877": "No call: bearish on btc (same view as before)",
@@ -2829,7 +2827,8 @@
         "2139207708846776383": "No call",
         "2139211821751923045": "No call",
         "2139231288204595694": "No call",
-        "2139233166204551248": "No call"
+        "2139233166204551248": "No call",
+        "2139280947870629961": "No call"
       },
       "replies": [
         {
@@ -2924,10 +2923,6 @@
         }
       ],
       "threads": {
-        "2131921563750703255": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132135455671951734": {
           "alerted": [],
           "self_replies": 0
@@ -3337,10 +3332,13 @@
         "2139233166204551248": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2139280947870629961": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2138161023102152765": false,
         "2138164085313441810": true,
         "2138714202806395359": false,
         "2138729656484331877": true,
@@ -3374,7 +3372,8 @@
         "2139249226563326287": false,
         "2139250194147426462": true,
         "2139275552284623255": false,
-        "2139275926785413152": false
+        "2139275926785413152": false,
+        "2139280947870629961": false
       },
       "user_id": "973261472"
     },
@@ -9063,7 +9062,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-01",
-  "updated_at": "2027-01-02T08:22:19+00:00",
+  "updated_at": "2027-01-02T08:42:39+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
