@@ -6241,7 +6241,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2139401798372974601",
+      "last_id": "2139416344018002274",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6311,12 +6311,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-28T19:26:19.000Z",
-          "id": "2137631247526695116",
-          "reply_to_id": "2137602302022226131",
-          "text": "what if i did it fuck"
-        },
         {
           "created_at": "2026-12-28T19:35:53.000Z",
           "id": "2137633656479023156",
@@ -6437,6 +6431,12 @@
           "created_at": "2027-01-02T00:44:48.000Z",
           "id": "2139160950616035425",
           "text": "we are so blessed to have a new catalyst trade every day. don\u2019t like todays? cool the world will change again forever in like twelve hours"
+        },
+        {
+          "created_at": "2027-01-02T17:39:39.000Z",
+          "id": "2139416344018002274",
+          "reply_to_id": "2139104278816154000",
+          "text": "faded and no idc im happy and healthy"
         }
       ],
       "reads": {
@@ -6454,7 +6454,8 @@
         "2138524493136191880": "No call",
         "2139104278816154000": "No call",
         "2139158472755392759": "No call",
-        "2139160950616035425": "No call"
+        "2139160950616035425": "No call",
+        "2139416344018002274": "No call"
       },
       "replies": [
         {
@@ -6949,7 +6950,7 @@
         },
         "2139104278816154000": {
           "alerted": [],
-          "self_replies": 0
+          "self_replies": 1
         },
         "2139158472755392759": {
           "alerted": [],
@@ -6961,7 +6962,6 @@
         }
       },
       "trading": {
-        "2137631247526695116": false,
         "2137633656479023156": false,
         "2137636518629962214": false,
         "2137704986201272408": false,
@@ -6995,7 +6995,8 @@
         "2139198542829040115": false,
         "2139223113552544126": false,
         "2139394771642974407": false,
-        "2139401798372974601": false
+        "2139401798372974601": false,
+        "2139416344018002274": false
       },
       "user_id": "1426732252768182281"
     },
@@ -9061,7 +9062,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-02",
-  "updated_at": "2027-01-02T17:38:17+00:00",
+  "updated_at": "2027-01-02T17:40:25+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
