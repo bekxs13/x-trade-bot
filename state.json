@@ -3793,7 +3793,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2139367705916702805",
+      "last_id": "2139378163528376572",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3974,12 +3974,6 @@
       },
       "replies": [
         {
-          "created_at": "2027-01-01T04:47:17.000Z",
-          "id": "2138859584928551314",
-          "reply_to_id": "2138772419753963922",
-          "text": "@0xdoug RSI does not necessarily imply faster than historic gains as we expect incremental improvements to be harder and harder to find"
-        },
-        {
           "created_at": "2027-01-01T14:04:48.000Z",
           "id": "2138999885789569425",
           "reply_to_id": "2138757712263762182",
@@ -4062,6 +4056,12 @@
           "id": "2139362621174300935",
           "reply_to_id": "2139362198686482560",
           "text": "@Merridew__ hardly trading, i wouldn't pay it any mind"
+        },
+        {
+          "created_at": "2027-01-02T15:07:56.000Z",
+          "id": "2139378163528376572",
+          "reply_to_id": "2139233977206509722",
+          "text": "@billyisapilgrim yea\nthat's probably not a good thing but"
         }
       ],
       "threads": {
@@ -4476,7 +4476,6 @@
         "2138653052437430316": false,
         "2138659956715127047": false,
         "2138859071520575679": false,
-        "2138859584928551314": false,
         "2138863610822623335": false,
         "2138999885789569425": false,
         "2139021044933427629": false,
@@ -4501,7 +4500,8 @@
         "2139225635163873697": false,
         "2139362104738259178": true,
         "2139362621174300935": true,
-        "2139367705916702805": true
+        "2139367705916702805": true,
+        "2139378163528376572": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9056,7 +9056,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-02",
-  "updated_at": "2027-01-02T14:28:24+00:00",
+  "updated_at": "2027-01-02T15:08:25+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
