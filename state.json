@@ -3798,7 +3798,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2139217366550782197",
+      "last_id": "2139225635163873697",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3834,14 +3834,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-30T19:36:09.000Z",
-          "id": "2138358499411206644",
-          "images": [
-            "https://pbs.twimg.com/media/Haz5tdFXwAAK5Uf.png"
-          ],
-          "text": "feeling lost on AI lab news? here's a summary https://t.co/F9NJpHe29E"
-        },
         {
           "created_at": "2026-12-30T22:45:46.000Z",
           "id": "2138406216543994345",
@@ -3962,10 +3954,15 @@
           "created_at": "2027-01-02T01:13:47.000Z",
           "id": "2139168244514894096",
           "text": "this isn't becoming of a fifa peace prize recipient"
+        },
+        {
+          "created_at": "2027-01-02T05:01:50.000Z",
+          "id": "2139225635163873697",
+          "reply_to_id": "2139225407635296271",
+          "text": "@Eric_Erins https://t.co/DJm52atxu4"
         }
       ],
       "reads": {
-        "2138358499411206644": "No call",
         "2138406216543994345": "No call",
         "2138427009860874308": "No call",
         "2138429765727982062": "No call",
@@ -3983,12 +3980,6 @@
         "2139168244514894096": "No call"
       },
       "replies": [
-        {
-          "created_at": "2026-12-31T16:55:53.000Z",
-          "id": "2138680552043778085",
-          "reply_to_id": "2138679998026600706",
-          "text": "@witchqueendot ya it was a good trade"
-        },
         {
           "created_at": "2026-12-31T21:44:06.000Z",
           "id": "2138753087112458718",
@@ -4072,6 +4063,12 @@
           "id": "2139217366550782197",
           "reply_to_id": "2139195264732672443",
           "text": "@billyisapilgrim https://t.co/MWRfK1pPLc"
+        },
+        {
+          "created_at": "2027-01-02T05:00:56.000Z",
+          "id": "2139225407635296271",
+          "reply_to_id": "2139221403622629886",
+          "text": "@Eric_Erins https://t.co/LeAzvQjzp5\n\nseems reasonable"
         }
       ],
       "threads": {
@@ -4477,7 +4474,6 @@
         }
       },
       "trading": {
-        "2138358499411206644": false,
         "2138406216543994345": true,
         "2138427009860874308": false,
         "2138429765727982062": true,
@@ -4487,7 +4483,6 @@
         "2138652633934311583": false,
         "2138653052437430316": false,
         "2138659956715127047": false,
-        "2138680552043778085": true,
         "2138753087112458718": false,
         "2138753409947783425": false,
         "2138859071520575679": false,
@@ -4511,7 +4506,9 @@
         "2139167151139488109": false,
         "2139167371940237357": false,
         "2139168244514894096": false,
-        "2139217366550782197": false
+        "2139217366550782197": false,
+        "2139225407635296271": false,
+        "2139225635163873697": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9066,7 +9063,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-01",
-  "updated_at": "2027-01-02T04:52:20+00:00",
+  "updated_at": "2027-01-02T05:02:19+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
