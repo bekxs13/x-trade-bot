@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2139261374207561955",
+      "last_id": "2139262842603999430",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,14 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-30T21:39:26.000Z",
-          "id": "2138389525818962066",
-          "images": [
-            "https://pbs.twimg.com/media/Ha0V77gakAAKAJO.jpg"
-          ],
-          "text": "My Face ID don\u2019t work with sunglasses on https://t.co/erYoawyNjG"
-        },
-        {
           "created_at": "2026-12-30T21:43:38.000Z",
           "id": "2138390578954195049",
           "images": [
@@ -537,10 +529,18 @@
           ],
           "reply_to_id": "2139260096379048085",
           "text": "https://t.co/MHM6bNMTZl"
+        },
+        {
+          "created_at": "2027-01-02T07:29:41.000Z",
+          "id": "2139262842603999430",
+          "images": [
+            "https://pbs.twimg.com/media/HbAwN6PXkAAjtNc.jpg"
+          ],
+          "reply_to_id": "2139261374207561955",
+          "text": "https://t.co/CrdMG8VqHN"
         }
       ],
       "reads": {
-        "2138389525818962066": "No call",
         "2138390578954195049": "No call",
         "2138441079892709740": "TRADE LONG BTC",
         "2138441407358521630": "Read together with the post it replies to",
@@ -1079,7 +1079,6 @@
         "2137945686771728889": true,
         "2138069792628355087": false,
         "2138322521619374328": true,
-        "2138389525818962066": false,
         "2138390578954195049": false,
         "2138395514110652829": false,
         "2138399064551288963": false,
@@ -1109,7 +1108,8 @@
         "2139209529430786465": false,
         "2139213400609804485": false,
         "2139260096379048085": false,
-        "2139261374207561955": false
+        "2139261374207561955": false,
+        "2139262842603999430": false
       },
       "user_id": "1446541960181858315"
     },
@@ -9063,7 +9063,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-01",
-  "updated_at": "2027-01-02T07:24:24+00:00",
+  "updated_at": "2027-01-02T07:30:22+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
