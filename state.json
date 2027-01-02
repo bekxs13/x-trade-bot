@@ -3795,7 +3795,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2139432485591122241",
+      "last_id": "2139432676646097140",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3831,12 +3831,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-31T15:04:56.000Z",
-          "id": "2138652633934311583",
-          "reply_to_id": "2138652569350107295",
-          "text": "@HillBofPI understand because of weird vestigial traits it picks up over time"
-        },
         {
           "created_at": "2026-12-31T15:06:36.000Z",
           "id": "2138653052437430316",
@@ -3956,6 +3950,12 @@
           "created_at": "2027-01-02T18:29:59.000Z",
           "id": "2139429008890548295",
           "text": "sweating bullets. playing a social deduction game called \"secret hitler\" and at the table with me is dario, sam altman, elon, zuckerberg, and some others. im starting to suspect they're all hitler"
+        },
+        {
+          "created_at": "2027-01-02T18:44:33.000Z",
+          "id": "2139432676646097140",
+          "reply_to_id": "2139432485591122241",
+          "text": "@Eric_Erins maybe possibleish in harlem i guess?"
         }
       ],
       "reads": {
@@ -4472,7 +4472,6 @@
         }
       },
       "trading": {
-        "2138652633934311583": false,
         "2138653052437430316": false,
         "2138659956715127047": false,
         "2138859071520575679": false,
@@ -4506,7 +4505,8 @@
         "2139416926300393892": false,
         "2139422313116262558": false,
         "2139429008890548295": false,
-        "2139432485591122241": false
+        "2139432485591122241": false,
+        "2139432676646097140": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9062,7 +9062,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-02",
-  "updated_at": "2027-01-02T18:44:33+00:00",
+  "updated_at": "2027-01-02T18:46:21+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
