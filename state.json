@@ -1327,7 +1327,7 @@
         }
       ],
       "handle": "bigtrout300",
-      "last_id": "2139415907231510977",
+      "last_id": "2139428956915032514",
       "positions": {
         "NVDA": {
           "asset": "NVDA",
@@ -1527,12 +1527,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-31T19:49:45.000Z",
-          "id": "2138724307635507440",
-          "reply_to_id": "2138723789055922238",
-          "text": "@JungleRockRes HBD!"
-        },
-        {
           "created_at": "2026-12-31T20:45:58.000Z",
           "id": "2138738457426186472",
           "reply_to_id": "2138738122909184045",
@@ -1615,6 +1609,12 @@
           "id": "2139415907231510977",
           "reply_to_id": "2139415724208861623",
           "text": "@Shishir42069 @itsminutess Make\nAnother campfire story"
+        },
+        {
+          "created_at": "2027-01-02T18:29:46.000Z",
+          "id": "2139428956915032514",
+          "reply_to_id": "2139426906101502436",
+          "text": "@kore_vs @0xblackswan_ @pear_protocol @moritzpike @agent_pear @EV_labs_ @ValkyrieFinance @HyperliquidX @Lighter_xyz @symm_io @Polymarket \ud83e\udd2d"
         }
       ],
       "threads": {
@@ -2044,7 +2044,6 @@
         "2138630168113770923": true,
         "2138641034762731750": true,
         "2138704223567294794": true,
-        "2138724307635507440": false,
         "2138738457426186472": false,
         "2138738851267088556": false,
         "2138739210488328336": false,
@@ -2062,7 +2061,8 @@
         "2139414886056878436": false,
         "2139415053673894313": false,
         "2139415568709194033": false,
-        "2139415907231510977": false
+        "2139415907231510977": false,
+        "2139428956915032514": false
       },
       "user_id": "1841011241877168128"
     },
@@ -3795,7 +3795,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2139422313116262558",
+      "last_id": "2139429008890548295",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3831,12 +3831,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-31T14:58:29.000Z",
-          "id": "2138651008079163783",
-          "reply_to_id": "2138650334411333902",
-          "text": "@HillBofPI llm development is kind of like dog breeding. we can steer them into having certain characteristics but that also develops vestigial traits that may be undesirable\n\nand unlike dogs they have superhuman intelligence"
-        },
         {
           "created_at": "2026-12-31T15:04:56.000Z",
           "id": "2138652633934311583",
@@ -3957,6 +3951,11 @@
           ],
           "quoted_text": "wrong. during the four year duration of this administration we will experience artificially heightened volatility specifically engineered to create short-term trading opportunities for insiders https://t.co/WmgvhGGpqu",
           "text": "https://t.co/Ub7DETKzaF https://t.co/SFUUY0jBZ6"
+        },
+        {
+          "created_at": "2027-01-02T18:29:59.000Z",
+          "id": "2139429008890548295",
+          "text": "sweating bullets. playing a social deduction game called \"secret hitler\" and at the table with me is dario, sam altman, elon, zuckerberg, and some others. im starting to suspect they're all hitler"
         }
       ],
       "reads": {
@@ -3975,7 +3974,8 @@
         "2139385177675649072": "No call",
         "2139388243342995619": "No call",
         "2139395542505402549": "No call",
-        "2139411293140627862": "No call"
+        "2139411293140627862": "No call",
+        "2139429008890548295": "No call"
       },
       "replies": [
         {
@@ -4070,10 +4070,6 @@
         }
       ],
       "threads": {
-        "2132953314442527156": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132961974614999495": {
           "alerted": [],
           "self_replies": 0
@@ -4469,10 +4465,13 @@
         "2139411293140627862": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2139429008890548295": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2138651008079163783": false,
         "2138652633934311583": false,
         "2138653052437430316": false,
         "2138659956715127047": false,
@@ -4506,7 +4505,8 @@
         "2139406224726863931": false,
         "2139411293140627862": true,
         "2139416926300393892": false,
-        "2139422313116262558": false
+        "2139422313116262558": false,
+        "2139429008890548295": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9062,7 +9062,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-02",
-  "updated_at": "2027-01-02T18:14:24+00:00",
+  "updated_at": "2027-01-02T18:30:29+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
