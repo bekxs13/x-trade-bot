@@ -3817,7 +3817,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2139164921078411563",
+      "last_id": "2139167151139488109",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -4006,12 +4006,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-31T15:00:35.000Z",
-          "id": "2138651539262640352",
-          "reply_to_id": "2138651337831154100",
-          "text": "@HillBofPI i somewhat disagree that it's baked in and in any case it's basically totally irrelevant to the actual crux of the discussion"
-        },
-        {
           "created_at": "2026-12-31T15:04:41.000Z",
           "id": "2138652569350107295",
           "reply_to_id": "2138652199303397870",
@@ -4094,6 +4088,12 @@
           "id": "2139084433005387919",
           "reply_to_id": "2139076099065970998",
           "text": "@max_spero_ why not"
+        },
+        {
+          "created_at": "2027-01-02T01:09:27.000Z",
+          "id": "2139167151139488109",
+          "reply_to_id": "2139167048345268633",
+          "text": "@MAKRealtyDE way too many false positives this way"
         }
       ],
       "threads": {
@@ -4507,7 +4507,6 @@
         "2138478470321643848": false,
         "2138648915117519005": false,
         "2138651008079163783": false,
-        "2138651539262640352": false,
         "2138652569350107295": false,
         "2138652633934311583": false,
         "2138653052437430316": false,
@@ -4533,7 +4532,8 @@
         "2139084433005387919": false,
         "2139119109149254129": false,
         "2139164290955305111": true,
-        "2139164921078411563": false
+        "2139164921078411563": false,
+        "2139167151139488109": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9088,7 +9088,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-01",
-  "updated_at": "2027-01-02T01:04:22+00:00",
+  "updated_at": "2027-01-02T01:10:20+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
