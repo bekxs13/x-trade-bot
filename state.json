@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2139126658263318881",
+      "last_id": "2139167332509585898",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,14 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-30T01:42:39.000Z",
-          "id": "2138088345217479049",
-          "images": [
-            "https://pbs.twimg.com/media/HawEBNnWEAEBanE.jpg"
-          ],
-          "text": "Happy New Year https://t.co/8OyMGHpXdS"
-        },
-        {
           "created_at": "2026-12-30T01:54:07.000Z",
           "id": "2138091227153080742",
           "images": [
@@ -541,10 +533,15 @@
           "created_at": "2027-01-01T09:36:24.000Z",
           "id": "2138932340219064627",
           "text": "https://t.co/JZUy7JuwLn"
+        },
+        {
+          "created_at": "2027-01-02T01:10:10.000Z",
+          "id": "2139167332509585898",
+          "quoted_text": "Recent reports warn that Iran may resort to fentanyl-based agents and synthetic opioids for incapacitation or mass control, including through drones or dispersal in urban environments",
+          "text": "Prescient https://t.co/2uaJcYe7II"
         }
       ],
       "reads": {
-        "2138088345217479049": "No call",
         "2138091227153080742": "No call",
         "2138314157900300763": "No call",
         "2138386131146395864": "No call",
@@ -563,7 +560,8 @@
         "2138842878374011170": "No call",
         "2138847003148951582": "No call",
         "2138852584433869086": "No call",
-        "2138932340219064627": "No call"
+        "2138932340219064627": "No call",
+        "2139167332509585898": "No call"
       },
       "replies": [
         {
@@ -665,10 +663,6 @@
         }
       ],
       "threads": {
-        "2133290026222207267": {
-          "alerted": [],
-          "self_replies": 1
-        },
         "2133302426665201754": {
           "alerted": [
             "bias:speculative assets:bullish"
@@ -1080,6 +1074,10 @@
         "2138932340219064627": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2139167332509585898": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -1089,7 +1087,6 @@
         "2137944008231920027": true,
         "2137945686771728889": true,
         "2138069792628355087": false,
-        "2138088345217479049": false,
         "2138091227153080742": false,
         "2138314157900300763": true,
         "2138322521619374328": true,
@@ -1117,7 +1114,8 @@
         "2138847236096393287": false,
         "2138852584433869086": false,
         "2138932340219064627": false,
-        "2139126658263318881": false
+        "2139126658263318881": false,
+        "2139167332509585898": false
       },
       "user_id": "1446541960181858315"
     },
@@ -3817,7 +3815,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2139167151139488109",
+      "last_id": "2139167371940237357",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -4006,12 +4004,6 @@
       },
       "replies": [
         {
-          "created_at": "2026-12-31T15:04:41.000Z",
-          "id": "2138652569350107295",
-          "reply_to_id": "2138652199303397870",
-          "text": "@HillBofPI I don't believe they are claiming the llm will \"want\" to take all human jobs. That will be a fairly obvious consequence of capitalistic pressures.\n\nIt will \"want\" to do things that are in pursuit of its completion of the jobs it is tasked to do, and it will \"want\" shit we don't"
-        },
-        {
           "created_at": "2026-12-31T15:08:32.000Z",
           "id": "2138653538821824962",
           "reply_to_id": "2138653290929832151",
@@ -4094,6 +4086,12 @@
           "id": "2139167151139488109",
           "reply_to_id": "2139167048345268633",
           "text": "@MAKRealtyDE way too many false positives this way"
+        },
+        {
+          "created_at": "2027-01-02T01:10:19.000Z",
+          "id": "2139167371940237357",
+          "reply_to_id": "2139023771210007034",
+          "text": "@ClosedFormJest yes. haha yes!"
         }
       ],
       "threads": {
@@ -4507,7 +4505,6 @@
         "2138478470321643848": false,
         "2138648915117519005": false,
         "2138651008079163783": false,
-        "2138652569350107295": false,
         "2138652633934311583": false,
         "2138653052437430316": false,
         "2138653538821824962": false,
@@ -4533,7 +4530,8 @@
         "2139119109149254129": false,
         "2139164290955305111": true,
         "2139164921078411563": false,
-        "2139167151139488109": false
+        "2139167151139488109": false,
+        "2139167371940237357": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9088,7 +9086,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-01",
-  "updated_at": "2027-01-02T01:10:20+00:00",
+  "updated_at": "2027-01-02T01:12:27+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
