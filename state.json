@@ -3817,7 +3817,7 @@
       },
       "closed": [],
       "handle": "deepdishenjoyer",
-      "last_id": "2139164290955305111",
+      "last_id": "2139164921078411563",
       "positions": {
         "AMD": {
           "asset": "AMD",
@@ -3853,12 +3853,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-30T18:50:07.000Z",
-          "id": "2138346914282106966",
-          "reply_to_id": "2138346759562891402",
-          "text": "but NYT did get stuff wrong! like implying anthropic only learned about this a month ago"
-        },
         {
           "created_at": "2026-12-30T19:24:44.000Z",
           "id": "2138355623611752626",
@@ -3985,10 +3979,14 @@
           "id": "2139164290955305111",
           "quoted_text": "A trader who made $20k on last year's US strikes on Iran, just woke up after almost 1 year of inactivity\n\nHe is now buying 50,000+ shares of another round of strikes on Iran THIS WEEKEND. https://t.co/Uuk3j5xYOf",
           "text": "lol crime https://t.co/4WBIcP7u7H"
+        },
+        {
+          "created_at": "2027-01-02T01:00:35.000Z",
+          "id": "2139164921078411563",
+          "text": "new year same crimes"
         }
       ],
       "reads": {
-        "2138346914282106966": "Read together with the post it replies to",
         "2138355623611752626": "No call",
         "2138358499411206644": "No call",
         "2138406216543994345": "No call",
@@ -4003,7 +4001,8 @@
         "2139047865129521555": "No call",
         "2139049979222413397": "No call",
         "2139119109149254129": "No call",
-        "2139164290955305111": "No call"
+        "2139164290955305111": "No call",
+        "2139164921078411563": "No call"
       },
       "replies": [
         {
@@ -4098,10 +4097,6 @@
         }
       ],
       "threads": {
-        "2132894651644572138": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132903118879010888": {
           "alerted": [],
           "self_replies": 0
@@ -4497,10 +4492,13 @@
         "2139164290955305111": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2139164921078411563": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2138346914282106966": false,
         "2138355623611752626": false,
         "2138358499411206644": false,
         "2138406216543994345": true,
@@ -4534,7 +4532,8 @@
         "2139060326872256622": false,
         "2139084433005387919": false,
         "2139119109149254129": false,
-        "2139164290955305111": true
+        "2139164290955305111": true,
+        "2139164921078411563": false
       },
       "user_id": "1598545553327067137"
     },
@@ -9089,7 +9088,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-01",
-  "updated_at": "2027-01-02T00:58:24+00:00",
+  "updated_at": "2027-01-02T01:02:20+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
