@@ -238,7 +238,7 @@
         }
       ],
       "handle": "based16z",
-      "last_id": "2139204991290327384",
+      "last_id": "2139209529430786465",
       "positions": {
         "BSP": {
           "asset": "BSP",
@@ -410,15 +410,6 @@
       },
       "posts": [
         {
-          "created_at": "2026-12-30T16:39:57.000Z",
-          "id": "2138314157900300763",
-          "images": [
-            "https://pbs.twimg.com/media/HazRY2wXYAAQATq.jpg"
-          ],
-          "quoted_text": "Some thoughts on changing market structures! Finally got verified lol so I will hopefully be posting more of these articles https://t.co/ZphGegNcYX",
-          "text": "Yeah https://t.co/HhCTccYnjc https://t.co/tWyhfpPuim"
-        },
-        {
           "created_at": "2026-12-30T21:25:57.000Z",
           "id": "2138386131146395864",
           "text": "Where\u2019s Blueberry! @ThinkingUSD"
@@ -536,10 +527,14 @@
           "created_at": "2027-01-02T01:40:41.000Z",
           "id": "2139175011072307480",
           "text": "Crazy how Diet Coke is a 9 out of 10 beverage while Coke Zero is a 2 out of 10 beverage maximum"
+        },
+        {
+          "created_at": "2027-01-02T03:57:51.000Z",
+          "id": "2139209529430786465",
+          "text": "Sam Altman got more kids than me he can\u2019t even have a kid"
         }
       ],
       "reads": {
-        "2138314157900300763": "No call",
         "2138386131146395864": "No call",
         "2138387207706878332": "No call",
         "2138389525818962066": "No call",
@@ -558,7 +553,8 @@
         "2138852584433869086": "No call",
         "2138932340219064627": "No call",
         "2139167332509585898": "No call",
-        "2139175011072307480": "No call"
+        "2139175011072307480": "No call",
+        "2139209529430786465": "No call"
       },
       "replies": [
         {
@@ -660,10 +656,6 @@
         }
       ],
       "threads": {
-        "2133305294021349724": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2133316419073024447": {
           "alerted": [
             "bias:semis/ai stocks:bullish"
@@ -1073,6 +1065,10 @@
         "2139175011072307480": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2139209529430786465": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
@@ -1080,7 +1076,6 @@
         "2137944008231920027": true,
         "2137945686771728889": true,
         "2138069792628355087": false,
-        "2138314157900300763": true,
         "2138322521619374328": true,
         "2138386131146395864": false,
         "2138387207706878332": true,
@@ -1110,7 +1105,8 @@
         "2139167332509585898": false,
         "2139175011072307480": false,
         "2139176264615207101": false,
-        "2139204991290327384": false
+        "2139204991290327384": false,
+        "2139209529430786465": false
       },
       "user_id": "1446541960181858315"
     },
@@ -9072,7 +9068,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-01",
-  "updated_at": "2027-01-02T03:52:24+00:00",
+  "updated_at": "2027-01-02T03:58:22+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
