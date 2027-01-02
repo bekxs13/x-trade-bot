@@ -6269,7 +6269,7 @@
         }
       ],
       "handle": "notthreadguy",
-      "last_id": "2139152620401140220",
+      "last_id": "2139158472755392759",
       "positions": {
         "ALTS": {
           "asset": "alts",
@@ -6339,12 +6339,6 @@
         }
       },
       "posts": [
-        {
-          "created_at": "2026-12-28T18:02:20.000Z",
-          "id": "2137610114630857185",
-          "reply_to_id": "2137602302022226131",
-          "text": "my biggest risk with over sizing is these trades take longer than they should to play out. vvv should have ripped 35 at 7pm est last night and i should have never gotten an entry"
-        },
         {
           "created_at": "2026-12-28T18:52:40.000Z",
           "id": "2137622777989419053",
@@ -6462,10 +6456,15 @@
           "created_at": "2027-01-01T20:59:37.000Z",
           "id": "2139104278816154000",
           "text": "there is genuinely nothing you can do to convince me to long oil on new years day bro"
+        },
+        {
+          "created_at": "2027-01-02T00:34:58.000Z",
+          "id": "2139158472755392759",
+          "quoted_text": "bitcoin has its first green week in four years \n\ntrump: https://t.co/PcLvg5c4GH",
+          "text": "timeless https://t.co/XoRvPaIIdk"
         }
       ],
       "reads": {
-        "2137610114630857185": "TRADE LONG VVV",
         "2137622777989419053": "No call",
         "2137633656479023156": "No call",
         "2137704986201272408": "No call",
@@ -6479,7 +6478,8 @@
         "2137994164675735715": "No call",
         "2138157407343944082": "No call",
         "2138524493136191880": "No call",
-        "2139104278816154000": "No call"
+        "2139104278816154000": "No call",
+        "2139158472755392759": "No call"
       },
       "replies": [
         {
@@ -6574,10 +6574,6 @@
         }
       ],
       "threads": {
-        "2132488186630717700": {
-          "alerted": [],
-          "self_replies": 0
-        },
         "2132493900250264029": {
           "alerted": [],
           "self_replies": 0
@@ -6983,10 +6979,13 @@
         "2139104278816154000": {
           "alerted": [],
           "self_replies": 0
+        },
+        "2139158472755392759": {
+          "alerted": [],
+          "self_replies": 0
         }
       },
       "trading": {
-        "2137610114630857185": true,
         "2137622777989419053": true,
         "2137630697477087647": false,
         "2137631247526695116": false,
@@ -7020,7 +7019,8 @@
         "2139104278816154000": true,
         "2139107504953118940": false,
         "2139140256427602035": false,
-        "2139152620401140220": false
+        "2139152620401140220": false,
+        "2139158472755392759": true
       },
       "user_id": "1426732252768182281"
     },
@@ -9086,7 +9086,7 @@
   },
   "markets_labeled": true,
   "summary_date": "2027-01-01",
-  "updated_at": "2027-01-02T00:12:18+00:00",
+  "updated_at": "2027-01-02T00:35:52+00:00",
   "wallets": {
     "0x082e843a431aef031264dc232693dd710aedca88": {
       "account_value": 16654341.474045,
